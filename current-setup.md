@@ -1,7 +1,32 @@
 # Current DGX Spark Setup
 
+<!-- inkling-seqs8-20261125 -->
+**Current services — verified November 25, 2026, 01:39 Pacific.**
+
+| Host | Service | Base URL | Status |
+|---|---|---|---|
+| Spark 1 (`192.168.1.147`) | Qwen `qwen3.8-flash-next`, pinned vLLM, `--max-num-seqs 8` | `http://192.168.1.147:8001/v1` | Unchanged |
+| Spark 2 (`192.168.1.121`) | Native Inkling `inkling-2-mini`, **`--max-num-seqs 8`** (was 1) | `http://192.168.1.121:8004/v1` | **Healthy; 411,520-token context, FP8 KV, fixed 13 GiB cache** |
+| Spark 2 (`192.168.1.121`) | Clef (`clef-card-train` container) | `http://192.168.1.121:8002/v1/systemone` | Unchanged, not restarted |
+
+Inkling now admits up to **8 concurrent requests**, matching Qwen. Only
+`--max-num-seqs` changed; image, revision, `--max-model-len auto`,
+`--kv-cache-memory-bytes 13958643712`, FP8 KV, 4,096 batched tokens, eager
+mode and parsers are identical. The KV pool did **not** grow (411,550 tokens),
+so the 8 slots share it: many short/medium requests run together, but one
+request near the full 411K window still occupies the whole pool and others
+queue or get preempted. Smoke test: 8 parallel 200-token requests all
+returned 200 in 24.8 s total, log showed `Running: 8 reqs`, aggregate
+~113 tok/s generation. Host headroom after load: **~15 GiB** (guard floor 12 GiB).
+
+New container `inkling2mini` (ID `2dd0a2f5d913`); guard
+`inkling-native-context-memory` restarted against it with `--profile manual`.
+Rollback: the seqs=1 container is retained, stopped, as
+`inkling2mini-seqs1-20261125`. Still no boot autostart for Inkling or its guard.
+<!-- /inkling-seqs8-20261125 -->
+
 <!-- llm-wiki-clef-comparison-20261123 -->
-**Current services — verified November 23, 2026, 18:09 Pacific.**
+**PREVIOUS snapshot — verified November 23, 2026, 18:09 Pacific.**
 
 | Host | Service | Base URL | Status |
 |---|---|---|---|
