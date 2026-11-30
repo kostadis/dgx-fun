@@ -166,6 +166,12 @@ TOOL_PARSER="${TOOL_PARSER:-deepseek_v4}"  # HEAD only. Without --enable-auto-to
                                         # so every agent client dies before inference.
                                         # This image offers deepseek_v3/_v31/_v32/_v4.
 BOOT_BUDGET="${BOOT_BUDGET:-3600}"      # 60 min: ~78 GB/box cold load + compile
+RESTART_POLICY="${RESTART_POLICY:-unless-stopped}"  # added 2026-08-21 after an
+                                        # unnoticed overnight outage: both boxes
+                                        # rebooted and vllm-dspark had no restart
+                                        # policy, so it stayed down until a manual
+                                        # conform. An explicit `docker stop` still
+                                        # sticks (matches the Qwen scripts' convention).
 
 run_remote() { ssh -o ConnectTimeout=10 "$1" "${2}"; }
 
@@ -254,6 +260,7 @@ run_remote "$WORKER" "nvidia-smi --query-gpu=memory.used --format=csv,noheader |
 echo ">>> [2/6] Starting WORKER on ${WORKER} (node-rank 1, headless)..."
 run_remote "$WORKER" "docker run -d --name ${CONTAINER} --network host \
   --runtime nvidia --gpus all --shm-size=${SHM} --ipc=host \
+  --restart ${RESTART_POLICY} \
   ${RDMA_FLAGS[*]} ${COMMON_ENV[*]} ${RDMA_ENV[*]} \
   -e VLLM_HOST_IP=${WORKER_IP} \
   -v ${HF_CACHE}:/root/.cache/huggingface \
@@ -266,6 +273,7 @@ sleep 15
 echo ">>> [3/6] Starting HEAD on ${HEAD}:${CHAT_PORT} (node-rank 0)..."
 run_remote "$HEAD" "docker run -d --name ${CONTAINER} --network host \
   --runtime nvidia --gpus all --shm-size=${SHM} --ipc=host \
+  --restart ${RESTART_POLICY} \
   ${RDMA_FLAGS[*]} ${COMMON_ENV[*]} ${RDMA_ENV[*]} \
   -e VLLM_HOST_IP=${HEAD_IP} \
   -v ${HF_CACHE}:/root/.cache/huggingface \
