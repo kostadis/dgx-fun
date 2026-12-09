@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "hardware": "NVIDIA GB10",
+  "render_dpi": 144,
+  "500m_serial": {
+    "revision": "5c755096c2bda47ca448794fb842f758dd959a58",
+    "pages_exported": 24,
+    "timed_pages": 22,
+    "elapsed_seconds": 272.87,
+    "pages_per_minute": 4.84,
+    "peak_torch_allocated_bytes": 1620724736
+  },
+  "2b_batch_6": {
+    "revision": "1188de9c73d1944d15bbd03ea8691fffe9d1ac09",
+    "pages_exported": 24,
+    "timed_pages": 24,
+    "elapsed_seconds": 404.65,
+    "pages_per_minute": 3.56,
+    "peak_torch_allocated_bytes": 9897318400
+  }
+}
