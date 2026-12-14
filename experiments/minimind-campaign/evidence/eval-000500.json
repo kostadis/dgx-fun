@@ -1,0 +1,34 @@
+{
+  "step": 500,
+  "loss": {
+    "train": 4.442956984043121,
+    "validation": 4.9201250076293945
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Ettin, a dragon, a large, and a dragon, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large, a large,"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was a good-cid-cid-cid-cid-cid-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I\u2019m a good guy.\"\n\n### The Bet\n#### The party enters the party, and the party is a \"con-con-con-purvy\" and the party are \"conly.\"\n- The party enters the party, the party, and the party are \"conly.\"\n- The party enters the party, the party"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow of the Dragon's Boran, the party, a large, and a large-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to the party's own offer.\n\n### The Dash\nA large chamber where the party was found in the party's body.\n\n### The party\nA large spell who had been a hidden-con-con-con-con-con-con-con-con-con-con-con-con-con"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar, a giant-con-con-con-con-con-con-con-pass-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-con-c"
+    }
+  ],
+  "elapsed_seconds": 72.23055872274563
+}

@@ -1,0 +1,35 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what aliases does Iymrith use, and what role does she assume within the Storm Giant court under one of those identities?",
+      "answer": "Iymrith is known by the aliases Adimond Kroskas, Adimond, and the Doom of the Desert. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "iymrith",
+      "timeline": "chapters 67\u201381",
+      "requirements": [
+        "Must mention at least two of Iymrith's aliases (Adimond Kroskas, Adimond, the Doom of the Desert)",
+        "Must state that she disguises herself as a human male named Adimond Kroskas",
+        "Must identify her role in the Storm Giant court as an alchemist and/or advisor to Queen Serissa"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Iymrith's primary motivation for conducting hybridization experiments, and how does she fund these expensive projects rather than using her own hoard?",
+      "answer": "Iymrith's primary motivation is combining the innocence of fairies with the power of dragons through hybridization experiments. To fund these projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "established_fact",
+      "actor": "iymrith",
+      "timeline": "chapters 67\u201384",
+      "requirements": [
+        "Must state her goal involves combining fairy innocence with dragon power through hybridization",
+        "Must mention that she refuses to use her own hoard to fund the experiments",
+        "Must identify at least two entities she cultivates relationships with for funding (e.g., Szass Tam, Red Wizards, Seelie/Unseelie Courts, giant lords)",
+        "Must indicate that she often deceives those entities"
+      ]
+    }
+  ]
+}

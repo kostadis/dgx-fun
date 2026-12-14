@@ -1,0 +1,52 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith, still disguised as Adimond Kroskas, has just been confronted by a party member who recognizes her dragon scent beneath the alchemist's facade. In character, respond to the accusation while maintaining composure.",
+      "answer": "Scent is merely one of my many discarded advantages, dear investigator. I have worn a hundred faces across centuries, and you believe one nostril will unravel me? The queen trusts my counsel, and when my hybridization weapons secure storm giant power for generations to come, you will thank me for deceiving you.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07]. Her true form is that of a massive blue dragon, though she has also been observed in the form of a storm giant [ch 069 / 069.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be in first-person spoken dialogue only, with no stage directions or third-person actions",
+        "Must reflect Iymrith's established manipulative personality and her disguise as Adimond Kroskas",
+        "Must not reveal future plot events beyond what the source establishes about her known motivations",
+        "Should acknowledge the confrontation without directly confirming or denying dragon identity in a way inconsistent with her manipulative character"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "If Iymrith's hybridization experiments successfully combine fairy innocence with dragon power, what might be a plausible new consequence for the Storm Giant court that the GM could introduce as a hypothetical development?",
+      "answer": "Hypothetically, if Iymrith achieved a successful fairy-dragon hybrid, the resulting creature could disrupt Queen Serissa's court by emitting an aura of fey enchantment that makes storm giant guards temporarily susceptible to charm effects. This would force Serissa to either expel all advisors or seek outside help, destabilizing her alliance with the party and opening space for Iymrith to seize influence over giant military decisions. The rationale draws on Iymrith's established hybridization experiments combining fairy innocence with dragon power and her political ambition to manipulate storm giant affairs.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' to clearly label it as a GM proposal rather than established fact",
+        "Must reference Iymrith's established hybridization experiments combining fairy innocence with dragon power",
+        "Must not assert that any such successful hybrid has already occurred in the campaign timeline",
+        "Proposed consequence should plausibly connect to her documented political manipulation of storm giant court"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Given that Iymrith refuses to spend her own hoard and instead deceives powerful allies like Szass Tam and the Red Wizards for funding, what is a plausible hypothetical consequence if one of those deceived entities discovered her true intentions and retaliated against her operations in the Storm Giant campaign?",
+      "answer": "Hypothetically, if Szass Tam discovered Iymrith was using their relationship as a funding front for unauthorized hybridization experiments rather than the agreed-upon purposes, he could dispatch undead agents to sabotage her laboratory beneath the storm giant court. This would force Iymrith to split her attention between maintaining her Adimond Kroskas cover and defending her experiments, potentially exposing cracks in her deception to Queen Serissa. The rationale is grounded in Iymrith's documented refusal to spend her hoard, her cultivation of deceptive relationships with entities like Szass Tam, and the volatile nature of her funding arrangements.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' clearly marking it as a GM proposal not an established event",
+        "Must reference Iymrith's documented refusal to spend her hoard and her deceptive cultivation of relationships with entities like Szass Tam",
+        "Must not assert that such retaliation has already occurred in the campaign",
+        "Proposed consequence should logically follow from the established dynamic of Iymrith deceiving her funding sources"
+      ]
+    }
+  ]
+}

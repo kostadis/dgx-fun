@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-02-00",
+      "accept": true,
+      "reason": "The answer accurately names all three children (Mirran, Nym, Serissa) and correctly describes Hekaton's pre-shattering role as presiding over a court of giant representatives and using strength/bullying to hold it together. All three requirements are met and fully grounded in the evidence."
+    },
+    {
+      "id": "eval-stormgiants-02-01",
+      "accept": true,
+      "reason": "The answer correctly conveys the civil war to win favour with gods, that battles will not end well, and that Laela is rumoured to live (possibly captured by Fire Giant allies). The use of 'rumoured' preserves the reported-belief epistemic status. All three requirements are satisfied and grounded in the evidence."
+    }
+  ]
+}

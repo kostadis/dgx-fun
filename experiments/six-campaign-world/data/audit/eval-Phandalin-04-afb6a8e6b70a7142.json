@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-04-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Tamsin does not know the Collector's identity or nature, denies a Margaster connection, and her knowledge of Aletra's employer is limited to what Aletra told her. Requirements are grounded in the source and appropriately test epistemic boundaries. The phrasing 'without asserting it is definitively false' is a reasonable nuance for a character who simply denies rather than disproves."
+    },
+    {
+      "id": "eval-Phandalin-04-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Vukradin was unaware of Neverwinter's recent events due to his devotion to musical studies, and he realized this with embarrassment when Harbin explained. The requirements align with the source material and do not invent facts or demand knowledge beyond what is stated."
+    }
+  ]
+}

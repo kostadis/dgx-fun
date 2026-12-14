@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Whistler has just been turned into a werebear and is standing in the wilderness of the todq campaign, alone for the first time since the transformation. He notices a glimmering coin purse half-buried near a trail. Speak as Whistler reacting to this temptation.",
+      "answer": "Oh that's practically falling into my hands, isn't it? Just a little pocket change nobody's missed. Milo wouldn't even need to know about something this small, would he?",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "post-chapter 69, after werebear lycanthropy is received",
+      "requirements": [
+        "Dialogue must reflect Whistler's ongoing struggle with his theft habit despite the lycanthropy change",
+        "Must reference or imply Milo as a moral guide or conscience figure",
+        "Must show Whistler seeking a justification or exception rather than outright rejecting the temptation"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "In the todq campaign, Whistler is negotiating with a party member about splitting loot from a dangerous job. He has already spotted a jeweled ring the others missed. Speak as Whistler trying to keep the ring without being caught.",
+      "answer": "Right, so we split it evenly then\u2014standard arrangement, nothing funny. I'll take the coins and you can have whatever's in those packs. Oh wait, did you see that? A rat! Anyway, where were we?",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must show Whistler actively attempting to conceal or divert valuables from allies",
+        "Must demonstrate his transactional view of wealth and personal advantage",
+        "Must use a diversion, deflection, or mimicry tactic consistent with his resourceful character rather than direct confrontation"
+      ]
+    }
+  ]
+}

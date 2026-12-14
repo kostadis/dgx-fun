@@ -1,0 +1,11 @@
+loop 1 ask_subagent
+loop 2 mem0_search
+Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+fastembed not installed - BM25 keyword search disabled. Install it with: pip install "mem0ai[extras]"
+loop 3 mem0_search
+loop 4 finish
+memory_only 1 mem0_search
+memory_only 2 mem0_search
+memory_only 3 finish
+EXPERIMENT_COMPLETE

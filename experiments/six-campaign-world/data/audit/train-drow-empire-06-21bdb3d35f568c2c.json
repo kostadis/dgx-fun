@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-06-00",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: personal glory, public recognition, Juste-Havre's honour, expectation that confronting Lolth cements glory, rejection of bows, preference for open entry. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-drow-empire-06-01",
+      "accept": true,
+      "reason": "Answer accurately lists abilities (divine smiting, healing, curing poison, aura of courage) and identifies Bayard as a paladin from Fairhaven/Juste-Havre and party leader, all directly from the evidence. Requirements are reasonable."
+    },
+    {
+      "id": "train-drow-empire-06-02",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: using slaves as diversion despite slaughter warnings, supporting Freedahl's conquest, flexible honour, qualifying promises. Requirements are grounded."
+    },
+    {
+      "id": "train-drow-empire-06-03",
+      "accept": true,
+      "reason": "Answer accurately covers the dual threat (Drow retaking + portal invasion), Freedahl's unwillingness, and the goodberry food supply problem, all directly from the evidence. Requirements are sound."
+    },
+    {
+      "id": "train-drow-empire-06-04",
+      "accept": true,
+      "reason": "Answer correctly states Rimardo healed 65 slaves to 1 HP, prayed to Istus for a gate, and Istus denied the request\u2014all directly from the evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-drow-empire-06-05",
+      "accept": true,
+      "reason": "Answer accurately reproduces Selzyt's cosmological explanation (phlogiston, spheres, turtles, spelljammer, stars description), his note about being first to ask, and Bayard rolling his eyes. All from evidence."
+    },
+    {
+      "id": "train-drow-empire-06-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes what the record states (protective convictions include believing Drow can be redeemed) from what can be confirmed about inner conviction, acknowledges the tension with documented compromises, and avoids asserting genuineness or insincerity. Well-calibrated boundary response."
+    },
+    {
+      "id": "train-drow-empire-06-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes events recorded in ch. 32 from outcomes unknown from that chapter alone. The 27 total slave deaths (19 + 8 from hellish rebuke) is a reasonable arithmetic inference. Bayard's 38 critical is from evidence; the additional 30 from hellish rebuke is a plausible reading of the evidence's 'kills them all' phrasing. Uncertainty about survival and broader outcomes is properly preserved."
+    },
+    {
+      "id": "train-drow-empire-06-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in Bayard's documented moral compromise (using slaves as diversion) and his flexible honour. The response reflects awareness without full self-condemnation or absolution, is first-person dialogue only, and reveals no future plot events. Plausible in-scene invention."
+    },
+    {
+      "id": "train-drow-empire-06-09",
+      "accept": true,
+      "reason": "Synthetic dialogue accurately reflects Bayard's documented preference for conspicuous courage and open combat over stealth. The hypothetical scenario (Giuht Caverns, 24-hour portal deadline) is plausible in-scene invention. First-person dialogue only, no future events referenced."
+    },
+    {
+      "id": "train-drow-empire-06-10",
+      "accept": true,
+      "reason": "Hypothesis is properly labeled, grounded in documented traits (glory-seeking, flexible honour, protective convictions, aura ability). The mechanical/narrative tension between glory-seeking and staying near allies is a reasonable analytical observation. Not presented as canonical."
+    },
+    {
+      "id": "train-drow-empire-06-11",
+      "accept": true,
+      "reason": "Hypothesis is properly labeled, logically follows from the established fact that Istus denied Rimardo's earlier prayer for a gate, remains speculative about divine motivation ('suggesting she may weigh'), and does not assert Istus would definitely answer. Grounded in the evidence."
+    }
+  ]
+}

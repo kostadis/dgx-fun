@@ -1,0 +1,18 @@
+{
+  "campaign": "stormgiants",
+  "path": "/home/kostadis/storm-giant/stormgiants",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "stormgiants",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/storm-giant/stormgiants",
+    "--results",
+    "5"
+  ],
+  "exit_code": 1,
+  "seconds": 0.20691517800150905
+}

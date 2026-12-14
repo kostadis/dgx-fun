@@ -1,0 +1,168 @@
+
+============================================================
+  Results for: "KP motivation goals wants"
+============================================================
+
+  [1] summaries / general
+      Source: preview.json
+      Match:  cosine_sim=0.634  bm25=0.0
+
+      {
+            "composition_sha256": "e65a4140c1ca9120b6e5af6879297eb9587c604e03bc203846fd55f2414b7ece",
+            "draft_sha256": "54a235ae6ba67d97efef8195ea3120c34729f5b90f585886e97887902069e6a4",
+            "evidence_sha256": "1763a10b6269ffcb8e74ecc61b77e5b768e82e7dbb6c318b870050eb75e070e8",
+            "log_entry_sha256": "6e5a35c862fa65a64ef559906287600ef4ad3bc91340f099ea9744984133ed0b",
+            "slug": "rimardo",
+            "subject": "Rimardo",
+            "target_sha256": "84be4a3685fa815c6755c805c44dfb05136d11845509aafc286539c7c463aca1"
+          }
+        ],
+        "plan_id": "plan-8dfd4851c4c6d3ed",
+        "preview_sha256": "df8db395edbe415b518976512c5e6d5db634e3b817002f31292bcf0cd4e73679"
+      }
+
+  --------------------------------------------------------
+  [2] summaries / npcs
+      Source: 10d7abe8af2e3b818aff843fc953162688f2448e9bb5aa06800079a41d3c7d7b.json
+      Match:  cosine_sim=0.62  bm25=0.0
+
+      ab26af10119d37d",
+          "members": [
+            "Aletra Sotorra",
+            "Backes Dunfield",
+            "Brynjar",
+            "Cooragh Struckt",
+            "Corrin",
+            "Harbin Wester",
+            "Martisha Vinetalker",
+            "Prutha",
+            "Rimardo",
+            "Silla Scalesweep",
+            "Tamsin Fairweather",
+            "Tarbin Tul",
+            "Teega"
+          ],
+          "plan_id": "plan-13dc09d663b42ea1",
+          "preview_sha256": "6d0f6378f682236ff3385e7cbf26198e1d1e804841d92594fed05573e333e67f",
+          "remote": "origin"
+        },
+        "request_id": "10d7abe8af2e3b818aff843fc953162688f2448e9bb5aa06800079a41d3c7d7b",
+        "schema_version": 1
+      }
+
+  --------------------------------------------------------
+  [3] summaries / general
+      Source: plan-ac47f4c880d3fbd8-r1.json
+      Match:  cosine_sim=0.619  bm25=0.0
+
+      67468a48eb2068cbcb90354c4aaad69336f9dfacba9af33933d2fb05d27d"
+          }
+        ],
+        "stopping_point": "apply"
+      }
+
+  --------------------------------------------------------
+  [4] summaries / general
+      Source: plan-ac47f4c880d3fbd8-r1.json
+      Match:  cosine_sim=0.618  bm25=0.0
+
+      {
+        "campaign_identity": "e302ec06-3923-43e6-a3c7-46f18d767579",
+        "census": {},
+        "created_at": "2026-11-12T00:52:30+00:00",
+        "grounding_baseline_ref": null,
+        "models": {
+          "consistency": {
+            "backend": "codex-cli",
+            "effort": null,
+            "model": "gpt-6.1-sol"
+          },
+          "generation": {
+            "backend": "codex-cli",
+            "effort": null,
+            "model": "gpt-6.1-sol"
+          }
+        },
+        "npc_baselines": {},
+        "operation_version": "039.1",
+        "plan_id": "plan-ac47f4c880d3fbd8",
+        "products": [
+          "npc"
+        ],
+        "revision": 1,
+        "schema_version": 1,
+        "sources": [
+          {
+            "chapter": 62,
+            "kind": "new",
+            "path": "docs/summaries/062-session-untitled.md",
+            "sha256": "a38667468a48eb2068cbcb90354c4aaad69336f9dfacba9af33933d2fb05d27d"
+          }
+        ],
+        "stopping_point": "apply"
+
+  --------------------------------------------------------
+  [5] summaries / npcs
+      Source: preview.json
+      Match:  cosine_sim=0.618  bm25=0.0
+
+      ea1/npc/npc_rimardo.spans.json": "576abb9ca543fb6c7031afa1bb751d86269b0a306d458b4ed0c405de1230f989",
+          "docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_silla_scalesweep.spans.json": "741214ed0e172b9a0a516d19575fc63796db67bc47b4a67831d9952e38ca422a",
+          "docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_tamsin_fairweather.spans.json": "87b10af74f8f4f076ab06fab021958ddb9b66a514706d27a0ba1dd69c1483dae",
+          "docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_tarbin_tul.spans.json": "5518741ee7e9a0ff9531aa9f45759286ad180b8942d32813fa9403f7e42fef86",
+          "docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_teega.spans.json": "ed9ced05c22fc9347765d3617a566c12b764eb01c17568ba66ff211d19ecb34e",
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] summaries / general
+      Source: plan-ac47f4c880d3fbd8-r1.json
+      Theme:  similarity=0.532  generated_by=unknown
+
+      "campaign_identity"||2026-11-13:L1-L34|→drawer_summaries_general_f43805614244a4c8a69100a7,drawer_summaries_general_544b0da278892afbaa066371
+      "e302ec06-3923-43e6-a3c7-46f18d767579"||2026-11-13:L1-L34|→drawer_summaries_general_f43805614244a4c8a69100a7,drawer_summaries_general_544b0da278892afbaa066371
+      "2026-11-12T00:52:30+00:00"||2026-11-13:L1-L34|→drawer_summaries_general_f43805614244a4c8a69100a7,drawer_summaries_general_544b0da278892afbaa066371
+
+  ────────────────────────────────────────────────────────
+  [2] npcs / npcs
+      Source: the-factor.md
+      Theme:  similarity=0.524  generated_by=unknown
+
+      secrets|Factor;Bimble;Commission;Vukradin;He|2026-11-05:L1-L19|→drawer_npcs_npcs_7720200ddfedf3e128b51321,drawer_npcs_npcs_842fd2306515a9bd44f4c4af,drawer_npcs_npcs_c4897cb7aa2c568579f416a6
+
+  ────────────────────────────────────────────────────────
+  [3] summaries / general
+      Source: 10d7abe8af2e3b818aff843fc953162688f2448e9bb5aa06800079a41d3c7d7b.review.json
+      Theme:  similarity=0.517  generated_by=unknown
+
+      "authority_records"|Kostadis|2026-12-06:L1-L26|→drawer_summaries_general_e91eae224d42d8c002fef12f,drawer_summaries_general_ed15782561e2d74127b236ea,drawer_summaries_general_c936c7f33f87e52ef926daaa
+      "
+              ]
+            },
+            "|Kostadis|2026-12-06:L1-L26|→drawer_summaries_general_e91eae224d42d8c002fef12f,drawer_summaries_general_ed15782561e2d74127b236ea,drawer_summaries_general_c936c7f33f87e52ef926daaa
+      "e302ec06-3923-43e6-a3c7-46f18d767579"|Kostadis|2026-12-06:L1-L26|→drawer_summaries_general_e91
+
+  ────────────────────────────────────────────────────────
+  [4] summaries / general
+      Source: preview.json
+      Theme:  similarity=0.515  generated_by=unknown
+
+      ": [
+          {
+            "||2026-11-13:L1-L14|→drawer_summaries_general_4348756b1f681e5f567ba4d5,drawer_summaries_general_9596780bbb06e2119df75366,drawer_summaries_general_0eded03816edfc2d8bc66362
+      "a1711b1be4dec00cd8a8fbcb825932b66df6035b4292a8fa1c7afa3b7172c4f7"||2026-11-13:L1-L14|→drawer_summaries_general_4348756b1f681e5f567ba4d5,drawer_summaries_general_9596780bbb06e2119df75366,drawer_summaries_general_0eded03816edfc2d8bc66362
+      "2e5e2badf0117b8da906b39c740f92c2a8c69a8e3a80c99c959e7dfc8d727f8c"||2026-1
+
+  ────────────────────────────────────────────────────────
+  [5] npcs / npcs
+      Source: rot-tusk-ogre.md
+      Theme:  similarity=0.514  generated_by=unknown
+
+      arc-score candidates|Rot;Tusk;Ogre;Jax;Vukradin|2026-10-14:L1-L16|→drawer_npcs_npcs_7ecfa83aa2231ccdd8f299b6,drawer_npcs_npcs_0c0ce045e25cf8a424ae054c,drawer_npcs_npcs_cd2c08424651d78da14104c2
+      secrets|Rot;Tusk;Ogre;Jax;Vukradin|2026-10-14:L1-L16|→drawer_npcs_npcs_7ecfa83aa2231ccdd8f299b6,drawer_npcs_npcs_0c0ce045e25cf8a424ae054c,drawer_npcs_npcs_cd2c08424651d78da14104c2
+
+  ────────────────────────────────────────────────────────
+

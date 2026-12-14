@@ -1,0 +1,34 @@
+{
+  "step": 1500,
+  "loss": {
+    "train": 3.3302914202213287,
+    "validation": 4.283257246017456
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn.\n\n## Items\n\n### The Lost of the Smith\n\nA magical item found in the party\u2019s quarters, found in the forest and the party\u2019s arrival. The party\u2019s arrival in the mine\u2019s quarters, where the party\u2019s arrival is currently in the forest.\n\n### The F"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was a member of the party's leadership, and the party's arrival is not established. [ch 036 / 036.02]\n\n## Last Observed State\n\nThe last direct appearance is not established in the summaries. [ch 036 / 036.02]\n\n## Relationships\n\nOnly the connections explicitly identified in the cited descriptions and accounts are established; no additional module relationships are imported."
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I am a cleric of the Checary.\"\n- The party discusses the location of the Fire Temple's forces, which the Fire Temple is \"a very long time.\"\n- The party discusses the Fire Temple's power to the Fire Temple.\n\n### The Greater Temple\n#### The party returns to the Fire Temple and the Fire Temple's forces.\n- The party's plan to"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow's last destination: the party's first attempt to find the drow, the drow, and the drow, the party's leader, the Stone Guard, and the Stone Guard.\n\n### The Foaming Mug\n\n#### The party returns to the Stone Guard and the Stone Guard, who is the leader of the Stone Guard.\n\n- The party arrives at the Stonehill Inn, who"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to find the party's own territory.\n\n### The Foaming Mage\n\n#### The party returns to the party's arrival and learns the location of the Stone Guard.\n\n- The party arrives at the Stonehill Inn, a member of the Stone Guard, who is currently present.\n- The party is described as a member of the Stone Guard, a member of the Stone Guard,"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe party's destination is a long rest, with a large, uninvable, and a small, uninvable, unlikely, and a small, uninvited, and a small, and a small, googly eyes, a small-story, a small, and a small, and a small, and a small"
+    }
+  ],
+  "elapsed_seconds": 212.12992145400494
+}

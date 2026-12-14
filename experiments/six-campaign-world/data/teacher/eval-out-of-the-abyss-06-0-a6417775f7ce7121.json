@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Vizeran DeVir has spent decades preparing for the destruction of Menzoberranzan, yet he fears something more than death. A fellow mage asks him in private what truly keeps him awake at night. How does Vizeran respond?",
+      "answer": "I do not fear the blade or the pyre; I have already scheduled my own end. What I fear is reaching that final moment with nothing to show for it \u2014 the anchor spent, the city still standing in its ash, and the one thing I built my entire design around destroyed on some nameless road before the window ever opens.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "What he fears is not death; he has scheduled his own. He fears dying an anchor with no payload: the boy killed on some Underdark road before the window, and the city falling slowly, uselessly, with the Orthodoxy still standing in the ash. The anchor is burning. There is no decade left. Everything rides on a mage he has never let himself love, who is somewhere west of Mantol-Derith with a book that talks.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The response conveys fear of his plan failing or the anchor being wasted, rather than fear of death itself.",
+        "The response reflects that Vizeran has already planned or scheduled his own death.",
+        "The response does not name Daz, reveal specific details about the boy's identity, or reference House T'sarran."
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "During a rare moment of privacy in Menzoberranzan, Vizeran DeVir is asked by an ally why he refuses to simply oppose Lolth's Orthodoxy through conventional means \u2014 politics, alliance-building, or open rebellion. What does Vizeran say about why the system cannot be reformed?",
+      "answer": "Reform presumes a structure capable of receiving it. Lolth's Orthodoxy took the one thing the drow were ever owed \u2014 the right to choose \u2014 and sold it back as obedience. There is no reforming a machine built on that transaction; there is only ending it at the structural level, where it was built.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "The city is a cage that calls itself a temple. Lolth's Orthodoxy took the one thing the drow were ever owed, the right to choose, and sold it back to them as obedience. Then the Orthodoxy did the unforgivable and the inevitable: it reached for the Abyss, the faerzress blinked, and the demon lords walked in.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The response conveys that Vizeran views the Orthodoxy as fundamentally irredeemable rather than reformable.",
+        "The response references the theft or suppression of drow free will or choice as a core grievance.",
+        "The response does not reference demons, the Abyss, or specific future plans for destruction."
+      ]
+    }
+  ]
+}

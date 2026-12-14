@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Falcon the Hunter has learned that the party is investigating a magical blight in the Whispering Grove on behalf of Adabra. Hypothetically, how might Falcon react if he heard about this expedition while it was still ongoing, given his established personality and business interests?",
+      "answer": "Hypothetically, Falcon the Hunter would likely dismiss the Whispering Grove's troubles as nothing a well-funded operation couldn't handle, possibly drawing a parallel to his own lodge in Neverwinter Wood. He might boast that he could have resolved the blight far more efficiently than the party, leveraging his ranger experience\u2014real or fabricated\u2014to suggest he'd charge Adabra handsomely for such services. If word reached him that the grove was recovering, he might see a new clientele opportunity, pitching hunts in a revitalized forest to guests who 'want to believe' in his expertise.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and remain a synthetic illustration, not a historical quotation.",
+        "The proposed reaction must be consistent with Falcon's established financial motivation and reputation-preservation drive as described in the source evidence.",
+        "The answer must not assert that Falcon actually interacted with the party during the Whispering Grove expedition or claim knowledge of events he has no established awareness of."
+      ]
+    }
+  ]
+}

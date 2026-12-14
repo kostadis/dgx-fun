@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-09-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: identifies Iymrith as ancient blue dragon, lists both aliases (Adimond Kroskas, Doom of the Desert), and describes infiltration/disguise. All three requirements met."
+    },
+    {
+      "id": "train-stormgiants-09-01",
+      "accept": true,
+      "reason": "Answer covers fairy innocence + dragon power combination, references her self-view as creator, and frames Titania's approval as her claim rather than verified fact. All requirements satisfied and grounded in evidence."
+    },
+    {
+      "id": "train-stormgiants-09-02",
+      "accept": true,
+      "reason": "Answer directly matches evidence: refuses own hoard, lists multiple funding sources (Szass Tam, Red Wizards, courts, giant lords), and references deception. All three requirements met."
+    },
+    {
+      "id": "train-stormgiants-09-03",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: adversarial toward party, holds Laela captive, and references the Hekaton/kingdom-theft connection. All requirements satisfied."
+    },
+    {
+      "id": "train-stormgiants-09-04",
+      "accept": false,
+      "reason": "Answer invents specific actions not in evidence: 'summoned to Ascore by Planar Ally,' 'opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests,' and 'summoned extra demons.' The evidence only covers Bob Saget's goals (sole focus, humiliate Iymrith) and relationships (Orsik, Unla Key, Lord Aerasum\u00e9 blaming him for 200 missing notables and ruined theater). The answer conflates Lord Aerasum\u00e9's blame about the theater with Bob Saget's own actions and fabricates the Planar Ally summoning and demon-summoning details."
+    },
+    {
+      "id": "train-stormgiants-09-05",
+      "accept": false,
+      "reason": "Answer invents details not in evidence: 'active in Silverymoon and haggard' and 'agreed to attend the rescue ritual and look into House Margaster, considering further aid if Silverymoon's involvement stays secret.' The evidence only states he is Alustriel Silverhand's son and his relationship with the party has soured into political liability while he still relies on them. The answer blurs plan/history by presenting unverified narrative details as established fact."
+    },
+    {
+      "id": "train-stormgiants-09-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Iymrith's claim from verified fact, acknowledges the source does not confirm Titania's actual approval, and avoids asserting either truth or falsehood. Properly handles the epistemic boundary."
+    },
+    {
+      "id": "train-stormgiants-09-07",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: notes status is not established, she does not appear in ch 086 and is only mentioned, and distinguishes party intentions (return to lair) from confirmed knowledge of her location. All requirements met."
+    },
+    {
+      "id": "train-stormgiants-09-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded: references alchemist disguise, drakes from hybridization, storm giant court dealings, and fairy queens\u2014all established in evidence. Does not reveal true blue dragon form to the colleague, reflects manipulative scientist self-image, and is original rather than a direct quote."
+    },
+    {
+      "id": "train-stormgiants-09-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in evidence: reflects refusal to use hoard, mentions Szass Tam and giant lords as funding sources, conveys frustration and dramatic temperament, and references failed experiments. Does not quote source dialogue verbatim and stays within the character's established knowledge."
+    },
+    {
+      "id": "train-stormgiants-09-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in established evidence about Iymrith's violent reactions to blown cover, references Bob Saget's goal of exposing fraud as the trigger, and does not assert the outcome as confirmed."
+    },
+    {
+      "id": "train-stormgiants-09-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, references Methrammar's established condition about secrecy for further aid (from answer context), connects to his goal of protecting reputation and controlling narrative (in evidence), and does not assert the outcome as confirmed."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Aletra Sotorra's stated aim before the warehouse confrontation, and what does she expect regarding her position in House Sotorra?",
+      "answer": "Before the warehouse confrontation, Aletra Sotorra's stated aim was explicitly the restoration of House Sotorra. She invited Valphine to abandon Lathander and return to the family. Aletra expects to become Matron Sotorra and treats the Model 1486 manual as urgently important.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "States that Aletra's aim was the restoration of House Sotorra",
+        "Mentions Valphine being invited to abandon Lathander and return to the family",
+        "References Aletra expecting to become Matron Sotorra"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Aletra Sotorra's true motive for her operations in Phandalin, beyond what she presents publicly?",
+      "answer": "Aletra Sotorra's true motive is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse. Publicly she operates as a businesswoman and technician who secured a deal to install a Model 1489 Spatial Rectification Calliope, ostensibly for an unnamed employer's multiplanar experiments.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapters 30\u201332",
+      "requirements": [
+        "Identifies the true motive as smuggling drow poison called Midnight Tears",
+        "Distinguishes this from her public role as businesswoman/technician",
+        "Mentions the Model 1489 Spatial Rectification Calliope as her stated project"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Aletra Sotorra describe Brewbarry's value to her, and what does this reveal about her character in Phandalin?",
+      "answer": "Aletra instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her. She compared him to a disposable decoy in a family trap, revealing that her concern was solely for her own safety and business continuity rather than altruism.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 31",
+      "requirements": [
+        "States Brewbarry was kept alive only to prevent Rift Weavers from turning on Aletra",
+        "Includes the comparison of Brewbarry to a disposable decoy in a family trap",
+        "Notes her concern was for self-preservation and business continuity, not altruism"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 20 of the Phandalin campaign, how did Harbin Wester arrange the Tresendar Manor property transfer, and what fee was involved?",
+      "answer": "Harbin Wester offered to arrange paperwork to transfer Tresendar Manor out of receivership for a modest fee of fifty gold pieces. He suggested this could be \"a private matter that the entire council doesn't need to be exposed to.\" The party paid from two hundred gold pieces received through Kaella's arrangement.",
+      "source": "Phandalin/summaries/2025-10-18-chapter_20-blood-money-clean-gold-and-fine-wine/session-summary.md",
+      "evidence": "Harbin Wester conveniently appeared and offered to arrange the paperwork necessary to transfer the property out of receivership. He proposed a modest fee of fifty gold pieces and carefully suggested that this could be \"a private matter that the entire council doesn't need to be exposed to.\" When Valphine asked whether this was how business was conducted in the Overbright, Harbin quickly adopted her terminology: \"Yes, this is how things are done in the overbright.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 20",
+      "requirements": [
+        "States the fee was fifty gold pieces",
+        "Mentions Harbin suggested keeping it private from the council",
+        "Notes the transfer involved moving Tresendar Manor out of receivership"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is the relationship between Aletra Sotorra and Valphine in the Phandalin campaign, and how does Aletra characterize that relationship?",
+      "answer": "Aletra Sotorra is Valphine's sister; both are daughters of House Sotorra. Aletra maintains a cold, transactional relationship with Valphine, dismissing her as obsessed with pain and mocking her devotion to Lathander.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapters 30 and 55",
+      "requirements": [
+        "Identifies Aletra and Valphine as sisters in House Sotorra",
+        "States Aletra dismisses Valphine as obsessed with pain",
+        "Mentions Aletra mocks Valphine's devotion to Lathander"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 20 of the Phandalin campaign, what were Brin Bundlewine and Giles Slipper-Shine's religious beliefs, and what did they ask Valphine about?",
+      "answer": "Brin Bundlewine and Giles Slipper-Shine believed Lathander's glory could be found in feeling sunlight sear the body and bring purity. They had waited years for someone who understood this doctrine and specifically embraced rumors of a drow worshiper, believing only a drow could truly comprehend their doctrine through direct experience of the sun's pain.",
+      "source": "Phandalin/summaries/2025-10-18-chapter_20-blood-money-clean-gold-and-fine-wine/session-summary.md",
+      "evidence": "They had waited years for someone who understood that Lathander's glory could be found in feeling sunlight sear the body and bring purity. They had especially embraced rumors of a drow worshiper, believing only a drow could truly comprehend their doctrine through direct experience of the sun's pain.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 20",
+      "requirements": [
+        "States they believed Lathander's glory was found in sunlight searing the body for purity",
+        "Mentions they specifically sought a drow worshiper",
+        "Notes their belief that only a drow could understand the doctrine through direct experience of sun's pain"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks Aletra Sotorra directly about her smuggling operation and the Midnight Tears poison. What does the source establish about whether she would admit this, and what is known versus uncertain about her confession?",
+      "answer": "The source establishes that during captivity, Aletra chose poison rather than answer the question about the manual truthfully. However, the source explicitly states this establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron. Whether she would ever admit to smuggling is unknown from available sources.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 60",
+      "requirements": [
+        "Distinguishes between what is established (she chose poison rather than answer) and what remains unknown (full explanation of machinery or patron)",
+        "Does not assert she would or would not confess under other circumstances",
+        "Acknowledges the source explicitly limits what can be confirmed"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Vukradin in Chapter 20 knew the actual source of the temple funds Harbin used. What does the source establish about what Vukradin was told versus what he actually knew?",
+      "answer": "The source establishes that Harbin claimed the temple funds had been \"a donation made by the community.\" Vukradin was pleased and suggested Harbin might not need replacing after all. The group carefully avoided explaining the actual source of the funds. Whether Vukradin later discovered the truth is not established in this source.",
+      "source": "Phandalin/summaries/2025-10-18-chapter_20-blood-money-clean-gold-and-fine-wine/session-summary.md",
+      "evidence": "When Vukradin returned from his walk, Harbin quickly claimed that the temple funds had been \"a donation made by the community.\" Vukradin was pleased that something good had apparently happened in his absence and even suggested Harbin might not need replacing after all. The group carefully avoided explaining the actual source of the funds.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 20",
+      "requirements": [
+        "Distinguishes between what Harbin told Vukradin (community donation) and the actual source (blood money from Kaella)",
+        "Notes the group actively avoided explaining the true source",
+        "Does not assert whether Vukradin later learned the truth"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra has just arrived in Phandalin and notices a party member wearing armor bearing House Sotorra's crest. Respond in character as Aletra, commenting on seeing that crest in this backwater town.",
+      "answer": "Well, well\u2014House Sotorra's mark on a stranger's steel in a place like this. How delightfully unexpected. Someone's been making moves I didn't authorize, or perhaps someone simply doesn't know what belongs to family and what doesn't.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / 031.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken words with no stage directions or third-person actions",
+        "Reflects Aletra's cold, transactional personality and possessiveness over House Sotorra matters",
+        "Does not reveal secrets Aletra wouldn't know a stranger knows (such as her smuggling operation)",
+        "Is 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra is confronted by someone who has discovered her Midnight Tears poison crates hidden in Phandalin. Respond in character as Aletra, addressing the accusation without fully confessing.",
+      "answer": "Crates pass through many ports and mean very little to me\u2014logistics, nothing more. If you think you've uncovered something worth your attention, then by all means pursue it. I doubt you'll find anything with my name on it.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken words with no stage directions or name labels",
+        "Aletra deflects or lies rather than fully confessing, consistent with her established deceptive behavior",
+        "Does not directly confirm the Midnight Tears connection while under accusation",
+        "Is 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Aletra Sotorra learned that Valphine had established the Temple of Lathander's Searing Pain of Justice in Phandalin using town funds, what might her reaction be given her stated goals?",
+      "answer": "Hypothetically, Aletra would likely view Valphine's temple project as both a waste of family resources and a provocative display of devotion to the very faith Aletra wants Valphine to abandon. Given that Aletra's stated aim is the restoration of House Sotorra and she expects to become Matron Sotorra, she might see the temple as evidence that Valphine is entrenching herself further against the family\u2014potentially motivating Aletra to use the temple's public visibility as leverage or to pressure Valphine into returning home by threatening exposure.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the reaction in Aletra's established goal of House Sotorra restoration and her desire for Valphine to abandon Lathander",
+        "Does not assert this as a confirmed future event or plan",
+        "Acknowledges Aletra's expectation of becoming Matron Sotorra as relevant motivation"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the Phandalin party had confronted Aletra Sotorra about her Rift Weaver countermeasures before learning her true motives, what might have happened given her established preparedness?",
+      "answer": "Hypothetically, Aletra would likely have used her specialized equipment to counter any Rift Weavers drawn by the confrontation, treating them as a predictable side effect she was already prepared for. Given her pragmatic, profit-driven nature and history of lying to the party about her operations, she might have deflected blame onto external factors or positioned herself as another victim of the machinery rather than revealing her smuggling operation.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / 032.01]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "References Aletra's established preparedness for Rift Weavers with specialized equipment",
+        "Incorporates her known pattern of lying to the party about her true operations",
+        "Does not assert this as a confirmed event that actually occurred"
+      ]
+    }
+  ]
+}

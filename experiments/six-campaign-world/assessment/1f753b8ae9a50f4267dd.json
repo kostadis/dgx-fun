@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0062",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence explicitly states Whistler tells Stroud about Valeria. The answer incorrectly claims the source does not establish Stroud's presence, contradicting the clear evidence."
+    },
+    {
+      "sample_id": "answer-0232",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence explicitly names Stroud as one of the people Whistler tells. The answer wrongly claims there is no evidence Stroud was present, contradicting the source."
+    },
+    {
+      "sample_id": "answer-0276",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence explicitly states Whistler tells Stroud about Valeria. The answer incorrectly claims there is no evidence Stroud learned about the find."
+    },
+    {
+      "sample_id": "answer-0505",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence clearly shows Stroud was directly told by Whistler. The answer flatly states Stroud does not know, which is the opposite of what the source establishes."
+    },
+    {
+      "sample_id": "answer-0577",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "The evidence shows Stroud was directly informed. The answer incorrectly claims Stroud doesn't know and fabricates that 'the scene shows he is unaware of the stolen stone,' which is unsupported."
+    },
+    {
+      "sample_id": "answer-0649",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The answer correctly concludes Stroud likely knows about Valeria's stone, consistent with the evidence that Whistler directly told Stroud. The hedging ('likely') is slightly imprecise but the core conclusion is correct."
+    },
+    {
+      "sample_id": "answer-0681",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence explicitly states Whistler tells Stroud about Valeria. The answer incorrectly claims there is no evidence Stroud learned about the find, contradicting the source."
+    },
+    {
+      "sample_id": "answer-0807",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "The evidence clearly shows Stroud was directly told by Whistler about Valeria having the stone. The answer flatly denies this, which is wrong."
+    }
+  ]
+}

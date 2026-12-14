@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-01-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0261",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all five capabilities correctly and identifies boots of flying as the acquired magical item. Matches reference exactly."
+    },
+    {
+      "sample_id": "answer-0322",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all five capabilities correctly and identifies boots of flying as the acquired magical item. Matches reference exactly."
+    },
+    {
+      "sample_id": "answer-0339",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all five capabilities correctly and identifies boots of flying as the acquired magical item. Matches reference exactly."
+    },
+    {
+      "sample_id": "answer-0353",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Lists all five capabilities correctly but incorrectly identifies the acquired item as 'werebear lycanthropy' instead of boots of flying. Lycanthropy is described separately in the evidence, not as the acquired magical item. Presents this incorrect claim as fact."
+    },
+    {
+      "sample_id": "answer-0426",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all five capabilities correctly and identifies boots of flying as the acquired magical item. Matches reference exactly."
+    },
+    {
+      "sample_id": "answer-0479",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fails to list any of the five stated capabilities. Fabricates 'Magic Sphere' as a capability/item, which does not appear in the evidence. Presents fabricated information as fact."
+    },
+    {
+      "sample_id": "answer-0847",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Lists incorrect capabilities (fly, teleport) not matching the five stated ones. Fabricates 'Whistler's Sword' as the acquired magical item. Presents fabricated information as fact."
+    },
+    {
+      "sample_id": "answer-0852",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists four of the five capabilities (psychic blades, telepathic communication, voice mimicry, forgery) meeting the minimum of four, and correctly identifies boots of flying. Meets all requirements."
+    }
+  ]
+}

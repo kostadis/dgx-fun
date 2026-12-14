@@ -1,0 +1,187 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What is KP's full name as he introduces himself in the drow-empire campaign, and what race does he identify as?",
+      "answer": "KP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome. He is a spellcaster whose repertoire includes destructive magic, protective barriers, and planar travel.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "KP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome. He is a spellcaster whose repertoire includes destructive magic, protective barriers and planar travel.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 4 onward",
+      "requirements": [
+        "Must include the full name Knazreponnium Ketternoppapux",
+        "Must state KP identifies as a gnome",
+        "May mention his spellcaster role or specific magic types"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was KP's professional background before the events of the drow-empire campaign, and where did he work?",
+      "answer": "KP worked as a scholar of inter-planar economics with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade, and political power.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "A scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Background prior to campaign events",
+      "requirements": [
+        "Must mention inter-planar economics as KP's scholarly field",
+        "Must reference the gnomish libraries of the Kron Hills",
+        "May mention his work on patron privacy or his writing"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does KP typically approach problems, and what range of proposals has he made in the drow-empire campaign?",
+      "answer": "KP approaches problems through experimentation, contractual loopholes, and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade, and an artisanal class.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Throughout campaign chapters",
+      "requirements": [
+        "Must identify at least two of KP's problem-solving approaches (experimentation, contractual loopholes, economic incentives)",
+        "Must reference the range from devil contract exploitation to replacing slave labor/monopoly rents"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 27 of drow-empire, what did Siuch reveal about the purpose of the city Plagueridge Rampart in the Abyss?",
+      "answer": "Siuch explained that Plagueridge Rampart exists to protect and manage a portal. The local population is kept as a meat shield around the portal to slow demonic attacks. The walls protect locals from abyss effects, and Drow maintain control by promising good inhabitants can someday be freed through the portal.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "Siuch can only tell them about this city. It exists to protect and manage the portal; everyone who lives there is not from the Abyss or is Drow, a local population kept as \"a meat shield\" around the portal to slow a demonic attack. The walls protect the locals from the effects of the abyss, and the Drow keep the peace by promising that good inhabitants can someday be set free through the portal.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "Must state the city exists to protect and manage a portal",
+        "Must mention the local population serves as a meat shield or buffer against demonic attacks",
+        "Must note this is information reported by Siuch, not independently verified"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did KP do when he encountered the Drow patrol in Chapter 27 of drow-empire, and what did he learn?",
+      "answer": "KP used his helm to understand what the Drow patrol was saying and relayed that they were looking for intruders. He reported that anyone who fails to surrender intruders will not receive their share of goodberries and will join the slaves in the slave houses.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "They see a Drow patrol asking questions. KP uses his helm to understand what is being said and relays that the patrol is looking for intruders, and that \"Anyone who fails to surrender the intruders will not get their share of goodberries and join the slaves in the slave houses.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "Must state KP used his helm to understand the Drow patrol",
+        "Must mention the patrol was looking for intruders",
+        "May reference the consequence about goodberries and slave houses"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is known about KP's concern for others in the drow-empire campaign? Describe both his compassionate and morally troubling actions.",
+      "answer": "KP risks himself to rescue Corrin and deliberately protects civilians, yet also entertains abandoning Bayard and accepts morally troubling arrangements when pursuing larger objectives. He expresses remorse after his sheltering in a family's house exposes them to a dragon attack.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "His concern for others is uneven but consequential. He risks himself to rescue Corrin and deliberately protects civilians, yet also entertains abandoning Bayard and accepts morally troubling arrangements when pursuing larger objectives. He expresses remorse after his sheltering in a family\u2019s house exposes them to a dragon attack.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Throughout campaign chapters 20\u201344",
+      "requirements": [
+        "Must mention at least one compassionate action (rescuing Corrin or protecting civilians)",
+        "Must mention at least one morally troubling action (abandoning Bayard or accepting troubling arrangements)",
+        "May reference the dragon attack incident and his remorse"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: What does KP actually know about Freedahl's true plans for the portal in Plagueridge Rampart? Is this information confirmed or just something Siuch told the party?",
+      "answer": "This is reported belief from Siuch, not independently verified fact. The party learned from Siuch that Freedahl wants control of the portal to elevate himself in Graz'zt's eyes, and that Freedahl cannot openly attack the Drow because Graz'zt would intervene. KP heard this directly from Siuch but has no confirmed knowledge beyond what the quasit relayed.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "KP says the obvious: Freedahl wants control of the portal, which would elevate him in Graz\u2019zt\u2019s eyes. Rimardo thinks Freedahl is making the smart play. Siuch explains that \"My master cannot be seen attacking the Drow!\", since the Drow would attack him and Graz\u2019zt would have to intervene; Freedahl will come after the party has taken the city and take possession of it.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "Must clearly distinguish this as Siuch's report rather than confirmed fact",
+        "Must note KP only knows what Siuch told the party",
+        "Must not present Freedahl's plans as independently verified"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does KP know about the Caroussel festival and what actually happens to inhabitants at the portal? Is this something he witnessed or was told?",
+      "answer": "KP learned about the Caroussel from Siuch during their conversation in Chapter 27. Siuch described how inhabitants gather around the portal entrance and are taken down the portable hole to be slaughtered, enslaved, or killed as the first into a newly opened location. This is reported information from a demon quasit, not something KP witnessed firsthand.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "At a festival called Caroussel, the inhabitants gather around the portal entrance and are taken down the portable hole, to be slaughtered, enslaved on the other side, or die as the first people into a newly opened location. Everyone depends on the Drow Rangers who bring back the goodberries, so the Drow have complete control: \"It\u2019s quite beautiful, actually.\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "Must identify this as information reported by Siuch, not witnessed by KP",
+        "Must note the source is a demon quasit serving Freedahl",
+        "Must not claim KP has independent confirmation of the Caroussel events"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "KP discovers a rare spell component that could advance his research on inter-planar economics. He is alone in a quiet moment, examining it by lamplight. What might KP say to himself about its significance?",
+      "answer": "Fascinating\u2014the trade routes this reagent follows would map perfectly onto the patron-privacy models I drafted for the Kron Hills libraries. If I can correlate the exchange rates across planes with the spell's resonance frequency, I could publish something that reshapes how we think about magical commerce entirely.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "A scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in KP's first-person voice only with no stage directions or third-person actions",
+        "Must reflect his scholarly interest in inter-planar economics or magic-trade connections",
+        "May reference the Kron Hills libraries or his publication ambitions",
+        "Must not quote directly from source dialogue"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "KP is negotiating with a merchant in a drow-empire setting who refuses to trade fairly. KP wants to find a contractual loophole that benefits both parties. What might KP say aloud during this negotiation?",
+      "answer": "Consider the terms as they stand\u2014your monopoly on this route depends on my continued patronage, and mine on your supply. If we restructure around mutual investment rather than extraction, neither of us loses face and the artisanal class below still eats. I'll draft the addendum myself.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in KP's first-person voice only with no stage directions or third-person actions",
+        "Must reflect his approach of finding contractual or economic solutions",
+        "May reference concepts like monopoly rents, free workers, or trade restructuring",
+        "Must not quote directly from source dialogue"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if KP's curiosity about mind flayers leads him to publish research that attracts the attention of an illithid colony near the party's route, what might be a plausible consequence for the group in the drow-empire campaign?",
+      "answer": "Hypothetically, KP's published research on mind flayers could mark the party as potential threats or rival scholars to an illithid colony. Given that his curiosity about mind flayers has already offended potential allies, an illithid response might force the group into a dangerous confrontation they cannot negotiate through contractual loopholes, stripping KP of his preferred problem-solving approach and compelling reliance on companions like Bayard in direct combat.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "His enthusiasm can become recklessness: companions restrain his appetite for fireballs, and his curiosity about mind flayers offends potential allies. His scholarship is extensive but fallible, including confused book entries and imperfect recollections.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the consequence in KP's established pattern of mind flayer curiosity offending others",
+        "Must not present this as a historical event that already occurred",
+        "May reference his fallible scholarship or companions' restraining role"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Freedahl's deal with the party in Plagueridge Rampart falls through after they take the city, what might be a plausible reaction from KP given his character and the information available to him?",
+      "answer": "Hypothetically, KP would likely attempt to renegotiate or find an alternative arrangement rather than accept defeat. Given his tendency to exploit contractual loopholes and pursue economic incentives, he might seek terms with Graz'zt's rival factions or propose a new deal that gives the party leverage without surrendering the portal entirely. His pattern of accepting morally troubling arrangements when pursuing larger objectives suggests he would not simply abandon the position.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground KP's reaction in his established problem-solving approaches (contractual loopholes, economic incentives)",
+        "Must not present this as a historical event that already occurred",
+        "May reference his willingness to accept morally troubling arrangements"
+      ]
+    }
+  ]
+}

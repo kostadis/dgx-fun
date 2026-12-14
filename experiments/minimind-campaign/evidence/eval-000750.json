@@ -1,0 +1,34 @@
+{
+  "step": 750,
+  "loss": {
+    "train": 4.0488947331905365,
+    "validation": 4.656700670719147
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Underdark. The party had been a long rest of the city. The party had been a long rest, and the party had been a new drow. The party had been a long rest of the city.\n\nThe party had been a long rest of the city. The party had been a long rest of the city, and the party had been. The party had been a long rest of"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was not the only one.\n\n### The Crimson Pool\nA magical-claimed gnome with a large stone giant, a large room of a large, and a large room. The party found a large room with a large room with a large room, a large room, and a large room.\n\n### The room of the Hags\nA room where the party found"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I am not a good friend.\"\n\n### The Roty\nA magical-clachechechechechechep, a large, and a large, a large room.\n\n### The room\nA room where the party finds a large room with a large room.\n\n### The room\nA room where the party finds a large room"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow\u2019s earlier destination with the party\u2019s return to the party.\n\n## NPCs\n\n### The party\nThe party\u2019s return to the party. He is described as the party\u2019s location and the party\u2019s return to the party.\n\n### The party\nThe party\u2019s return to the party. He is described as the party\u2019s location and the party\u2019"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to be a new party.\n\n### The party\nA magical-clachecher and a large room of the party.\n\n### The party's room\nA magical-clachecher and a large room where the party is a large room.\n\n### The room of the Water Temple\nA magical, found in the temple where the party found a large"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Summary\n\n### The Drow Inn\nA magical-claimed gnome who is a member of the First Faction.\n\n### The Drow Inn\nThe party's body. The party finds the Drow and the Drow are not established.\n\n### The Drow Empire\nThe party's body.\n\n### The party's body\nThe party's body.\n\n### The"
+    }
+  ],
+  "elapsed_seconds": 107.16147692268714
+}

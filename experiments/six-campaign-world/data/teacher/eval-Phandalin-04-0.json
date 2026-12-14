@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Tamsin is discussing her courier work with Aletra in Phandalin. A party member asks Tamsin who the Collector is and whether Margaster is behind Aletra's mysterious employer. Based on what Tamsin actually knows from her own experience, what can she tell them about the Collector's identity and nature?",
+      "answer": "Tamsin cannot identify the Collector or explain the Collector's nature. She has only heard of competition from the Collector's agents through Aletra. She denies a Margaster connection but offers no alternative explanation. Her knowledge of Aletra's powerful unnamed employer is limited to what Aletra told her, and she cannot explain Aletra's promise to regain everything.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector\u2019s agents and Aletra\u2019s claim of a powerful unnamed employer. She does not know the Collector\u2019s identity or nature, denies a Margaster connection, and cannot explain Aletra\u2019s promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Answer must state that Tamsin does not know the Collector's identity or nature",
+        "Answer must acknowledge that Tamsin denies a Margaster connection without offering an alternative",
+        "Answer must reflect that Tamsin's knowledge of Aletra's employer comes only from what Aletra told her"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In Phandalin, the party asks Harbin Wester about Neverwinter's current condition and Lord Neverember's situation. From what Harbin reveals to the party in this meeting, what does he say about Neverwinter's recent history and what is Lord Neverember doing about it?",
+      "answer": "Harbin reveals that Neverwinter has endured decades of catastrophes, corruption, crime, rebellion, and violence. He states that Lord Neverember is attempting to remedy these problems through progressive reforms and efforts to make the city modern and exciting. Harbin also notes that Neverember periodically sends troops and heavily armored caravans carrying supplies, mail, and funds.",
+      "source": "Phandalin/summaries/2025-12-17-chapter_27-the-ale-the-ex-and-axeholm/session-summary.md",
+      "evidence": "Harbin then revealed Neverwinter\u2019s troubled history\u2014decades of catastrophes, corruption, crime, rebellion, and violence that Lord Neverember was attempting to remedy through progressive reforms and efforts to make the city modern and exciting.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 27: The Ale, the Ex, and Axeholm",
+      "requirements": [
+        "Answer must mention Neverwinter's troubled history including catastrophes, corruption, crime, rebellion, or violence",
+        "Answer must state that Lord Neverember is attempting progressive reforms to modernize the city",
+        "Answer must not attribute knowledge beyond what Harbin shared with the party in this meeting"
+      ]
+    }
+  ]
+}

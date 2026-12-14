@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-08-00",
+      "accept": true,
+      "reason": "Answer accurately connects radical transparency to giant upbringing and its Underdark consequences, matching evidence on both points. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the tactical details from evidence: bait role, glyph/trigger on the bridge, Jorlan's broken state from Ilvara. All three requirements are met by the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-02",
+      "accept": true,
+      "reason": "Answer lists the stated conditions (protect innocent, no gratuitous slaughter, no genocide, no needless destruction) and correctly notes the price was a promise. Fully grounded in evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-03",
+      "accept": true,
+      "reason": "Answer conveys personal conviction vs. blind rule-following and mentions specific traits (can't be bought, weaponized certainty) from the evidence. The heroism-as-endurance point is a minor extrapolation but not contradicted."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-04",
+      "accept": true,
+      "reason": "Answer accurately describes the mundane-analogy thinking pattern, includes the chicken pox/shingles example, and clarifies it is a thinking style rather than confusion. Matches evidence precisely."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-05",
+      "accept": true,
+      "reason": "Answer captures both halves of the dual necessity (destruction and saving innocents) and notes the internal tension among knights. Both requirements are directly supported by evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes the Ch. 74 non-acceptance status from the Ch. 75 supersession, exactly as the evidence states. Does not present outdated status as current."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-07",
+      "accept": true,
+      "reason": "Answer correctly identifies this as GM-level faction knowledge, notes the epistemic uncertainty about Lanniver's personal awareness, and does not assert a definitive answer. Matches the unknown_or_mixed status."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is entirely in first-person, reflects Thorin's direct decision-oriented style without subtext, and references no future events or secrets. Appropriate in-scene invention grounded in the voice document."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is first-person, reflects Thorin's preference for direct approaches over complex subterfuge, and stays within character knowledge. The dismissal of multi-layered plans is consistent with his established style."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds speculation in established transparency trait and Underdark consequences, references late-campaign development from evidence, and does not present outcomes as confirmed events."
+    },
+    {
+      "id": "train-out-of-the-abyss-08-11",
+      "accept": false,
+      "reason": "The answer introduces 'Rhiele Vannis' as Lanniver's squire, a character not present in any provided evidence. This is an invented NPC name presented as if it were established. Additionally, the answer is approximately 100 words, exceeding the 75-word requirement. The friction scenario itself is plausible but the fabricated character detail violates the no-invented-facts rule."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262be-0809-7d62-97b4-648b67437bdc"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"\\\"Neverwinter Expansionism\\\" Neverember Rimardo Corrin Phandalin Leilon North territorial ambitions trade legitimacy motives\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":26305,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":47,"reasoning_output_tokens":0}}

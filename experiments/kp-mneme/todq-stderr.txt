@@ -1,0 +1,1 @@
+FAIL search: no authority at /home/kostadis/todq/todq/.mneme/mempalace.yaml

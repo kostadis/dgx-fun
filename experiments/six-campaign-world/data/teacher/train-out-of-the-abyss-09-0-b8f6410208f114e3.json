@@ -1,0 +1,186 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what is Vizeran DeVir's ultimate plan for Menzoberranzan according to his strategy document?",
+      "answer": "Vizeran intends to aim demons at Menzoberranzan, weld the city shut with his own life, and let the Abyss's lords and Lolth's houses kill each other inside until nothing is left to rule. He believes that only through this coordinated collapse will the surviving drow be free for the first time.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Vizeran has decided to finish it properly: aim the demons at Menzoberranzan, weld the city shut with his own life, and let the Abyss's lords and Lolth's houses kill each other inside it until nothing is left to rule. Then the drow who survive will be, for the first time, free.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must reference aiming demons at Menzoberranzan as part of the plan",
+        "Must mention Vizeran using his own life to seal or weld the city shut",
+        "Must convey that he intends Lolth's houses and demon lords to destroy each other"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "As of Ch. 79 in out-of-the-abyss, what is Vizeran DeVir's current knowledge about Daz's location being sold to House T'sarran through the Black Network?",
+      "answer": "Vizeran does not know about the sale. He is certain his cutouts made Daz invisible, so he never checks. The strategy doc explicitly notes this as a gap at work \u2014 Vizeran has no ledger source confirming he learned of the sale.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "**Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must state that Vizeran does not know about the sale of Daz's location",
+        "Must explain his reason for not knowing (confidence in his cutouts making Daz invisible)",
+        "Must not imply Vizeran has any awareness of House T'sarran's pursuit via the Black Network"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the out-of-the-abyss voice guide, how does the faerzress blink event affect Vizeran DeVir's character and decision-making?",
+      "answer": "The blink is a radicalization event, not a possession switch. Before it, Vizeran already distrusted the Orthodoxy and sought systemic correction. After it, his certainty hardens, tolerance for delay collapses, and acceptable collateral increases. Responsibility remains Vizeran's \u2014 the blink explains escalation but does not absolve choice.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "The blink event is canonical as a radicalization event, not a possession switch. Rules for portrayal: Before blink: Vizeran already distrusts Orthodoxy and seeks systemic correction. During/after blink: certainty hardens, tolerance for delay collapses, acceptable collateral increases. Responsibility remains Vizeran's. The blink explains escalation; it does not absolve choice.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "character_guidance",
+      "requirements": [
+        "Must characterize the blink as radicalization, not possession or mind control",
+        "Must note that Vizeran's worldview predated the blink",
+        "Must state that responsibility for his choices remains Vizeran's own"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In out-of-the-abyss, what is Vizeran DeVir's stated motivation doctrine regarding demonic contagion and clerical-political tyranny in Menzoberranzan?",
+      "answer": "Vizeran believes two systems are now coupled: demonic contagion in the Underdark and clerical-political tyranny in Menzoberranzan. He concludes that suppressing demons without ending the regime, or vice versa, only invites recurrence. Therefore only a coordinated collapse that breaks both systems at once matters.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "He believes two systems are now coupled: demonic contagion in the Underdark, and clerical-political tyranny in Menzoberranzan. Conclusion: If demons are suppressed but the regime survives, the cycle returns. If the regime falls but demonic ecology persists, the cycle returns. Therefore only one operation matters: a coordinated collapse that breaks both systems at once.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "character_guidance",
+      "requirements": [
+        "Must identify both coupled systems (demonic contagion and clerical-political tyranny)",
+        "Must convey Vizeran's reasoning that partial solutions fail because the cycle returns",
+        "Must reference his conclusion that only simultaneous collapse of both systems is valid"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What speaking style and tone guidelines does the out-of-the-abyss voice guide prescribe for Vizeran DeVir?",
+      "answer": "The voice guide prescribes a controlled, quiet tone that is rarely raised. His register should be precise, formal, and analytical. His emotional posture is almost courteous but never warm. He frames things in terms of systems, structures, and outcomes, and avoids gloating, cackling, or random cruelty.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Tone: controlled, quiet, rarely raised voice. Register: precise, formal, analytical. Emotional posture: almost courteous, but never warm. Preferred frame: systems, structures, outcomes. Avoid: gloating, cackling, random cruelty.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "character_guidance",
+      "requirements": [
+        "Must mention at least three of the prescribed style traits (tone, register, posture, frame, or avoidance)",
+        "Must not suggest Vizeran speaks with warmth or emotional expressiveness",
+        "Must note that he avoids gloating or random cruelty"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what is Vizeran DeVir's relationship to Daz \u2014 specifically regarding how Daz ended up in the world and what Vizeran fears about him?",
+      "answer": "Vizeran kept Daz alive after the purge of House DeVir, cut his name from his mind with Shar's help, and placed him on a path of suffering designed to forge a key: capture, slavery, escape, demon-touch, the road home. Vizeran fears dying an anchor with no payload \u2014 that Daz is killed before the window opens.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "One boy is left. He kept him alive, cut the name out of his head with Shar's help, and put him where suffering would cut the key: capture, slavery, escape, demon-touch, the road home. He has not seen the boy in years. He cannot. Every meeting rots the vault and lights a beacon for the scryers.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must mention that Vizeran preserved Daz's life after the purge",
+        "Must reference Shar's involvement in erasing or cutting Daz's name",
+        "Must convey that Vizeran deliberately placed Daz through suffering as preparation"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If a player asks what Vizeran DeVir knows about House T'sarran hunting for whoever paid to protect Daz, and whether Vizeran is aware the Black Network sold Daz's location \u2014 what can the GM confirm from available sources?",
+      "answer": "The strategy doc establishes that House T'sarran is hunting the payer and has had Daz's location since Ch. 79 via a Black Network sale. However, it explicitly states Vizeran does not know about the sale and never checks because he trusts his cutouts made Daz invisible. The GM can confirm the pressure exists but must not attribute knowledge of the sale to Vizeran.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "*House T'sarran.* It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. [GM 2026-12-06 ADVANCE] **Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must distinguish between what the GM knows (the sale happened) and what Vizeran knows (nothing about it)",
+        "Must not attribute knowledge of House T'sarran's pursuit to Vizeran DeVir",
+        "Must identify this as a deliberate information gap in Vizeran's awareness"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Vizeran DeVir has met the party members in out-of-the-abyss, and what his current operational contact with Daz looks like as of Ch. 79.",
+      "answer": "The strategy doc establishes that Vizeran has never met the party; first contact is reserved for their arrival in Menzoberranzan. His only operation touching Daz so far was the Duskryn shadow-protection contract, which expired when Nym and Kaelira escorted Daz to the exit in Ch. 73. He ended it on purpose to avoid becoming a beacon.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Has never met the party. First contact is reserved for the party's arrival in Menzoberranzan. His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it **expired** when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must state Vizeran has never met the party as of Ch. 79",
+        "Must identify the Duskryn contract as his only prior operation involving Daz",
+        "Must note the contract expired and was intentionally ended, not still active"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new player character \u2014 a drow wizard who fled Menzoberranzan \u2014 is brought before Vizeran DeVir in secret. The PC asks why Vizeran seems unconcerned with individual lives. Respond only as Vizeran DeVir in dialogue.",
+      "answer": "Individual lives are the medium through which structures reproduce themselves. You left the city and call that freedom; I am calculating what it takes to make leaving unnecessary. Your grief is not wasted \u2014 it is data.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level. He frames atrocity as necessity, and necessity as mathematics. He does not seek random chaos; he seeks synchronized systemic collapse.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Vizeran's framing of individuals as inputs to a systemic problem rather than expressing cruelty or gloating",
+        "Must maintain a controlled, analytical tone consistent with the voice guide"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Vizeran DeVir is asked by a proxy intermediary in Menzoberranzan whether he considers the casualties of his plan acceptable. Respond only as Vizeran DeVir in dialogue, 1-3 sentences.",
+      "answer": "Acceptable is the wrong frame. The question is whether the alternative \u2014 another cycle, another Orthodoxy, another reach into the Abyss \u2014 costs more. I have done the arithmetic, and it does not leave room for sentiment.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "This is what makes him villainous: he accepts city-scale sacrifice as a valid anti-recurrence strategy, he treats people as inputs to a systems problem, and he calls that moral clarity. He frames atrocity as necessity, and necessity as mathematics.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or narration",
+        "Must reflect Vizeran's tendency to frame sacrifice as mathematics or necessity rather than expressing pleasure in harm",
+        "Must avoid gloating, cackling, or random cruelty per the voice guide"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for out-of-the-abyss: hypothetically, what might happen if Vizeran DeVir learns that House T'sarran already has Daz's location and is actively hunting him? Propose a plausible reaction grounded in his established psychology.",
+      "answer": "Hypothetically, Vizeran would likely experience acute anxiety without showing it externally. His greatest fear is dying an anchor with no payload \u2014 Daz killed before the window opens. Learning T'sarran has the location would confirm his cutouts failed and compress his already-tight timeline further. He might accelerate his next move or attempt to reroute Daz, but he would not reveal his panic to any intermediary, as doing so would expose the pattern he is carefully obscuring.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "What he fears is not death; he has scheduled his own. He fears dying an anchor with no payload: the boy killed on some Underdark road before the window, and the city falling slowly, uselessly, with the Orthodoxy still standing in the ash. The anchor is burning. There is no decade left. Everything rides on a mage he has never let himself love, who is somewhere west of Mantol-Derith with a book that talks.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the proposed reaction in Vizeran's established fear of the anchor failing (Daz dying before the window)",
+        "Must acknowledge that Vizeran currently does not know about the sale, making this a future discovery scenario",
+        "Must not assert this as a played event or confirmed outcome"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for out-of-the-abyss: hypothetically, if the party visits Gravenhollow and the library shows them a true vision of Vizeran DeVir's plan to destroy Menzoberranzan, how might this change their approach to him when they eventually reach the city? Propose a grounded consequence.",
+      "answer": "Hypothetically, seeing a true vision of Vizeran's plan at Gravenhollow would likely split the party. One faction might still pursue his goal as strategically necessary despite its cost, while another would refuse to enable city-scale destruction and move to stop him before he acts. The strategy doc notes that anything Gravenhollow shows about Vizeran or the Blink is outside his control \u2014 meaning this revelation could arrive before first contact in Menzoberranzan, fundamentally altering whether the party approaches him as an ally, a problem to solve, or an enemy to prevent.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "*Gravenhollow.* The party is heading for a library of stone that shows true visions. Anything it shows them about the Blink, or about him, is outside his control. What it shows of him is decided at Gravenhollow prep [GM 2026-12-07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Gravenhollow's nature as a library that shows true visions, per the source",
+        "Must acknowledge that what Vizeran sees or learns from this is outside his control",
+        "Must not assert specific party decisions as established fact \u2014 frame them as possible reactions"
+      ]
+    }
+  ]
+}

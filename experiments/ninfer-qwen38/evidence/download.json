@@ -1,0 +1,37 @@
+{
+  "repo": "neroued/Qwen3.8-Flash-Next-NInfer",
+  "revision": "d3bafd5a92ead0080f3406702a3cfd4d94d5c1bf",
+  "started": 1796197374.252713,
+  "finished": 1796198386.3585627,
+  "parts": [
+    {
+      "name": "qwen3_8_flash_next.ninfer",
+      "bytes": 32000000000,
+      "sha256": "07c5bbc2dc2a182c36df0516869b27731860b31cca59c748f7d09579319ce918",
+      "expected_sha256": "07c5bbc2dc2a182c36df0516869b27731860b31cca59c748f7d09579319ce918",
+      "passed": true
+    },
+    {
+      "name": "qwen3_8_flash_next.ninfer.part-0001",
+      "bytes": 32000000000,
+      "sha256": "790577048e8a505bcbb4d36c7959957d740b6a494789433b473a004898f1ff7e",
+      "expected_sha256": "790577048e8a505bcbb4d36c7959957d740b6a494789433b473a004898f1ff7e",
+      "passed": true
+    },
+    {
+      "name": "qwen3_8_flash_next.ninfer.part-0002",
+      "bytes": 32000000000,
+      "sha256": "9cb7dd815c2e08420dc9834e7bf96eadc29ce8bf33f90959f9230518d4f08ef4",
+      "expected_sha256": "9cb7dd815c2e08420dc9834e7bf96eadc29ce8bf33f90959f9230518d4f08ef4",
+      "passed": true
+    },
+    {
+      "name": "qwen3_8_flash_next.ninfer.part-0003",
+      "bytes": 12445200388,
+      "sha256": "b3ab2a52585e8d7fd9e7ace9b34ec5001a427b171ae1197a332a7b546fe4db90",
+      "expected_sha256": "b3ab2a52585e8d7fd9e7ace9b34ec5001a427b171ae1197a332a7b546fe4db90",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

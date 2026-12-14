@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-03-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0036",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly names both aliases and the alchemist/advisor role, but omits the requirement to identify the disguise as a human male named Adimond Kroskas."
+    },
+    {
+      "sample_id": "answer-0157",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly names both aliases and the alchemist/advisor role, but does not explicitly identify the disguise as a human male named Adimond Kroskas (requirement 3)."
+    },
+    {
+      "sample_id": "answer-0216",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates alias 'The Red Wyrmspeaker' and incorrectly calls Iymrith a storm giant. Fails all three requirements. Presented as fact with no hedging."
+    },
+    {
+      "sample_id": "answer-0295",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly names both aliases and the alchemist/advisor role, but omits the requirement to identify the disguise as a human male named Adimond Kroskas."
+    },
+    {
+      "sample_id": "answer-0410",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Fully correct: names both aliases, identifies the human male disguise as Adimond Kroskas, and states the alchemist/advisor role to Queen Serissa."
+    },
+    {
+      "sample_id": "answer-0759",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates alias 'Iymer' and incorrectly states she assumes the role of a Storm Giant. Fails all three requirements. Presented as fact."
+    },
+    {
+      "sample_id": "answer-0771",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Fully correct: identifies Iymrith as an ancient blue dragon, names both aliases, identifies the human male disguise as Adimond Kroskas, and states the alchemist/advisor role to Queen Serissa."
+    },
+    {
+      "sample_id": "answer-0820",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Fully correct: identifies Iymrith as an ancient blue dragon, names both aliases, identifies the human male disguise as Adimond Kroskas, and states the alchemist/advisor role to Queen Serissa."
+    }
+  ]
+}

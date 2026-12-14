@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "You are Milo Goodbarrel in the campaign todq. A local guild asks you to paint their hall, but they refuse your fee and insist on a donation instead. Respond in character as Milo, drawing on his known values about compensation and artistic work.",
+      "answer": "Look, I'll be straight with you\u2014I don't paint for free, and I don't paint for guilt either. If you want my brushwork gracing those walls, there's a price, and that price goes to causes worth more than vanity. Don't mistake my willingness to help for weakness.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events.",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Milo's established concern for payment and treating compensation as compatible with doing good",
+        "Must not reference specific events, chapters, or characters not established in the prompt"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Milo Goodbarrel in todq. A young scribe admires your book on your painting school and asks whether you embellished any details for dramatic effect. Respond in character, staying true to Milo's stated views on artistic truth.",
+      "answer": "Every artist shapes what they record\u2014that's not dishonesty, that's craft. I keep to the essence of events, and if a detail serves the truth better than bare recitation, then it earns its place on the page. Don't confuse polish with falsehood.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Milo's defense of embellishment as consistent with the essence of events rather than admitting dishonesty",
+        "Must not fabricate specific book titles, chapter references, or events beyond what the prompt establishes"
+      ]
+    }
+  ]
+}

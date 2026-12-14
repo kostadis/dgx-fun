@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-01-00",
+      "accept": true,
+      "reason": "Answer and requirements faithfully reproduce the evidence: cheese-and-gold route, Vukradin losing interest, and the courier proposal are all directly stated in the source. No invented facts or contradictions."
+    },
+    {
+      "id": "eval-Phandalin-01-01",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Tamsin's lack of knowledge about the Collector's identity/nature, her denial of a Margaster connection, and her inability to explain Aletra's promise are all stated in the source. The answer correctly frames this as her reported account. The mention of 'knowledge through agents rather than direct experience' is a reasonable inference from 'competition from the Collector's agents' and 'her knowledge comes through agents.'"
+    }
+  ]
+}

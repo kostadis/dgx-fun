@@ -1,0 +1,29 @@
+{
+  "loop": {
+    "complete": true,
+    "inline_cited_ids": [
+      65,
+      137
+    ],
+    "declared_evidence_ids": [
+      65,
+      137
+    ],
+    "all_inline_citations_retrieved": true
+  },
+  "memory_only": {
+    "complete": true,
+    "inline_cited_ids": [
+      66,
+      137
+    ],
+    "declared_evidence_ids": [
+      66,
+      65
+    ],
+    "all_inline_citations_retrieved": true
+  },
+  "original_record_snapshot_unchanged": true,
+  "record_count": 152,
+  "memory_only_citation_note": "The controller declared evidence IDs 66 and 65 but cited 66 and 137 in its answer. All inline citations were retrieved; original output retained."
+}

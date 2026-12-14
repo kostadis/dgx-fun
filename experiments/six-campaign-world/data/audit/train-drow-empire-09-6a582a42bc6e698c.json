@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-09-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: paladin, party leader, from Fairhaven/Juste-Havre, Wild Coast upbringing. Requirements are reasonable and do not demand the optional marriage-counselor detail."
+    },
+    {
+      "id": "train-drow-empire-09-01",
+      "accept": true,
+      "reason": "All four abilities (divine smiting, healing, curing poison, aura of courage) are directly stated in evidence. Requirements correctly ask for at least three and proper attribution of the aura."
+    },
+    {
+      "id": "train-drow-empire-09-02",
+      "accept": true,
+      "reason": "Evidence explicitly states Bayard's honour is flexible, he prioritizes larger mission over immediate rescue, qualifies promises, and describes this as pragmatism. Answer and requirements align precisely."
+    },
+    {
+      "id": "train-drow-empire-09-04",
+      "accept": true,
+      "reason": "Evidence shows owls casting restorative spells and Corrin's 76-point arrow. The answer's mention of a 'death ward ability' is a reasonable inference from 'a blow that should kill' followed by survival, and the requirement to acknowledge both mechanisms is grounded in the evidence showing both at work."
+    },
+    {
+      "id": "train-drow-empire-09-05",
+      "accept": true,
+      "reason": "Answer faithfully reproduces evidence: brightly lit, clean, pastel colors, flowers, horrific for Drow, pleasant for prime-material visitors, Drow patrons enjoy it as perverse masochism. Requirements match."
+    },
+    {
+      "id": "train-drow-empire-09-06",
+      "accept": true,
+      "reason": "Correctly distinguishes Xaren's reported claim from verified fact, notes the epistemic uncertainty of a hostile general's statement during combat, and does not assert House Illal's true allegiance. Properly handles the boundary between reported belief and known fact."
+    },
+    {
+      "id": "train-drow-empire-09-07",
+      "accept": true,
+      "reason": "Evidence only records that Bayard takes guardianship and establishes the Knights of the Dagger. The answer correctly acknowledges the source does not establish his knowledge of future threats and distinguishes recorded events from unknown/GM-determined elements."
+    },
+    {
+      "id": "train-drow-empire-09-08",
+      "accept": true,
+      "reason": "Hypothetical scene grounded in Bayard's established pragmatism and pattern of prioritizing larger missions over immediate rescue. The dialogue is plausible, in-character, first-person, and does not invent historical claims or reveal secrets Bayard could not know."
+    },
+    {
+      "id": "train-drow-empire-09-09",
+      "accept": true,
+      "reason": "Hypothetical scene directly leverages Bayard's documented aura of courage (protects against fear) and leadership role. The dialogue is plausible, first-person, and does not reference future events or unsupported knowledge."
+    },
+    {
+      "id": "train-drow-empire-09-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in Bayard's established pattern of qualifying promises. The mention of House Do'ty is a plausible Underdark detail offered as a hypothetical example, not asserted as a historical campaign event. Requirements are met."
+    },
+    {
+      "id": "train-drow-empire-09-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in evidence that Bayard rejects bows on principle and prefers open confrontation. The tactical consequence is a plausible inference from established character traits, not presented as a historical event."
+    }
+  ]
+}

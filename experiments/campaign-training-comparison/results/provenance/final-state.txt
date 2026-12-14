@@ -1,0 +1,4 @@
+{"Status":"exited","Running":false,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":0,"ExitCode":0,"Error":"","StartedAt":"2026-12-09T21:35:35.375932889Z","FinishedAt":"2026-12-09T22:04:39.725236001Z"}
+f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b  /home/kostadis/campaign-training-comparison-v1/base/model.safetensors
+clef-card-train Up 3 hours
+{"ready":true,"loaded":["clef","clef-card-tuned"]}

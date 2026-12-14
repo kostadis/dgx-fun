@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what weapons does Bayard favour or reject on principle, and how does this preference shape his approach to infiltrating enemy strongholds?",
+      "answer": "Bayard rejects bows on principle and favours conspicuous courage. He prefers entering an enemy castle openly rather than adopting a disguise, consistent with his value of personal glory and public recognition in Juste-Havre.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "bayard",
+      "timeline": "ch 046",
+      "requirements": [
+        "Must state that Bayard rejects bows on principle",
+        "Must mention his preference for open confrontation over disguise or stealth",
+        "Must connect this to his value of conspicuous courage or personal glory"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the drow-empire campaign record, what abilities does Bayard possess as a paladin, and how do they affect his companions during encounters?",
+      "answer": "Bayard's abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. His aura specifically benefits those around him by shielding them from fear effects.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. [ch 003 / 003.09; ch 036 / 036.04; ch 038 / 038.02] He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic. [ch 052 / 052.05; ch 052 / 052.06]",
+      "epistemic_status": "established_fact",
+      "actor": "bayard",
+      "timeline": "ch 003 through ch 038",
+      "requirements": [
+        "Must list at least three of Bayard's abilities (divine smiting, healing, curing poison, aura of courage)",
+        "Must mention that the aura of courage protects nearby companions from fear specifically",
+        "Must not fabricate additional abilities beyond those stated in the source"
+      ]
+    }
+  ]
+}

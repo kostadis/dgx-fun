@@ -1,0 +1,110 @@
+{
+  "case": "eval-stormgiants-06-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0132",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not address the hoard-refusal topic at all. 'Creature of the abyss' is a vague, non-specific descriptor that doesn't clearly match Iymrith (a storm giant/dragon). No dialogue exchange with the patron about funding. Generic and off-topic."
+    },
+    {
+      "sample_id": "answer-0211",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Completely contradicts the scenario: Iymrith IS funding experiments (via others' resources). Says 'I do not fund experiments' which is the opposite of the established trait. Also misidentifies the speaker's role. No dialogue engagement with the patron's question."
+    },
+    {
+      "sample_id": "answer-0282",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Partially addresses trust and hoard, but 'neither my hoard nor your time is spared' is confusing and doesn't clearly express the refusal to spend her own hoard. 'Greater good' framing is vague and not distinctly Iymrith. Doesn't clearly convey the established trait of using others' resources."
+    },
+    {
+      "sample_id": "answer-0324",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Incoherent and confusing. Suggests 'my work does not need a larger purse' which contradicts the scenario where she IS seeking funding from others. Doesn't address the patron's trust question. The logic is backwards and doesn't reflect the established trait of refusing to spend her own hoard while cultivating others."
+    },
+    {
+      "sample_id": "answer-0424",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Includes stage directions ('Iymrith sighs, her fingers tracing the edge of her staff') violating the dialogue-only requirement. The hoard-as-bond idea is somewhat relevant but the final line ('I'm not to be funded either') confuses the scenario\u2014she IS seeking funding from others. Doesn't clearly express the refusal to use her own hoard for experiments."
+    },
+    {
+      "sample_id": "answer-0425",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely off-topic. Mentions 'counting debts' and 'dress properly' but never addresses the hoard, experiments, or the patron's trust question. 'Preservation of the natural order' is vague and not connected to the hybridization experiments. No engagement with the scenario."
+    },
+    {
+      "sample_id": "answer-0441",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Addresses trust but never mentions the hoard or refusal to spend it. 'Scientific, not political' is generic. Contains a language glitch (\u56de\u62a5, Chinese characters). Doesn't convey the established trait of refusing to use her own hoard. Generic response that could apply to any scientist character."
+    },
+    {
+      "sample_id": "answer-0769",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Includes narrative stage direction ('Iymrith looked at the patron with a mix of suspicion...') violating dialogue-only requirement. Addresses trust but never mentions the hoard or refusal to fund experiments from it. The response is generic and doesn't reflect the established trait of using others' resources instead of her own hoard."
+    }
+  ]
+}

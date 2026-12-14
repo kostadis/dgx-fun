@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-09-00",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical and grounded in Aletra's established pragmatic, profit-driven character. Her tendency to treat people as disposable business assets (Brewbarry as decoy) supports the idea she would view lost cargo as a sunk cost rather than retaliate emotionally. The sabotage suggestion is a plausible extension of protecting smuggling routes, not an invented historical claim. All requirements are consistent with the evidence."
+    },
+    {
+      "id": "eval-Phandalin-09-01",
+      "accept": true,
+      "reason": "The answer correctly identifies that Aletra's domain is poison smuggling and multiplanar machinery, not orc tribal politics, and avoids fabricating intelligence she wouldn't possess. The hypothetical outcome is consistent with her character as someone who would exploit or dismiss rather than help. However, the reference to 'Valphine's church' as Prutha's path is not directly supported by the provided evidence (which mentions Valphine only as someone Aletra instructed regarding Brewbarry), but this is a minor in-scene inference about a character relationship rather than a major factual invention, and the core reasoning about Aletra's knowledge boundaries is sound."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+SOURCE notes/session_prep/20260818_neverwinter_consolidated_live_state.md
+# Neverwinter Notes — Consolidated Live/Dead State (as of end of ch47)
+
+*Synthesized 2026-08-18 from a full audit of notes/neverwinter/, notes/session_prep/ (Neverwinter-dated files), notes/npcs/aurelan-vance.md, notes/npcs/linene-graywind-motivation.md, notes/Lord Verres - Neverwinter scandal.md, notes/KP/Rimardo and Corrin Cameos for Neverwinter Expansionism.md, and notes/handouts/player_quest_log.md — cross-checked against docs/campaign_state.md, docs/world_state.md, docs/planning.md, docs/party.md at ch47.*
+
+*Purpose: sort a large, partially-stale pile of Neverwinter prep into what's still usable vs. what's been overtaken by play, so the next `/gm-session-prep` run doesn't re-derive or contradict what's already canon. Party is in Neverwinter, Eastern Quay, evening of ch47. Dawn service and the Neverember dinner are both pending with no fixed date.*
+
+---
+
+## 0. GM decisions — RESOLVED 2026-08-18
+
+1. **"Aurelan Vance" name collision — RESOLVED: accidental reuse, draft retired.** `notes/npcs/aurelan-vance.md` (the unplayed Moonstone Mask magistrate) is retired outright, not renamed — nothing about that concept survives. The Counting House banker Aurelan Vance (ch47, signed Brewbarry's loan) is the sole canonical Aurelan Vance going forward. "Ondrel Vance" and "Mira Tollund" remain dead names, not part of this — don't reuse either.
+2. **Cassian: brother or cousin — RESOLVED: brother.** Applied to campaign_state.md, world_state.md, and planning.md — his own "cousin" line is now read as a misspoken slip, not a live ambiguity. Safe to run the private tea scene without this surfacing as unresolved.
+3. **Ser Kaelen: dupe or complicit — RESOLVED: deliberately left open.** GM call was to keep this a live mystery rather than commit now. This matches how planning.md's "Ser Kaelen's Line Into House Margaster" note already holds it (both readings deliberately open) — no doc change needed, just confirming that's intentional, not an oversight.
+4. **Which layer did Corrin's Counting House receipt expose — RESOLVED: the Margaster fee embedded in Vukradin's routing.** Not confirmed as what was said at the table, but decided now for continuity going forward (see planning.md's Active Plot #4 note). Ties directly into the live Margaster/Manifold thread and can be referenced without contradiction.
+
+---
+
+## 1. The five open ch47 threads — live prep mapped to each
+
+### A. Dawn service / benefit concert at the Spire of the Morninglord
+- **LIVE, high-priority, unplayed:** `20260616_neverwinter_locations.md` has a full Brother Aldric Sunmantle reaction script for the golden eyes — wonder tipping into alarm, a "mercy/warmth/hope" trigger line, and a GM-only secret that the eyes might be a *brand*, not a blessing. This is the single most load-bearing unplayed scene across the whole note set. (Note: the Spire itself is flagged as non-canonical to the published Neverwinter guide — an invented placement, fine to keep using.)
+- **Must merge with thread D:** Perrin's three witnesses are also staged at the Spire, after the concert. Build this as one combined scene, not two.
+- Cullen Sharpe has already accepted an invitation to attend as Margaster's representative (campaign_state.md) — the concert now also has Margaster's eyes on it.
+- Band name "Lathander's Death" is slated to be announced here (party.md).
+
+### B. Private dinner with Lord Neverember
+- **LIVE, unplayed:** `20260623_neverwinter_vukradin_present.md` Scene V4 "Neverember & the Studio" — full accept/negotiate/decline branches, the "comparisons... to a large reptile" dragon dig, in-person characterization. Nothing here has been spent.
+- **LIVE, thematically unsurfaced:** `neverwinter/history_of_neverwinter.md`'s "Campaign Canon" layer — the Exile Aesthetic/Stroudism framing (Brewbarry as its unwilling authentic center, Vukradin as its commercial mirror) and the read that Neverember's studio-funding interest is "an attempt to purchase one of the question's most visible embodiments before the question becomes actionable." This explains material already played (the Uthgardt fashion trend, the "sold out" fan discourse) but has never been said out loud at the table. Strong candidate to surface at this dinner.
+- Background texture, unvisited: Castle Never / Sealed Chasm settlers hook / a Boney reaction beat (`20260616_neverwinter_locations.md`).
+
+### C. Private tea with Lord Cassian
+- **LIVE:** `neverwinter_network.md` positions Cassian to confirm the Alagondar provenance forgery in a single conversation — the cleanest lever into thread D.
+- Blocked on Decision #2 (brother/cousin) above — resolve before running this.
+
+### D. Perrin's three witnesses / Necklace of Fireballs
+- **Needs fresh prep — do not rerun the old script.** `20260623_necklace-of-fireballs-neverwinter.md` Scene 2 scripted three handoff branches (balk / hand-over-then-clock / third-party crash). None match what actually happened: Valphine set a live condition — three Margaster-unaffiliated witnesses, at the Spire, after the concert — that no doc anticipated.
+- **Already spent, and it did NOT crack the case:** Boney's genealogical testimony was used in ch47, but per planning.md he was scrupulous rather than debunking — "if Perrin is genuinely of the clan he may have a rightful claim." The forgery remains unexposed. Don't re-offer Boney's testimony as if it were still an unused option.
+- **LIVE, unused, highest-value:** Havel Drest, the compromised recovery-office clerk at the Margaster-endowed desk — confirmed not yet named on-screen (planning.md), and flagged by the necklace doc as its single highest-value target.
+- **LIVE, unused:** the Dragonbarrow-vs-Neverwinter-house provenance mismatch (the forged line claims the necklace was stolen from a house in the city, not recovered from a wilderness tomb — "grave-goods, not heirloom"); the Ostavar/Salvage Archive independent verification path; the purse-offer beat; the Fixer/Perrin split-the-loyalist play.
+- **Still genuinely open (per the doc's own "Open Decisions," not contradicted by play):** whether Perrin is a sincere loyalist or a cynic (planning.md's dossier leans sincere, not locked); the arson target for the seven Fireball beads; whether Notir Sotorra touches this thread; how far the Nasher/Manifold frame gets pulled in.
+- Necklace is still in Vukradin's possession, "holding for claimant" (party.md).
+
+### E. Cullen naming the gnome
+- **Confirmed GM-side, unrevealed to the party:** the gnome is **Bimble Nackle** — alive, hiding in the lower Docks. He is genuinely not KP; the irony trap (players will assume he is) is intact and should be preserved as long as possible.
+- **Confirmed GM-side mechanism, unrevealed:** Aletra delivered KP's planar-routing-treaty ultimatum to the Commission; they refused rather than cede infrastructure access; the Manifold died as retaliation; Bimble was "disappeared" because he was independently mapping the same underlying architecture KP uses. This is the actual answer to Active Plot #1 in planning.md — currently GM-only.
+- **LIVE, unplayed machinery:** Havel Drest / "the Fixer" / "the Apex" (`neverwinter_network.md`) — available whenever the party digs past the gnome's name into who's actually running the network.
+- **Guardrail update:** shifts from "don't surface Bimble Nackle" to "control how and when the reveal lands" — Cullen already promised to name him "the following day" as of end of ch47, so the window is closing, not indefinite.
+
+---
+
+## 2. Dead / superseded — do not reuse
+
+- `20260616_neverwinter_arrival.md`'s structural premise (written for a session where Vukradin/Dave is absent) — Dave was present for every ch46-47 beat. Treat `20260623_neverwinter_vukradin_present.md` as the version of record; the arrival doc is source material only (see its live threads folded in above), not a session structure.
+- The scripted "bank recommends Margaster for shipping" beat (`neverwinter_network.md`'s Counting House design) — didn't happen this way. Linene stayed shipping agent; the Margaster connection instead surfaced through Cullen at the Eastern Quay (Kaelen's agent contact). The intended beat — Brewbarry's clean business turns out Margaster-adjacent — landed, just via a different vector.
+- "Ondrel Vance" and "Mira Tollund" as banker/clerk names — both superseded by Aurelan Vance (see Decision #1).
+- The necklace doc's Scene 2 handoff branches (balk / hand-over-then-clock / third-party crash) — superseded by the witnesses-at-the-Spire mechanic.
+- The necklace doc's "Boney cracks the case" assumption under Clever-Play #1 — spent, and did not crack the case; don't re-offer.
+- `Lord Verres - Neverwinter scandal.md` — origin is a single throwaway narration line from 2026-05-19 (Vukradin's own in-character color, not a plot seed). Never promoted to any grounding doc, never resurfaced. Dormant, not blocking anything — an explicit promotion path exists in the file if you ever want to activate it, otherwise safe to ignore or delete.
+- Cassian statue/Elara-named/distribution-pitch "[UNRECORDED]" flags in `neverwinter_network.md` — all three now resolved by play (statue returned ch46, Elara's death named on-screen when Vukradin accused Cullen directly, Counting House already happened ch47). The doc's "arriving at Counting House" framing throughout is stale — treat as done.
+
+---
+
+## 3. Live but completely untouched — background depth, pull as needed
+
+**Bluelake District (entirely unvisited):** Nashers / Sons of Alagondar; Ashmadai at Vellgard Manor (Mordai Vell); Dead Rats wererats (a Zeleen-Luskan sewer connection); Harpers at the House of a Thousand Faces — who reportedly already know Bimble Nackle's name and hold a Margaster file; Hazel's lake-sludge mystery / aboleth-under-the-lake hook (3 mapped Underdark entry points); the Flickering Ember (Horst, a Nasher drow-hatred timer — live since Valphine hasn't entered); Neverdeath graveyard (flagged as a future Valphine-order arc).
+
+**Castle Never (unvisited beyond the reconstruction/taxation texture already canon):** Valindra Shadowmantle; Beholder Talgath; the Vault of the Nine / Crown of Neverwinter rumor; Arlon Bladeshapper (Nasher leader).
+
+**Docks (mostly unvisited beyond the Eastern Quay confrontation):** the Manifold housing itself has an unused read-aloud (locked door, new lock, gnome workbench visible through the window) — available even though the party has been to the Eastern Quay generally; the Beached Leviathan; Tarmalune Trade House; Port Crevice and the last Many-Arrows scout.
+
+**Floating Earthmotes (both unvisited):** Pirates' Skyhold (Myrkul/undead escalation hook); Fisher's Float (Aboleth escalation hook).
+
+**Protector's Enclave (unvisited beyond the armorer and the plaque/heralds already canon):** Hall of Justice; House of Knowledge (Atlavast); Grand Emporium; Ironclad Defense; the Order of the Gauntlet outpost (Baern Broodfist). GM-only, live: **Mayor Soman Galt is secretly an Aboleth Sovereignty puppet** — connects to the Bluelake/Hazel thread if ever activated.
+
+**Tower/River District (unvisited):** Shard of the Moon; Cloak Tower (Halavar's Pantograph, the Many-Starred Cloak); Fallen Tower (neutral ground, has a "Stroudite room"). **The Board Laid Bare** (Soma's old haunt, tortle chef) is confirmed unvisited per world_state.md and ready to use.
+
+**The Common Chord:** despite one prep doc treating the Petra/plaque/reserved-table scene as already resolved, world_state.md confirms the party has only "walked past it twice without going in." That whole scene is fully unused.
+
+**Shops/inns, none visited:** Bound Meridian (Thessaly Vant), Salvage Archive (Ostavar — separately flagged as a live provenance-verification resource for the necklace thread), Seventh Correspondence (Cael); Risen Hall, the Anchorage, the Quiet Room (Pip & Maret).
+
+**CounterForce / Rimardo & Corrin queue** (`KP/Rimardo and Corrin Cameos for Neverwinter Expansionism.md`):
+- The Golden Ledger Audit (Counting House) — **played**, ch47.
+- **The Wayside Inn Booking — next queued appearance**, matches planning.md Active Plot #8 exactly. Live, ready to run.
+- The House of Thalivar Ghost Show — live, unplayed, no gate.
+- The False Mediator Performance — live, gated behind the Leilon tier (not yet open).
+- The Aletra/KP Interruption — live, gated behind Aletra's Phase 1 reappearance (not yet staged).
+- The Final No-Audience Routine (Drowned Gate climax) — live, far endgame.
+
+**Cross-campaign metanarrative texture (confirmed canonical, background only):** First Faction monuments (Milo Goodbarrel, Stroud, Malfire, Whistler) and the Liberators of the Ordning (Vardis, Orsik, Unla Key, Thistle, Pow) are established Neverwinter culture. The Orsik dual-player payoff (Dave plays both Vukradin and Orsik) is explicitly staged for **Parnast, not Neverwinter** — so it's texture here only, not an actionable Neverwinter-arc hook yet.
+
+---
+
+## 4. Overdue dangling thread
+
+**Jenna Roscoe.** Established as having ridden ahead of the party into Neverwinter two full chapters ago (world_state.md, planning.md), disposition flipped hostile — but she has not appeared on-screen once through ch47. `20260623_jenna_roscoe_head_start.md` has several fully live, unused hooks: a herald or official referencing the redistribution scheme, a Lord's Alliance warning letter already sitting at the Counting House, a direct charged encounter, the broadsheet-as-sovereignty-claim angle. This is the most conspicuous unfired gun in the pile and a strong candidate for the next session.
+
+---
+
+## 5. Reference docs confirmed current, no action needed
+
+- `notes/handouts/player_quest_log.md` — cross-checked in full against ch47 canon (Aurelan Vance, the 200gp letter of credit, the Commission-owns-the-mine reveal, uncollected dragon scale mail, the Spire witness condition, Boney's genealogy, Cullen's gnome promise, the Kaelen–Margaster line, Soma's stag/gnome-things pattern). No drift found — safe to hand to players as-is.
+- `notes/npcs/linene-graywind-motivation.md` — all inferences consistent with canon, no contradictions. Two of its payoff scenes ("would she sign with Margaster herself," her reaction to the party reporting back on the Manifold) are still pending — the party hasn't reported back to her yet after the Counting House.

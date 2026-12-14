@@ -1,0 +1,27 @@
+{
+  "parent": "/work/base",
+  "examples": 3611,
+  "epochs": 1,
+  "batches": 3611,
+  "updates": 1806,
+  "accumulation": 2,
+  "peak_lr": 1e-05,
+  "config": {
+    "seed": 604,
+    "sequence_length": 512,
+    "cpt_epochs": 1,
+    "cpt_lr": 1e-05,
+    "cpt_accumulation": 2,
+    "cpt_microbatch": 4,
+    "sft_epochs": 3,
+    "sft_lr": 2e-05,
+    "sft_accumulation": 4,
+    "max_new_tokens": 120,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 20,
+    "wall_limit_seconds_per_arm": 10800,
+    "model_revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+  },
+  "parameters": 596049920
+}

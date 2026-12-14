@@ -1,0 +1,150 @@
+
+============================================================
+  Results for: "Soma Adabra turned against betrayal motive Queen Cult of the Dragon"
+  Wing: prep
+============================================================
+
+  [1] prep / party
+      Source: adabra_endgame.md
+      Match:  cosine_sim=0.63  bm25=2.68
+
+      harder. She can summon things she should not be able to summon. Soma, if she is paying attention, will notice that Meril's Staff does not respond warmly to Adabra's presence the way it once did.
+      
+      **Her targets:** Adabra is aimed at the party, but not only at the party. She is aimed at anything that looks like organized Interventionist consolidation. The cult activities in Leilon — both Talos and Myrkul — are nominally enemies of intervention, but Adabra will not ally with them. They are using the natural world as a battlefield, which is exactly what Interventionists do. She is pointed at everyone who tries to impose order on chaos.
+
+  --------------------------------------------------------
+  [2] prep / party
+      Source: adabra_arc.md
+      Match:  cosine_sim=0.632  bm25=1.233
+
+      t I have been saying.*
+      
+      What she does not ask is what Tiamat would do if she won.
+      
+      **Meril's Staff**
+      
+      If the party encounters Adabra during this period, she may notice that the staff has begun to change — awakening in response to Soma's choices, her growth as a druid, her interventionist actions in the world. This is not a conversation Adabra will have easily. It is evidence she does not want.
+      
+      **Fury Track: 2–6**
+      
+      ---
+      
+      ## Movement 3: The Confrontation (Levels 11–13)
+      
+      Adabra is now fully committed. She is not a pawn — she knows what she is doing and she believes it is right. The party is not going to argue her out of this. She has answers for every argument. She has heard them all.
+      
+      **The Crack**
+
+  --------------------------------------------------------
+  [3] prep / party
+      Source: adabra_adjudication.md
+      Match:  cosine_sim=0.655  bm25=0.495
+
+      appearing in the Whispering Wood (which she interprets as proof that intervention causes corruption)
+      
+      **What has changed since Adabra last encountered Soma:**
+      - Soma's interventionism score is over 20 — Tier 3
+      - Adabra expected a naive late-life tortle finding her way. What she found instead is a true believer.
+      - This infuriates her. Soma didn't stumble into interventionism. She chose it with full understanding.
+      
+      **Adabra's goal at the adjudication:**
+      - Use Lyra's disgrace as a referendum on interventionism broadly
+      - Use the evidence (dead Treant, Vukradin's lie, planar creatures) to damage the party's credibility
+      - Get the Enclave to turn on Soma
+      - Lyra is the proximate victim — Soma is the real target
+      
+      ---
+      
+      ## The Planar Creatures — What They Actually Are
+
+  --------------------------------------------------------
+  [4] prep / world
+      Source: emerald_enclave_reference.md
+      Match:  cosine_sim=0.65  bm25=0.419
+
+      Valphine about self-harm practices during previous encounter
+      - Less useful to the party than Thomas
+      
+      **Soma (PC)**
+      - Rank: Autumnreaver (20+ renown — the same rank as Adabra, achieved at level 5)
+      - Chose interventionism unprompted; genuine true believer
+      - Carries Meril's Staff — an ash staff given by an interventionist druid named Meril; she doesn't know its full significance; it is awakening
+      - The staff is the symbol Adabra can't look at directly: someone made a bet on this tortle and the bet is paying off
+      
+      **Reidoth (absent)**
+      - Guild contact for the region
+      - His absence from the adjudication is deliberate — Adabra convened locally without invoking him
+      - If the party tries to invoke him or send for him, Adabra's response to that move is TBD
+      
+      ---
+      
+      ## Renown Tracker (Current)
+
+  --------------------------------------------------------
+  [5] prep / prep
+      Source: dm_prep_adjudication.md
+      Match:  cosine_sim=0.635  bm25=0.45
+
+      formally review Soma's standing. She is not trying to expel Soma — she is trying to win on process.
+      
+      This is Adabra's last attempt to work within legitimate channels. If she loses here, she loses the last reason to stay inside the system. Tiamat finds her in the aftermath.
+      
+      ---
+      
+      ## The Room
+      
+      ### Adabra's Bloc
+      **Adabra Gwynn (Autumnreaver)** — True believer. Presides. Leads with physical evidence, not philosophy. She anticipated Vukradin. Her key line: *"He will tell you what you want to hear. He always does. I am telling you what I found."*
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / party
+      Source: adabra_arc.md
+      Theme:  similarity=0.626  generated_by=unknown
+
+      created a power vacuum the giant gods exploited|Adabra;Tiamat;Soma;Meril;Dragons|2026-08-31:L1-L8|→drawer_prep_party_46ed54f0181d2ab876a5f1be,drawer_prep_party_c9634758ddf7ecaffeaa3dca,drawer_prep_party_a41970b3857b52e8f40758eb
+      decided to make war on|Adabra;Tiamat;Soma;Meril;Dragons|2026-08-31:L1-L8|→drawer_prep_party_46ed54f0181d2ab876a5f1be,drawer_prep_party_c9634758ddf7ecaffeaa3dca,drawer_prep_party_a41970b3857b52e8f40758eb
+      built the mental architecture to receive exact|Adabra;Tiamat;Soma;Mer
+
+  ────────────────────────────────────────────────────────
+  [2] prep / prep
+      Source: adjudication_outcome.md
+      Theme:  similarity=0.565  generated_by=unknown
+
+      the emerald enclave adjudication — what actually happened|Adabra;Vukradin;Lyra;Falcon;Soma|2026-04-21:L1-L11|→drawer_prep_prep_facff043609629d37b1265e7,drawer_prep_prep_446286d537455b632609fce6,drawer_prep_prep_26b94d428457feebfe30f06e
+      beat-by-beat (as run)|Adabra;Vukradin;Lyra;Falcon;Soma|2026-04-21:L1-L11|→drawer_prep_prep_facff043609629d37b1265e7,drawer_prep_prep_446286d537455b632609fce6,drawer_prep_prep_26b94d428457feebfe30f06e
+      post-meeting — valphine and falcon|Adabra;Vukradin;Lyra;Falcon;S
+
+  ────────────────────────────────────────────────────────
+  [3] prep / prep
+      Source: dm_prep_adjudication.md
+      Theme:  similarity=0.514  generated_by=unknown
+
+      adabra's evidence (in order she presents it)|Adabra;He;Enclave;Soma;Autumnreaver|2026-08-31:L1-L10|→drawer_prep_prep_f5451a352de3b6df5fd3d361,drawer_prep_prep_e395e1c953cc8f7c13c8daa0,drawer_prep_prep_1075d9fa2cd8e618e42bbea1
+      the corbin bomb|Adabra;He;Enclave;Soma;Autumnreaver|2026-08-31:L1-L10|→drawer_prep_prep_f5451a352de3b6df5fd3d361,drawer_prep_prep_e395e1c953cc8f7c13c8daa0,drawer_prep_prep_1075d9fa2cd8e618e42bbea1
+      "He will tell you what you want to hear. He always does. I am telling you wha
+
+  ────────────────────────────────────────────────────────
+  [4] prep / party
+      Source: adabra_endgame.md
+      Theme:  similarity=0.485  generated_by=unknown
+
+      built the mental architecture to receive this|Tiamat;Adabra;Iymrith;Zariel;Interventionists|2026-08-31:L1-L10|→drawer_prep_party_af0b6bd177ffbce5242b1484,drawer_prep_party_bbc47516e0555c67d96f7dbd,drawer_prep_party_2fdb73f44a2a7cb9ff3f3282
+      adabra's endgame: tiamat's instrument|Tiamat;Adabra;Iymrith;Zariel;Interventionists|2026-08-31:L1-L10|→drawer_prep_party_af0b6bd177ffbce5242b1484,drawer_prep_party_bbc47516e0555c67d96f7dbd,drawer_prep_party_2fdb73f44a2a7cb9ff3f3282
+      tiamat's calculation|Tiamat;
+
+  ────────────────────────────────────────────────────────
+  [5] prep / party
+      Source: session_adjudication.md
+      Theme:  similarity=0.482  generated_by=unknown
+
+      session design: the emerald enclave adjudication|Adabra;Corbin;Soma;Vukradin;Kaella|2026-08-31:L1-L8|→drawer_prep_party_0a4154285a9bdbae458dacea,drawer_prep_party_0ad47b9410ad323a2e2ee593,drawer_prep_party_cfb1756af3c40d9cd8ae40b3
+      context|Adabra;Corbin;Soma;Vukradin;Kaella|2026-08-31:L1-L8|→drawer_prep_party_0a4154285a9bdbae458dacea,drawer_prep_party_0ad47b9410ad323a2e2ee593,drawer_prep_party_cfb1756af3c40d9cd8ae40b3
+      the corbin situation|Adabra;Corbin;Soma;Vukradin;Kaella|2026-08-31:L1-L8|→drawe
+
+  ────────────────────────────────────────────────────────
+

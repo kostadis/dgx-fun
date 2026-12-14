@@ -1,0 +1,25 @@
+{
+  "arm": "sft",
+  "model": "six-campaign Qwen3-0.6B SFT",
+  "context": false,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Answer this campaign-world question accurately and briefly. Distinguish played events, reported beliefs, GM secrets and future plans. Respect the stated viewpoint and knowledge boundary. If the answer is unknown, say so. Do not invent facts or references."
+    },
+    {
+      "role": "user",
+      "content": "What is KP's motivation?"
+    }
+  ],
+  "seed": 604,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "top_k": 20,
+  "max_new_tokens": 120,
+  "input_tokens": 70,
+  "output_tokens": 42,
+  "seconds": 1.2817131649935618,
+  "finish_reason": "stop",
+  "answer": "KP wants to become a self-described 'interplanar-vampire-killer, trained by the great van Richten.' His frustration with the current system pushes him to prove his own competence through independent work."
+}

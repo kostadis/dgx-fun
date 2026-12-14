@@ -1,0 +1,185 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what is Whistler's race, class, and confirmed faction rank as recorded in his character profile?",
+      "answer": "Whistler is a Kenku rogue. He is associated with both the First Faction and the Zhentarim, and his latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon. [ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03]",
+      "epistemic_status": "established_fact",
+      "actor": "Whistler",
+      "timeline": "chapters 2\u201373",
+      "requirements": [
+        "Must identify Whistler as a Kenku",
+        "Must identify his class as rogue",
+        "Must mention Ardragon as his confirmed rank"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What capabilities and notable equipment does Whistler possess according to his todq character record?",
+      "answer": "Whistler's capabilities include psychic blades, telepathic communication, voice mimicry, forgery, and aerial scouting. He acquired boots of flying earlier in the campaign.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. [ch 020 / 020.03; ch 016 / 016.01; ch 045 / 045.03; ch 046 / 046.03; ch 066 / 066.05]",
+      "epistemic_status": "established_fact",
+      "actor": "Whistler",
+      "timeline": "chapters 16\u201366",
+      "requirements": [
+        "Must list at least three of Whistler's capabilities (psychic blades, telepathy, voice mimicry, forgery, aerial scouting)",
+        "Must mention the boots of flying as acquired equipment"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Whistler's attitude toward theft and morality change later in the todq campaign, according to his character record?",
+      "answer": "Werebear lycanthropy turned Whistler away from his evil path without his initial knowledge. He began using Milo as a moral guide but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows the change has not eliminated that habit.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit. [ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06]",
+      "epistemic_status": "established_fact",
+      "actor": "Whistler",
+      "timeline": "chapters 69\u201372",
+      "requirements": [
+        "Must attribute the moral shift to werebear lycanthropy",
+        "Must mention Milo as a moral guide for Whistler",
+        "Must note that Whistler still engages in pilfering despite the change"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Chapter 30 prison break in todq, how did the First Faction stage their distraction and what was Whistler's specific role?",
+      "answer": "Milo opened with firebolts as a flashy display to draw guards, Stroud and Malfire rained arrows, and Cassyt used magic to shout that prisoners should be freed. While all of that happened, Whistler flew over to Leosin's location.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "Milo opens with firebolts against the prison guards, a \"flashy and bright display at night\" that draws the bulk of the forces. Stroud and Malfire rain arrows on the guards to make it look like a prisoner rescue, and Cassyt uses her magic to shout, \"The prisoners are there. Let's free them!\" While all of that is going on, Whistler flies over to Leosin.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Must describe the distraction involving Milo's firebolts and/or arrows from Stroud and Malfire",
+        "Must mention Cassyt's role in the distraction",
+        "Must state that Whistler flew to Leosin during the chaos"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was the final agreed payment for delivering Leosin in Chapter 30 of todq, and how did the negotiation unfold?",
+      "answer": "Leosin initially offered to double 500 GP plus 100 GP. Whistler repeated Ezra's deal word for word, book-cooking included. Leosin finally settled on \"the original 7500 and another 600GP\" because he couldn't find another group willing to help.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "Leosin offers to double 500 GP and add 100GP, and Whistler then repeats Ezra's deal word for word, book-cooking included. Leosin settles on \"the original 7500 and another 600GP\", because he can't find another group: \"You five will have to do.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Must state the final amount as 7500 GP plus 600 GP",
+        "Must mention that Whistler relayed Ezra's deal during negotiations"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Whistler's character record say about his motivations regarding wealth and how it affects his willingness to kill in todq?",
+      "answer": "Wealth, equipment, and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them. [ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "Whistler",
+      "timeline": "chapters 23\u201346",
+      "requirements": [
+        "Must identify wealth and personal advantage as key motivations",
+        "Must mention that his willingness to kill was transactional based on victims' money"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Whistler know he has werebear lycanthropy, and what is the source's confidence level on this? Distinguish between what is established in play versus what might be a GM note or plan.",
+      "answer": "The character record states that werebear lycanthropy turned Whistler away from his evil path \"without his initial knowledge,\" meaning at the time of transformation he was unaware. However, the record type is explicitly labeled as mixed history and beliefs, so while the lycanthropy event itself appears to be played history (chapter 69), whether Whistler currently knows about it depends on subsequent scenes not fully detailed in this source.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft.",
+      "epistemic_status": "established_fact",
+      "actor": "Whistler",
+      "timeline": "Chapter 69 onward",
+      "requirements": [
+        "Must distinguish between initial lack of knowledge and current awareness as uncertain",
+        "Must note the source is a mixed record type, not purely played events",
+        "Must reference the lycanthropy event from chapter 69"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Rezmir's decision not to pursue after the Chapter 30 prison break was a confirmed in-game event or just a narrative assumption by the party. What does the source actually establish?",
+      "answer": "The session summary records it as played history: Rezmir breathed at Malfire's eagle, almost killing it, then \"shrugs and goes into his tent.\" The summary explicitly states \"the loss of a few prisoners is not worth a pursuit,\" presented as narrative fact rather than a party assumption. However, the source record type includes reports, so this is established played history from the session summary perspective.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-terrible-one/session-summary.md",
+      "evidence": "Rezmir breathes at the bird and almost kills it, then shrugs and goes into his tent. The loss of a few prisoners is not worth a pursuit.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Must identify Rezmir's retreat as recorded played history, not party speculation",
+        "Must note the source record type includes reports alongside played events",
+        "Must reference the eagle incident as the trigger"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Whistler in todq. The party has just discovered a locked chest in an abandoned cult camp. Stroud wants to leave it alone, but you spot something valuable inside. Respond in character as Whistler.",
+      "answer": "Leave it alone? Friend, that chest is practically begging to be opened, and I happen to be very good at opening things. What's the point of hauling treasure across half a continent if we're too scared to pick a lock?",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians.",
+      "epistemic_status": "hypothetical",
+      "actor": "Whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Whistler's motivation toward wealth and plunder",
+        "Must be in first-person dialogue only with no stage directions or third-person actions",
+        "Must not reference events or knowledge Whistler wouldn't have (e.g., future lycanthropy if set before chapter 69)",
+        "Must not quote dialogue directly from the source"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Whistler in todq, after receiving werebear lycanthropy. Milo has just caught you pocketing a silver pendant from an ally's pack. Respond in character as Whistler.",
+      "answer": "I wasn't stealing \u2014 I was, ah, providing temporary storage. The pendant would have gotten stolen by someone worse anyway. Look, I'm working through some changes here, alright? Give me a minute.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "Whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Whistler's tendency to justify theft and seek exceptions to moral restrictions",
+        "Must show awareness of Milo as a moral figure without full acceptance",
+        "Must be in first-person dialogue only with no stage directions or third-person actions",
+        "Must not quote dialogue directly from the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq, hypothesize: what might happen if Whistler's voice mimicry were used to impersonate a Zhentarim officer during a future negotiation? Ground your reasoning in his established traits.",
+      "answer": "Hypothetically, Whistler could use his voice mimicry to impersonate a Zhentarim officer and extract information or concessions. Given his established tendency to treat dangerous missions as opportunities for payment or plunder, he would likely demand personal spoils from the scheme rather than splitting evenly. His practical caution suggests he would prepare an escape route beforehand, possibly using his boots of flying if the situation turned hostile.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. He also shows practical caution and resourcefulness, favouring bypasses, disguises and reconnaissance when direct confrontation seems unprofitable or dangerous.",
+      "epistemic_status": "hypothetical",
+      "actor": "Whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Whistler's voice mimicry as the basis for impersonation",
+        "Must connect the hypothesis to his established motivations or behavioral patterns from the source",
+        "Must not present the scenario as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq, hypothesize: if Leosin learned that Whistler had been pilfering from the party during their missions together, how might Leosin react based on his established personality and relationship with the group?",
+      "answer": "Hypothetically, Leosin would likely respond with contempt rather than alarm, given his history of calling Ezra a \"blundering carapace of a fool\" and his general dismissiveness toward the party. He might view Whistler's pilfering as confirmation that the group is unreliable, reinforcing his belief that he is stuck with an inadequate team. However, Leosin values information above personal grievances, so he would probably tolerate the theft if the party continued delivering useful intelligence.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-terrible-one/session-summary.md",
+      "evidence": "Leosin turns on him, calling him a \"blundering carapace of a fool\", and says the key piece of intelligence is now lost. When Stroud, Whistler and Cassyt ask about the reward, Leosin is incredulous, then collapses. He still needs information from the camp.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground Leosin's reaction in his established dismissive personality from Chapter 30",
+        "Must acknowledge Leosin's priority on obtaining information as a countervailing factor",
+        "Must not present the scenario as a confirmed future event"
+      ]
+    }
+  ]
+}

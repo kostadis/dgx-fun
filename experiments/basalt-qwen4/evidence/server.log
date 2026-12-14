@@ -1,0 +1,154 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] hosts    192.168.1.147
+[server] ready    http://127.0.0.1:8005/v1  openai+anthropic  stats http://127.0.0.1:8005/ api-key=on
+[server] network  http://172.17.0.2:8005/v1
+[server] qwen4-basalt-trial  reserve=16384MiB ram-reserve=8192MiB kv=int8 ctx=1048576 ple-io=ram drafter=dflash2 max-running=1 spec=8 temp=0.7 top_p=0.8 top_k=20 pres=1.5 vision=gpu0
+[server] engine log: /root/.cache/basalt/d4e8fe9a60f155ce/engine.log
+[server] planning weight allocation
+[server] placed   n-gram table 10.7GiB 0.9s
+[server] auto     ram-experts=17.5GB pool-affinity=auto pool=14
+[server] placed   ram 0.5GiB 7.0s
+[server] placed   cuda0 19.1GiB 8.8s
+[server] warning: the device-planned MoE tail is off: every expert is resident
+[server] loaded   19.6GiB 15.7s  cuda0=19.1GiB ram=0.5GiB
+[server] kv       0.1/11.9GiB cuda0 elastic slots=1
+[server] slots    slots 1 × up to 1048576 ctx, others queue
+[server] weights  loaded, ctx=1048576 images=on
+[server] video    on, FFmpeg 6 (libavformat 60.16.100) from /lib/aarch64-linux-gnu/libavformat.so.60
+[server] request prompt 36 cached 0 output 1 prompt_read 137 ms total 155 ms prefill 263.2 tok/s decode 56.2 tok/s
+[server] s1 done  pp=36/0c 0.1s  tg=3 53.2t/s acc=40% dl=1.5  ttft=0.2s  end=stop
+[server] request prompt 53 cached 0 output 1 prompt_read 193 ms total 211 ms prefill 274.2 tok/s decode 56.5 tok/s
+[server] live | s1 tg=69/384 86.8t/s | total 87t/s
+[server] live | s1 tg=237/384 84.2t/s | total 84t/s
+[server] s1 done  pp=53/0c 0.2s  tg=384 84.7t/s acc=60% dl=1.9  ttft=0.2s  end=length
+[server] request prompt 53 cached 48 output 1 prompt_read 27 ms total 46 ms prefill 186.6 tok/s decode 51.8 tok/s
+[server] live | s1 tg=84/384 87.4t/s | total 87t/s
+[server] live | s1 tg=262/384 88.3t/s | total 88t/s
+[server] s1 done  pp=53/48c 0.0s  tg=384 86.4t/s acc=60% dl=2.0  ttft=0.0s  end=length
+[server] request prompt 50 cached 0 output 1 prompt_read 190 ms total 208 ms prefill 262.5 tok/s decode 56.5 tok/s
+[server] live | s1 tg=104/384 128.3t/s | total 128t/s
+[server] live | s1 tg=375/384 132.9t/s | total 133t/s
+[server] s1 done  pp=50/0c 0.2s  tg=384 134.7t/s acc=68% dl=3.4  ttft=0.2s  end=length
+[server] request prompt 50 cached 45 output 1 prompt_read 26 ms total 46 ms prefill 188.7 tok/s decode 52.4 tok/s
+[server] live | s1 tg=257/384 130.2t/s | total 130t/s
+[server] s1 done  pp=50/45c 0.0s  tg=384 134.7t/s acc=67% dl=3.4  ttft=0.0s  end=length
+[server] request prompt 61 cached 0 output 1 prompt_read 225 ms total 243 ms prefill 271.2 tok/s decode 56.5 tok/s
+[server] live | s1 tg=253/384 141.4t/s | total 141t/s
+[server] s1 done  pp=61/0c 0.2s  tg=384 144.8t/s acc=71% dl=3.6  ttft=0.2s  end=length
+[server] request prompt 61 cached 56 output 1 prompt_read 26 ms total 45 ms prefill 190.8 tok/s decode 53.2 tok/s
+[server] live | s1 tg=298/384 151.1t/s | total 151t/s
+[server] s1 done  pp=61/56c 0.0s  tg=384 147.3t/s acc=73% dl=3.7  ttft=0.0s  end=length
+[server] s1 read  pp=46848/139510 7080t/s 7s
+[server] s1 read  pp=93696/139510 6867t/s 14s
+[server] s1 read  pp=124928/139510 6695t/s 19s
+[server] live | s1 tg=1/32000 | total 0t/s
+[server] request prompt 139510 cached 0 output 1 prompt_read 21154 ms total 21173 ms prefill 6595.1 tok/s decode 51.3 tok/s
+[server] live | s1 tg=164/32000 81.2t/s | total 81t/s
+[server] live | s1 tg=417/32000 102.8t/s | total 103t/s
+[server] live | s1 tg=661/32000 108.3t/s | total 108t/s
+[server] live | s1 tg=856/32000 105.2t/s | total 105t/s
+[server] live | s1 tg=1074/32000 105.6t/s | total 106t/s
+[server] live | s1 tg=1275/32000 104.7t/s | total 105t/s
+[server] live | s1 tg=1471/32000 103.7t/s | total 104t/s
+[server] live | s1 tg=1688/32000 104.1t/s | total 104t/s
+[server] live | s1 tg=1889/32000 103.4t/s | total 103t/s
+[server] live | s1 tg=2044/32000 100.7t/s | total 101t/s
+[server] live | s1 tg=2221/32000 99.5t/s | total 99t/s
+[server] live | s1 tg=2406/32000 98.7t/s | total 99t/s
+[server] live | s1 tg=2570/32000 97.4t/s | total 97t/s
+[server] live | s1 tg=2750/32000 96.7t/s | total 97t/s
+[server] s1 done  pp=139510/0c 21.2s 6595t/s  tg=2752 96.9t/s acc=63% dl=2.5  ttft=21.3s  end=stop
+[server] request prompt 139510 cached 139505 output 1 prompt_read 29 ms total 49 ms prefill 171.2 tok/s decode 51.0 tok/s
+[server] live | s1 tg=172/32000 88.4t/s | total 88t/s
+[server] live | s1 tg=338/32000 85.2t/s | total 85t/s
+[server] live | s1 tg=517/32000 86.0t/s | total 86t/s
+[server] live | s1 tg=668/32000 83.2t/s | total 83t/s
+[server] live | s1 tg=822/32000 81.8t/s | total 82t/s
+[server] live | s1 tg=965/32000 79.8t/s | total 80t/s
+[server] live | s1 tg=1109/32000 78.6t/s | total 79t/s
+[server] live | s1 tg=1256/32000 77.8t/s | total 78t/s
+[server] live | s1 tg=1430/32000 78.7t/s | total 79t/s
+[server] live | s1 tg=1564/32000 77.5t/s | total 77t/s
+[server] live | s1 tg=1728/32000 77.7t/s | total 78t/s
+[server] live | s1 tg=1884/32000 77.7t/s | total 78t/s
+[server] live | s1 tg=2075/32000 78.9t/s | total 79t/s
+[server] live | s1 tg=2254/32000 79.6t/s | total 80t/s
+[server] live | s1 tg=2449/32000 80.7t/s | total 81t/s
+[server] live | s1 tg=2678/32000 82.7t/s | total 83t/s
+[server] s1 done  pp=139510/139505c 0.0s  tg=2785 84.3t/s acc=60% dl=2.1  ttft=0.1s  end=stop
+[server] request prompt 139510 cached 139509 output 1 prompt_read 4 ms total 23 ms prefill 270.3 tok/s decode 51.3 tok/s
+[server] live | s1 tg=137/32000 69.0t/s | total 69t/s
+[server] live | s1 tg=318/32000 79.2t/s | total 79t/s
+[server] live | s1 tg=490/32000 81.0t/s | total 81t/s
+[server] live | s1 tg=645/32000 79.9t/s | total 80t/s
+[server] live | s1 tg=786/32000 77.9t/s | total 78t/s
+[server] live | s1 tg=937/32000 77.3t/s | total 77t/s
+[server] live | s1 tg=1108/32000 78.3t/s | total 78t/s
+[server] live | s1 tg=1255/32000 77.6t/s | total 78t/s
+[server] live | s1 tg=1421/32000 78.1t/s | total 78t/s
+[server] live | s1 tg=1594/32000 78.9t/s | total 79t/s
+[server] live | s1 tg=1766/32000 79.4t/s | total 79t/s
+[server] live | s1 tg=1915/32000 78.9t/s | total 79t/s
+[server] live | s1 tg=2072/32000 78.8t/s | total 79t/s
+[server] live | s1 tg=2257/32000 79.7t/s | total 80t/s
+[server] live | s1 tg=2474/32000 81.6t/s | total 82t/s
+[server] live | s1 tg=2661/32000 82.3t/s | total 82t/s
+[server] live | s1 tg=2923/32000 85.1t/s | total 85t/s
+[server] s1 done  pp=139510/139509c 0.0s  tg=2986 85.9t/s acc=61% dl=2.2  ttft=0.0s  end=stop
+[server] s1 read  pp=32768/1033596 6979t/s 5s
+[server] s1 read  pp=81920/1033596 6857t/s 12s
+[server] s1 read  pp=114688/1033596 6686t/s 18s
+[server] s1 read  pp=147456/1033596 6492t/s 23s
+[server] s1 read  pp=180224/1033596 6314t/s 29s
+[server] s1 read  pp=212992/1033596 6145t/s 35s
+[server] s1 read  pp=245760/1033596 5986t/s 42s
+[server] s1 read  pp=278528/1033596 5826t/s 48s
+[server] s1 read  pp=311296/1033596 5664t/s 55s
+[server] s1 read  pp=344064/1033596 5514t/s 63s
+[server] s1 read  pp=376832/1033596 5377t/s 71s
+[server] s1 read  pp=409600/1033596 5250t/s 79s
+[server] s1 read  pp=442368/1033596 5126t/s 87s
+[server] s1 read  pp=475136/1033596 4998t/s 96s
+[server] s1 read  pp=507904/1033596 4872t/s 105s
+[server] s1 read  pp=540672/1033596 4751t/s 114s
+[server] s1 read  pp=573440/1033596 4630t/s 124s
+[server] s1 read  pp=589824/1033596 4569t/s 130s
+[server] s1 read  pp=606208/1033596 4508t/s 135s
+[server] s1 read  pp=622592/1033596 4444t/s 141s
+[server] s1 read  pp=638976/1033596 4380t/s 146s
+[server] s1 read  pp=655360/1033596 4315t/s 152s
+[server] s1 read  pp=671744/1033596 4250t/s 159s
+[server] s1 read  pp=688128/1033596 4185t/s 165s
+[server] s1 read  pp=704512/1033596 4120t/s 171s
+[server] s1 read  pp=720896/1033596 4056t/s 178s
+[server] s1 read  pp=737280/1033596 3990t/s 185s
+[server] s1 read  pp=753664/1033596 3925t/s 193s
+[server] s1 read  pp=770048/1033596 3859t/s 200s
+[server] s1 read  pp=786432/1033596 3794t/s 208s
+[server] s1 read  pp=802816/1033596 3731t/s 216s
+[server] s1 read  pp=819200/1033596 3669t/s 224s
+[server] s1 read  pp=835584/1033596 3609t/s 232s
+[server] s1 read  pp=851968/1033596 3551t/s 240s
+[server] s1 read  pp=868352/1033596 3494t/s 249s
+[server] s1 read  pp=884736/1033596 3440t/s 258s
+[server] s1 read  pp=901120/1033596 3387t/s 267s
+[server] s1 read  pp=917504/1033596 3336t/s 276s
+[server] s1 read  pp=933888/1033596 3286t/s 285s
+[server] s1 read  pp=950272/1033596 3239t/s 294s
+[server] s1 read  pp=966656/1033596 3193t/s 303s
+[server] s1 read  pp=983040/1033596 3148t/s 313s
+[server] s1 read  pp=999424/1033596 3104t/s 322s
+[server] s1 read  pp=1015808/1033596 3062t/s 332s
+[server] s1 read  pp=1032192/1033596 3021t/s 342s
+[server] live | s1 tg=1/1024 | total 0t/s
+[server] request prompt 1033596 cached 0 output 1 prompt_read 342784 ms total 342812 ms prefill 3015.3 tok/s decode 35.7 tok/s
+[server] s1 done  pp=1033596/0c 342.8s 3015t/s  tg=86 120.0t/s acc=80% dl=4.8  ttft=343.6s  end=stop
+[server] request prompt 36 cached 0 output 1 prompt_read 303 ms total 321 ms prefill 118.7 tok/s decode 55.9 tok/s
+[server] s1 done  pp=36/0c 0.3s  tg=3 67.4t/s acc=40% dl=1.5  ttft=0.3s  end=stop
+[server] thinking budget 1520 tokens, output cap 2048 (answer-room auto)
+[server] request prompt 35 cached 0 output 1 prompt_read 138 ms total 156 ms prefill 254.5 tok/s decode 55.6 tok/s
+[server] s1 done  pp=35/0c 0.1s  tg=28 136.0t/s acc=68% dl=3.5  ttft=0.2s  end=stop
+[server] request prompt 34 cached 0 output 1 prompt_read 136 ms total 155 ms prefill 250.0 tok/s decode 53.5 tok/s
+[server] s1 done  pp=34/0c 0.1s  tg=8 159.0t/s acc=86% dl=4.0  ttft=0.2s  end=stop
+[server] request prompt 185 cached 0 output 1 prompt_read 218 ms total 236 ms prefill 850.6 tok/s decode 55.6 tok/s
+[server] s1 done  pp=185/0c 0.2s  tg=18 139.4t/s acc=74% dl=3.6  ttft=0.2s  end=stop

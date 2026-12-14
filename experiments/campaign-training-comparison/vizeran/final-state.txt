@@ -1,0 +1,3 @@
+{"Status":"exited","Running":false,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":0,"ExitCode":0,"Error":"","StartedAt":"2026-12-09T22:14:43.455853856Z","FinishedAt":"2026-12-09T22:16:20.35007635Z"}
+clef-card-train Up 3 hours
+{"ready":true,"loaded":["clef","clef-card-tuned"]}

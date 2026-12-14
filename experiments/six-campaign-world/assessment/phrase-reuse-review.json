@@ -1,0 +1,34 @@
+{
+  "flags": 19,
+  "sft": 9,
+  "cpt_sft": 10,
+  "baseline": 0,
+  "cpt": 0,
+  "interpretation": "Exact eight-word overlaps are diagnostic flags, not automatically incorrect identity or a measured contamination rate. Actor-name pairs were checked and are different characters, but several phrases are commonplace. Three full source/output pairs were inspected.",
+  "examples": [
+    {
+      "arm": "sft",
+      "case": "eval-drow-empire-07-00",
+      "context": false,
+      "source_actor": "Stroud",
+      "target_actor": "Rimardo",
+      "finding": "Copies the long opening ending in promotion pitch, then changes the continuation."
+    },
+    {
+      "arm": "cpt-sft",
+      "case": "eval-out-of-the-abyss-06-00",
+      "context": false,
+      "source_actor": "Aletra Sotorra",
+      "target_actor": "Vizeran DeVir",
+      "finding": "Reuses luxury for people who can afford the overhead with a different noun."
+    },
+    {
+      "arm": "cpt-sft",
+      "case": "vizeran-choice",
+      "context": true,
+      "source_actor": "Hekaton",
+      "target_actor": "Vizeran DeVir",
+      "finding": "Reuses more than words to move me; phrase alone is generic, while the full answer separately fails the role/consent question."
+    }
+  ]
+}

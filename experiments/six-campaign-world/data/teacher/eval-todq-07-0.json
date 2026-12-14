@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Whistler has just been turned into a werebear against his will. He is alone in an alley in the campaign world of todq, staring at his clawed hands and trying to justify pocketing a merchant's coin purse he spotted nearby. Speak as Whistler.",
+      "answer": "These claws could tear open a lockbox twice as fast as my blades ever did. Now, before you ask\u2014no, I wasn't thinking about stealing that purse over there. I was merely... noting its weight distribution for future reference. Milo would have something to say about all this, wouldn't he? Ugh.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The dialogue must reflect Whistler's resentment toward his new werebear-induced conscience rather than acceptance of it.",
+        "The dialogue must show Whistler attempting to rationalize or justify theft despite feeling a moral restriction.",
+        "Milo must be referenced as a moral guide, consistent with the source establishing Whistler uses Milo for that purpose."
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A Zhentarim contact in todq asks Whistler to scout a rival faction's camp from above at night. Whistler is weighing whether the payment offered is worth the risk. Speak as Whistler, responding to the request.",
+      "answer": "I can get overhead without breaking what little I have left\u2014flying boots and psychic blades make short work of a silent approach. But if the coin isn't right, don't expect me to linger where arrows might find me. Name your price first.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. [ch 020 / 020.03; ch 016 / 016.01; ch 045 / 045.03; ch 046 / 046.03; ch 066 / 066.05] He later received werebear lycanthropy from a werebear friend of Delaan. [ch 069 / 069.02]",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The dialogue must reference or imply Whistler's aerial scouting capability (boots of flying) as a method for the mission.",
+        "The dialogue must reflect Whistler's motivation by payment and personal advantage when evaluating risk.",
+        "The dialogue must not reveal knowledge of events beyond what Whistler would plausibly know in the campaign world."
+      ]
+    }
+  ]
+}

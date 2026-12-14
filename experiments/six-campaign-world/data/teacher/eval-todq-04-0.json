@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "During the events of Chapter 30, Whistler is flying Leosin over the cliff toward the First Faction's rendezvous point. Rezmir has just breathed on Malfire's eagle and retreated into his tent. What does Whistler know about Rezmir's motivations for not pursuing them, and what can he reasonably infer from what he witnessed?",
+      "answer": "Whistler witnessed Rezmir breathe at Malfire's eagle and then shrug and go into his tent. He saw the attack happen firsthand. However, the source does not establish that Whistler knows Rezmir's internal reasoning \u2014 specifically that the loss of a few prisoners was not worth a pursuit. That assessment is narrative context. Whistler could plausibly infer the cultists chose not to chase, but his specific motivations for staying behind remain unknown from this record.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "Malfire sends his eagle across the Half-Dragon's line of sight. Rezmir breathes at the bird and almost kills it, then shrugs and goes into his tent. The loss of a few prisoners is not worth a pursuit.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "whistler",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Distinguish between what Whistler directly witnessed (the breath attack and Rezmir retreating) and Rezmir's internal reasoning about the prisoners not being worth a pursuit.",
+        "Acknowledge that the source does not confirm Whistler knows or understands Rezmir's motivations for halting the pursuit.",
+        "Do not assert that Whistler definitively inferred the strategic calculation behind Rezmir's decision."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "After Chapter 30, a player asks whether Whistler has genuinely reformed his theft habits following his transformation into a werebear. Based on what was played through the later chapters, what is the established record of Whistler's behavior regarding theft after receiving lycanthropy?",
+      "answer": "The source establishes that werebear lycanthropy turned Whistler away from his evil path without his initial knowledge. He began using Milo as a moral guide but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows the change has not eliminated that habit. So by the later chapters, Whistler is still stealing \u2014 he has not fully reformed.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "played_event",
+      "actor": "whistler",
+      "timeline": "Chapters 69\u201372",
+      "requirements": [
+        "State that Whistler continued to steal after becoming a werebear, rather than claiming full reformation.",
+        "Note that the lycanthropy changed his path without his initial knowledge or consent.",
+        "Acknowledge that Whistler actively resents his new moral constraints and seeks loopholes."
+      ]
+    }
+  ]
+}

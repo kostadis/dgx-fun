@@ -1,0 +1,110 @@
+
+============================================================
+  Results for: "KP motivation goals wants"
+============================================================
+
+  [1] summaries / party
+      Source: 008-session-got-the-drow.md
+      Match:  cosine_sim=0.522  bm25=0.689
+
+      is KP; KP answers, "No, it is Knazreponnium," and when asked if his friends call him KP, says, "No." Back with the party KP wants to buy more spells; Rimardo reminds him the goal is to accumulate wealth. KP: "Consider it an investment." Rimardo: "Is that money or knowledge?" As they leave the tower, Garett and his young lady are pleased "to see they found another pigeon to sell spells."
+      
+      #### KP goes shopping for a spell in the middle of the crisis.
+      - KP: "Is there a library around here?" Everyone stares.
+      - KP: "I am looking for a lightning bolt spell to inscribe in my book."
+      - Halete: "That is easy, you want Garett."
+      - KP: "Do you have knowledge? I want to buy knowledge." Garett: "Yes, I have the knowledge, and I have expensive tastes."
+
+  --------------------------------------------------------
+  [2] summaries / arcs
+      Source: 004-session-bayard-objects-to-paladin-stereotypes.md
+      Match:  cosine_sim=0.504  bm25=0.706
+
+      faith; the path of most considerable wealth is the path Istus wants them to follow. The gnome, grabbing his beard, introduces himself as Knazreponnium Ketternoppapux — "It Is pronounced with a silent K before the N" — and, as KP, as Rimardo eventually calls him, he is concerned with knowledge and the accumulation of power. Rimardo offers his services as long as Bayard promises treasure, because "That is what matters to us." KP offers his if there is knowledge to be accumulated. But although Bayard now has a group to fight the Drow, there is no Drow to be found.
+
+  --------------------------------------------------------
+  [3] bible / party
+      Source: chapter_08_got_the_drow.md
+      Match:  cosine_sim=0.486  bm25=0.682
+
+      an on his right is a charming young elf.   
+      KP asks: Do you have knowledge? I want to buy knowledge.
+      Garett: Yes, I have the knowledge, and I have expensive tastes. Garett turns to the elf and tells her: Yes, dear, you can have the coat once I sell the spell.
+      KP: Excellent. 
+      Garett sells the spell for 270 GP. KP copies the spell into his book thanking him. As KP leaves, Garett tells KP he can always come by to buy a spell.
+      Garett asks: Is your name KP? 
+      KP: No, it is Knazreponnium 
+      Garett: Do your friends call you KP?
+      KP: No. 
+      KP turns to the party and wants to buy more spells. 
+      Rimardo reminds him that the goal is to accumulate wealth.
+      KP says: Consider it an investment. 
+      Rimardo says: Is that money or knowledge?
+
+  --------------------------------------------------------
+  [4] summaries / party
+      Source: 025-session-while-kp-was-unconscious.md
+      Match:  cosine_sim=0.469  bm25=0.159
+
+      # Chapter 25 – While KP was unconscious
+      
+      Date: 17 Goodmonth 595 CY (595-08-17; from `docs/arcs/calendar.md`, ruled by the GM 2026-11-13)
+      
+      ## Scenes
+      ### 025.01 KP's Dream
+      
+      While KP was unconscious, he dreamed he was back home in the Kron Hills, in the library, in charge of 11 Gnome apprentices. In the dream he sat in a meeting with other gnome managers discussing bonuses, in a protracted debate over whether his apprentices "met or exceeded the bar"; KP, being somewhat literal, kept looking for a measurement stick to measure them. Just as the dream reached its climax, the screams of his party members woke him.
+
+  --------------------------------------------------------
+  [5] summaries / party
+      Source: 040-session-negotiations-and-time-travel.md
+      Match:  cosine_sim=0.485  bm25=0.095
+
+      : "mumbo-jumbo, we can’t help you, jumbo -mumbo." The gnomes remain unconvinced — they can stop the party and keep their Drow ally, or join them and risk losing it. KP, raising his finger "as if he were speaking to a three-year-old," tells them they are focusing on the superficial problem: "What you need is a renewable supply of gem magic that you control, and that is what we have to offer." The gnomes soften and add a term: "a small strike force to enter the giant capital and kill the ruling council."
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] module / npcs
+      Source: dc17-drow-intrigue-inventory.md
+      Theme:  similarity=0.465  generated_by=unknown
+
+      factions / titles / ranks|Ziamar;Drow;Plagueridge;Rampart;Freedahl|2026-11-12:L1-L21|→drawer_module_npcs_5cb4a1e373ca0e62ee9c6462,drawer_module_npcs_2d690e5d50e41f9799b884c7,drawer_module_npcs_99fbd8b3bd7c7c2db8c9fb72
+
+  ────────────────────────────────────────────────────────
+  [2] module / npcs
+      Source: dc19-into-the-drow-capital-inventory.md
+      Theme:  similarity=0.428  generated_by=unknown
+
+      planes / cosmology|Drow;Maenarius;Xazen;Matron;Empire|2026-11-12:L1-L14|→drawer_module_npcs_4c7355a6b1d16d2c5ad4e14f,drawer_module_npcs_0208f03d72094a03b4417881,drawer_module_npcs_7beeded2af86fb14ab3f3efc
+      items / spells / artifacts|Drow;Maenarius;Xazen;Matron;Empire|2026-11-12:L1-L14|→drawer_module_npcs_4c7355a6b1d16d2c5ad4e14f,drawer_module_npcs_0208f03d72094a03b4417881,drawer_module_npcs_7beeded2af86fb14ab3f3efc
+      factions / titles / ranks|Drow;Maenarius;Xazen;Matron;Empire|2026-11-12:L1-L14|→dr
+
+  ────────────────────────────────────────────────────────
+  [3] module / npcs
+      Source: dc20-against-the-drow-inventory.md
+      Theme:  similarity=0.419  generated_by=unknown
+
+      items / spells / artifacts|Talaryn;Drow;Brorna;Palace;Lolth|2026-11-12:L1-L14|→drawer_module_npcs_40500d79aef06812e67e766a,drawer_module_npcs_071b5d2bf3929bb87b84c1df,drawer_module_npcs_8b77a8de4e7822bdc3746ab2
+      factions / titles / ranks|Talaryn;Drow;Brorna;Palace;Lolth|2026-11-12:L1-L14|→drawer_module_npcs_40500d79aef06812e67e766a,drawer_module_npcs_071b5d2bf3929bb87b84c1df,drawer_module_npcs_8b77a8de4e7822bdc3746ab2
+      events / concepts / dates|Talaryn;Drow;Brorna;Palace;Lolth|2026-11-12:L1-L14|→d
+
+  ────────────────────────────────────────────────────────
+  [4] bible / party
+      Source: chapter_35_corrin_learns_to_appreciate_the_beauty_of_dwarven_opera.md
+      Theme:  similarity=0.407  generated_by=unknown
+
+      bible/party/chapter_35_corrin_learns_to_appreciate_t|Antyln;Corrin;Drow;Dwarven;Rimardo|2026-11-13:L1-L9|→drawer_bible_party_be915f4cc7174f097c5f070d,drawer_bible_party_6449a45f15bc5eb6255a2aaf,drawer_bible_party_f5585d39ce7ee6caedcabdd7
+
+  ────────────────────────────────────────────────────────
+  [5] bible / general
+      Source: chapter_47_part_2_empress_soldier_merchant_priest_friend.md
+      Theme:  similarity=0.406  generated_by=unknown
+
+      bible/general/chapter_47_part_2_empress_soldier_mercha|Drow;Corrin;He;Xaren;Rimardo|2026-11-13:L1-L10|→drawer_bible_general_1bfaef02c620d2f2e39ef0b2,drawer_bible_general_f96cafc9deb44ed916392243,drawer_bible_general_afe9bc8903f08d1734790132
+
+  ────────────────────────────────────────────────────────
+

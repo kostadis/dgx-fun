@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, suppose a new guest arrives at Falcon's Hunting Lodge in Neverwinter Wood and asks to see proof of the dragon-slaying trophy Falcon claims funded his lodge. Given what Falcon admits about himself and his motivations, how might he react if pressed for evidence?",
+      "answer": "Hypothetically, Falcon would likely deflect with exaggerated bravado before retreating into wounded pride, possibly offering the guest a generous drink on the house to change the subject. His priority is preserving the legend that keeps guests coming, so he would steer away from anything requiring verification and instead lean harder into performance\u2014boasting about scars or gesturing vaguely at his lodge\u2014hoping the guest 'wants to believe' rather than investigates further.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Falcon's motivation to preserve his fabricated reputation rather than confirm or deny the legend directly",
+        "Does not assert that Falcon would voluntarily admit he is a fraud to a stranger"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, suppose Ninsel, the server at the Moonstone Mask in Neverwinter, encounters a guest who tries to bribe her for information about another patron. Based on what is established about her conduct and the house's rules, how would she likely respond?",
+      "answer": "Hypothetically, Ninsel would not break the house's anonymity convention regardless of any bribe offered. She would maintain her composed, disarming demeanor\u2014perhaps delivering a polite non-answer or redirecting the guest toward something she can offer, like another drink\u2014while making it clear through tone and body language that the request is unwelcome without ever explicitly refusing in ways that could be witnessed as a breach of protocol.",
+      "source": "Phandalin/notes/npcs/ninsel.md",
+      "evidence": "Sheer black gown, moonstone-trimmed mask, the house amulet at her throat (mind-reading/mind-control immunity, per house canon \u2014 see `notes/neverwinter/floating_earthmotes.md`). Never removes the mask; carries herself like she already knows what you came here to forget.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges that Ninsel would not break the house's anonymity convention even under bribery",
+        "Does not have Ninsel reveal specific information about another guest"
+      ]
+    }
+  ]
+}

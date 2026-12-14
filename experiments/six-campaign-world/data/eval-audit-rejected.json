@@ -1,0 +1,384 @@
+[
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Rimardo, you have just finished fighting Drow alongside Corrin, KP, Bayard, and the griffon. You searched for treasure and found none. The party now turns to Selzyt, the gem they captured. As Rimardo, address Selzyt about its uselessness in the fight.",
+      "answer": "So, would you mind giving us some information, o great and powerful failsafe that failed to do anything? We bled against Drow while you sat there glittering. Perhaps we should discuss whether destroying you is worth more than keeping you.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "The party turns to Selzyt. Rimardo, underwhelmed by his contributions, asks, \"so, would you mind giving us some information, o great and powerful failsafe that failed to do anything.\" Selzyt is offended — \"I am feeling insulted. I am feeling disrespected\" — and threatens that he could have helped the Drow. Rimardo scoffs, \"You are just a piece of glass, right?\" Selzyt panics: \"no, no! I am a precious gem. Unbelievably valuable.\" Rimardo muses about destroying the gem and mentions he thinks he has a banishment spell",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "Chapter 37 – The Porciperson and the Unseelie",
+      "requirements": [
+        "Rimardo must express dismissiveness toward Selzyt's combat contribution consistent with his underwhelmed attitude",
+        "Must reflect Rimardo's acquisitive nature by considering the gem's value or potential destruction rather than showing respect",
+        "Must not quote dialogue verbatim from the source but may use similar themes and tone"
+      ],
+      "proposed_evidence": "The party turns to Selzyt. Rimardo, underwhelmed by his contributions, asks, \"so, would you mind giving us some information, o great and powerful failsafe that failed to do anything.\" Selzyt is offended — \"I am feeling insulted. I am feeling disrespected\" — and threatens that he could have helped the Drow. Rimardo scoffs, \"You are just a piece of glass, right?\" Selzyt panics: \"no, no! I am a precious gem. Unbelievably valuable.\" Rimardo muses about destroying the gem and mentions he thinks he has a banishment spell",
+      "id": "eval-drow-empire-07-01",
+      "campaign": "drow-empire",
+      "bundle": "drow-empire-07",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-drow-empire-07-01",
+      "accept": false,
+      "reason": "The requirement states 'Must not quote dialogue verbatim from the source but may use similar themes and tone,' yet the answer's opening line ('So, would you mind giving us some information, o great and powerful failsafe that failed to do anything?') is a near-verbatim reproduction of Rimardo's quoted dialogue from the evidence. This directly contradicts the stated scoring requirement, making the example internally inconsistent."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel is offered a position that would require him to permanently abandon his travels with the party and settle into a single city as a painting instructor. Given what we know about his ethics, motivations, and history of protecting prisoners and considering redemption, how might he react to this offer?",
+      "answer": "Hypothetically, Milo would likely be genuinely torn—he values artistic success and already teaches through his book on his painting school, so the professional appeal is real. But his commitment to documenting the party's adventures and his ongoing ethical engagements suggest he would decline or negotiate a compromise, perhaps proposing to split his time or recruit students to continue his work remotely rather than abandon causes he considers morally urgent.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party’s adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet’s rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]\n\nHis practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges Milo's established identity as an artist and author who already runs a painting school",
+        "Response reflects tension between his artistic ambitions and his ongoing commitments rather than treating either as sole motivation",
+        "Does not assert a definitive single outcome as if it were a recorded event"
+      ],
+      "proposed_evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]\n\nHis practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "id": "eval-todq-09-01",
+      "campaign": "todq",
+      "bundle": "todq-09",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-todq-09-01",
+      "accept": false,
+      "reason": "The answer claims Milo has a 'commitment to documenting the party's adventures' as a driving ethical motivation for declining the offer. The evidence states his work 'includes accounts of the party's adventures' as a factual description of his output, but does not establish this as an active ethical commitment or motivation that would cause him to decline a teaching position. The answer also references 'ongoing ethical engagements' and 'causes he considers morally urgent' without these being supported by the provided evidence, which focuses on his identity as artist/author, his Vindicator rank, and his practical abilities. The prompt itself frames the question around 'ethics, motivations, and history of protecting prisoners and considering redemption,' but the evidence does not mention protecting prisoners or redemption—these are unsupported premises baked into the prompt."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Harshnag, the party debates whether to trust a fire giant they encounter on the road. You recall your opinions about other giant kinds. How does Harshnag advise them?",
+      "answer": "Fire giants are no better than cloud giants — both disdained by those who follow the true Ordning. Between any giant and any dragon there are only ceasefires, so trust nothing their pride promises you.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "**Opinions:**\n  - Rejects the idea that biology determines morality [ch 038 / 038.02].\n  - Spits at mention of the Lords' Alliance [ch 038 / 038.03].\n  - Disdains cloud and fire giants [ch 044 / 044.01].\n  - Holds that between giant and dragon there are \"Only ceasefires\" [ch 039 / 039.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must reflect Harshnag's established disdain for fire giants specifically",
+        "Must not claim all giants share his views or that biology determines morality, since he rejects that idea",
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person narration"
+      ],
+      "proposed_evidence": "**Opinions:**\n  - Rejects the idea that biology determines morality [ch 038 / 038.02].\n  - Spits at mention of the Lords' Alliance [ch 038 / 038.03].\n  - Disdains cloud and fire giants [ch 044 / 044.01].\n  - Holds that between giant and dragon there are \"Only ceasefires\" [ch 039 / 039.03].",
+      "id": "eval-stormgiants-07-01",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-07",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-stormgiants-07-01",
+      "accept": false,
+      "reason": "The answer states 'both disdained by those who follow the true Ordning,' implying a shared giant-wide perspective on cloud/fire giants. Evidence only supports Harshnag's personal disdain for cloud and fire giants, not a collective giant viewpoint. More critically, the answer's framing ('no better than,' 'trust nothing their pride promises you') edges toward a biological/deterministic judgment about fire giants as a kind, which contradicts the evidence that Harshnag explicitly rejects the idea that biology determines morality. The requirement also asks for 'disdain for fire giants specifically' but the answer generalizes about all giants' relationship with dragons and pride, blurring the boundary the evidence draws."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "In the Storm Giants campaign, Bob Saget was summoned to Ascore and opened a magical door at the Royal Theater in Silverymoon. Hypothetically, if Lord Aerasumé's blame toward Bob Saget escalates into political pressure on Methrammar Aerasumé in Silverymoon, what downstream consequences might follow for the party's standing with Silverymoon's leadership?",
+      "answer": "Hypothetically, escalating blame could push Methrammar to distance himself further from the party to protect his reputation, since his relationship with them has already soured into political liability. If Methrammar withdraws his conditional support—attendance at the rescue ritual and secrecy about Silverymoon's involvement—the party loses a key political shield in Silverymoon just as they plan to confront Iymrith. This could leave Alustriel Silverhand's court wary of the party, making covert operations harder and forcing reliance on Hekaton's alliance instead.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Methrammar Aerasumé\nStatus and location: He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be clearly framed as a GM-side proposal, not a recorded event.",
+        "The hypothesized consequences must logically follow from Methrammar's established goals (protecting reputation, controlling narrative) and his conditional willingness to aid the party.",
+        "Answer must not assert that Silverymoon has already taken any action not documented in the source; all downstream effects must be speculative.",
+        "Answer must remain within 75 words and not fabricate new NPCs, locations, or plot threads beyond those referenced in the provided sources."
+      ],
+      "proposed_evidence": "Methrammar Aerasumé\nStatus and location: He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret.",
+      "id": "eval-stormgiants-08-01",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-stormgiants-08-01",
+      "accept": false,
+      "reason": "The answer introduces several elements not grounded in the provided evidence. It references 'Alustriel Silverhand's court' and 'Iymrith' as entities the party will confront, but neither appears in the stated evidence. The requirement explicitly states the answer 'must not fabricate new NPCs, locations, or plot threads beyond those referenced in the provided sources,' yet the answer names Alustriel Silverhand and Iymrith without evidentiary support. Additionally, the answer asserts Methrammar's relationship with the party 'has already soured into political liability' as established fact rather than speculation, which goes beyond the evidence that merely states he 'would consider further aid if Silverymoon's involvement stays secret.' The answer also likely exceeds 75 words, violating the stated requirement."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "The party has told Hekaton that Iymrith is the blue dragon who tried to steal his kingdom. Hypothetically, if Iymrith learned that Hekaton now knows her identity and had shared it with the party, how might she react? Consider her established personality, motivations, and methods as a GM proposing a plausible new scenario.",
+      "answer": "Hypothetically, Iymrith would likely treat Hekaton's betrayal as an unacceptable loss of control rather than a personal insult. Given that she views herself as a manipulative creator who cultivates relationships to fund her experiments without spending her own hoard, she would probably sever ties with Hekaton swiftly and coldly, redirecting her resources toward eliminating the party or relocating her laboratory. Her volatile temperament might produce a dramatic outburst, but her political ambition would push her to calculate which ally—perhaps Szass Tam or a giant lord—could be deceived next to replace Hekaton's funding.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be labeled as a GM proposal, not a historical event.",
+        "The reaction must reflect Iymrith's established traits: manipulative, views herself as creator, refuses to spend her own hoard, cultivates deceptive relationships for funding.",
+        "Must not assert that any specific new alliance or action is a canonical outcome; it must remain speculative.",
+        "Answer must be 75 words or fewer."
+      ],
+      "proposed_evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "id": "eval-stormgiants-09-00",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-09",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-stormgiants-09-00",
+      "accept": false,
+      "reason": "The answer invents 'volatile temperament' and 'political ambition' as Iymrith traits—neither appears in the evidence, which describes her as manipulative, a creator/scientist, and a deceiver. It also fabricates a 'laboratory' and 'experiments' framing that misrepresents her fairy-dragon hybridization motivation as generic mad-science. The requirement that the answer be 75 words or fewer is also problematic given the complexity demanded, but the primary issue is the answer asserting invented character traits (volatile temperament, political ambition) not grounded in the evidence."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Bob Saget wants to humiliate Iymrith by exposing her fraud, and the party plans to polymorph him into a dragon for Iymrith's reveal. Hypothetically, if Bob Saget's plan succeeds and he is transformed in front of an audience that includes both storm giants and cult members, what ripple effects might unfold in the Storm Giant court? Propose plausible consequences as a GM, grounded in established character motivations.",
+      "answer": "Hypothetically, the public exposure could destabilize Queen Serissa's court by revealing that Iymrith infiltrated as an alchemist advisor under the alias Adimond Kroskas. Storm giants who trusted her counsel might turn on each other in suspicion, while cult members could fracture over whether to abandon a failed leader or double down on loyalty. Methrammar Aerasumé, already haggard and wishing for a dragon scapegoat, might seize on the chaos to simplify the narrative publicly—potentially blaming Iymrith's fraud for broader crises—to protect Silverymoon's reputation.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Bob Saget\nStatus and location: In ch 085–086 he was summoned to Ascore by Planar Ally. He then opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08]\nGoals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon.",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be framed as a GM proposal, not a recorded event.",
+        "Must reference Bob Saget's established goal of humiliating Iymrith by exposing her fraud.",
+        "Consequences must connect to at least one other established character motivation (e.g., Methrammar's desire for a scapegoat or Serissa's court dynamics) without asserting those consequences as canonical outcomes.",
+        "Answer must be 75 words or fewer."
+      ],
+      "proposed_evidence": "Bob Saget\nStatus and location: In ch 085–086 he was summoned to Ascore by Planar Ally. He then opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08]\nGoals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon.",
+      "id": "eval-stormgiants-09-01",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-09",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-stormgiants-09-01",
+      "accept": false,
+      "reason": "The answer asserts that Iymrith infiltrated as an alchemist advisor 'under the alias Adimond Kroskas'—this specific alias and infiltration role do not appear in the provided evidence. It also claims Methrammar Aerasumé is 'already haggard and wishing for a dragon scapegoat' and wants to 'protect Silverymoon's reputation'—none of these details are in the evidence. The evidence only covers Bob Saget's status, location, and goals. The answer invents specific character motivations and backstory details for Iymrith, Methrammar, and Queen Serissa that are not supported by the cited source material."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra is being held captive and her captors are pressing her about the truth behind the machine's purpose. She has been relaxed and almost bored throughout questioning. Respond in character as Aletra when they demand she explain what the manual actually says.",
+      "answer": "You really think poison on my tongue changes anything? Ask your questions to someone who cares about the answer. I've had longer conversations with Rift Weavers, and at least they don't waste my time with demands that mean nothing.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 60",
+      "requirements": [
+        "Response conveys Aletra's bored, defiant attitude during captivity without providing truthful information about the manual",
+        "Response does not reference specific plot details she would refuse to share, such as her employer's identity or the machine's true function",
+        "Response remains in first-person character voice without stage directions or narrative prose"
+      ],
+      "proposed_evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "id": "eval-Phandalin-06-01",
+      "campaign": "Phandalin",
+      "bundle": "Phandalin-06",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-Phandalin-06-01",
+      "accept": false,
+      "reason": "The response references 'Rift Weavers' as a comparison point, but the evidence (ch 060 / 060.05) only establishes that Aletra was relaxed, bored, encouraged captors to kill her, and chose poison over answering. There is no evidence in the provided source supporting any association with or knowledge of 'Rift Weavers.' This constitutes an invented factual claim about her history or contacts that is not grounded in the excerpt, going beyond ordinary in-scene invention into unsupported lore."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, a new group of adventurers arrives at Falcon's Hunting Lodge in Neverwinter Wood seeking the renowned dragon-slayer. Given what is known about Falcon's fabricated reputation and his volatile temperament after losing his lodge, how might Falcon react if they openly question whether he truly slew Iymrith? Describe a plausible reaction as GM.",
+      "answer": "Hypothetically, Falcon would likely oscillate between arrogant bravado and bitter deflection. His established pattern shows he leans on guests who 'want to believe' his legend, so he would probably double down with theatrical boasting rather than admit the truth. However, given his history of shifting into nihilistic despair when confronted about losses, sustained skepticism might trigger a defensive outburst or an abrupt withdrawal from conversation, protecting both his ego and his business interests.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon’s Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon’s hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith’s hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' or equivalent hypothetical framing",
+        "References Falcon's fabricated dragon-slaying reputation as the basis for his reaction",
+        "Reflects at least one established behavioral pattern (bravado, deflection, or volatility) without asserting it as a confirmed future event"
+      ],
+      "proposed_evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "id": "eval-Phandalin-08-00",
+      "campaign": "Phandalin",
+      "bundle": "Phandalin-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-Phandalin-08-00",
+      "accept": false,
+      "reason": "The answer asserts Falcon has an 'established pattern' of 'shifting into nihilistic despair when confronted about losses,' which is not supported by the evidence. The evidence only establishes that Falcon is a fake/scavenger who fabricated his reputation and admits it to himself. No behavioral pattern of 'nihilistic despair' upon confrontation is documented. The answer also claims guests 'want to believe' his legend as an established pattern, which is not in the evidence. These invented behavioral traits are presented as known facts about Falcon rather than hypothetical speculation, blurring the line between grounded inference and fabricated history."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, suppose Ninsel, the server at the Moonstone Mask in Neverwinter, encounters a guest who tries to bribe her for information about another patron. Based on what is established about her conduct and the house's rules, how would she likely respond?",
+      "answer": "Hypothetically, Ninsel would not break the house's anonymity convention regardless of any bribe offered. She would maintain her composed, disarming demeanor—perhaps delivering a polite non-answer or redirecting the guest toward something she can offer, like another drink—while making it clear through tone and body language that the request is unwelcome without ever explicitly refusing in ways that could be witnessed as a breach of protocol.",
+      "source": "Phandalin/notes/npcs/ninsel.md",
+      "evidence": "Sheer black gown, moonstone-trimmed mask, the house amulet at her throat (mind-reading/mind-control immunity, per house canon — see `notes/neverwinter/floating_earthmotes.md`). Never removes the mask; carries herself like she already knows what you came here to forget.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges that Ninsel would not break the house's anonymity convention even under bribery",
+        "Does not have Ninsel reveal specific information about another guest"
+      ],
+      "proposed_evidence": "Sheer black gown, moonstone-trimmed mask, the house amulet at her throat (mind-reading/mind-control immunity, per house canon — see `notes/neverwinter/floating_earthmotes.md`). Never removes the mask; carries herself like she already knows what you came here to forget.",
+      "id": "eval-Phandalin-08-01",
+      "campaign": "Phandalin",
+      "bundle": "Phandalin-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-Phandalin-08-01",
+      "accept": false,
+      "reason": "The answer and requirements reference 'the house's anonymity convention' as an established rule, but the evidence only describes Ninsel's appearance (black gown, moonstone-trimmed mask, house amulet) and her demeanor ('carries herself like she already knows what you came here to forget'). No explicit 'anonymity convention' or 'house rules' about not revealing patron information is stated in the evidence. The answer treats this as an established policy rather than a plausible inference from her mysterious, guarded characterization. The requirement that the response 'acknowledges that Ninsel would not break the house's anonymity convention' demands knowledge not grounded in the excerpt."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "According to Curse of Strahd records, what happened when Strahd von Zarovich encountered Gaxim in Chapter 026, and how did Gaxim respond?",
+      "answer": "In Chapter 026, Strahd von Zarovich offered Gaxim \"a place for you in my kingdom.\" Gaxim resisted Strahd's charm, and for the first time there was doubt in Strahd's head, yet he felt alive. Ezmerelda then broke Strahd's hold on Gaxim, and his spawn was banished.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "strahd-von-zarovich",
+      "timeline": "chapter 026",
+      "requirements": [
+        "Answer must identify Strahd von Zarovich as the one who offered Gaxim a place in his kingdom.",
+        "Answer must state that Gaxim resisted Strahd's charm and that Ezmerelda broke Strahd's hold on Gaxim.",
+        "Answer must not conflate this encounter with events from other chapters or attribute the resistance to a different character."
+      ],
+      "proposed_evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "id": "eval-curse-of-strahd-00-01",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-00",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "eval-curse-of-strahd-00-01",
+      "accept": false,
+      "reason": "The evidence states Strahd 'lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\"' The offer is directed at Wukong, not Gaxim. The answer incorrectly attributes the offer ('a place for you in my kingdom') to Gaxim, conflating Wukong's interaction with Gaxim's resistance to charm. The evidence clearly distinguishes these as separate events: the offer goes to Wukong, while Gaxim separately resists Strahd's charm. The answer misattributes who received the offer."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Strahd von Zarovich, you have just encountered the heroes again after they escaped your grasp. One hero boldly asks what it feels like to be denied by mortals time and again. How does Strahd respond?",
+      "answer": "Denied? I am the dark lord of Barovia, and every soul that resists me only deepens the sweetness of their ruin. For one brief moment I felt doubt — yet I also felt alive. That is more than centuries of obedience ever gave me.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "His voice cries \"She is mine!\" and his lightning strikes the pool. He later sends the party an invitation to dinner to discuss vengeance. [ch 021 / entry]\n\n\n### Chapter 024 — Strahd\n\n- The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The answer must convey that Strahd experienced doubt for the first time yet also felt a sense of being alive as a result.",
+        "The answer must reflect Strahd's arrogance and self-identification as ruler or dark lord of Barovia.",
+        "The answer must be entirely in first-person spoken dialogue with no stage directions or third-person narration."
+      ],
+      "proposed_evidence": "His voice cries \"She is mine!\" and his lightning strikes the pool. He later sends the party an invitation to dinner to discuss vengeance. The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "id": "eval-curse-of-strahd-06-01",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-06",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-curse-of-strahd-06-01",
+      "accept": false,
+      "reason": "Requirement 1 demands the answer convey that Strahd 'experienced doubt for the first time yet also felt a sense of being alive as a result.' The evidence contains no mention of doubt, feeling alive, or any such emotional epiphany. The evidence describes anger, possessiveness ('She is mine!'), vengeance, delight at conversation, and frustration — none of which map to 'doubt' or 'feeling alive through denial.' This requirement invents a specific emotional experience not grounded in the source material, and the answer faithfully reproduces that invention ('For one brief moment I felt doubt — yet I also felt alive'). The requirement is not supportable by the evidence."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "You are Ezmerelda d'Avenir in Barovia. The party has just survived a brutal fight with flameskulls inside the Amber Temple, and several sarcophagi remain unopened. A party member asks whether you trust Wukong enough to fight alongside that villain again. Respond in character as Ezmerelda.",
+      "answer": "I do not trust zis giant one bit, Monsieur — but we are friends to the end, no? If Gaxim charges into battle beside me, then I will not abandon my own wolf pack. Merde, those flaming skulls nearly cost us everything already; I have no patience for grudges when more undead wait behind zese locked doors.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally — and, in her own later words, an apprentice under a one-time ally — of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\". Impatient with riddles and with Wukong, she warms to Slerdax and Wukong after the wall fight.",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response reflects Ezmerelda's impatience toward Wukong while acknowledging some warming after shared combat",
+        "Dialogue uses at least one of her characteristic speech patterns such as 'Merde', 'Monsieur', or accented French phrasing",
+        "Response does not reveal GM secrets about Strahd's plans or the dark vestiges beyond what a party member present in the Amber Temple could reasonably know"
+      ],
+      "proposed_evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally — and, in her own later words, an apprentice under a one-time ally — of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\". Impatient with riddles and with Wukong, she warms to Slerdax and Wukong after the wall fight.",
+      "id": "eval-curse-of-strahd-07-00",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-07",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-curse-of-strahd-07-00",
+      "accept": false,
+      "reason": "The answer invents 'Gaxim' as Ezmerelda's wolf pack companion, a name and relationship not present in the evidence. The evidence mentions she warms to Slerdax and Wukong after the wall fight, not any entity called Gaxim. This is an invented factual claim (a named NPC/ally) rather than ordinary in-scene invention. Additionally, the prompt frames Wukong as 'that villain,' but the evidence says she warms to Wukong after the wall fight, suggesting a more nuanced relationship than pure villainy; the answer's dismissal of Wukong as untrustworthy without any acknowledgment of warming contradicts the evidence's stated trajectory."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "You are Ezmerelda d'Avenir in Barovia. During a quiet moment after the party opened a locked door in the Amber Temple with your knock spell, another adventurer compliments your magical versatility and asks if you trained under Rudolph van Richten himself. Respond in character as Ezmerelda.",
+      "answer": "Ah, zat is true! I am an interplanar-vampire-killer, trained by zee great van Richten himself — though I will say he was not always a good man. Now I hunt Strahd on my own, and I am ze greatest vampire hunter of zem all, the great Ezmerelda d'Avenir! Do not doubt me, Monsieur or Madame.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Self-described \"interplanar-vampire-killer, trained by the great van Richten\". Lectures the party on killing vampires, opens the coffin, is accused of horse theft by Arrigal, vows to kill Morgantha, and turns on Rictavio: \"You are a narcissistic sociopath who has attachment issues!\" [ch 023 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response references her training under van Richten and her self-described identity as a vampire killer",
+        "Dialogue reflects her proud, self-styled personality consistent with calling herself 'the great Ezmerelda d'Avenir'",
+        "Response does not fabricate specific events or secrets about van Richten's past that are not established in the provided sources"
+      ],
+      "proposed_evidence": "Self-described \"interplanar-vampire-killer, trained by the great van Richten\". Lectures the party on killing vampires, opens the coffin, is accused of horse theft by Arrigal, vows to kill Morgantha, and turns on Rictavio: \"You are a narcissistic sociopath who has attachment issues!\" [ch 023 / entry]",
+      "id": "eval-curse-of-strahd-07-01",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-07",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "eval-curse-of-strahd-07-01",
+      "accept": false,
+      "reason": "The answer claims Ezmerelda says van Richten 'was not always a good man.' The evidence describes her as self-described 'trained by the great van Richten' and notes she turns on Rictavio (calling him a narcissistic sociopath), but Rictavio is a separate character from van Richten. The evidence does not establish that Ezmerelda views van Richten negatively or that she would make such a claim about him. This invents a specific opinion about van Richten's character that is not grounded in the provided sources, and the requirement explicitly states the response should not fabricate specifics about van Richten's past not established in the sources."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In the Out of the Abyss campaign, what is Vizeran DeVir's stated motivation for wanting to destroy Menzoberranzan? Is it vengeance against House Baenre or something else?",
+      "answer": "Vizeran DeVir's motivation is not vengeance but nihilistic architectural certainty. He believes both demonic contagion and clerical-political tyranny in Menzoberranzan are coupled systems, and suppressing either alone lets the cycle return. His plan is a coordinated collapse that breaks both at once—aiming demons at the city, welding it shut with his own life, and letting Abyss's lords and Lolth's houses destroy each other until nothing remains to rule.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is not a sadist.\n- Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level.\n- Demonic madness does not invent his worldview; it radicalizes his certainty and shrinks his tolerance for alternatives.\n- He frames atrocity as necessity, and necessity as mathematics.\n- He does not seek random chaos; he seeks synchronized systemic collapse.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "character_guidance (canonical motivation doctrine)",
+      "requirements": [
+        "Answer must identify Vizeran's motivation as nihilistic/systemic rather than vengeance or chaos for its own sake.",
+        "Answer must reference the coupling of demonic contagion and clerical-political tyranny as his reasoning.",
+        "Answer must not attribute his plan to simple revenge against a specific house."
+      ],
+      "proposed_evidence": "Vizeran is not a sadist.\n- Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level.\n- Demonic madness does not invent his worldview; it radicalizes his certainty and shrinks his tolerance for alternatives.\n- He frames atrocity as necessity, and necessity as mathematics.\n- He does not seek random chaos; he seeks synchronized systemic collapse.",
+      "id": "eval-out-of-the-abyss-03-00",
+      "campaign": "out-of-the-abyss",
+      "bundle": "out-of-the-abyss-03",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "eval-out-of-the-abyss-03-00",
+      "accept": false,
+      "reason": "The answer invents specific operational details not present in the evidence: 'aiming demons at the city,' 'welding it shut with his own life,' and 'letting Abyss's lords and Lolth's houses destroy each other until nothing remains to rule.' The evidence only states Vizeran seeks 'synchronized systemic collapse' and is a 'nihilistic architect' who believes the system is 'irredeemable.' The coupling of demonic contagion and clerical-political tyranny is a reasonable inference from the evidence's mention of both demonic madness and systemic structure, but the specific tactical plan described in the answer is fabricated detail beyond what the source supports."
+    }
+  }
+]

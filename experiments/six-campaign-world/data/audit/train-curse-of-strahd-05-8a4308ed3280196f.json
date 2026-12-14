@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-05-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Strahd killed in coffin after mist form, Blue Water Inn setting, refusal to join due to Vistani curse, and reconciliation with Ezmerelda. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-05-01",
+      "accept": true,
+      "reason": "Answer correctly states van Richten hands over the Sunsword at his carnival wagon, notes it will be reclaimed if they fail, and includes his declaration about the Baron's revenge for his son. All grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-05-02",
+      "accept": true,
+      "reason": "The answer's claim that Ezmerelda 'announces herself as an interplanar-vampire-killer, trained by the great van Richten' is not supported by the evidence, which only describes her lecture and advice. The evidence does not record any self-introduction or self-description. This invents a specific utterance and detail not present in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-05-03",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: van Richten refuses to hunt hags, advises focusing on Strahd, and the scene ends with him pinned by his own dagger. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-05-04",
+      "accept": true,
+      "reason": "Answer correctly includes Ezmerelda's quote about the ease of killing vampires, her dismissal of stakes and wafers ('Non!'), and her recommendation of magical weapons, spells, and chopping off Strahd's head. All grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-05-05",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Wukong recalls the Vistani was from Vallaki, part of the group allied to Strahd, on whom Rictavio wanted revenge. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-05-06",
+      "accept": true,
+      "reason": "The answer appropriately distinguishes between what Ezmerelda demonstrates knowledge of (vampire-killing methods) and what is unconfirmed (specific knowledge that the coffin belongs to Strahd). The epistemic_status is 'unknown_or_mixed' and the answer correctly preserves that uncertainty."
+    },
+    {
+      "id": "train-curse-of-strahd-05-07",
+      "accept": true,
+      "reason": "The answer correctly distinguishes GM identity knowledge from in-world party recognition, references the explicit ruling that Rictavio = van Richten is a GM fact, and notes the instruction to preserve the distinction between speech and reported information. All grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-05-08",
+      "accept": true,
+      "reason": "The hypothetical roleplay is grounded in established character traits: insistence on working alone, Vistani curse as reason for not joining, and prioritizing Strahd. The dialogue is plausible, in first-person, and does not invent historical claims or unsupported knowledge."
+    },
+    {
+      "id": "train-curse-of-strahd-05-09",
+      "accept": true,
+      "reason": "The hypothetical roleplay is grounded in the established strained relationship with Ezmerelda and his motivation of protecting others from a curse. The dialogue is plausible, in first-person, and does not invent specific historical claims beyond what the evidence supports."
+    },
+    {
+      "id": "train-curse-of-strahd-05-10",
+      "accept": true,
+      "reason": "The hypothetical answer correctly references van Richten's established rule about mist form and coffin destruction, notes Ezmerelda's dismissal of stakes and wafers, and frames the outcome as hypothetical rather than a played event. The reasoning about magical weapons being prerequisites is reasonably inferred from the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-05-11",
+      "accept": true,
+      "reason": "The hypothetical answer references van Richten's expertise and Sunsword ownership (from evidence), acknowledges the Vistani curse concern as a counterweight, and frames the outcome as hypothetical. The reasoning is grounded in the stated evidence about his capabilities and his own stated reason for refusing."
+    }
+  ]
+}

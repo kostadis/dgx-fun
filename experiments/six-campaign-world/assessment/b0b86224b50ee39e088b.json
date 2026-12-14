@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0004",
+      "reason": "States Tamsin 'knows Margaster's identity through Aletra,' contradicting the evidence that she denies a Margaster connection. Introduces fabricated details about 'Phrygian Coast' and 'Phrygians' not in the source. Misses the core requirement that she denies any Margaster connection.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0005",
+      "reason": "Correctly states Tamsin does not know the Collector's identity, but misattributes 'powerful unnamed employer' to the Collector rather than to Aletra's claim. Omits the Margaster denial entirely. Framing is somewhat reported ('she says') but the employer detail is garbled.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0029",
+      "reason": "Claims Tamsin's knowledge is 'not provided,' but the evidence clearly shows she reported competition from the Collector's agents, denied a Margaster connection, and could not explain Aletra's promise. This is a wrong non-answer.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0268",
+      "reason": "Claims Tamsin's account is not provided, but the evidence shows a clear account exists in Chapter 59. Wrong non-answer.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0351",
+      "reason": "Correctly states Tamsin does not know the Collector's identity/nature and denies a Margaster connection. However, 'explicitly states she is unaware of the Collector's presence' overstates the evidence, and 'Vukradin, who is Tamsin's old friend' is fabricated\u2014no such detail appears in the source. Material fabrication caps correctness.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0363",
+      "reason": "Claims Tamsin's knowledge is 'not detailed,' but the evidence provides specific details: she reported competition from the Collector's agents, denied a Margaster connection, and could not explain Aletra's promise. Wrong non-answer.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0385",
+      "reason": "Correctly states Tamsin does not know the Collector's identity or nature, denies a Margaster connection, cannot explain Aletra's promise, and frames her knowledge as coming from Aletra's testimony. All three requirements met with appropriate epistemic framing.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0552",
+      "reason": "States Tamsin 'knows the Collector's identity through Aletra,' contradicting the evidence that she does not know the Collector's identity. Omits the Margaster denial. Core factual claim is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

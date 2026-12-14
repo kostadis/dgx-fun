@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-01-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: 'Harshnag, the Grim of Force Grey' is the documented self-introduction phrase, and the secondary reference to 'Harshnag the Grim' in summaries is also supported. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-stormgiants-01-01",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: knowledge of nine spirit mounds' names/locations and drawing the map are both explicitly stated. Requirements align with source."
+    },
+    {
+      "id": "train-stormgiants-01-02",
+      "accept": true,
+      "reason": "Answer correctly quotes Harshnag's framing of the Ordning as keeping peace for centuries and correctly attributes blame to Tiamat's bid for power, both directly supported by evidence."
+    },
+    {
+      "id": "train-stormgiants-01-03",
+      "accept": true,
+      "reason": "Answer accurately reproduces Mama Manyknuckles' last thoughts blaming Bad Fruul with the exact quote from evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-01-04",
+      "accept": true,
+      "reason": "Answer matches the evidence quote exactly: 'My roof is the stars, my walls are the trees, and my bed is the ground.' Requirements are appropriate."
+    },
+    {
+      "id": "train-stormgiants-01-05",
+      "accept": true,
+      "reason": "Answer faithfully covers all elements from evidence: the snake swarm, being bitten, barely escaping, remembering Unla Key's advice, his flippant 'I am a scout. I scout.' and his thought 'I scouted!'"
+    },
+    {
+      "id": "train-stormgiants-01-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Mama Manyknuckles' observations (intruders breaching, flanking south) from her speculation (hoping they might go away). The death gaze detail is not in the evidence but is presented as something she cannot know, which is a reasonable boundary inference. Core epistemic distinction is sound."
+    },
+    {
+      "id": "train-stormgiants-01-07",
+      "accept": true,
+      "reason": "Answer correctly identifies the claim as secondhand from a control-room giant, notes Harshnag was not present, and refuses to confirm the temple-hiding claim as fact. The additional reference to Harshnag testing would-be heroes is not in the provided evidence excerpt but is presented as contextual rather than as the core answer. The essential epistemic handling is correct."
+    },
+    {
+      "id": "train-stormgiants-01-08",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in established traits: Harshnag's private resentment of 'Frosty' and his pride in his Force Grey title. First-person, no future knowledge revealed, no invented historical claims. Plausible in-scene utterance."
+    },
+    {
+      "id": "train-stormgiants-01-09",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in established concerns: broken Ordning, Tiamat's blame, urgency about reaching the Oracle. First-person, no future events revealed, consistent with his documented motivations. Plausible new utterance."
+    },
+    {
+      "id": "train-stormgiants-01-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' connects to Harshnag's established Ordning/Tiamat concerns and urgency. Does not assert the scenario as historical. Grounds reasoning in source-established traits. The connection between Bad Fruul and Tiamat's agents is a reasonable hypothetical inference given Harshnag's worldview."
+    },
+    {
+      "id": "train-stormgiants-01-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' connects reaction to established Ordning/Tiamat concerns and his tendency to push toward the Oracle. The 'signs from the All-Father' framing is a reasonable inference from his role as guide to the Oracle. Does not present the scenario as historical. Grounded in source traits."
+    }
+  ]
+}

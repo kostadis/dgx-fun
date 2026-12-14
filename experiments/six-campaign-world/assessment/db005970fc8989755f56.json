@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-09-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0221",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically' or frame as GM proposal. Grounding is poor: Bayard is driven by personal glory and honour, not selfless loyalty to 'the party's cause.' The declaration 'I will stand with the Drow' mischaracterizes his motivations. Invents a noble, altruistic reaction inconsistent with his glory-seeking personality. Coherent prose but wrong character."
+    },
+    {
+      "sample_id": "answer-0333",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' but introduces fabricated details: 'innocent lives can be spared,' 'frustration at being trapped by his own hoard,' 'Istus's theft,' 'morally troubling arrangements'\u2014none of which appear in the evidence. The reference describes glory-seeking and conspicuous courage, not compassion for innocents or hoarding. Invents backstory and traits not supported by source."
+    },
+    {
+      "sample_id": "answer-0349",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically.' Correctly references glory, public recognition, and rejection of bows. However, introduces 'disposable decoy by the masters' and 'humiliating loss of control' which are not in the evidence. The claim that facing mages alone is 'the new normal' is a stretch. Partial grounding in established traits but adds unsupported narrative details."
+    },
+    {
+      "sample_id": "answer-0453",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' but introduces many unsupported details: 'protect Rimardo,' 'self-pitying about past failures,' 'House Illal deliberately kept them alive as food and servants.' None of these are in the evidence. The characterization as pragmatic and survival-minded contradicts Bayard's established glory-seeking, conspicuous courage. Fabricated personality traits and backstory."
+    },
+    {
+      "sample_id": "answer-0519",
+      "responsiveness": 1,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically' or explicitly frame as GM proposal. However, correctly references personal glory, Juste-Havre's honour, and conspicuous courage. The proposed reaction (open confrontation, questioning trust) aligns well with established traits. Good grounding and character fidelity despite framing issue. Cut off by length limit."
+    },
+    {
+      "sample_id": "answer-0532",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically.' Introduces 'honor of his family' (not in evidence\u2014his honour is tied to Juste-Havre, not family), 'loyalty' as a core value (not established), and 'seek out information' which is generic. Generic helper response that could apply to many characters. No specific reference to glory-seeking or conspicuous courage."
+    },
+    {
+      "sample_id": "answer-0607",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' but introduces unsupported details: 'Rimardo's assumption,' 'tendency to abandon flumphs,' 'outrage at losing a family role,' 'compassion.' None of these are in the evidence. The 'family role' and 'compassion' traits are not established for Bayard. Fabricated backstory and personality elements."
+    },
+    {
+      "sample_id": "answer-0616",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Labeled as 'Proposed new possibility' which satisfies GM framing. References 'heroism and glory' which connects to established traits. However, extremely brief\u2014just one sentence with no elaboration. The connection to honour or conspicuous courage is implied but not developed. Minimal but not wrong."
+    }
+  ]
+}

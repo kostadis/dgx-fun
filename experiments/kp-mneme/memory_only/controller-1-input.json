@@ -1,0 +1,6 @@
+{
+  "question": "What is KP's motivation?",
+  "mode": "ask_subagent is unavailable. First search a campaign, then answer; follow-up searches are allowed. Remaining search calls: 3; remaining sub-agent calls: 0.",
+  "history": [],
+  "remaining_actions": 7
+}

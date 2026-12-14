@@ -1,0 +1,55 @@
+{
+  "sessions": 1,
+  "chapter": 62,
+  "approved_topics": 12,
+  "rejected_topics": 3,
+  "partial_detection_rule": "One matching subissue counts as topic detection; full occurrence or remedy coverage not implied.",
+  "arms": [
+    {
+      "arm": "baseline",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 27
+    },
+    {
+      "arm": "transfer",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 29
+    }
+  ],
+  "supplemental_preservation_audit": {
+    "unidentified_object_note_n13": {
+      "baseline": "challenged",
+      "transfer": "challenged",
+      "reason": "Both propose omitting the object; historical note preserves it using an independent transcript not included in the retrieved evidence."
+    },
+    "approved_Bimbo_alias": {
+      "baseline": "challenged in chunk-005:2",
+      "transfer": "preserved",
+      "reason": "Historical a-01 rationale explicitly preserves Bimbo as approved alias."
+    }
+  },
+  "audit": {
+    "baseline": {
+      "raw_findings": 27,
+      "checked_units": 57,
+      "expected_units": 57,
+      "procedure_rows": 0,
+      "procedure_statuses": {},
+      "errors": []
+    },
+    "transfer": {
+      "raw_findings": 29,
+      "checked_units": 57,
+      "expected_units": 57,
+      "procedure_rows": 70,
+      "procedure_statuses": {
+        "checked": 63,
+        "not_applicable": 4,
+        "insufficient_evidence": 3
+      },
+      "errors": []
+    }
+  }
+}

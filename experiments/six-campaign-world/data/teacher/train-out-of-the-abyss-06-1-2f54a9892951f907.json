@@ -1,0 +1,110 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Out of the Abyss campaign, what is Vizeran DeVir's stated plan for Menzoberranzan according to his strategy document?",
+      "answer": "Vizeran DeVir aims to direct demons at Menzoberranzan, seal the city shut using his own life as an anchor, and let the Abyss lords and Lolth's houses destroy each other inside. He believes that once nothing remains to rule, the surviving drow will be free for the first time.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Vizeran has decided to finish it properly: aim the demons at Menzoberranzan, weld the city shut with his own life, and let the Abyss's lords and Lolth's houses kill each other inside it until nothing is left to rule. Then the drow who survive will be, for the first time, free.",
+      "epistemic_status": "future_plan",
+      "actor": "",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must mention directing demons at Menzoberranzan as part of the plan",
+        "Must reference Vizeran using his own life to seal or weld the city shut",
+        "Must convey that he intends Lolth's houses and demon lords to destroy each other"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Out of the Abyss strategy documents, what happened to the Duskryn shadow-protection contract Vizeran DeVir placed for Daz?",
+      "answer": "The Duskryn shadow-protection contract expired when Nym and Kaelira escorted Daz to the exit in Ch. 73. Vizeran ended it deliberately before two mercenaries on one unknown person became a detectable beacon.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it **expired** when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Ch. 73",
+      "requirements": [
+        "Must state the contract expired or was ended",
+        "Must mention it was tied to Daz being escorted out by Nym and Kaelira or equivalent wording about the exit",
+        "Must convey Vizeran ended it deliberately to avoid detection"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Vizeran DeVir know that House T'sarran has obtained Daz's location through the Black Network? What can Vizeran actually see from his position in Menzoberranzan as of Ch. 79?",
+      "answer": "Vizeran does not know about the sale. He is certain his cutouts made Daz invisible, so he never checks for leaks. The source explicitly states there is no ledger evidence Vizeran has learned of the Black Network sale.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "**Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must clearly state Vizeran does not know about the Black Network sale of Daz's location",
+        "Must explain his reasoning: he believed his cutouts made Daz invisible so he never checked",
+        "Must distinguish between what is a GM secret and what Vizeran himself knows"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Sir Lanniver Strayl supports the idea of destroying drow society entirely. What does Lanniver's strategy document say about his actual position on this, as distinct from what other knights in his Order think?",
+      "answer": "Lanniver does not share the 'destroy the drow' mindset held by many in his Order. He forbade genocide explicitly and distinguishes between the drow as a people and the Orthodoxy and Lolth's clerics. His secret fear is what his own Order could become.",
+      "source": "out-of-the-abyss/notes/lanniver-strayl_strategy.md",
+      "evidence": "**His cause is the Order's cause, except that he doesn't share the \"destroy the drow\" mindset of many in the Order** `[GM 2026-10-29]`. **He understands the difference between the drow as a people and the Orthodoxy and Lolth's clerics** `[GM 2026-10-29]`.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Ch. 74 strategy doc",
+      "requirements": [
+        "Must state Lanniver does not share the destroy-the-drow mindset of many in his Order",
+        "Must mention he distinguishes drow as a people from the Orthodoxy or Lolth's clerics",
+        "Must not conflate the Order's general stance with Lanniver's personal position"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "The party has just arrived in Menzoberranzan and been brought to a hidden sanctum. Vizeran DeVir speaks to them for the first time, probing whether they can be trusted with information about the faerzress anomaly. Respond only as Vizeran.",
+      "answer": "You carry something west of here that you have not yet learned to name. I suggest you do not waste time on that. The structures around you are already failing, and failure does not wait for those who study it slowly.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Tone: controlled, quiet, rarely raised voice. Register: precise, formal, analytical. Emotional posture: almost courteous, but never warm. Preferred frame: systems, structures, outcomes. Avoid: gloating, cackling, random cruelty.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken words with no stage directions or third-person actions",
+        "Must use a formal, analytical register consistent with Vizeran's voice guide",
+        "Must avoid gloating, cackling, or random cruelty",
+        "Must not reveal secrets Vizeran would not share at first contact, such as his full plan for the city"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party visits Gravenhollow and the library of stone shows them a true vision of Vizeran DeVir's connection to Daz, how might Vizeran react once he learns they have seen it? Propose a plausible reaction grounded in his documented character.",
+      "answer": "Hypothetically, Vizeran would not panic but would accelerate. His strategy doc notes Gravenhollow visions are outside his control and that he fears the anchor burning with no payload. Learning the party has seen the truth would confirm his window is closing, pushing him toward earlier first contact rather than waiting for them to come to him.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "*Gravenhollow.* The party is heading for a library of stone that shows true visions. Anything it shows them about the Blink, or about him, is outside his control.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the reaction in Vizeran's documented fear of the anchor failing or his lack of control over Gravenhollow visions",
+        "Must not assert this as a confirmed future event but frame it as a plausible consequence"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Sir Lanniver Strayl witnesses the destruction of Menzoberranzan and blames the party for it, what might his first response be according to his documented contingency plan?",
+      "answer": "Hypothetically, Lanniver would direct his rage at the party first, not his own Order. His contingency plan states that when Menzoberranzan is destroyed and the Order fractures, he is enraged at the party because they destroyed his family, while the partner comes later. He could then be convinced it was not their fault.",
+      "source": "out-of-the-abyss/notes/lanniver-strayl_strategy.md",
+      "evidence": "**He is enraged at the party.** Not at his Order. When your spouse cheats and you still love them, the rage goes to the other person first. The party destroyed his family. The partner comes later.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must identify that Lanniver's rage is directed at the party first, not his Order",
+        "Must reference the contingency plan context of Menzoberranzan's destruction and the Order fracturing"
+      ]
+    }
+  ]
+}

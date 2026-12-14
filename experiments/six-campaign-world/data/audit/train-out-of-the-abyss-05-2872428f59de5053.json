@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-05-00",
+      "accept": false,
+      "reason": "The answer adds two claims not in the evidence: (1) 'the party absorbed his directness as cultural force' and (2) 'Thorin learned to read terrain defensively.' The evidence only describes radical transparency, giant upbringing, and trouble in the Underdark. The second claim also partially contradicts the requirement that the answer must not claim Thorin stopped being transparent."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: terrain and leverage as tactical elements, the Jorlan bridge glyph scene with the specific bait line, and the deliberate (not subtle) nature of his tactics. All requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-02",
+      "accept": true,
+      "reason": "The answer matches the evidence precisely: yellow diamond gem, Earth Elemental summoning, Gyrgum's recall of the curse, the mad-attack consequence, and Zalthir's 'super handy kind of bomb' quote. The answer does not claim the gem was used as a weapon in this chapter."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-03",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: negotiation about entering darkness, Dawnbringer's Charisma save threat, the finer scabbard offer, and the two natural 20s / 'supernatural 20.' All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-04",
+      "accept": true,
+      "reason": "The answer accurately covers all three required elements: mundane framing as natural thought process (not confusion), the chicken pox/shingles analogy for Zuggtmoy, and Thorin's deliberate punning habit. All grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-05",
+      "accept": true,
+      "reason": "The answer matches the evidence: Daz's 28 Arcana check, the six-at-a-time limitation, the Medusa-petrification observation, and the enter/exit testing method. Does not claim the entity was defeated."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-06",
+      "accept": true,
+      "reason": "The answer correctly identifies Gyrgum as the source of the curse recall, distinguishes between initial knowledge and party-shared realization, and appropriately preserves uncertainty about Thorin's internal processing beyond what the summary states. All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-07",
+      "accept": true,
+      "reason": "The answer correctly notes the 'Demo-who?' evidence, acknowledges the late-campaign timing, and honestly admits the source does not specify the exact chapter relative to Chapter 41. Does not fabricate a chapter number. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is consistent with Thorin's established voice: direct, plain-spoken, no hedging or abstract anxiety, giant-upbringing bluntness. The language ('tired is just tired,' 'we figure out the rest when our eyes open') is plausible in-scene invention grounded in the character guidance. Format is first-person dialogue only."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-09",
+      "accept": true,
+      "reason": "The synthetic dialogue matches Thorin's established pattern of giving instant credit without ego or extended reflection, as shown by the evidence example ('Yeah, I'm gonna attack the bridge, that's a good idea. Thanks, Gabe.'). Brief, direct, no philosophizing. Format is first-person dialogue only."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-10",
+      "accept": true,
+      "reason": "The hypothetical is properly labeled, grounded in the established curse mechanic (elemental goes mad, attacks everything around it), and correctly references Zalthir's quote. The additional inference about the maddened elemental potentially turning on the party is a reasonable extension of 'attack everything around it.' Does not claim this happened as a played event."
+    },
+    {
+      "id": "train-out-of-the-abyss-05-11",
+      "accept": false,
+      "reason": "The answer invents a specific Medusa strategy ('proposing a mirror so she looks at herself instead') and credits 'Dawnbringer's light source' \u2014 neither detail appears in the provided evidence, which only covers Thorin's voice traits (mundane framing, puns, credit-giving). The evidence contains no information about a Medusa strategy, mirrors, or Dawnbringer's light. The answer presents these as if grounded in the source when they are unsupported inventions."
+    }
+  ]
+}

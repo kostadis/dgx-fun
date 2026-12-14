@@ -1,0 +1,70 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "seconds": 49.72406705096364,
+      "first_token_seconds": 21.29805421998026,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "completion_tokens": 2752,
+        "total_tokens": 142262,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "payload_sha256": "f7d3c80c8ed78b79b0547f5c778ba5f53d3f1efbf921469e0060068d36bd1d08",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "d2c0e482686d208244fb663f147c36b3e54378f663dd2153421c6a4855c6bc7f",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    },
+    {
+      "trial": 2,
+      "seconds": 33.1057398970006,
+      "first_token_seconds": 0.07376540097175166,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "completion_tokens": 2785,
+        "total_tokens": 142295,
+        "prompt_tokens_details": {
+          "cached_tokens": 139505
+        }
+      },
+      "payload_sha256": "f7d3c80c8ed78b79b0547f5c778ba5f53d3f1efbf921469e0060068d36bd1d08",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "e8b84fe5e57d4691d5a34431b8d9f90cc4357eaf8e637bb106eb133cc8dacaa9",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    },
+    {
+      "trial": 3,
+      "seconds": 34.81008603499504,
+      "first_token_seconds": 0.04610219900496304,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "completion_tokens": 2986,
+        "total_tokens": 142496,
+        "prompt_tokens_details": {
+          "cached_tokens": 139509
+        }
+      },
+      "payload_sha256": "f7d3c80c8ed78b79b0547f5c778ba5f53d3f1efbf921469e0060068d36bd1d08",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "409455490deb1620355be6bdad7decc38d87a6b8b4eee1f7566a044657004df9",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    }
+  ],
+  "target_words": 3702,
+  "payload_identical_to_vllm_except_model_id": true,
+  "runtime_precision_and_drafting_changed": true,
+  "total_seconds": 117.63989298295928,
+  "median_seconds": 34.81008603499504,
+  "normal_stops": 3,
+  "planned_trials": 3,
+  "attempted_trials": 3,
+  "unattempted_trials": []
+}

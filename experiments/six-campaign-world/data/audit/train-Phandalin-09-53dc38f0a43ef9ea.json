@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-09-00",
+      "accept": true,
+      "reason": "All three requirements are directly supported by the evidence: fourth daughter of House Sotorra, sister of Valphine, and role as businesswoman/technician are all stated verbatim in the source."
+    },
+    {
+      "id": "train-Phandalin-09-02",
+      "accept": true,
+      "reason": "The evidence explicitly states Aletra instructed Valphine to keep Brewbarry alive as a disposable decoy against Rift Weavers, with motivation of self-preservation and business continuity rather than altruism. The answer faithfully reproduces this."
+    },
+    {
+      "id": "train-Phandalin-09-03",
+      "accept": true,
+      "reason": "The answer mirrors the evidence precisely: relaxed/bored demeanor, choosing poison over truthful answers about the manual, and the caveat that this is not a confirmed explanation for the machinery or patron. All three requirements are met."
+    },
+    {
+      "id": "train-Phandalin-09-04",
+      "accept": true,
+      "reason": "All four requirements are grounded in the evidence: Eastern Heart tribe origin, displacement by Cryovain taking the Hold, great-uncle shaman murdered by Talosians, and conscription by survival not belief. The answer accurately synthesizes the source."
+    },
+    {
+      "id": "train-Phandalin-09-05",
+      "accept": true,
+      "reason": "The dawn-bow posture (right fist to left shoulder, head down), the bone whistle belonging to Prutha's uncle, and the fact he had not blown it since the murder are all directly stated in the evidence. The answer's characterization of the whistle-blowing as a theological greeting rather than surrender is a reasonable inference from the evidence that the Talosians beat the dawn-doctrine out of the band and Prutha kept it private but not abandoned."
+    },
+    {
+      "id": "train-Phandalin-09-06",
+      "accept": true,
+      "reason": "The answer correctly distinguishes the ostensible purpose (multiplanar experiments for an unnamed employer) from the true motive (smuggling Midnight Tears drow poison), names the substance, and acknowledges the record is mixed history and beliefs rather than purely confirmed events. All three requirements are satisfied."
+    },
+    {
+      "id": "train-Phandalin-09-07",
+      "accept": true,
+      "reason": "The answer correctly identifies the record as GM plans and constraints (not played history), states the conversion is planned material rather than confirmed played event, and references the draft status. The evidence explicitly labels the record type and status accordingly."
+    },
+    {
+      "id": "train-Phandalin-09-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is grounded in established captivity behavior (boredom, refusal to cooperate, preference for poison over answers). It reveals no information about the Calliope or patron, is entirely first-person spoken dialogue with no stage directions, and reflects the character's established demeanor. The new utterance is plausible and consistent with the source."
+    },
+    {
+      "id": "train-Phandalin-09-09",
+      "accept": true,
+      "reason": "The synthetic dialogue is consistent with Aletra's established smuggling operation (poison crates, profit-driven mindset), her pragmatic and cynical characterization, and her relationship with Valphine. It is entirely first-person spoken dialogue, references no future events, and the hypothetical scenario of confiscated cargo is a plausible new situation grounded in her known activities. The mention of Valphine is supported by their established sibling relationship."
+    },
+    {
+      "id": "train-Phandalin-09-10",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' identifies Adabra's faction as the reacting party, connects Prutha's converted-orc status to the specific political consequence of being weaponized as 'interventionist abomination' propaganda (directly from the source), and does not present it as a confirmed played event. All requirements are met."
+    },
+    {
+      "id": "train-Phandalin-09-11",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' predicts continued refusal consistent with established captivity behavior, acknowledges the source establishes her decision but not a confirmed explanation for the machinery or patron, and does not fabricate new lore about the manual's contents. The hypothetical extension of her established pattern to a slightly different question is reasonable and grounded."
+    }
+  ]
+}

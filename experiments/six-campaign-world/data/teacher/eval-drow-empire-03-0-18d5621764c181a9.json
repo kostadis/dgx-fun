@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what weapons does Bayard reject on principle, and what tactical preference does this reflect when facing an enemy castle?",
+      "answer": "Bayard rejects bows on principle. He prefers entering an enemy castle openly rather than adopting a disguise, favouring conspicuous courage over stealth or ranged combat.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "bayard",
+      "timeline": "chapters 3\u201352",
+      "requirements": [
+        "States that Bayard rejects bows on principle",
+        "Mentions his preference for entering an enemy castle openly rather than adopting a disguise",
+        "Does not attribute this preference to fear or ignorance of ranged tactics"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Battle of Vallaki in the drow-empire campaign, what did Jaezton reveal about the Drow command structure when threatened by the party?",
+      "answer": "Jaezton revealed that the general in charge was Namyn of House Illal (not Nimh, who led the initial assault on Vallaki), that the full power of the Drow Empire was still hidden, and he gave up Namyn's current location.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "Threatened, he \"spilled a small number of beans\": the general in charge was Namyn of House Illal, not Nimh, who had led the initial assault on Vallaki; the full power of the Drow Empire is still hidden; and he gave up Namyn's current location.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 16 \u2013 Victory and Defeat",
+      "requirements": [
+        "Identifies Namyn of House Illal as the general in charge, distinguishing him from Nimh who led the initial assault",
+        "Mentions that the full power of the Drow Empire was still hidden",
+        "Includes that Jaezton gave up Namyn's current location"
+      ]
+    }
+  ]
+}

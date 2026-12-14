@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "outputs": 222,
+    "finish_reasons": {
+      "stop": 190,
+      "length": 32
+    }
+  },
+  "cpt": {
+    "outputs": 222,
+    "finish_reasons": {
+      "stop": 207,
+      "length": 15
+    },
+    "training": {
+      "batches": 3611,
+      "updates": 1806,
+      "seconds": 2156.596225639001,
+      "peak_gpu_bytes": 19314514944,
+      "parent": "/work/base"
+    }
+  },
+  "sft": {
+    "outputs": 222,
+    "finish_reasons": {
+      "stop": 220,
+      "length": 2
+    },
+    "training": {
+      "batches": 3954,
+      "updates": 989,
+      "seconds": 659.7232740590007,
+      "peak_gpu_bytes": 12777802240,
+      "parent": "/work/base"
+    }
+  },
+  "cpt-sft": {
+    "outputs": 222,
+    "finish_reasons": {
+      "stop": 222
+    },
+    "training": {
+      "batches": 3954,
+      "updates": 989,
+      "seconds": 654.7665230789971,
+      "peak_gpu_bytes": 12779297280,
+      "parent": "/work/results/cpt/model"
+    }
+  },
+  "frozen_input_hashes_verified": true
+}

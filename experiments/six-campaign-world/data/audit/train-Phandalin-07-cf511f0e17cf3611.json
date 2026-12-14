@@ -1,0 +1,54 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-07-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Fallen Tower location, Model 1489 rejection because order was for 1486, and Soma in rat form entering the magical satchel. All three requirements are met without invention."
+    },
+    {
+      "id": "train-Phandalin-07-03",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: cheese-and-gold route, Vukradin lost interest, reason was proposal to send another courier. Requirements are satisfied without embellishment."
+    },
+    {
+      "id": "train-Phandalin-07-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: ancient dwarf, back corner, same stool for two decades, counts by touch, announces aloud twice a night, number always lower than Petra's. All requirements met."
+    },
+    {
+      "id": "train-Phandalin-07-05",
+      "accept": true,
+      "reason": "Answer correctly states she took Vukradin's refund, felt bad for eleven years, came to give the coin back (only after the show if it was good), and wants absolution by being allowed to pay. The 'copper coin' detail is a minor embellishment but the bootlace-around-neck detail is a plausible reading of 'give the coin back' in context; core facts are faithful."
+    },
+    {
+      "id": "train-Phandalin-07-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Tamsin's limited knowledge (she doesn't know the Collector's identity), her denial of Margaster connection, and her secondhand knowledge of Aletra's employer. Requirements about epistemic boundaries are met."
+    },
+    {
+      "id": "train-Phandalin-07-07",
+      "accept": true,
+      "reason": "Answer correctly identifies this as an open GM decision, references that Chapter 48 mentions refunds but not actual scores, and does not assert the seven as definitively true or false. Matches evidence precisely."
+    },
+    {
+      "id": "train-Phandalin-07-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in evidence: professional devotion, fear of losing Aletra's retainer, insistence on completing deliveries. The phrase 'predictions were accurate' and 'generous' jobs align with evidence about low-risk jobs and accurate predictions. No secret knowledge revealed. First-person dialogue with no stage directions. Acceptable in-scene invention."
+    },
+    {
+      "id": "train-Phandalin-07-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is consistent with Tamsin's established prioritization of Aletra's retainer and professional characterization. No new employers or factions invented. First-person dialogue only. Grounded in evidence about her retainer arrangement and devotion to completing deliveries."
+    },
+    {
+      "id": "train-Phandalin-07-10",
+      "accept": false,
+      "reason": "The answer attributes 'neurodivergent precision' to Tamsin as an established character trait, but the evidence does not state or imply neurodivergence. This invents a psychological diagnosis not grounded in the source material. The rest of the hypothetical reasoning is well-grounded, but this unsupported characterization claim violates the requirement that hypothesized behavior be grounded in traits explicitly stated in the source."
+    },
+    {
+      "id": "train-Phandalin-07-11",
+      "accept": true,
+      "reason": "Hypothetical answer is grounded in evidence: acknowledges the prior failed negotiation without inventing reasons beyond what source states (Vukradin lost interest when she proposed another courier), proposes courier-mediated logistics consistent with her role, and references her retainer motivation. No new trade partners or fabricated outcomes. Begins with 'Hypothetically.'"
+    }
+  ]
+}

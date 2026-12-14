@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In Curse of Strahd, suppose Rudolph van Richten learns that a party member has been secretly researching ways to break Vistani curses. How might Rudolph react, given his stated motivations and history with the Vistani?",
+      "answer": "Hypothetically, Rudolph van Richten would likely become guarded but not hostile, perhaps sharing cautious information about curse mechanics while refusing to commit to collaboration. His obsession with Strahd takes priority over other threats, so he might redirect the conversation toward what the research could reveal about Strahd's own vulnerabilities rather than encouraging broader Vistani investigations.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda. [ch 037 / entry; ch 045 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Rudolph's established priority of Strahd over other threats",
+        "Response is consistent with his insistence on working alone or reluctance to collaborate"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "In Curse of Strahd, suppose the party successfully convinces Rudolph van Richten to join them against Strahd despite his usual refusal. What might change about how he operates within the group, based on what is established about his personality and methods?",
+      "answer": "Hypothetically, Rudolph would likely maintain a detached, solo-operating style even while nominally part of the group\u2014contributing knowledge about Strahd's weaknesses but refusing to delegate tasks or accept support from others. His history of attributing his isolation to protecting allies through a Vistani curse suggests he might still resent being proven wrong and could withdraw after contributing critical information.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda. [ch 037 / entry; ch 045 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges Rudolph's established insistence on working alone",
+        "Response does not depict Rudolph as suddenly becoming a cooperative team player without tension"
+      ]
+    }
+  ]
+}

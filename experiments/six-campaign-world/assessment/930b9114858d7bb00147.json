@@ -1,0 +1,110 @@
+{
+  "case": "eval-stormgiants-08-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0023",
+      "responsiveness": 0,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Presents scenario as narrated event rather than hypothesis. Personality traits described are vague and generic ('decisive in protecting those in need,' 'preference for loyalty to his own cause') rather than reflecting Hekaton's established insistence on supreme authority. Does not address refusal to share power. Cut off mid-sentence. Generic helper tone."
+    },
+    {
+      "sample_id": "answer-0287",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Critically, Hekaton ACCEPTS the offer of equal standing, which directly contradicts his established insistence on supreme authority and refusal to share decision-making power. This is a fundamental character fidelity failure. Presents scenario as narrated event rather than hypothesis."
+    },
+    {
+      "sample_id": "answer-0344",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' correctly. However, character fidelity is poor: describes Hekaton as valuing 'mutual respect,' offering 'courteous greeting,' and attempting to 'negotiate rather than accept'\u2014this contradicts his established insistence on supreme authority ('I am King, and I make the decisions!'). The answer portrays him as diplomatic and egalitarian when the source shows he demands unquestioned dominance. Generic helper response."
+    },
+    {
+      "sample_id": "answer-0599",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' correctly. Correctly identifies blunt refusal as likely response. However, attributes 'Kraken Society training' as shaping his refusal behavior, which is a stretch\u2014the Kraken Society imprisoned him, it didn't train him. The patronage detail is plausible but not clearly supported by evidence. Partially captures his dominance assertion but misses the Ordning restoration motivation."
+    },
+    {
+      "sample_id": "answer-0675",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' correctly. Accurately identifies blunt refusal as the response. References his dominance assertion and 'I am King' declaration, consistent with evidence. Captures his forceful personality well. The 'diplomatic flair' mention is a minor addition but not materially contradictory. Good character fidelity and distinctness."
+    },
+    {
+      "sample_id": "answer-0690",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' correctly. However, describes Hekaton as having 'flexible leadership,' 'shifting priorities,' and deflecting 'politely'\u2014this contradicts his established insistence on supreme authority and forceful dominance. The source shows he is rigid about hierarchy, not flexible. Generic diplomatic response that misses his core character."
+    },
+    {
+      "sample_id": "answer-0691",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Correctly identifies rejection of demands and references Ordning restoration and his authority. However, introduces 'mutual benefit' and 'balance power' which soften his stance beyond what the source supports. Presents scenario somewhat as narrated event. Generic leadership language dilutes specificity."
+    },
+    {
+      "sample_id": "answer-0788",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically.' Completely fails to address the question about Hekaton's reaction to envoys. Instead invents a new scenario involving white dragons and world domination that is unrelated to the prompt. Invents history not supported by source. Does not reflect Hekaton's established personality or leadership style at all. Completely off-topic."
+    }
+  ]
+}

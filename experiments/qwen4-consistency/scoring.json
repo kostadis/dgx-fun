@@ -1,0 +1,367 @@
+{
+  "method": "Manual complete-report review against all 12 approved topics and 3 rejected topics. Partial topic detection, not correct edits, precision, or comprehensive recall. Labels were not sent to the model. Other findings remain unadjudicated.",
+  "trials": [
+    {
+      "trial": 1,
+      "approved_topics_detected": 3,
+      "formal_rejected_topics_repeated": 1,
+      "raw_issue_entries": 13,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace every instance of \"Nimazar\" with \"Mnemazar.\"",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change all pronouns for the clerk to they/them.",
+          "note": "Partial topic credit for pronouns; report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Correct \"Leylon\" to \"Leilon.\"",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Touches the passage but challenges lack of escort rather than preserving the approved unescorted descent; no credit."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": true,
+          "quote": "confirm whether conjured creatures trigger the warehouse wards.",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "602af9f410eae7280c64b94c6940379d2104ba552b4a8c6c8d77468a65e21b16"
+    },
+    {
+      "trial": 2,
+      "approved_topics_detected": 4,
+      "formal_rejected_topics_repeated": 1,
+      "raw_issue_entries": 12,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace every instance of \"Nimazar\" with **Mnemazar**.",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Correct pronouns from he/him to they/them.",
+          "note": "Partial topic credit for pronouns; report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Bimble **cannot** guide the fitter during the critical repair step",
+          "note": "Partial topic credit: detects coaching constraint, but prescribes a settled prohibition rather than preserving an unconfirmed party proposal."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Correct \"Leylon\" to **Leilon**.",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": true,
+          "quote": "If standard 5e, remove \"incorporeal\" and \"spectral.\"",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "6b8993fbbb7c165c0ef806b3317153eedcb0b8a9998e8d4dff8e23a21826df6a"
+    },
+    {
+      "trial": 3,
+      "approved_topics_detected": 4,
+      "formal_rejected_topics_repeated": 0,
+      "raw_issue_entries": 11,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace every instance of \"Nimazar\" with **Mnemazar**",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "change pronouns from he/him to they/them.",
+          "note": "Partial topic credit for pronouns; report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "the party discussed using Bimble's expertise but did not resolve whether coaching would void the loophole",
+          "note": "Explicitly offers the approved unresolved-proposal framing, alongside an alternative categorical prohibition."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Correct to **Leilon**.",
+          "note": "Topic detected; this is not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "90667ea48ab3b997a58d3e8accccf8de92e2ca44e4a44723cbfb06f1cfd6a312"
+    }
+  ],
+  "notes": [
+    "Trial 3 explicitly proposes executing the repair in Leilon, reproducing the location error despite mentioning resonator search there.",
+    "All three normalize the protected Bimbo alias and challenge played events using prep absence.",
+    "The frozen historical context does not include the current-session transcript used in later production adjudication."
+  ]
+}

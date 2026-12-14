@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-00-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0045",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities (magical invention, restorative medicine, Draconic, impersonation) and identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0087",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities and identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0206",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Lists persuasion and deception instead of the correct abilities (magical invention, restorative medicine, Draconic, impersonation). Completely misses the cover identity (auditor). Persuasion/deception are not stated in the source."
+    },
+    {
+      "sample_id": "answer-0222",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities (magical invention, restorative medicine, Draconic, impersonation) and identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0364",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities and identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0527",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities (magical invention, restorative medicine, Draconic, impersonation) and identifies auditor as the recurring cover identity. Concise and accurate."
+    },
+    {
+      "sample_id": "answer-0559",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four practical abilities and identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0860",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Lists combat and survival as practical abilities, which are not in the source. States the cover identity is 'Milo Goodbarrel' (his actual name), not auditor. Both requirements are wrong."
+    }
+  ]
+}

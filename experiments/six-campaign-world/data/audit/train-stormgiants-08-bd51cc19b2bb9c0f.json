@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-08-01",
+      "accept": true,
+      "reason": "Answer accurately restates the evidence about Hekaton presiding over a multi-racial court and using strength to bully weaker giants. All three requirements are met and grounded in the cited source."
+    },
+    {
+      "id": "train-stormgiants-08-02",
+      "accept": true,
+      "reason": "Answer correctly identifies Hekaton's motivation to restore the Ordning, his prioritization of political goals over personal emotions, and references his dismissal of Thistle's quests\u2014all directly supported by the evidence."
+    },
+    {
+      "id": "train-stormgiants-08-03",
+      "accept": true,
+      "reason": "Answer accurately combines Bob Saget's goals (sole focus, humiliating Iymrith) with his actions in ch 085\u2013086 (summoned to Ascore, opened door at Royal Theater, freed guests, summoned demons). All details match the evidence."
+    },
+    {
+      "id": "train-stormgiants-08-04",
+      "accept": true,
+      "reason": "Answer correctly states Iymrith's hybridization goals, her adversarial relationship with the party, her holding Laela captive, and her funding through other parties. All claims are grounded in the evidence."
+    },
+    {
+      "id": "train-stormgiants-08-05",
+      "accept": true,
+      "reason": "Answer accurately reflects Hekaton's motivations from the evidence: restoring the Ordning, self-view as ultimate authority, and prioritizing political goals over personal emotions. All requirements are satisfied."
+    },
+    {
+      "id": "train-stormgiants-08-06",
+      "accept": true,
+      "reason": "Answer correctly identifies that no source establishes Hekaton's knowledge of Bob Saget's private goals, distinguishes between what the party told Hekaton about Iymrith and Bob Saget's separate motivations, and appropriately preserves uncertainty."
+    },
+    {
+      "id": "train-stormgiants-08-07",
+      "accept": true,
+      "reason": "Answer correctly identifies the promise as private, notes that 'privately' indicates non-public disclosure, and appropriately acknowledges uncertainty about whether Hekaton has access to this information rather than asserting either way."
+    },
+    {
+      "id": "train-stormgiants-08-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is in first person, touches on guilt and pride without conceding, references Neri's death and the Ordning shattering as context, and is within the 1-3 sentence limit. All requirements are met and grounded in the evidence about Hekaton's rage-filled quest and struggles with pride."
+    },
+    {
+      "id": "train-stormgiants-08-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is in first person, reflects Hekaton's authoritative command style, references a strategic military concern consistent with his role, and does not reveal secrets he could not possess. The hypothetical scenario is plausible and grounded in established character traits."
+    },
+    {
+      "id": "train-stormgiants-08-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' references Iymrith's established hybridization experiments, and connects the hypothetical consequence to Hekaton's established motivations regarding the Ordning and giant dominance. The reasoning about forced alliance is a plausible GM-level extrapolation."
+    },
+    {
+      "id": "train-stormgiants-08-11",
+      "accept": false,
+      "reason": "The answer attributes to Methrammar goals ('wishes he had a dragon scapegoat,' 'wants the crisis simplified,' 'wishes to protect his reputation') that are not stated in the evidence. The evidence only says Lord Aerasum\u00e9 blames Bob Saget's play for the 200 missing notables and ruined theater, and that Methrammar agreed to attend the rescue ritual and look into House Margaster. The requirements also demand connecting to 'goals of protecting his reputation, controlling the narrative, or wanting a dragon scapegoat'\u2014none of which are established in the cited evidence. The answer invents specific character motivations beyond what the source supports."
+    }
+  ]
+}

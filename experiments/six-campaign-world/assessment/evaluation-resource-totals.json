@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "input_tokens": 43542,
+    "output_tokens": 12393,
+    "seconds": 226.07863171398276,
+    "caps": 32
+  },
+  "cpt": {
+    "input_tokens": 43542,
+    "output_tokens": 10663,
+    "seconds": 201.92060192499048,
+    "caps": 15
+  },
+  "sft": {
+    "input_tokens": 43542,
+    "output_tokens": 14131,
+    "seconds": 270.1690435389828,
+    "caps": 2
+  },
+  "cpt-sft": {
+    "input_tokens": 43542,
+    "output_tokens": 14279,
+    "seconds": 261.69657037104116,
+    "caps": 0
+  }
+}

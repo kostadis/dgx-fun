@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Out of the Abyss campaign, what is Vizeran DeVir's ultimate goal for Menzoberranzan according to his strategy document?",
+      "answer": "Vizeran DeVir aims to direct demons at Menzoberranzan, seal the city shut with his own life force, and let the Abyss's demon lords and Lolth's houses destroy each other inside until nothing remains to rule. He believes that only through this synchronized systemic collapse can the surviving drow achieve freedom for the first time.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Vizeran has decided to finish it properly: aim the demons at Menzoberranzan, weld the city shut with his own life, and let the Abyss's lords and Lolth's houses kill each other inside it until nothing is left to rule. Then the drow who survive will be, for the first time, free.",
+      "epistemic_status": "gm_secret",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must mention directing demons at Menzoberranzan",
+        "Must reference Vizeran using his own life to seal the city",
+        "Must convey the goal of mutual destruction between demon lords and Lolth's houses"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "As of Chapter 79 in Out of the Abyss, what is Vizeran DeVir's current relationship with the party members he is trying to protect?",
+      "answer": "Vizeran DeVir has never met the party. First contact is reserved for the party's arrival in Menzoberranzan. His only operation touching Daz so far was a Duskryn shadow-protection contract placed blind through cutouts, which expired when Nym and Kaelira escorted Daz to the exit in Chapter 73.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Has never met the party. First contact is reserved for the party's arrival in Menzoberranzan. His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it expired when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must state Vizeran has never met the party",
+        "Must mention first contact is reserved for Menzoberranzan arrival",
+        "Must reference the Duskryn contract as his only prior operation involving Daz"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Vizeran DeVir fear most according to his strategy document in Out of the Abyss?",
+      "answer": "Vizeran DeVir fears not death\u2014he has scheduled his own\u2014but rather dying an anchor with no payload. Specifically, he fears the boy (the DeVir survivor) being killed on some Underdark road before the window opens, and the city falling slowly and uselessly with the Orthodoxy still standing in the ash.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "What he fears is not death; he has scheduled his own. He fears dying an anchor with no payload: the boy killed on some Underdark road before the window, and the city falling slowly, uselessly, with the Orthodoxy still standing in the ash.",
+      "epistemic_status": "gm_secret",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must clarify he does not fear death itself",
+        "Must mention the concept of dying an anchor with no payload",
+        "Must reference the boy being killed before the window opens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Vizeran DeVir's voice guide in Out of the Abyss, what is his core character motivation and how does he view atrocity?",
+      "answer": "Vizeran DeVir is a nihilistic architect who believes the current system is irredeemable and must be ended at the structural level. He frames atrocity as necessity, and necessity as mathematics. He does not seek random chaos but synchronized systemic collapse.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level. He frames atrocity as necessity, and necessity as mathematics. He does not seek random chaos; he seeks synchronized systemic collapse.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "character guidance document",
+      "requirements": [
+        "Must describe him as a nihilistic architect or similar structural thinker",
+        "Must mention he frames atrocity as necessity or mathematics",
+        "Must distinguish his goal from random chaos"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Sir Lanniver Strayl's position on the destruction of drow society in Out of the Abyss, and how does it differ from many in his Order?",
+      "answer": "Lanniver Strayl sees too many knights in his Order viewing drow as the problem and thinking their destruction would be good. He forbade genocide explicitly but accepts force against real enemies. He understands the difference between drow as a people and the Orthodoxy and Lolth's clerics.",
+      "source": "out-of-the-abyss/notes/lanniver-strayl_strategy.md",
+      "evidence": "He sees too many of his own Order who see the drow as the problem, and who think the destruction of drow society would be a good thing. He understands why. They've fought too many raids and buried too many brothers. He doesn't agree. He wants the threat defeated without anyone selling their soul to do it.",
+      "epistemic_status": "established_fact",
+      "actor": "Lanniver Strayl",
+      "timeline": "Ch. 74 strategy doc",
+      "requirements": [
+        "Must state Lanniver disagrees with those who want drow destroyed",
+        "Must mention he forbade genocide or equivalent explicit rejection",
+        "Must reference his distinction between drow people and Orthodoxy/clerics"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Out of the Abyss voice guide, what are Vizeran DeVir's preferred speaking style characteristics?",
+      "answer": "Vizeran DeVir speaks in a controlled, quiet tone with rarely a raised voice. His register is precise, formal, and analytical. His emotional posture is almost courteous but never warm. He prefers framing discussions around systems, structures, and outcomes while avoiding gloating, cackling, or random cruelty.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Tone: controlled, quiet, rarely raised voice. Register: precise, formal, analytical. Emotional posture: almost courteous, but never warm. Preferred frame: systems, structures, outcomes. Avoid: gloating, cackling, random cruelty.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "character guidance document",
+      "requirements": [
+        "Must mention controlled/quiet tone",
+        "Must reference precise, formal, or analytical register",
+        "Must note courteous but not warm emotional posture"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks what Vizeran DeVir knows about House T'sarran selling Daz's location through the Black Network as of Chapter 79. What can be confirmed from available sources?",
+      "answer": "The sources confirm that House T'sarran has Daz's location, sold by someone in the Black Network without Davra's knowledge. However, Vizeran DeVir does not know about this sale\u2014there is no ledger source establishing his awareness. He remains certain his cutouts made Daz invisible and therefore never checks.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "House T'sarran. It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. Vizeran does not know about the sale (no ledger source), and the gap stays: he is certain his cutouts made Daz invisible, so he never checks.",
+      "epistemic_status": "gm_secret",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "Must distinguish between what happened (T'sarran has the location) and what Vizeran knows (nothing about the sale)",
+        "Must explicitly state Vizeran does not know about the sale",
+        "Must note his certainty in his cutouts prevents him from checking"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During a scene at Gravenhollow, what information should be treated as established versus planned according to the Out of the Abyss strategy documents?",
+      "answer": "The strategy documents explicitly state that plans and reports are not completed events. What Gravenhollow shows about the Blink or Vizeran is outside his control and is decided at Gravenhollow prep. The party heading there is established as of Ch. 79, but what they will see remains undetermined until that prep session occurs.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Gravenhollow. The party is heading for a library of stone that shows true visions. Anything it shows them about the Blink, or about him, is outside his control. What it shows of him is decided at Gravenhollow prep.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 strategy doc",
+      "requirements": [
+        "Must distinguish between established facts (party heading to Gravenhollow) and undetermined outcomes (what it shows)",
+        "Must note that content is decided at prep, not pre-written",
+        "Must acknowledge the document status warning about plans versus events"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Vizeran DeVir in Out of the Abyss. A new observer contract has just been placed through a Sharran-aligned broker to watch for the DeVir survivor traveling west. Respond as Vizeran explaining his reasoning for this observation-only approach rather than renewing the Duskryn protection contract.",
+      "answer": "The same principal hiring again for the same target creates the pattern House T'sarran is fishing for. An observer who never acts is not a beacon. I need only to learn whether the boy is alive and moving toward the city, and how fast\u2014nothing more.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "The Duskryn contract is spent and must not be renewed: the same principal hiring again for the same target is the pattern T'sarran is fishing for. So he places a different-shaped contract through a different cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job (report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops; no protection, no contact, no name). An observer who never acts is not a beacon.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Vizeran's analytical, systems-focused speaking style",
+        "Must mention avoiding patterns that T'sarran could detect",
+        "Must convey the observation-only nature without revealing protection intentions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Vizeran DeVir in Out of the Abyss. A party member asks why you believe Menzoberranzan must be destroyed rather than reformed. Respond in character, drawing on his doctrine about coupled systems.",
+      "answer": "If demons are suppressed but the regime survives, the cycle returns. If the regime falls but demonic ecology persists, the cycle returns. Only one operation matters: a coordinated collapse that breaks both systems at once. Anything less is mathematics disguised as mercy.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "If demons are suppressed but the regime survives, the cycle returns. If the regime falls but demonic ecology persists, the cycle returns. Therefore only one operation matters: a coordinated collapse that breaks both systems at once.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Vizeran's formal, analytical register without warmth",
+        "Must convey the coupled systems logic (demons and regime)",
+        "Must avoid gloating or random cruelty while maintaining ideological certainty"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Out of the Abyss, hypothesize what might happen if House T'sarran discovers Vizeran DeVir's new observation contract through the Sharran broker before the party reaches Menzoberranzan.",
+      "answer": "Hypothetically, House T'sarran could trace the observation contract back through the Sharran-aligned broker and recognize it as connected to whoever previously paid for Daz's protection through Duskryn. This would give them a lead on Vizeran's involvement without confirming his identity, potentially forcing him to accelerate his timeline or abandon the observation entirely to avoid exposing the boy's location further.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "The Duskryn contract is spent and must not be renewed: the same principal hiring again for the same target is the pattern T'sarran is fishing for. So he places a different-shaped contract through a different cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference T'sarran's pattern detection as the mechanism",
+        "Must propose consequences grounded in Vizeran's stated concerns about beacons and timelines"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Out of the Abyss, hypothesize how Sir Lanniver Strayl might react if he learned that Vizeran DeVir orchestrated events leading to Menzoberranzan's destruction after the party leaves Gauntlgrym.",
+      "answer": "Hypothetically, Lanniver would be enraged at the party rather than his Order, viewing them as having destroyed his family through their actions. He could potentially be convinced it was not their fault, but would then demand they sign up for his cause or get out of the way, making clear that his enemies are now the party if they refuse and any knight who doesn't see the horror of needless civilian destruction.",
+      "source": "out-of-the-abyss/notes/lanniver-strayl_strategy.md",
+      "evidence": "He is enraged at the party. Not at his Order. When your spouse cheats and you still love them, the rage goes to the other person first. The party destroyed his family. The partner comes later. He can be convinced it was not their fault. Then he demands they sign up for his cause, or get out of the way.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reflect Lanniver's documented contingency response pattern (rage at party first)",
+        "Must mention the demand for commitment or departure from his cause"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Secrets of Sokol Keep adventure, what did Sergeant Grim confess to regarding Igan Sokol's death, and what was the underlying cause of the conflict over the Jade Idol?",
+      "answer": "Grim confessed that he killed Igan Sokol because Igan had detected the Jade Idol on the altar was magical and evil and wanted to let it go, while Grim wanted to take it. When Grim initially blamed the skeletons, his own guards contradicted him, saying \"He's lying, he killed Igan,\" and Grim ultimately admitted the truth.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "Grim tries to blame the skeletons for the death of Igan, but the heroes see through his lies, and the other guards say \"He's lying, he killed Igan\". Grim breaks down and admits it: Igan had detected that the Jade Idol on the altar was \"magical and evil\"; Grim wanted to take it and Igan wanted to let it go. Grim killed Igan, the skeletons and ghouls attacked, the guards lost a man and hid in the adjoining room.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 \u2013 Secrets of Sokol Keep",
+      "requirements": [
+        "Must state that Grim killed Igan (not merely that he was involved)",
+        "Must identify the Jade Idol as the cause of the conflict, specifically that Grim wanted to take it while Igan opposed it",
+        "Must not attribute the confession to external pressure alone; Grim's own guards contradicted his lie before he admitted it"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Beyond painting and writing, what practical abilities does Milo Goodbarrel possess according to his character record in the todq campaign, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, knowledge of Draconic, and impersonation. His recurring cover identity is that of an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "Milo Goodbarrel",
+      "timeline": "Chapters 35\u201372 (abilities and cover identity)",
+      "requirements": [
+        "Must list at least three of Milo's four practical abilities: magical invention, restorative medicine, Draconic, impersonation",
+        "Must identify the auditor as his recurring cover identity",
+        "Must not conflate his artistic pursuits (painting, writing) with his practical combat or utility abilities"
+      ]
+    }
+  ]
+}

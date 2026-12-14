@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-04-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Rimardo knew the agreed signal-based plan and begged Bayard and Gruneel not to charge early. The answer correctly distinguishes between what Rimardo planned to know (the signal timing) and the unintended tactical outcome of splitting defenders, noting that the split-defender advantage is described as a surprise result of Bayard's decision rather than something Rimardo foresaw. All three requirements are satisfied."
+    },
+    {
+      "id": "eval-drow-empire-04-01",
+      "accept": true,
+      "reason": "The answer correctly identifies that the information about Lundbeams and the hostage situation comes from Tolub's own revelation during the parley, does not claim Rimardo had prior knowledge, and notes Gruneel's explicit confusion as evidence this was new information. All three requirements are met and the answer is faithful to the evidence."
+    }
+  ]
+}

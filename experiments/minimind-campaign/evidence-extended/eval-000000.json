@@ -1,0 +1,72 @@
+{
+  "step": 0,
+  "total_step": 2122,
+  "total_epochs": 2.0,
+  "loss": {
+    "train": 3.0720024704933167,
+    "validation": 4.194746792316437
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "greedy",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn, where they arrived at the Stonehill Inn, a tavern in Phandalin, a tavern in Phandalin, and a tavern in Phandalin.\n\n### Phandalin\n\nA town where the party arrives at the Stonehill Inn. The party has not yet seen the towns, and the towns are the town"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "greedy",
+      "completion": "Iymrith was a member of the Lords\u2019 Alliance.\"\n- The party decides to leave the castle and the castle.\n- The party decides to leave the castle and the castle.\n\n### The Mooting Goblin\n#### The party fights the castle and the castle's treasure.\n- The party enters the castle and finds a secret door.\n- The party enters the castle and finds a secret door"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "greedy",
+      "completion": "Falcon the Hunter said, \"I am a cleric of Lolth, and I am a cleric of Lolth.\"\n- The party decides to keep a map of the Drow Empire's power.\n- The party decides to leave the city and the Drow Empire, and the Drow Empire is \"a very good thing.\"\n\n### The Majest\n#### The party fights the Drow and the Drow Empire's forces.\n- The"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "greedy",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow's last-tong\n\n# Chapter 37: The Fall of the Fall\n\nDate: Day 1 (from `docs/arcs/calendar.md`, ruled by the GM 2026-11-07)\n\n## Summary\nThe chapter opens with the party in the room of the Gnarley Forest. The chapter opens with the party and the group, who had"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "greedy",
+      "completion": "The party decided to be a \"greatly race of the city\" [ch 018 / 018.03].\n- The party learned that the Keepers of the Flame had been a \"poining ritual\" and that the Keepers of the Flame had been \"a very powerful and powerful cleric\" [ch 018 / 018.03].\n- The party found a secret door in the Whorlstone Caverns, where"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "greedy",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe party is a massive, dark, and a large cavern of a large cavern of a large cavern. The party is a large cavern with a large cavern and a large cavern of a large cavern. The party is described as a room with a large cavern and a large cavern. The party is described as a room with a large cavern.\n\nThe chamber is a"
+    },
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "sampled",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the lighthouse below and returns to the north.\n\n### Ambush\n\nA massive orc leader with a deep gnome, formerly associated with the party. The party learned that he had no money in the towns and would have it to investigate. They were not in Chapter 008, though the party has no magical items from his own chambers.\n\n### House of the Coin\n\nA"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "sampled",
+      "completion": "Iymrith was a good person.\"\n\n### Tuva at the Mordenkers\n#### The party's return of the Ordning goes back to the Laughing Goblin, and the heroes leave with them.\n- The heroes discuss the treasure they find a berry.\n- They arrive in the village and find \"the Twest of Radiance.\"\n- They stay there with the"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "sampled",
+      "completion": "Falcon the Hunter said, \"You're the only one in the stake,\" and the DM corrected his \"prevations\" with \"a sacking of pureauc\".\n\n### The Vault of the Vault\n#### The party finds an earthquake with a large black pudding, and a heavy gard of glowing skin.\n- The party finds a large and a large pedest"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "sampled",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow guards and their leader withholding their leader, then keep them out of a hidden door and a hidden area. When the party asks whether they can move in, and it is a tail. Zephyr then explains that the room was no longer lost with it.\n\n### Maeris Dorn\n\nThe home where the party is in the Underdark. Four ghouls in the streets of"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "sampled",
+      "completion": "The party decided to take \"the only thing in this chamber with the demon.\" The party then set past the cubes at the end of the chamber, \"that was more, the time we wry in and kill it.\" When the party asked whether they were evil and whether they might be here, the group chose the way to the temple (36) to ensure they were not trying to end what happens"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "sampled",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\nThe cult of Phlan was \"an intrusion\" who \"a biggain to a prisons in a hole in Waterdeep\" (the only session of the cult as a vampire. The First Faction killed him; they were mentioned in the summaries with their return to the Lords' Alliance, and the Cult of the Dragon had come to help. \"The Tharchion had"
+    }
+  ],
+  "elapsed_seconds": 3.912629996892065
+}

@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-06-00",
+      "accept": true,
+      "reason": "Evidence explicitly states 'His tribal initiation name is Vedorn.' Answer and requirements match exactly."
+    },
+    {
+      "id": "train-todq-06-01",
+      "accept": true,
+      "reason": "Evidence explicitly states the rank of Vindicator described as 'a champion, exemplar, and mentor.' Answer and requirements faithfully reproduce the evidence."
+    },
+    {
+      "id": "train-todq-06-03",
+      "accept": true,
+      "reason": "Evidence directly states Milo combines public service with concern for payment and commits proceeds to relief efforts. Answer and requirements align with the source."
+    },
+    {
+      "id": "train-todq-06-04",
+      "accept": true,
+      "reason": "Evidence explicitly describes the tension between protecting prisoners and using coercion/proposing harsh treatment. Answer captures the tension without one-sided resolution, matching requirements."
+    },
+    {
+      "id": "train-todq-06-05",
+      "accept": true,
+      "reason": "Evidence explicitly names First Faction and lists paintings, a book on his painting school, and accounts of the party's adventures. Answer and requirements match."
+    },
+    {
+      "id": "train-todq-06-06",
+      "accept": true,
+      "reason": "Evidence shows planning.md contains only placeholder headers with no filled-in content. Answer correctly acknowledges the headers exist but no actual content is present, and does not fabricate details."
+    },
+    {
+      "id": "train-todq-06-07",
+      "accept": true,
+      "reason": "Evidence explicitly labels the record as 'derived_character_record_mixed_history_and_beliefs' and notes plans/reports are not completed events. Answer correctly avoids asserting all chapters are confirmed played events and acknowledges uncertainty."
+    },
+    {
+      "id": "train-todq-06-08",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in Milo's established concern for payment and compatibility of compensation with good work. First-person, no invented historical claims, no secret knowledge. Plausible in-scene utterance."
+    },
+    {
+      "id": "train-todq-06-09",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in evidence that Milo's patience with authority weakens when political bargaining obstructs collective action. Frustration and preference for action are supported. No invented plot events."
+    },
+    {
+      "id": "train-todq-06-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds reaction in established defense of embellishment and preference for persuasion. Does not assert the scenario as historical. Plausible hypothetical consequence."
+    },
+    {
+      "id": "train-todq-06-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' synthesizes payment concern, embellishment philosophy, and ethical tension into a plausible response. The hypothetical premise (private belief about avoidable battle) is given by the prompt, not invented by the answer. All requirements are grounded in cited evidence."
+    }
+  ]
+}

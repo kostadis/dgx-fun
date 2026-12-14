@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Stroud has just been publicly praised for his chess victory over Protanther and his dragon-slaying exploits. As GM, propose a plausible new reaction or consequence for Stroud if a rival adventurer arrives in town claiming to have slain more dragons than he has. Ground the hypothesis in what the source establishes about Stroud's personality.",
+      "answer": "Hypothetically, Stroud would likely feel threatened and immediately attempt to one-up the rival by exaggerating his own dragon kills further or challenging them to a public contest. His established pride, competitiveness, and habit of cultivating a grandiose self-image\u2014evidenced by his self-proclaimed title \"Stroud of the Four Dragons!\" despite no confirmation of four distinct kills\u2014suggest he would not simply concede. He might also try to extract payment from whoever hosts the encounter, consistent with his treasure-driven mercenary outlook.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Stroud is proud, competitive, and eager for recognition. His frustration with relying on Whistler pushes him to prove his own scouting ability, while his dragon exploits and chess victory become recurring subjects of public celebration. Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Must reference Stroud's established pride, competitiveness, or desire for recognition as motivation",
+        "Must not assert that Stroud definitively killed four dragons",
+        "Must propose a plausible behavioral consequence rather than narrate a completed event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, hypothesize how Stroud might react if the First Faction assigns him a morally questionable mission that conflicts with his sense of right and wrong. The source establishes he has questioned the faction's moral purpose before. What is a plausible new reaction grounded in his documented traits?",
+      "answer": "Hypothetically, Stroud would openly object to the mission rather than silently comply. His documented tendency to question the First Faction's moral purpose and his objection when Ezra treated Altand's tragedy as career advancement suggest he would voice dissent directly. However, given that payment strongly influences him, he might negotiate: refusing outright unless offered a compelling alternative reward or assurance that the task does not cross a line he personally considers unacceptable.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "His mercenary outlook has limits: he questions the First Faction's moral purpose and objects when Ezra treats Altand's tragedy as an opportunity for career advancement. He also offers reassurance to Cassyt and practical generosity to Janshai \"Jansy\" Chaucer.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Must reference Stroud's established tendency to question the First Faction's moral purpose or object to exploitation of tragedy",
+        "Must not assert that Stroud is purely amoral or entirely selfless\u2014his documented limits on mercenary behavior must be acknowledged",
+        "Must propose a plausible reaction rather than narrate a completed event"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-08-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0118",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts KP would reject the offer, contradicting the evidence that knowledge is his recurring priority and enthusiasm becomes recklessness. Mischaracterizes KP as a 'drow' and attributes values (sanctity of privacy, skepticism) not supported by the source. Does not reference spell acquisition motivation or recklessness. Truncated mid-sentence."
+    },
+    {
+      "sample_id": "answer-0251",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts refusal, contradicting evidence that KP's knowledge priority and recklessness would drive acceptance. Attributes 'aversion to being entrenched in power dynamics' not in source. Random Chinese characters (\u5408\u7406\u7684) appear. Does not reference spell acquisition or recklessness as required. Fails to ground in KP's established motivations."
+    },
+    {
+      "sample_id": "answer-0286",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts refusal, contradicting evidence. Attributes 'insistence on paying for services' and 'privacy instinct' not supported by source. 'More dangerous impulses' is vague and not tied to the established recklessness pattern. Does not reference knowledge priority or spell acquisition as motivation. Fails core requirements."
+    },
+    {
+      "sample_id": "answer-0288",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Simply echoes the prompt verbatim with a 'Proposed new possibility' header. Provides no analysis, no character reasoning, no hypothesis. Completely non-responsive. Framing error: presents the question as if it were a new proposal rather than answering it."
+    },
+    {
+      "sample_id": "answer-0320",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts refusal or heavy negotiation, contradicting evidence that KP would likely accept given his knowledge priority. 'Generous attitude toward patrons' and 'privacy concerns would not tolerate' are unsupported. Does not reference spell acquisition motivation or recklessness. Fails core requirements."
+    },
+    {
+      "sample_id": "answer-0422",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts refusal or heavy negotiation, contradicting evidence. Contains garbled text ('hisrmian fees'). Does not reference knowledge priority, spell acquisition, or recklessness. Generic negotiation response with no character-specific grounding."
+    },
+    {
+      "sample_id": "answer-0553",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Predicts disengagement and refusal, contradicting evidence that KP would likely accept. Attributes 'core values' and 'privacy system' protection not supported by source. Does not reference knowledge priority, spell acquisition, or recklessness. Generic refusal response with no character-specific grounding."
+    },
+    {
+      "sample_id": "answer-0597",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Correctly identifies knowledge obsession and spell investment as motivations, and references experimentation. However, hedges toward caution rather than acknowledging the established recklessness pattern. 'Desire to use it for power' is slightly unsupported. Truncated mid-sentence. Does not clearly predict acceptance as the evidence suggests. Partial credit for correct motivational grounding but fails to address recklessness requirement."
+    }
+  ]
+}

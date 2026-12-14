@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Stroud, during a quiet moment on the road with the First Faction caravan in Chapter 37, a fellow traveler asks you what makes you worthy of joining such a noble band. How do you respond?",
+      "answer": "\"Worthy? Friend, I am Stroud of the Four Dragons! You think any ragtag outfit turns down a swordsman who's bested Protanther at chess and has the dragon exploits to prove it? My scouting alone is worth triple what the rest of you lot earn. Now \u2014 where does this caravan keep its strongbox?\"",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Stroud is a dwarf and a sword-using rogue of the First Faction. He identifies himself as a descendant of Ortho, Protanther's old friend. He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills. Stroud is proud, competitive, and eager for recognition. Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "Chapter 37 \u2014 hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response references Stroud's self-proclaimed dragon-slaying identity or the 'Four Dragons' title",
+        "Response conveys Stroud's pride and competitive desire for recognition",
+        "Response includes a reference to treasure, payment, or valuables consistent with his mercenary outlook",
+        "Response is delivered entirely as first-person spoken dialogue without stage directions or narration"
+      ]
+    }
+  ]
+}

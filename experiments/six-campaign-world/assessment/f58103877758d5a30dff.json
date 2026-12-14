@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0016",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Misidentifies the leverage dynamic: claims Lundbeams uses the Drow as a tool, when in fact the Drow (Xhalh) hold Tolub's daughter and Lundbeams enforces Drow compliance. Claims Rimardo 'could have known this beforehand if he had been more observant,' contradicting the evidence that this was newly revealed information. Does not mention Gruneel's confusion. Fabricates a speculative claim about prior observance."
+    },
+    {
+      "sample_id": "answer-0152",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that Rimardo 'knows from his own experience' about Tolub's alliance dynamics. Mischaracterizes the leverage: says Xhalh holds power over Tolub but misses the daughter-as-hostage detail. Claims Rimardo has 'no established means of knowing' but then fabricates reasoning about Lundbeams' resource expenditure. Does not mention Gruneel's confusion. Presents invented backstory as fact."
+    },
+    {
+      "sample_id": "answer-0158",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Reverses the leverage: claims Tolub's wife holds leverage against the Drow, when she actually enforces Drow compliance (working for/with the Drow). Claims Rimardo 'could have known' beforehand, contradicting the evidence that this was new information revealed by Tolub. Does not mention Gruneel's confusion. Misunderstands the power dynamics entirely."
+    },
+    {
+      "sample_id": "answer-0439",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Confuses who is being controlled: claims Lundbeams 'may have used her influence to control Rimardo's actions' when she controls Tolub, not Rimardo. Claims Rimardo 'could have known beforehand,' contradicting the evidence that this was newly revealed. Does not mention Gruneel's confusion. Fabricates a connection between Lundbeams and Rimardo that doesn't exist in the source."
+    },
+    {
+      "sample_id": "answer-0486",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Conflates Lundbeams with the Drow leader: states 'Rimardo had no idea that Lundbeams was the Drow leader' when the source clearly says Xhalh is the Drow leader and Lundbeams is Tolub's wife. Mischaracterizes the leverage as Tolub's 'political and economic leverage against the Drow Empire.' Does not mention Gruneel's confusion. Fabricates a false identification."
+    },
+    {
+      "sample_id": "answer-0491",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies that the information about Xhalh's capture and Lundbeams' demands are 'presented as news from Tolub's reveal' and that Rimardo has no prior knowledge. However, fabricates that Rimardo 'knows from his own experience that Tolub cultivates relationships with powerful clerics' \u2014 not supported by the source. Does not mention Gruneel's confusion. Core epistemic point about new information is correct."
+    },
+    {
+      "sample_id": "answer-0701",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly notes the source does not confirm what Rimardo knew beforehand, appropriately hedging. However, fabricates that Rimardo 'knows from his own experience' about Tolub's position and quotes 'hasn't explained it yet' which doesn't appear in the evidence. Does not mention Gruneel's confusion. The epistemic caution about prior knowledge is partially correct."
+    },
+    {
+      "sample_id": "answer-0877",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states 'We cannot confirm that Rimardo knew Tolub's wife was coercing him into inaction,' which aligns with the evidence that this was newly revealed. However, fabricates that Rimardo 'knows from his own experience' about Tolub's relationships and invents a scene where 'Tolub told Ezmerelda he could not act alone' not found in the evidence. Does not mention Gruneel's confusion. Core epistemic point about uncertainty is correct."
+    }
+  ]
+}

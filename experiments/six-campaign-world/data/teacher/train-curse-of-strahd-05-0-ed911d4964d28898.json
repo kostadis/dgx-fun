@@ -1,0 +1,187 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten tell the party at the Blue Water Inn in chapter 45 about how Strahd can ultimately be killed?",
+      "answer": "Van Richten explains that Strahd can only be killed in his coffin after being reduced to mist form during combat. He also refuses to join the party, admitting a Vistani curse would place them in extreme peril, and reconciles with Ezmerelda at the inn.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 045",
+      "requirements": [
+        "Must mention Strahd can only be killed in his coffin after being reduced to mist",
+        "Must reference the Blue Water Inn setting",
+        "Should note van Richten refuses to join the party"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Curse of Strahd records, what does Rudolph van Richten do at his carnival wagon in chapter 14 regarding the Sunsword?",
+      "answer": "In chapter 14, van Richten hands over the Sunsword at his carnival wagon, declaring it will be reclaimed if the party fails. He also declares that 'The Baron will have his revenge for my son!' and reads Strahd's note as an invitation.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Saunters into the church and reads Strahd's note as \"an invitation from the old man,\" judging that \"Strahd is a man of his word.\" He wants to know whether the Vistani follow Strahd, and is the one who will hurt the Vistani in Merrin and Slerdax's estimation. At his carnival wagon he hands over the Sunsword, to be reclaimed if they fail, and declares, \"The Baron will have his revenge for my son!\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 014",
+      "requirements": [
+        "Must state van Richten hands over the Sunsword at his carnival wagon",
+        "Must mention the Sunsword is to be reclaimed if they fail",
+        "Should reference his declaration about the Baron's revenge for his son"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 23 of Curse of Strahd, how does Ezmerelda d'Avenir introduce herself to the party when they are about to open a coffin?",
+      "answer": "Ezmerelda announces herself as an 'interplanar-vampire-killer, trained by the great van Richten.' She then lectures the heroes on silly vampire-killing stories from tavern bards and advises that magical weapons, spells, and someone to chop off Strahd's head are needed.",
+      "source": "curse-of-strahd/summaries/023-from-one-castle-to-a-bigger-one/session-summary.md",
+      "evidence": "The heroes sheepishly ask for advice, and she delivers a lecture on the silly stories heard \"from bards at taverns\", concluding, \"The ease with which you can kill a vampire makes you wonder how Strahd lives.\" Gaxim shows her a stake \u2014 \"how use?\" \u2014 and Merrin produces some bread \u2014 \"holy wafers?\" \u2014 and Ezmerelda answers: \"Non! Magical weapons, spells, and someone to chop off his head.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 023",
+      "requirements": [
+        "Must include Ezmerelda's self-description as trained by van Richten",
+        "Must mention her advice about magical weapons, spells, and chopping off Strahd's head",
+        "Should reference the coffin-opening context"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Rudolph van Richten say in chapter 37 when the party asks about hunting hags, and what is his advice?",
+      "answer": "In chapter 37, van Richten refuses to hunt the hags, advising the party to 'focus on the Strahd.' The scene ends with him pinned to a table by his own dagger.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "A vampire hunter. Refuses to hunt hags, advising the party to \"focus on the Strahd,\" and ends the scene pinned to the table by his own dagger.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 037",
+      "requirements": [
+        "Must state van Richten refuses to hunt hags",
+        "Must include his advice to focus on Strahd",
+        "Should mention the scene ends with him pinned by his own dagger"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 23 of Curse of Strahd, what does Ezmerelda say about how easy it seems to kill a vampire, and what does she conclude?",
+      "answer": "After lecturing the party on silly bard stories about vampire-killing, Ezmerelda concludes: 'The ease with which you can kill a vampire makes you wonder how Strahd lives.' She dismisses improvised methods like stakes and holy wafers as inadequate.",
+      "source": "curse-of-strahd/summaries/023-from-one-castle-to-a-bigger-one/session-summary.md",
+      "evidence": "The heroes sheepishly ask for advice, and she delivers a lecture on the silly stories heard \"from bards at taverns\", concluding, \"The ease with which you can kill a vampire makes you wonder how Strahd lives.\" Gaxim shows her a stake \u2014 \"how use?\" \u2014 and Merrin produces some bread \u2014 \"holy wafers?\" \u2014 and Ezmerelda answers: \"Non! Magical weapons, spells, and someone to chop off his head.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 023",
+      "requirements": [
+        "Must include Ezmerelda's quote or paraphrase about the ease of killing vampires raising questions about Strahd",
+        "Must reference her dismissal of improvised weapons like stakes or wafers",
+        "Should mention she recommends magical weapons and spells"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 23, what does Wukong recall about the drunk Vistani driver they observed from the parlor of the castle?",
+      "answer": "Wukong recalls that the Vistani was from Vallaki, part of the group allied to Strahd, and on whom Rictavio wanted revenge. This connects the mysterious coffin-carrying Vistani to van Richten's vendetta against the Vistani people.",
+      "source": "curse-of-strahd/summaries/023-from-one-castle-to-a-bigger-one/session-summary.md",
+      "evidence": "Wukong, \"who is always alert\", recalls that the Vistani was from Vallaki, part of the group allied to Strahd, on whom Rictavio wanted revenge.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 023",
+      "requirements": [
+        "Must state Wukong recalls the Vistani was from Vallaki",
+        "Must mention the Vistani were part of a group allied to Strahd",
+        "Should connect the Vistani to Rictavio's desire for revenge"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: In chapter 23, does Ezmerelda know that the coffin Gaxim found belongs to Strahd? What information is available to Ezmerelda at that moment based on what she has witnessed?",
+      "answer": "Based on the source, Ezmerelda arrives and announces herself just as the party wonders how to safely open a coffin and kill a vampire. She lectures them about proper vampire-killing methods, implying she knows they are dealing with a vampire threat. However, whether she specifically knows the coffin belongs to Strahd is not explicitly established in the source text.",
+      "source": "curse-of-strahd/summaries/023-from-one-castle-to-a-bigger-one/session-summary.md",
+      "evidence": "The heroes sheepishly ask for advice, and she delivers a lecture on the silly stories heard \"from bards at taverns\", concluding, \"The ease with which you can kill a vampire makes you wonder how Strahd lives.\" Gaxim shows her a stake \u2014 \"how use?\" \u2014 and Merrin produces some bread \u2014 \"holy wafers?\" \u2014 and Ezmerelda answers: \"Non! Magical weapons, spells, and someone to chop off his head.\"",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 023",
+      "requirements": [
+        "Must acknowledge Ezmerelda's vampire-killing expertise is established",
+        "Must note the source does not explicitly confirm she knows the coffin belongs to Strahd",
+        "Should distinguish between what she demonstrates knowledge of versus what is unconfirmed"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Rudolph van Richten actually know his true identity as 'Rictavio' was recognized by the party in chapter 14, or does he still consider himself undercover? What does the GM record establish about this distinction?",
+      "answer": "The GM identity ruling explicitly states that while 'Rictavio' is confirmed to be Rudolph van Richten for GM purposes, this is GM identity knowledge and not proof that the party recognized the person. The ruling instructs preserving the distinction between speech and reported information.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "GM identity ruling 2026-11-07 (q128, docs/identity/identity_rulings.yaml): in chapter 14, 'Rictavio' is Rudolph van Richten. This is GM identity knowledge, not proof that the party recognized the person. Preserve quotation wording and distinguish speech from reported information.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "chapter 014",
+      "requirements": [
+        "Must distinguish GM identity knowledge from party recognition",
+        "Must reference the explicit ruling that Rictavio = van Richten is a GM fact, not confirmed in-world",
+        "Should note the instruction to preserve the distinction between speech and reported information"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new scenario: Rudolph van Richten has just learned that a young villager in Barovia was turned into a vampire spawn. The party asks him if he will stay and help destroy the creature. Respond as Rudolph van Richten, using only what his established personality and motivations would allow.",
+      "answer": "I understand your urgency, but I cannot linger where curses bind me to others' ruin. The creature must be dealt with \u2014 you have my knowledge on that \u2014 but my path is Strahd, and a Vistani curse keeps me from putting companions in harm's way by my side.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect van Richten's insistence on working alone",
+        "Must reference the Vistani curse as his reason for not joining",
+        "Should show he prioritizes Strahd over other threats",
+        "Must be entirely in first-person dialogue with no stage directions or third-person actions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scenario: Rudolph van Richten encounters Ezmerelda d'Avenir for the first time in a while at the Blue Water Inn. She approaches him with guarded anger. Respond as Rudolph van Richten, drawing only on his established characterization and history with her.",
+      "answer": "Ezmerelda \u2014 I never wanted it to come to this between us. I walked away to protect you, to keep that curse from claiming anyone else I care about. If you can find it in yourself, I would like to make things right.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect the strained relationship between van Richten and Ezmerelda",
+        "Should reference his motivation of protecting others from a curse as reason for distancing",
+        "Must be entirely in first-person dialogue with no stage directions or third-person actions"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party in chapter 23 had ignored Ezmerelda's advice and tried to open Strahd's coffin with only a wooden stake and holy wafers, what might happen based on van Richten's established teachings about killing Strahd?",
+      "answer": "Hypothetically, the attempt would likely fail catastrophically. Van Richten's established knowledge states Strahd can only be killed in his coffin after being reduced to mist form in combat \u2014 a process requiring magical weapons and significant force. Ezmerelda herself dismissed stakes and wafers as inadequate. Without first reducing Strahd to mist through proper means, the coffin would merely contain him rather than destroy him, potentially enraging the Dark Power.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference van Richten's established rule that Strahd must be reduced to mist before coffin destruction",
+        "Should note that magical weapons and combat are prerequisites per established lore",
+        "Must not assert the hypothetical outcome as a played event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Rudolph van Richten had agreed to join the party in chapter 45 rather than refusing due to the Vistani curse, what might change about the party's chances against Strahd based on his established capabilities and knowledge?",
+      "answer": "Hypothetically, van Richten's participation would provide the party with expert vampire-hunting knowledge, access to the Sunsword, and decades of experience targeting Strahd specifically. His understanding that Strahd must be reduced to mist form before coffin destruction would streamline their strategy. However, his own stated concern is that a Vistani curse endangers allies \u2014 so his presence might paradoxically increase rather than decrease the party's peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "The nasal-voiced bard who reveals himself as Rudolph van Richten, a hunter of evil seeking Strahd and revenge on the Vistani. Owns the Sunsword and sets the party a price.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference van Richten's established expertise and ownership of the Sunsword",
+        "Should acknowledge his stated concern about the Vistani curse endangering allies as a counterweight",
+        "Must not assert the hypothetical outcome as a played event"
+      ]
+    }
+  ]
+}

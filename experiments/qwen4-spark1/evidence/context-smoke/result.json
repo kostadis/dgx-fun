@@ -1,0 +1,24 @@
+{
+  "prompt_count_preflight": 28335,
+  "seconds": 10.623575253004674,
+  "first_token_seconds": 8.761746258998755,
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28335,
+    "total_tokens": 28421,
+    "completion_tokens": 86,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "correct_facts": 5,
+  "total_facts": 5,
+  "returned": {
+    "birch": "AZURE-6814",
+    "cedar": "COPPER-2973",
+    "maple": "IVORY-5408",
+    "oak": "VIOLET-1639",
+    "willow": "AMBER-8250"
+  },
+  "payload_sha256": "ac36825d8037a538dbdfbadf14daf3360c93b39003ba3bdeb8487bf3ca61ddfc"
+}

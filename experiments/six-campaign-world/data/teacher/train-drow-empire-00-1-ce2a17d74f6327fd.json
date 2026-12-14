@@ -1,0 +1,177 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what abilities does Bayard possess as a paladin from Fairhaven?",
+      "answer": "Bayard's abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. [ch 003 / 003.09; ch 036 / 036.04; ch 038 / 038.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 3, 36, and 38",
+      "requirements": [
+        "Must mention at least three of Bayard's four listed abilities (divine smiting, healing, curing poison, aura of courage)",
+        "Must not attribute abilities to any other character"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Bayard's relationship to Fairhaven and what role does he hold in the drow-empire party?",
+      "answer": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and serves as the party's leader. He was raised in the Wild Coast's anti-intellectual, libertarian tradition and also worked as a licensed marriage counselor in Juste-Havre.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and the party's leader; the summaries describe his upbringing as part of the Wild Coast's anti-intellectual, libertarian tradition. [ch 013 / 013.07; ch 041 / entry] He is also a licensed marriage counselor who worked in Juste-Havre. [ch 052 / 052.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 13, 41, and 52",
+      "requirements": [
+        "Must identify Bayard as a paladin from Fairhaven (or Juste-Havre)",
+        "Must state his role as party leader"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did the drow-empire party end up being thrown out of the Inn at the River in chapter 1?",
+      "answer": "The Triton (Bayard) got seriously drunk at the Inn at the River and started cursing. Walter Caskbow, a half-orc, found the behaviour objectionable and demanded they leave and head across the river. At 17:00, the heroes were thrown out by an irate Walter Caskbow.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "A few drinks at the Inn at the River, followed by a quick meeting with the current Major Carc Mistsplitter, seems like a good idea at the time. Instead the Triton gets seriously drunk and starts to curse, and Walter Caskbow, a half-orc, finds the behaviour objectionable and demands that they leave and head across the river. Boradoon is stunned to be kicked out for boorish behaviour by a half-orc.\n\nAt 17:00 the heroes are thrown out of the Inn at the River by an irate Walter Caskbow, who mutters that in the famous orc metropolis of Fhuu this would never have happened.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 1 \u2013 The Inn at the River",
+      "requirements": [
+        "Must identify Walter Caskbow as the person who threw them out",
+        "Must mention the Triton's drunkenness or cursing as the cause"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did Alexia Boulderdown reveal about the Major's secret regarding travelers in chapter 1 of drow-empire?",
+      "answer": "Alexia spilled the Major's secret that many travelers had been kidnapped over the last little while. She had learned this information and, seeing that her uncle Boris would not stop talking, revealed it to the party.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "Having seen the massacre of the aquatic zombies, Boris decides to nudge the travelers in the right general direction, and Alexia, seeing that her uncle will not shut up, spills the Major's secret: many travelers have been kidnapped over the last little while.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 1 \u2013 The Inn at the River",
+      "requirements": [
+        "Must state that the secret involved kidnappings of travelers",
+        "Must identify Alexia as the one who revealed it"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Bayard ultimately do with the dagger in the drow-empire campaign, according to his character record?",
+      "answer": "Bayard takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic. He describes this acceptance as pragmatism.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic. [ch 052 / 052.05; ch 052 / 052.06]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 52",
+      "requirements": [
+        "Must mention Bayard becoming guardian of the dagger",
+        "Must reference The Knights of the Dagger as the organization he establishes"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: What does Walter Caskbow know about the organized nature of the zombie attacks near the Temple of Mort? Consider only what Walter witnessed at the Inn at the River in chapter 1.",
+      "answer": "Based on the source, Walter Caskbow's involvement was limited to ejecting the party from the Inn for boorish behaviour. He was not present during the boat ride with Alexia, did not witness the zombie attack, and therefore would not know about the zombies being organized or trained. The source does not establish any knowledge Walter has beyond his objection to the Triton's conduct at the inn.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "At 17:00 the heroes are thrown out of the Inn at the River by an irate Walter Caskbow, who mutters that in the famous orc metropolis of Fhuu this would never have happened. Triton, Dimitrov, Reepicheep, and Boradoon end up on the docks of the Tlerowth River. There they meet Alexia Boulderdown, a woman with a long silver mohawk, black eyes, rough pink skin, an overweight build and a sharp, attractive face, who squints whenever she talks as if the sun on the river has hurt her eyes.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 1 \u2013 The Inn at the River",
+      "requirements": [
+        "Must acknowledge that Walter was not present for the boat ride or zombie attack",
+        "Must not attribute knowledge of organized zombies to Walter without source support"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "Bayard is considering whether to trust Boris Boulderdown's information about the Temple of Mort. What can Bayard actually know from his own experience in chapter 1, and what remains uncertain?",
+      "answer": "Bayard directly experienced the zombie attack on the boat and saw that the zombies were organized\u2014Boradoon realized someone had trained them. However, Bayard's knowledge of the Temple of Mort comes secondhand: Boris volunteered that the temple has plenty of dead bodies, but Bayard did not verify this himself. The source does not establish whether Bayard independently confirmed Boris's claims about the temple.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "Boradoon realises this is why his contacts sent him here. Recovering from the haze of his terror, he sees that the zombies were far more organised than mindless beasts should be: someone had trained them, someone had targeted the party, and that somebody had to be a necromancer. The Triton jumps into the water to search for a hidden lair and finds nothing \u2014 no fish, and no sign of dead travelers of wealth. Boradoon remembers the journal and its reference to the temple of Mort, and Boris volunteers that the temple has plenty of dead bodies.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 1 \u2013 The Inn at the River",
+      "requirements": [
+        "Must distinguish between what Bayard witnessed directly (zombie attack) and what was reported to him (Boris's temple claims)",
+        "Must not assert that Bayard independently verified Boris's information"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard has just learned that an ally proposed using civilian slaves as a diversion, despite warnings this would cause slaughter. The party camps nearby. Speak as Bayard addressing the party about whether to accept this plan.",
+      "answer": "I know what war demands and I have made hard choices before, but if we trade their lives for ours without even trying another way, then what glory are we chasing? We ride at dawn\u2014I will not sit here and call a massacre strategic when better options remain untried.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl's conquest in exchange for protecting his own plane. [ch 026 / 026.04; ch 027 / 027.04]",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Bayard's tension between protective convictions and willingness to compromise",
+        "Must be in first person as Bayard only, with no stage directions or third-person narration",
+        "Must not reference events beyond what the source establishes about his character"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard's party is planning an assault on an enemy castle. A scout suggests using disguise and ranged bows for stealth. Speak as Bayard responding to this suggestion.",
+      "answer": "Bows are for cowards who never look their enemy in the eye, and I will not slink through shadows like some back-alley thief. We march to the gate, announce ourselves, and let them see what true courage looks like coming for them.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Bayard's principled rejection of bows and disguises in favour of open confrontation",
+        "Must be entirely first-person dialogue with no stage directions or narration",
+        "Must not reference specific campaign events not established in the source"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard has just witnessed the violent aftermath of a liberation he helped orchestrate\u2014civilians are suffering because of the fighting. Speak as Bayard reflecting aloud on what happened.",
+      "answer": "We won, and I cannot look at these ruins and call it victory. Every freed soul deserves more than ashes and rubble to call home\u2014if this is what my glory buys, then I have been chasing the wrong thing all along.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "He can reconsider his decisions: liberation's violent aftermath troubles him, and he later treats helping the gnomes as an opportunity for redemption. [ch 022 / 022.03; ch 040 / 040.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Bayard's troubled reaction to liberation's violent aftermath",
+        "Must be entirely first-person dialogue with no stage directions or narration",
+        "Must not quote directly from the source text"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Bayard's party encountered a drow refugee seeking asylum during their campaign, how might Bayard respond given his established beliefs? Propose one possible reaction as GM.",
+      "answer": "Hypothetically, Bayard would likely extend protection to the drow refugee, consistent with his belief that even the Drow can be redeemed and his pattern of risking himself for civilians. However, other party members or political allies might pressure him, creating tension between his protective convictions and the campaign's broader conflicts\u2014especially if sheltering the refugee jeopardizes relationships with non-drow authorities he has negotiated with.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl's conquest in exchange for protecting his own plane. [ch 026 / 026.04; ch 027 / 027.04]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the proposed reaction in Bayard's established belief that Drow can be redeemed",
+        "Must acknowledge potential tension with his demonstrated willingness to compromise"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if a rival paladin publicly shamed Bayard for prioritizing pragmatism over honour during a failed rescue, what might be a plausible consequence for Bayard's behaviour in subsequent encounters? Propose one as GM.",
+      "answer": "Hypothetically, Bayard might double down on conspicuous displays of courage\u2014perhaps insisting on frontal assaults or refusing retreats\u2014not because his values shifted, but because his desire for public recognition and personal glory would make the shame sting. His existing tendency to seek fame could amplify rather than correct his pragmatism, creating a cycle where he takes increasingly reckless risks to rebuild the reputation the shaming damaged.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must connect the proposed consequence to Bayard's established values of glory and public recognition",
+        "Must not present the scenario as an actual campaign event"
+      ]
+    }
+  ]
+}

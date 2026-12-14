@@ -1,0 +1,127 @@
+
+============================================================
+  Results for: "Phandalin KP motivation goals wants why character"
+  Wing: prep
+============================================================
+
+  [1] prep / party
+      Source: fold_in.md
+      Match:  cosine_sim=0.567  bm25=2.027
+
+      # The Town That Always Knew — Fold-In
+      
+      **Status:** staging, not canon. Nothing here enters the grounding docs or the palace without a
+      release pass. Source adventure: `notes/The Town That Always Knew - A Claudien Adventure in
+      Phandalin.md`. Written against campaign state as of **ch47**.
+      
+      ---
+      
+      ## GM decisions taken (2026-08-20)
+      
+      | Decision | Ruling |
+      |---|---|
+      | **Placement** | Not a three-session arc. Phandalin becomes a **recurring home-front story that advances slowly, offstage, between other arcs.** Leilon and everything else proceed on schedule. |
+      | **KP binding** | **Loose — provenance only.** KP built the model, Aletra placed it in Bob's reach, Bob owns the production. Revealed in Act IV via the prompt book, not before. Protects the Bimble Nackle irony trap. |
+
+  --------------------------------------------------------
+  [2] prep / party
+      Source: halia_thornton_strategy.md
+      Match:  cosine_sim=0.565  bm25=1.308
+
+      has noticed and sat on it for a year, that is a colder character than the rest of this doc implies.
+      
+      3. **Does the party know she is Zhentarim?** I found nothing in the bible, summaries or grounding docs — she is listed as "Neutral" in `campaign_state.md` and covert everywhere else. If that is right, the reveal is unspent and it should probably be *her* choosing to disclose it, not them catching her.
+      
+      4. **How large is "a startling amount of Phandalin"?** Needs a number before anyone opens the book. My instinct is that it should be shocking but not absurd — enough that the town would be angry, not so much that the town is already hers. A third of the registered claims feels right; a majority makes the last 48 chapters read differently in retrospect.
+
+  --------------------------------------------------------
+  [3] prep / npcs
+      Source: linene-graywind-motivation.md
+      Match:  cosine_sim=0.624  bm25=0.104
+
+      manufacturer and retailer**, using the only source of capital and momentum in Phandalin — the party.
+      
+      > **Confidence:** this is *inference*, not established canon. It is well-supported by her canonical behavior and contradicted by nothing, but she has never stated it. Treat it as a strong working read that the table can confirm or overturn.
+      
+      ---
+      
+      ## The three ch46 moves are one plan `[CANON behavior, inferred motive]`
+
+  --------------------------------------------------------
+  [4] prep / general
+      Source: 20261103-valphine-log.md
+      Match:  cosine_sim=0.56  bm25=0.135
+
+      our names, and planar residue on the writing. Ask who requested each convenience.
+      
+      ---
+      
+      ## Phandalin
+      
+      Vukradin is mayor and may call an election. He has not. Harbin is handling daily business. Cryovain's treasure is still fused into one lump under Ser Kaelen's care, with something planar in it, a Crown claim, our proposed share, and Linene's committee waiting on the rest. Neverember also charged us with protecting Phandalin, and Leilon is not a substitute.
+      
+      ---
+      
+      ## Errands and Offers
+
+  --------------------------------------------------------
+  [5] prep / party
+      Source: halia_thornton_strategy.md
+      Match:  cosine_sim=0.577  bm25=0.08
+
+      ow this so you can give it weight when the party stumbles near it — not so you can steer them there.
+      
+      1. **Ask who owns Phandalin.** One question, no roll, no combat. It is the whole thing. Anyone with standing on the Privy Council can ask for a registry accounting, and **Vukradin has that standing and has had it since ch16.**
+      
+      2. **Let Linene ask it.** The party is not in town, and their most load-bearing non-combat NPC is already chairing the subcommittee that needs the answer. Linene asking is better than the party asking — it is procedural, it is her actual job, and it cannot be read as an attack. It also puts Linene in danger, which is the cost.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / prep
+      Source: scene-05p-the-short-ride-east.md
+      Theme:  similarity=0.56  generated_by=unknown
+
+      who's in it|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1f,drawer_prep_prep_4b238cd656235d91b98a8d5b,drawer_prep_prep_bddcf6ec10849853cea0152f
+      beats, in order|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1f,drawer_prep_prep_4b238cd656235d91b98a8d5b,drawer_prep_prep_bddcf6ec10849853cea0152f
+      lines for likely questions|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1
+
+  ────────────────────────────────────────────────────────
+  [2] prep / party
+      Source: The Town That Always Knew - A Claudien Adventure in Phandalin.md
+      Theme:  similarity=0.522  generated_by=unknown
+
+      the town that always knew|Bob;Claudien;Phandalin;Vukradin;Adventure|2026-11-02:L1-L9|→drawer_prep_party_898b765b730487ef6958cb7c,drawer_prep_party_92b3a82030d843feb948c3ff,drawer_prep_party_5e8173749a481e894f1e57e8
+      a claudien adventure in phandalin|Bob;Claudien;Phandalin;Vukradin;Adventure|2026-11-02:L1-L9|→drawer_prep_party_898b765b730487ef6958cb7c,drawer_prep_party_92b3a82030d843feb948c3ff,drawer_prep_party_5e8173749a481e894f1e57e8
+      adventure at a glance|Bob;Claudien;Phandalin;Vukradin;Adventur
+
+  ────────────────────────────────────────────────────────
+  [3] prep / prep
+      Source: scene-07p-quiet-phandalin.md
+      Theme:  similarity=0.507  generated_by=unknown
+
+      pushed on their thread|Quiet;Phandalin;Coster;Brin;Giles|2026-11-05:L1-L7|→drawer_prep_prep_e22df75de53db7a7ce7496c3,drawer_prep_prep_0d72da96885bbeef742f2bb2,drawer_prep_prep_177b9fb3d7a7192e36353a15
+      scene 7p — quiet phandalin (usual roleplay)|Quiet;Phandalin;Coster;Brin;Giles|2026-11-05:L1-L7|→drawer_prep_prep_e22df75de53db7a7ce7496c3,drawer_prep_prep_0d72da96885bbeef742f2bb2,drawer_prep_prep_177b9fb3d7a7192e36353a15
+      "The bathrobes are selling. People want to be blessed and warm at the same ti
+
+  ────────────────────────────────────────────────────────
+  [4] prep / npcs
+      Source: linene-graywind-motivation.md
+      Theme:  similarity=0.506  generated_by=unknown
+
+      wrote the counting house letter|Phandalin;Linene;Elara;Neverwinter;Brewbarry|2026-08-31:L1-L12|→drawer_prep_npcs_e902dc2168248f393acb1771,drawer_prep_npcs_111516dcd218e22dc55b5557,drawer_prep_npcs_daa819199d8046d364a1869e
+      linene graywind — what she actually wants (overlay)|Phandalin;Linene;Elara;Neverwinter;Brewbarry|2026-08-31:L1-L12|→drawer_prep_npcs_e902dc2168248f393acb1771,drawer_prep_npcs_111516dcd218e22dc55b5557,drawer_prep_npcs_daa819199d8046d364a1869e
+      the one-line read|Phandalin;Linene;E
+
+  ────────────────────────────────────────────────────────
+  [5] prep / party
+      Source: campaign_calendar.md
+      Theme:  similarity=0.489  generated_by=unknown
+
+      notes|Phandalin;Mirtul;Travel;Lodge;Forest|2026-10-30:L1-L17|→drawer_prep_party_75e8def8941d3e58c40f66ad,drawer_prep_party_990b048616f38e9a8af1e99c,drawer_prep_party_6ba570ec1ff8896696959071
+
+  ────────────────────────────────────────────────────────
+

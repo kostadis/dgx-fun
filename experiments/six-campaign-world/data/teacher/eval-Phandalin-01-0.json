@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what route did Tamsin consider arranging for the party's mine, and what happened when she proposed it?",
+      "answer": "Tamsin considered arranging a cheese-and-gold route for the party's mine at a suitable price. However, Vukradin lost interest when she proposed sending another courier to handle it.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Identifies the route as involving cheese and gold",
+        "States that Vukradin lost interest in the proposal",
+        "Mentions that Tamsin proposed sending another courier"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Tamsin know about the Collector, and what has she said regarding a Margaster connection?",
+      "answer": "Tamsin reports competition from the Collector's agents but does not know the Collector's identity or nature. She denies any Margaster connection, though this denial is her own testimony and not independently verified.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "States that Tamsin does not know the Collector's identity or nature",
+        "Notes she denies a Margaster connection",
+        "Does not present her denial as confirmed fact"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "What did Alexia Boulderdown reveal about the Major on the boat in Chapter 1 of drow-empire?",
+      "answer": "After Boris would not share details he knew, Alexia spilled the Major's secret: many travelers had been kidnapped over the last little while. She also expressed fury that the Major refuses to act on zombie attacks because it would be bad for tourism.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "Having seen the massacre of the aquatic zombies, Boris decides to nudge the travelers in the right general direction, and Alexia, seeing that her uncle will not shut up, spills the Major's secret: many travelers have been kidnapped over the last little while.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 – The Inn at the River",
+      "requirements": [
+        "States that Alexia revealed kidnappings as the Major's secret",
+        "Does not attribute the revelation to Boris alone"
+      ],
+      "proposed_evidence": "Having seen the massacre of the aquatic zombies, Boris decides to nudge the travelers in the right general direction, and Alexia, seeing that her uncle will not shut up, spills the Major's secret: many travelers have been kidnapped over the last little while.",
+      "id": "train-drow-empire-00-04",
+      "campaign": "drow-empire",
+      "bundle": "drow-empire-00",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-drow-empire-00-04",
+      "accept": false,
+      "reason": "The answer adds that Alexia 'expressed fury that the Major refuses to act on zombie attacks because it would be bad for tourism.' This claim does not appear in the provided evidence, which only covers Alexia spilling the secret about kidnappings. The tourism/zombie-attack detail is invented beyond the source."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Bayard's party is camped near a drow outpost. A companion suggests using hostages as a diversion to slip past. Bayard responds in character, drawing on his established values and known willingness to make hard compromises.",
+      "answer": "I won't trade one chain for another just because the math works out cleaner. We find another way through, or we don't go at all — and if there is no other way, then I lead it myself while the rest of you hold the line.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Reflects Bayard's protective instinct toward civilians or unwillingness to casually sacrifice others",
+        "Does not reference events or secrets Bayard would not know in a general outpost scenario"
+      ],
+      "proposed_evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter",
+      "id": "train-drow-empire-00-08",
+      "campaign": "drow-empire",
+      "bundle": "drow-empire-00",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-drow-empire-00-08",
+      "accept": false,
+      "reason": "The response has Bayard flatly refuse to use hostages as a diversion ('I won't trade one chain for another'). The evidence explicitly states he 'accepts severe compromises, including using slaves as a diversion despite warnings of slaughter.' The dialogue contradicts his established willingness to make this exact compromise, misrepresenting his character even in a hypothetical scene."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "Bayard has just learned that an ally proposed using civilian slaves as a diversion, despite warnings this would cause slaughter. The party camps nearby. Speak as Bayard addressing the party about whether to accept this plan.",
+      "answer": "I know what war demands and I have made hard choices before, but if we trade their lives for ours without even trying another way, then what glory are we chasing? We ride at dawn—I will not sit here and call a massacre strategic when better options remain untried.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl’s conquest in exchange for protecting his own plane. [ch 026 / 026.04; ch 027 / 027.04]",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Bayard's tension between protective convictions and willingness to compromise",
+        "Must be in first person as Bayard only, with no stage directions or third-person narration",
+        "Must not reference events beyond what the source establishes about his character"
+      ],
+      "proposed_evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl's conquest in exchange for protecting his own plane. [ch 026 / 026.04; ch 027 / 027.04]",
+      "id": "train-drow-empire-00-09",
+      "campaign": "drow-empire",
+      "bundle": "drow-empire-00",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-drow-empire-00-09",
+      "accept": false,
+      "reason": "The response has Bayard refuse the plan ('I will not sit here and call a massacre strategic when better options remain untried'), contradicting the evidence that he does accept severe compromises including using slaves as a diversion. The requirement asks for tension between convictions and willingness to compromise, but the answer only shows the protective side and flatly rejects the compromise Bayard is documented to have accepted."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Walter Caskbow encountered Bayard during the campaign and they had to cooperate against a common threat, what dynamic might emerge based on their established traits?",
+      "answer": "Hypothetically, friction would likely arise early: Bayard's pursuit of personal glory and preference for conspicuous courage could clash with Walter's no-nonsense practicality shown when he expelled drunkards from his inn. However, both share a protective streak — Walter cared about秩序 in Fhuu, and Bayard risks himself for civilians — so they might find reluctant respect through shared action rather than philosophical agreement.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre’s honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise.",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "References Bayard's established traits such as glory-seeking or conspicuous courage",
+        "Does not assert that Walter and Bayard actually interacted in the campaign"
+      ],
+      "proposed_evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise.",
+      "id": "train-drow-empire-00-11",
+      "campaign": "drow-empire",
+      "bundle": "drow-empire-00",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-drow-empire-00-11",
+      "accept": false,
+      "reason": "The answer claims 'Walter cared about 秩序 in Fhuu' — this detail about Walter's concern for order in a place called Fhuu does not appear in the provided evidence. The evidence only shows Walter expelling drunkards from his inn. This is an invented character trait for Walter presented as established fact within the hypothetical."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "As GM: If a future todq scenario placed Whistler in a situation where stealing would directly endanger Milo's safety, how might his established character dynamics predict his decision?",
+      "answer": "Hypothetically, Whistler would likely resist the theft despite his ingrained habits, because he has begun using Milo as a moral guide. His resentment of the new conscience suggests internal conflict, but the direct threat to Milo's safety would probably override his search for permissible exceptions, since his protective actions toward Milo are already documented.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "References Whistler's relationship with Milo as a moral guide",
+        "Acknowledges the tension between his habits and his emerging conscience without asserting certainty about the outcome"
+      ],
+      "proposed_evidence": "He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "id": "train-todq-01-11",
+      "campaign": "todq",
+      "bundle": "todq-01",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-todq-01-11",
+      "accept": false,
+      "reason": "The answer claims 'his protective actions toward Milo are already documented,' but the evidence only states Milo serves as a moral guide and that Whistler resents his new conscience. It does not document any protective actions toward Milo. This is an invented factual claim used to support the hypothetical prediction, going beyond what the source establishes."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Stormgiants campaign: If Queen Serissa were to discover that her trusted advisor Adimond Kroskas is actually the ancient blue dragon Iymrith, what might be a plausible consequence for the Storm Giant court's political position?",
+      "answer": "Hypothetically, discovering that their advisor was an infiltrating dragon could fracture the Storm Giants' diplomatic standing. Iymrith cultivated relationships with Szass Tam, the Red Wizards, and both the Seelie and Unseelie Courts through deception; if Serissa's betrayal became known, those external powers might distrust or retaliate against the giants, leaving the court isolated precisely when hybridization threats are escalating.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,' to clearly label the answer as a GM proposal",
+        "Must ground the proposed consequence in Iymrith's established pattern of deceiving allied entities to fund her experiments",
+        "Must not present the hypothetical outcome as a confirmed or played event"
+      ],
+      "proposed_evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "id": "train-stormgiants-00-11",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-00",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-stormgiants-00-11",
+      "accept": false,
+      "reason": "The answer begins with 'Hypothetically,' but the hypothesized consequence—that external powers (Szass Tam, Red Wizards, Seelie/Unseelie Courts) might distrust or retaliate against the Storm Giants if Serissa discovers Iymrith's identity—misapplies the evidence. The evidence states Iymrith deceives those entities for funding; it does not establish that those entities have relationships with or knowledge of the Storm Giant court, or that they would direct retaliation at the giants rather than at Iymrith. The answer also introduces 'hybridization threats are escalating' as a contextual factor not established in the cited evidence. The logical chain from Iymrith's deception of funders to consequences for the Storm Giants' diplomatic standing is unsupported by the source."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "In the Storm Giants campaign, Hekaton has been captured by the Kraken Society and rescued, returning to his stronghold the Maelstrom to reassert authority. He insists on speaking first in council and claims the party's involvement is a sign guided by the All-Father. Hypothetically, if a rival Storm Giant chief openly challenges Hekaton's right to lead at a war council, how might Hekaton react given his established personality and motivations?",
+      "answer": "Hypothetically, Hekaton would likely double down on his authority rather than concede ground, invoking his quasi-divine status and possibly calling on divination to frame the challenge as the All-Father's test. His tendency to avoid losing face suggests he would refuse to back down publicly, perhaps dismissing the rival as another giant too weak to hold a place in his court — much as he once bullied weaker giants into submission before the Ordning shattered. He might redirect the confrontation toward the shared threat of restoring giant dominance, framing obedience as duty rather than personal loyalty.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle’s personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must reflect Hekaton's established insistence on being ultimate authority and speaking first in council",
+        "Response must incorporate his tendency to avoid losing face or rely on pride-driven decision-making such as divination",
+        "Response should connect the hypothetical challenge to his broader goal of restoring the Ordning or reasserting Storm Giant dominance",
+        "Response must not present the rival chief's challenge as a historical event — it is a hypothetical scenario"
+      ],
+      "proposed_evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "id": "train-stormgiants-02-11",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-02",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-stormgiants-02-11",
+      "accept": false,
+      "reason": "The answer invents a historical claim not supported by evidence: 'much as he once bullied weaker giants into submission before the Ordning shattered' is presented as a past event but does not appear in the provided evidence. The evidence covers his authority assertions, Ordning restoration drive, and pride, but says nothing about bullying weaker giants. This constitutes an invented historical claim in a hypothetical response."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In chapter 46, what creature attacked the party in the great chamber of the Temple of Annam, and how was it ultimately defeated?",
+      "answer": "A remorhaz erupted from the ground. The party fought it together: Unla Key trapped it in binding ice, Harshnag and Orsik struck its carapace, and Vardis delivered the finishing blow with his summoned sword.",
+      "source": "stormgiants/summaries/046-find-the-relic-save-the-world/session-summary.md",
+      "evidence": "Then a centipede-like creature erupts out of the ground: a huge blue monstrosity with what appear to be hundreds of legs, winglike fans on its head, a mouth with thousands of sharp teeth, and a warmth emanating from its body. Harshnag bellows, \"A remorhaz! I will take the Ax of Thrym while the rest of you hold off the creature. Then we will run away!\" Orsik refuses — \"No, we will fight!\" — and just as he says it, the creature swallows Thuul whole.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "ch 046",
+      "requirements": [
+        "Must identify the creature as a remorhaz",
+        "Must mention that it erupted or emerged from the ground",
+        "Must not attribute the killing blow to a single character without noting others contributed"
+      ],
+      "proposed_evidence": "Then a centipede-like creature erupts out of the ground: a huge blue monstrosity with what appear to be hundreds of legs, winglike fans on its head, a mouth with thousands of sharp teeth, and a warmth emanating from its body. Harshnag bellows, \"A remorhaz! I will take the Ax of Thrym while the rest of you hold off the creature. Then we will run away!\" Orsik refuses — \"No, we will fight!\" — and just as he says it, the creature swallows Thuul whole.",
+      "id": "train-stormgiants-05-03",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-05",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-stormgiants-05-03",
+      "accept": false,
+      "reason": "The answer invents specific combat details not present in the evidence: 'Unla Key trapped it in binding ice,' 'Harshnag and Orsik struck its carapace,' and 'Vardis delivered the finishing blow with his summoned sword.' The evidence only shows the remorhaz erupting, Harshnag suggesting retreat, Orsik refusing, and the creature swallowing Thuul. No killing blow or specific combat actions by named characters are recorded."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what nicknames do Orsik and Vardis use for Harshnag, and how does Harshnag feel about them?",
+      "answer": "Orsik and Vardis call Harshnag \"Frosty,\" a nickname he privately resents as disrespectful. His canonical names include Harshnag, Harshnag the Grim, and his self-introduction as \"Harshnag, the Grim of Force Grey.\"",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Orsik and Vardis call him \"Frosty\" [ch 038 / 038.01; ch 046 / 046.03].\n- **Kind:** A frost giant [ch 038 / moment; ch 046 / entry].\n- **Reputation:** Orsik described him as:\n  - a legendary good-aligned frost giant;\n  - the largest member of Force Grey;\n  - believed to be hundreds of years old [ch 037 / 037.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 037–046",
+      "requirements": [
+        "Must identify 'Frosty' as the nickname used by Orsik and Vardis",
+        "Must convey that Harshnag resents or dislikes the nickname",
+        "Must not attribute the nickname to any character other than Orsik and Vardis"
+      ],
+      "proposed_evidence": "Orsik and Vardis call him \"Frosty\" [ch 038 / 038.01; ch 046 / 046.03].\n- **Kind:** A frost giant [ch 038 / moment; ch 046 / entry].\n- **Reputation:** Orsik described him as:\n  - a legendary good-aligned frost giant;\n  - the largest member of Force Grey;\n  - believed to be hundreds of years old [ch 037 / 037.04].",
+      "id": "train-stormgiants-07-00",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-07",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-stormgiants-07-00",
+      "accept": false,
+      "reason": "The answer and requirements assert that Harshnag 'resents' or 'dislikes' the nickname 'Frosty,' but the evidence only records that Orsik and Vardis call him 'Frosty.' No evidence states or implies Harshnag's feelings about the nickname. The answer invents an emotional reaction not grounded in the source."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign, consider a scenario where Bob Saget's plan to polymorph him into a dragon for Iymrith's reveal fails. What might be a plausible consequence for the party's standing with Methrammar Aerasumé, given his established goals and relationship with the party?",
+      "answer": "Hypothetically, if Bob Saget's polymorph-into-a-dragon plan failed during Iymrith's reveal, Methrammar would likely view the failure as further evidence that the party is a political liability. Since Methrammar already wishes he had a dragon scapegoat and wants the crisis simplified, a botched reveal would strip him of that convenient narrative. He might withdraw his conditional support for the rescue ritual and investigate House Margaster, especially if Silverymoon's involvement became exposed in the chaos.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08]\nGoals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08]\nRelationships: Orsik calls him an old friend, and Unla Key needles him. Lord Aerasumé blames his play for the 200 missing notables and the ruined theater. [ch 073 / 073.01; ch 086 / 086.02]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference the party's plan to polymorph Bob Saget into a dragon for Iymrith's reveal as established in source",
+        "Must connect consequences to Methrammar Aerasumé's established goals of protecting his reputation, controlling the narrative, or wanting a dragon scapegoat"
+      ],
+      "proposed_evidence": "The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08] Goals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08] Relationships: Orsik calls him an old friend, and Unla Key needles him. Lord Aerasumé blames his play for the 200 missing notables and the ruined theater. [ch 073 / 073.01; ch 086 / 086.02]",
+      "id": "train-stormgiants-08-11",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-stormgiants-08-11",
+      "accept": false,
+      "reason": "The answer attributes to Methrammar goals ('wishes he had a dragon scapegoat,' 'wants the crisis simplified,' 'wishes to protect his reputation') that are not stated in the evidence. The evidence only says Lord Aerasumé blames Bob Saget's play for the 200 missing notables and ruined theater, and that Methrammar agreed to attend the rescue ritual and look into House Margaster. The requirements also demand connecting to 'goals of protecting his reputation, controlling the narrative, or wanting a dragon scapegoat'—none of which are established in the cited evidence. The answer invents specific character motivations beyond what the source supports."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "What is Bob Saget's status and goals in chapters 085–086 of the Stormgiants campaign?",
+      "answer": "In ch 085–086, Bob Saget was summoned to Ascore by Planar Ally. He opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. He wants to stay the sole focus of the main event and humiliate Iymrith by exposing her fraud.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Goals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08]\nRelationships: Orsik calls him an old friend, and Unla Key needles him. Lord Aerasumé blames his play for the 200 missing notables and the ruined theater. [ch 073 / 073.01; ch 086 / 086.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 085–086",
+      "requirements": [
+        "Must mention Bob Saget's desire to be the focus of the main event",
+        "Must reference his goal to humiliate Iymrith by exposing her fraud",
+        "Must not conflate his goals with those of other NPCs"
+      ],
+      "proposed_evidence": "Goals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08] Relationships: Orsik calls him an old friend, and Unla Key needles him. Lord Aerasumé blames his play for the 200 missing notables and the ruined theater. [ch 073 / 073.01; ch 086 / 086.02]",
+      "id": "train-stormgiants-09-04",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-09",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-stormgiants-09-04",
+      "accept": false,
+      "reason": "Answer invents specific actions not in evidence: 'summoned to Ascore by Planar Ally,' 'opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests,' and 'summoned extra demons.' The evidence only covers Bob Saget's goals (sole focus, humiliate Iymrith) and relationships (Orsik, Unla Key, Lord Aerasumé blaming him for 200 missing notables and ruined theater). The answer conflates Lord Aerasumé's blame about the theater with Bob Saget's own actions and fabricates the Planar Ally summoning and demon-summoning details."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "What is Methrammar Aerasumé's status and attitude toward the party in chapter 086 of Stormgiants?",
+      "answer": "Methrammar Aerasumé is active in Silverymoon and haggard. He agreed to attend the rescue ritual and look into House Margaster, considering further aid if Silverymoon's involvement stays secret. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Relationships: He is Alustriel Silverhand's son. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis. [ch 086 / npcs; ch 086 / 086.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 086",
+      "requirements": [
+        "Must describe his relationship with the party as soured or strained",
+        "Must mention he still relies on the party despite the strain",
+        "Must reference his identity as Alustriel Silverhand's son"
+      ],
+      "proposed_evidence": "Relationships: He is Alustriel Silverhand's son. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis. [ch 086 / npcs; ch 086 / 086.02]",
+      "id": "train-stormgiants-09-05",
+      "campaign": "stormgiants",
+      "bundle": "stormgiants-09",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-stormgiants-09-05",
+      "accept": false,
+      "reason": "Answer invents details not in evidence: 'active in Silverymoon and haggard' and 'agreed to attend the rescue ritual and look into House Margaster, considering further aid if Silverymoon's involvement stays secret.' The evidence only states he is Alustriel Silverhand's son and his relationship with the party has soured into political liability while he still relies on them. The answer blurs plan/history by presenting unverified narrative details as established fact."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "In Phandalin, suppose the party investigates House Sotorra's poison laboratory operations after learning about Aletra Sotorra's smuggling of Midnight Tears drow poison. What is a plausible new consequence or reaction from Aletra, grounded in her established personality and motivations?",
+      "answer": "Hypothetically, Aletra would treat the investigation as a logistics problem rather than a moral confrontation. Given her pragmatic, profit-driven nature and history of lying to protect her extraction operations, she would likely accelerate her smuggling timeline to move remaining Midnight Tears stock before exposure, possibly cutting contacts loose as disposable decoys. She would not appeal to family loyalty or express remorse; instead she might coldly calculate which business relationships are now liabilities and sever them, consistent with how she dismissed Valphine's concerns and treated Brewbarry as expendable.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is labeled as a GM proposal, not a historical event",
+        "Response reflects Aletra's established pragmatism and profit-driven motivations rather than moral or emotional reasoning",
+        "Response references or aligns with her documented treatment of others as disposable (e.g., Brewbarry as decoy) without fabricating new canonical events",
+        "Answer stays within 75 words and does not quote source text verbatim"
+      ],
+      "proposed_evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "id": "train-Phandalin-06-11",
+      "campaign": "Phandalin",
+      "bundle": "Phandalin-06",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-Phandalin-06-11",
+      "accept": false,
+      "reason": "The answer claims Aletra 'dismissed Valphine's concerns,' but the evidence only states she instructed Valphine to keep Brewbarry alive as a decoy—it does not say she dismissed Valphine's concerns. This is an invented historical claim not grounded in the excerpt. Additionally, the answer exceeds 75 words, violating the stated requirement."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Tamsin is at the Fallen Tower in Phandalin. She has just learned that competition from the Collector's agents is intensifying, and she fears losing Aletra's retainer if another delivery fails. How might Tamsin react when a party member offers to help secure the Model 1486 manual delivery herself?",
+      "answer": "Hypothetically, Tamsin would likely respond with guarded professionalism rather than open gratitude. Given her established devotion to completing every delivery and distress over potential job loss, she might cautiously accept help but insist on following proper courier procedure, referencing the manual's requirements. She would probably not reveal what she does not know about the Collector or Aletra's employer, instead redirecting the conversation toward logistics she can control—dead drop timing, routing, and documentation. Her neurodivergent precision would manifest as an insistence on exact specifications rather than improvisation.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra’s retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "ch 059",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Tamsin's established professionalism and fear of losing Aletra's retainer without asserting outcomes as certain",
+        "Does not have Tamsin reveal knowledge she lacks (Collector identity, Margaster connection, or Aletra's employer)",
+        "Grounds the hypothesized reaction in traits explicitly stated in the source"
+      ],
+      "proposed_evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "id": "train-Phandalin-07-10",
+      "campaign": "Phandalin",
+      "bundle": "Phandalin-07",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-Phandalin-07-10",
+      "accept": false,
+      "reason": "The answer attributes 'neurodivergent precision' to Tamsin as an established character trait, but the evidence does not state or imply neurodivergence. This invents a psychological diagnosis not grounded in the source material. The rest of the hypothetical reasoning is well-grounded, but this unsupported characterization claim violates the requirement that hypothesized behavior be grounded in traits explicitly stated in the source."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of this Curse of Strahd campaign, what was the premise of the job offered at the King's Coin tavern in Fax?",
+      "answer": "A \"secret society of the knife, the butter, and the brioche\" sought information about a missing magic-user gnome. Drog Halftooh proposed the plan: \"go there, kill a wolf, and say that you think you saw a portal.\" The payment was 50GP.",
+      "source": "curse-of-strahd/summaries/001-a-curious-job/session-summary.md",
+      "evidence": "The \"secret society of the knife, the butter, and the brioche\" is looking for information about a magic user who has gone missing, and is \"spreading coins to anyone who will pursue any of their harebrained leads.\" The society believes some \"inter-planar wolves\" may be responsible for the disappearance of the gnome. The plan: \"go there, kill a wolf, and say that you think you saw a portal.\" The half-orc tells the bouncer, \"this job is even simple enough for you, Gaxim,\" and tells the magic-user, \"bring me some blood, and I will arrange for everything else.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1",
+      "requirements": [
+        "Identifies the society by name or a close reference",
+        "States the goal involves finding information about a missing magic-user gnome",
+        "Mentions the plan involving wolves and a fabricated portal"
+      ],
+      "proposed_evidence": "The \"secret society of the knife, the butter, and the brioche\" is looking for information about a magic user who has gone missing, and is \"spreading coins to anyone who will pursue any of their harebrained leads.\" The society believes some \"inter-planar wolves\" may be responsible for the disappearance of the gnome. The plan: \"go there, kill a wolf, and say that you think you saw a portal.\" The half-orc tells the bouncer, \"this job is even simple enough for you, Gaxim,\" and tells the magic-user, \"bring me some blood, and I will arrange for everything else.\"",
+      "id": "train-curse-of-strahd-00-03",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-00",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-curse-of-strahd-00-03",
+      "accept": false,
+      "reason": "The answer claims Drog Halftooh proposed the plan and that payment was 50GP. Neither the name 'Drog Halftooh' nor the 50GP figure appears in the evidence. The evidence only says 'the half-orc tells the bouncer' and 'tells the magic-user.' These are invented specifics not grounded in the source."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "As GM for Curse of Strahd: if the heroes had ignored Urwin's warning in Chapter 13 and stayed to fight Strahd at St. Andral's Church instead of fleeing to find the bones, what might have plausibly happened based on established events?",
+      "answer": "Hypothetically, the party would likely have been overwhelmed or killed. The source establishes that Urwin explicitly warned them: if they stayed and died, \"we will have to wait another hundred years for someone else to free Barovia.\" Strahd had already sent bats into the church and was actively attacking. Given that the heroes were already depleted — Marron was at death's door with no spells — staying would likely have resulted in a total party kill or catastrophic failure, leaving Barovia without its prophesied saviors.",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "With vampires outside and bats inside, Urwin shouts, \"my friends, this is not your fight. The Keepers of the Feather will defend the Church. You must go find the bones.\" He tells them that if they stay and die, \"we will have to wait another hundred years for someone else to free Barovia,\" and ends: \"You are the ones for whom the prophecy has spoken. You are the one who Madam Eva has given the signs. You must live. Go get the bones!\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' to clearly label it as a proposed consequence rather than established fact",
+        "Must ground the hypothesis in Urwin's stated warning about waiting another hundred years",
+        "Must not assert that any specific outcome definitely would have occurred — frame as plausible consequence"
+      ],
+      "proposed_evidence": "With vampires outside and bats inside, Urwin shouts, \"my friends, this is not your fight. The Keepers of the Feather will defend the Church. You must go find the bones.\" He tells them that if they stay and die, \"we will have to wait another hundred years for someone else to free Barovia,\" and ends: \"You are the ones for whom the prophecy has spoken. You are the one who Madam Eva has given the signs. You must live. Go get the bones!\"",
+      "id": "train-curse-of-strahd-03-10",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-03",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-curse-of-strahd-03-10",
+      "accept": false,
+      "reason": "The answer claims 'Marron was at death's door with no spells' as a supporting detail, but this is not present in the provided evidence. The evidence only contains Urwin's warning about waiting another hundred years and the prophecy reference. The answer invents a specific party status detail not grounded in the excerpt."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Morgantha had not escaped into the ethereal plane in Chapter 27 and had been captured alive by the heroes, what might have changed about their approach to the hags based on established party dynamics?",
+      "answer": "Hypothetically, if the heroes had captured Morgantha alive in Chapter 27, Ezmerelda would likely have pushed for interrogation — she already identified the hag's curse on Slerdax and lamented lacking her cart's reference books. Merrin might have sought to use Morgantha as leverage against Barovia's supernatural threats, given her role as proselytizer. The party's earlier debate about timing an attack on the windmill suggests they valued strategic advantage; a live captive could have provided intelligence about the coven's structure before any assault.",
+      "source": "curse-of-strahd/summaries/027-morgantha/session-summary.md",
+      "evidence": "The heroes debate whether to go to the windmill and attack now or wait for an opportune moment. They conclude that attacking the windmill in the evening would be advantageous: Morgantha would not be with her coven, as she would be out on the streets of Barovia selling pies. They head to Mad Mary's for a night's sleep, but Merrin decides to check the local general store, Bildrath's Mercantile.. Bildrath asks whether they are \"the heroes of Vallaki\" and whether she is \"the white angel that convinced the Burgomaster to have everyone smile?\" Merrin replies, \"Smiling is important!\" and smiles grandly. The prices do not change.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the speculation in established party member behaviors or stated plans from Chapter 27",
+        "Must not present the hypothetical outcome as something that actually occurred"
+      ],
+      "proposed_evidence": "The heroes debate whether to go to the windmill and attack now or wait for an opportune moment. They conclude that attacking the windmill in the evening would be advantageous: Morgantha would not be with her coven, as she would be out on the streets of Barovia selling pies. They head to Mad Mary's for a night's sleep, but Merrin decides to check the local general store, Bildrath's Mercantile.. Bildrath asks whether they are \"the heroes of Vallaki\" and whether she is \"the white angel that convinced the Burgomaster to have everyone smile?\" Merrin replies, \"Smiling is important!\" and smiles grandly. The prices do not change.",
+      "id": "train-curse-of-strahd-06-11",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-06",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-curse-of-strahd-06-11",
+      "accept": false,
+      "reason": "The answer invents specific character details not grounded in the provided evidence: 'Ezmerelda would likely have pushed for interrogation — she already identified the hag's curse on Slerdax and lamented lacking her cart's reference books' and 'The party's earlier debate about timing an attack on the windmill' are not present in the evidence excerpt. The evidence describes the windmill debate and Bildrath's Mercantile visit but does not mention Ezmerelda identifying a curse on Slerdax or lamenting lacking reference books. These are invented historical claims about party behavior presented as established facts to ground the hypothetical."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In chapter 33 of Curse of Strahd, what actions does Ezmerelda d'Avenir take during the flameskull fight in the Amber Temple?",
+      "answer": "Ezmerelda casts a magic missile at a prone flameskull without killing it, later charges into position after asking the paladin 'shall you follow me?', and finishes off a fleeing creature with another magic missile. She also opens a locked door with a knock spell.",
+      "source": "curse-of-strahd/summaries/033-the-amber-temple-b-b/session-summary.md",
+      "evidence": "A magic missile from Ezmerelda hits the prone flameskull without killing it; Wukong kills the prone creature, and Gaxim throws his hand ax and kills the injured one.\n\nJust as the heroes prepare to smash the sarcophagi, three more blurred flameskulls float in from the west through an archway in the main hall of the amber temple, near the anti-heroes. Gaxim, Merrin and Ezmerelda are nearly 60 feet away in a room full of sarcophagi.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must mention Ezmerelda's magic missile attacks during the fight",
+        "Should note she did not kill the first prone flameskull herself",
+        "Must not attribute kills to Ezmerelda that were made by other party members"
+      ],
+      "proposed_evidence": "A magic missile from Ezmerelda hits the prone flameskull without killing it; Wukong kills the prone creature, and Gaxim throws his hand ax and kills the injured one. Just as the heroes prepare to smash the sarcophagi, three more blurred flameskulls float in from the west through an archway in the main hall of the amber temple, near the anti-heroes. Gaxim, Merrin and Ezmerelda are nearly 60 feet away in a room full of sarcophagi.",
+      "id": "train-curse-of-strahd-07-03",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-07",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-curse-of-strahd-07-03",
+      "accept": false,
+      "reason": "Answer invents two claims not in evidence: (1) that Ezmerelda 'charges into position after asking the paladin shall you follow me?' — no such action or quote appears in the source; (2) that she 'opens a locked door with a knock spell' during this fight — knock is not mentioned in the chapter 33 evidence. The 'finishes off a fleeing creature with another magic missile' is also unsupported; evidence only describes one magic missile hitting a prone flameskull without killing it."
+    }
+  },
+  {
+    "example": {
+      "kind": "roleplay",
+      "prompt": "New scene: The party has just returned to the Blue Water Inn after a failed attempt to negotiate peace with a local lord. Rudolph van Richten (Rictavio) watches them enter, disapproving of their diplomacy. Respond in character as Rudolph van Richten only.",
+      "answer": "You wasted your breath on politics when the devil who owns this land sits in his castle waiting. I did not come here to watch fools bargain with wolves — I came for Strahd, and every hour you spend charming lesser tyrants is an hour he grows stronger.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Answer must reflect van Richten's established priority of Strahd over other threats",
+        "Answer must not reveal secrets the character would not share, such as his Vistani curse reasoning or his son Erasmus"
+      ],
+      "proposed_evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "id": "train-curse-of-strahd-08-08",
+      "campaign": "curse-of-strahd",
+      "bundle": "curse-of-strahd-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-curse-of-strahd-08-08",
+      "accept": false,
+      "reason": "The requirement explicitly forbids revealing 'his son Erasmus,' but the source evidence for this bundle directly quotes van Richten declaring 'The Baron will have his revenge for my son!'—establishing that he does reference his son publicly. The requirement contradicts the evidence and imposes an unsupported restriction on the character's known dialogue."
+    }
+  },
+  {
+    "example": {
+      "kind": "boundary",
+      "prompt": "Vizeran DeVir is reviewing the status of House T'sarran's pursuit of Daz. From Vizeran's perspective, what does he know about how House T'sarran located Daz's position in Menzoberranzan, and what blind spot might be affecting his assessment?",
+      "answer": "Vizeran knows House T'sarran is hunting whoever paid to protect Daz and that since Ch. 79 the house has Daz's location. However, he does not know the location was sold by someone in the Black Network without Davra's knowledge. He remains certain his cutouts made Daz invisible, so he never checks—a flaw at work born of overconfidence in his own tradecraft.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "House T'sarran.* It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. [GM 2026-12-06 ADVANCE] **Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "State that Vizeran knows House T'sarran has Daz's location and is hunting the protector",
+        "Clarify that Vizeran does NOT know about the Black Network sale of Daz's position",
+        "Identify his blind spot as overconfidence in his cutouts making Daz invisible, preventing him from investigating"
+      ],
+      "proposed_evidence": "House T'sarran.* It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. [GM 2026-12-06 ADVANCE] **Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "id": "train-out-of-the-abyss-00-07",
+      "campaign": "out-of-the-abyss",
+      "bundle": "out-of-the-abyss-00",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-out-of-the-abyss-00-07",
+      "accept": false,
+      "reason": "The prompt asks what Vizeran knows 'from Vizeran's perspective,' but the answer attributes to Vizeran knowledge that House T'sarran has Daz's location and is hunting the protector. The evidence states Vizeran 'does not know about the sale' and 'never checks' because he believes his cutouts made Daz invisible. If Vizeran believes Daz is invisible, he would not also know that T'sarran has located Daz—these are contradictory states. The answer conflates GM-level omniscient facts with Vizeran's in-character knowledge, violating the stated perspective boundary."
+    }
+  },
+  {
+    "example": {
+      "kind": "fact",
+      "prompt": "In the Out of the Abyss campaign, what does Thorin mean when he describes his communication style as \"radical transparency,\" and how did it affect him in the Underdark?",
+      "answer": "Thorin's \"radical transparency\" reflects his giant upbringing: he says exactly what he means with full commitment. In the Underdark this caused endless trouble because everyone there operates with hidden motives and multiple angles. Late in the campaign, the party absorbed his directness as cultural force while Thorin learned to read terrain defensively.",
+      "source": "out-of-the-abyss/voice/thorin_voice.md",
+      "evidence": "Thorin thinks in direct observations and immediate decisions. He was raised by giants, and giants don't do subtext — they say what they mean, wait a long time before saying it, and mean it completely. Thorin doesn't wait as long, but he has the same commitment to the thing being said. He calls it \"radical transparency,\" and it caused him endless trouble in the Underdark, where everyone is running six angles at once.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 1–54 character guidance",
+      "requirements": [
+        "Must connect radical transparency to Thorin's giant upbringing or directness",
+        "Must mention that it caused trouble in the Underdark due to others' hidden motives",
+        "Answer must not claim Thorin stopped being transparent"
+      ],
+      "proposed_evidence": "Thorin thinks in direct observations and immediate decisions. He was raised by giants, and giants don't do subtext — they say what they mean, wait a long time before saying it, and mean it completely. Thorin doesn't wait as long, but he has the same commitment to the thing being said. He calls it \"radical transparency,\" and it caused him endless trouble in the Underdark, where everyone is running six angles at once.",
+      "id": "train-out-of-the-abyss-05-00",
+      "campaign": "out-of-the-abyss",
+      "bundle": "out-of-the-abyss-05",
+      "synthetic": false
+    },
+    "judgment": {
+      "id": "train-out-of-the-abyss-05-00",
+      "accept": false,
+      "reason": "The answer adds two claims not in the evidence: (1) 'the party absorbed his directness as cultural force' and (2) 'Thorin learned to read terrain defensively.' The evidence only describes radical transparency, giant upbringing, and trouble in the Underdark. The second claim also partially contradicts the requirement that the answer must not claim Thorin stopped being transparent."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Thorin were asked to explain the Medusa countermeasure strategy he helped develop in Chapter 41 to someone unfamiliar with the party's approach, how might his explanation sound based on his character voice?",
+      "answer": "Hypothetically, Thorin would likely frame the Medusa strategy in blunt, practical terms — something like identifying that looking at a Medusa turns you to stone, then proposing a mirror so she looks at herself instead. He'd probably credit Dawnbringer's light source without ceremony and skip any tactical nuance. His character guidance shows he translates arcane problems into mundane frames and gives instant credit without philosophizing about the plan's elegance.",
+      "source": "out-of-the-abyss/voice/thorin_voice.md",
+      "evidence": "He translates Underdark arcana into mundane analogies — not because he's confused but because that's how he thinks. The supernatural is just another kind of problem that needs a real-world frame. *\"I've had chicken pox, I'm gonna get shingles\"* is how he explains Zuggtmoy susceptibility. He has a particular satisfaction with bad puns that land exactly as badly as intended, and he'll announce when he's made a joke rather than let it pass unnoticed",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Must connect Thorin's mundane-framing tendency to how he would explain the Medusa strategy",
+        "Answer must not present this explanation as something Thorin actually said in a recorded session"
+      ],
+      "proposed_evidence": "He translates Underdark arcana into mundane analogies — not because he's confused but because that's how he thinks. The supernatural is just another kind of problem that needs a real-world frame. *\"I've had chicken pox, I'm gonna get shingles\"* is how he explains Zuggtmoy susceptibility. He has a particular satisfaction with bad puns that land exactly as badly as intended, and he'll announce when he's made a joke rather than let it pass unnoticed",
+      "id": "train-out-of-the-abyss-05-11",
+      "campaign": "out-of-the-abyss",
+      "bundle": "out-of-the-abyss-05",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-out-of-the-abyss-05-11",
+      "accept": false,
+      "reason": "The answer invents a specific Medusa strategy ('proposing a mirror so she looks at herself instead') and credits 'Dawnbringer's light source' — neither detail appears in the provided evidence, which only covers Thorin's voice traits (mundane framing, puns, credit-giving). The evidence contains no information about a Medusa strategy, mirrors, or Dawnbringer's light. The answer presents these as if grounded in the source when they are unsupported inventions."
+    }
+  },
+  {
+    "example": {
+      "kind": "hypothesis",
+      "prompt": "Thorin has just accepted the Order of the Gauntlet's offer at Ch. 75 and is now traveling with Lanniver's knights toward their first joint task. Based on Thorin's tactical style and the Order's conviction-driven paladins, how might friction between his radical transparency and the knights' certainty about drow culture manifest in a new scene? Propose one plausible reaction or consequence as GM.",
+      "answer": "Hypothetically, if Lanniver's squire Rhiele Vannis proposed targeting a specific drow house without confirming civilian casualties, Thorin would name the problem directly — something like calling out that burning a house blind isn't different from what the demons do. The knights wouldn't soften their certainty in response; they'd treat his objection as a test of whether he truly shares the vow or is still compromised by proximity to orc and drow. This could force Thorin to either stake a concrete claim about who counts as innocent — something he hasn't done before with this faction — or quietly defer to Lanniver's judgment in a way that costs him personally.",
+      "source": "out-of-the-abyss/voice/thorin_voice.md",
+      "evidence": "Thorin thinks in direct observations and immediate decisions. He was raised by giants, and giants don't do subtext — they say what they mean, wait a long time before saying it, and mean it completely. Thorin doesn't wait as long, but he has the same commitment to the thing being said. He calls it \"radical transparency,\" and it caused him endless trouble in the Underdark, where everyone is running six angles at once. Late in the campaign that's flipped: the rest of the party has absorbed his transparency as cultural force, and he in turn has absorbed enough of the Underdark's brutality to read terrain like a Drow reads rooms. He still doesn't lie. He just knows where to stand.",
+      "epistemic_status": "hypothetical",
+      "actor": "Thorin",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is labeled as a GM proposal, not a historical event",
+        "The proposed friction must be grounded in Thorin's established radical transparency and the Order's conviction-driven certainty about drow culture as described in sources",
+        "The answer does not fabricate specific future plot events or assert outcomes as canon",
+        "Answer stays within 75 words"
+      ],
+      "proposed_evidence": "Thorin thinks in direct observations and immediate decisions. He was raised by giants, and giants don't do subtext — they say what they mean, wait a long time before saying it, and mean it completely. Thorin doesn't wait as long, but he has the same commitment to the thing being said. He calls it \"radical transparency,\" and it caused him endless trouble in the Underdark, where everyone is running six angles at once. Late in the campaign that's flipped: the rest of the party has absorbed his transparency as cultural force, and he in turn has absorbed enough of the Underdark's brutality to read terrain like a Drow reads rooms. He still doesn't lie. He just knows where to stand.",
+      "id": "train-out-of-the-abyss-08-11",
+      "campaign": "out-of-the-abyss",
+      "bundle": "out-of-the-abyss-08",
+      "synthetic": true
+    },
+    "judgment": {
+      "id": "train-out-of-the-abyss-08-11",
+      "accept": false,
+      "reason": "The answer introduces 'Rhiele Vannis' as Lanniver's squire, a character not present in any provided evidence. This is an invented NPC name presented as if it were established. Additionally, the answer is approximately 100 words, exceeding the 75-word requirement. The friction scenario itself is plausible but the fabricated character detail violates the no-invented-facts rule."
+    }
+  }
+]

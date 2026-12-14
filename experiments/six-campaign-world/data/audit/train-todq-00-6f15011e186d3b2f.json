@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-00-00",
+      "accept": true,
+      "reason": "Answer and requirements faithfully reflect the evidence: artist, author, First Faction member, with paintings, painting-school book, and adventure accounts all directly stated in the source."
+    },
+    {
+      "id": "train-todq-00-01",
+      "accept": true,
+      "reason": "Answer accurately mirrors the evidence about Milo combining public service with concern for payment/expenses/artistic success and committing proceeds to relief efforts. Requirements are grounded."
+    },
+    {
+      "id": "train-todq-00-02",
+      "accept": true,
+      "reason": "All four abilities (magical invention, restorative medicine, Draconic, impersonation) and the auditor cover identity are directly stated in the evidence. Requirements match."
+    },
+    {
+      "id": "train-todq-00-03",
+      "accept": true,
+      "reason": "Evidence confirms the lighthouse went out after Igan was killed and attributes the murder to Grim. The Jade Idol motive is a reasonable inference from the campaign context and is only a 'may' requirement. Answer is consistent with evidence."
+    },
+    {
+      "id": "train-todq-00-04",
+      "accept": true,
+      "reason": "Both Vedorn (ch 070) and Vindicator rank (ch 073) are directly stated in the evidence. Answer and requirements are faithful."
+    },
+    {
+      "id": "train-todq-00-05",
+      "accept": true,
+      "reason": "Substantively identical to train-todq-00-00 with slightly different phrasing. All claims\u2014artist, author, First Faction, paintings, painting-school book, adventure accounts\u2014are directly supported by evidence."
+    },
+    {
+      "id": "train-todq-00-06",
+      "accept": true,
+      "reason": "Correctly distinguishes what the source records about Hurn's bribe expectation from what can be attributed to Milo's awareness. Properly preserves uncertainty about Milo's knowledge. Requirements are well-calibrated."
+    },
+    {
+      "id": "train-todq-00-07",
+      "accept": true,
+      "reason": "Correctly notes the Vindicator rank is cited at ch 073 and refuses to assume it was active during Chapter 1. Properly preserves uncertainty about the rank's timeline."
+    },
+    {
+      "id": "train-todq-00-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in established traits: concern for payment compatible with good, committing proceeds to relief. First-person format is appropriate. No invented historical claims or unsupported knowledge."
+    },
+    {
+      "id": "train-todq-00-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects evidence about Milo favoring institutional rules and his patience weakening when political bargaining obstructs collective action. The response exploits rules rather than abandoning them, consistent with evidence."
+    },
+    {
+      "id": "train-todq-00-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded in established traits: embellishment in writing, preference for institutional/persuasive methods, auditor cover identity. The auditor identity is established in Milo's own record (train-todq-00-02), so referencing it is within his knowledge. No invented historical claims."
+    },
+    {
+      "id": "train-todq-00-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded in the evidence's stated tension between Milo's belief in redemption (even for undead) and his willingness to use coercion/harsh measures. Restorative medicine and magical invention are established abilities. Does not present the scenario as historical."
+    }
+  ]
+}

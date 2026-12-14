@@ -1,0 +1,111 @@
+{
+  "duration_api_ms": 3265,
+  "stop_reason": "tool_use",
+  "session_id": "013003db-eabc-4857-805f-7b9237b3c68d",
+  "total_cost_usd": 0.0580276,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13420,
+    "cache_read_input_tokens": 1036,
+    "output_tokens": 424,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 13420,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 424,
+        "cache_read_input_tokens": 1036,
+        "cache_creation_input_tokens": 13420,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 13420
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 424,
+      "cacheReadInputTokens": 1036,
+      "cacheCreationInputTokens": 13420,
+      "webSearchRequests": 0,
+      "costUSD": 0.0580276,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 13420,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"action\":\"finish\",\"question\":\"What is KP's motivation?\",\"query\":\"\",\"evidence_ids\":[66,65],\"answer\":\"The retrieved evidence doesn't establish KP's motivation. Records 66 and 65 only mention KP in unverified, GM-prep-style notes whose claims are marked `NOT FOUND` in the chapters. They describe a \\\"Coordinating Force\\\" (KP) using the Kraken Society's psionic noise as a \\\"friction point\\\" to test the party's psychological resilience [66]. Another note calls Ul'vattix the \\\"planar mathematician tasked with defending KP's lockdown\\\" of the planet, to keep surface-dwellers from breaching a quarantine before the mind flayers are ready to harvest it [66]. Both are unverified inferences, not played history or GM rulings. Neither states KP's actual goals. The Neverember scene notes only say his character never names KP [137]. If you need a firm answer, it's a GM decision.\"}",
+  "structured_output": {
+    "action": "finish",
+    "question": "What is KP's motivation?",
+    "query": "",
+    "evidence_ids": [
+      66,
+      65
+    ],
+    "answer": "The retrieved evidence doesn't establish KP's motivation. Records 66 and 65 only mention KP in unverified, GM-prep-style notes whose claims are marked `NOT FOUND` in the chapters. They describe a \"Coordinating Force\" (KP) using the Kraken Society's psionic noise as a \"friction point\" to test the party's psychological resilience [66]. Another note calls Ul'vattix the \"planar mathematician tasked with defending KP's lockdown\" of the planet, to keep surface-dwellers from breaching a quarantine before the mind flayers are ready to harvest it [66]. Both are unverified inferences, not played history or GM rulings. Neither states KP's actual goals. The Neverember scene notes only say his character never names KP [137]. If you need a firm answer, it's a GM decision."
+  },
+  "ttft_ms": 3369,
+  "type": "result",
+  "duration_ms": 3379,
+  "uuid": "745c9e57-ec09-4bda-9404-764fb51e2252",
+  "ttft_stream_ms": 674,
+  "time_to_request_ms": 114,
+  "first_content_frame_ms": 674,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

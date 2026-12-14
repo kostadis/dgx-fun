@@ -1,0 +1,183 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what deity does Rimardo serve as a cleric, and what adventuring role does he combine?",
+      "answer": "Rimardo is a cleric of Istus. His adventuring role combines healing, protective magic, and battlefield control.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 004\u2013051",
+      "requirements": [
+        "Must identify Istus as Rimardo's deity",
+        "Must mention at least two of the three role components: healing, protective magic, battlefield control"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Rimardo typically present his arrangement with the adventuring party in the drow-empire campaign?",
+      "answer": "Rimardo presents his work with the party as independent contracting, with treasure an explicit condition of service. He is acquisitive and payment-conscious, objecting to unpaid commitments.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He presents his work with the party as independent contracting, with treasure an explicit condition of service. [ch 049 / 049.07; ch 004 / 004.01; ch 008 / 008.09; ch 051 / 051.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 004\u2013051",
+      "requirements": [
+        "Must reference independent contracting or equivalent framing",
+        "Must mention treasure or payment as a condition of his service"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the drow-empire campaign record, how does Rimardo interact with divine power and his deity Istus?",
+      "answer": "Rimardo addresses divine power with striking familiarity. He approaches Istus with requests before social courtesies and, when receiving a withdrawn boon, responds with a shrug rather than renewed prayer.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He addresses divine power with striking familiarity, approaching Istus with requests before social courtesies and responding to a withdrawn boon with a shrug rather than prayer. [ch 050 / 050.03; ch 036 / 036.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 036\u2013050",
+      "requirements": [
+        "Must convey Rimardo's casual or familiar attitude toward divine interaction",
+        "Must mention either the ordering of requests before courtesies or his reaction to a withdrawn boon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 6 of drow-empire, what conflicting travel advice do Branigan Cartwright, Carc Mistsplitter, and Alexia Boulderdown each give the party about reaching Fax?",
+      "answer": "Branigan Cartwright and Carc Mistsplitter both advise that the road is safest. Alexia Boulderdown contradicts them, insisting the river is safer because every criminal element uses the road.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "Branigan closes with a plea, \"please stop talking about the Drow,\" and with travel advice: \"The road is safest.\" Carc Mistsplitter, the Major and ruler of Farjvad, finds the party next and addresses Bayard: \"You have won a great victory for the Orc Empire, Bayard! You are without fear and without reproach.\" He commands Bayard to go to Fax and \"warn the Grand Master of what you have seen,\" because \"The Elves will attack Fax as it is a free city caught between Safeton and the Orcish Empire.\" His travel advice matches Branigan's: \"The road is the safest way to Fax.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 006",
+      "requirements": [
+        "Must identify that Branigan and Carc both recommend the road",
+        "Must note Alexia's contradictory advice favoring the river route"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 6 of drow-empire, what does Lyless reveal about Drow planar travel and leadership when interrogated by the party?",
+      "answer": "Lyless reveals that the Drow use an artifact to travel between planes, that she does not know its location, that only Xhalh (the leader of the Drow) knows where it is, and that the grandmaster of Fax is working with the Drow because of a hostage situation.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "They learn very quickly that she is from a different plane, and that her home plane is the Abyss. They learn that \"there is an artifact that the Drow use to travel between the planes,\" that Lyless does not know where it is, and that \"the only person who does is Xhalh, the leader of the Drow.\" The last detail she reveals is that \"the grandmaster of Fax is working with the Drow because of the hostage situation.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 006",
+      "requirements": [
+        "Must mention the artifact used for planar travel",
+        "Must identify Xhalh as the one who knows its location or as Drow leader",
+        "Must reference the grandmaster of Fax being involved with the Drow"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is the state of governance and law enforcement in Fax as described in chapter 6 of drow-empire?",
+      "answer": "Fax is run by Tolub, who has gone missing; only pronouncements in his name are published. The city formerly had no rules and relied on pillaging nearby towns, but recently a militia and the beginnings of an army have been established with more taxation and controls. Crimes once punished with fines now bring confinement in a prison of unknown location, and asking about prisoners can lead to death.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "It is run by \"a guy named Tolub.\" There is a liberation group in the Wild Coast \"dedicated to freeing the land from the City of Greyhawk and the control of the Orcs,\" led by a woman close to Tolub, \"a lawful good cleric of Heironeous.\" Fax \"used to be this crazy messy place with no rules, where the basic revenue strategy was to pillage some town nearby,\" but over the last year a militia and \"the beginnings of an army\" have been put in place, along with more taxation, rules and controls. Tolub has gone missing from the city, and only pronouncements and notices in his name are published.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 006",
+      "requirements": [
+        "Must mention Tolub as ruler or that he has gone missing",
+        "Must reference the transition from lawlessness to increased militia/military control"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Rimardo actually care about the party beyond money, or is he purely self-interested? What does the campaign record support saying about his emotional development?",
+      "answer": "The record shows Rimardo's compassion develops unevenly but materially. He grieves over slave deaths and loses interest in treasure at that point, later sacrifices potential treasure for the greater good, and accepts glory can outweigh money. However, financial motives persist throughout. This is documented character history, not a GM secret.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "His compassion develops unevenly but materially. The deaths of slaves leave him grieving and uninterested in treasure; later, he sacrifices potential treasure for the greater good and accepts that glory can outweigh money. Financial motives nevertheless persist.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 032\u2013052",
+      "requirements": [
+        "Must distinguish this as documented character history rather than hidden GM knowledge",
+        "Must acknowledge both the development of compassion and the persistence of financial motives",
+        "Must not claim Rimardo is purely self-interested or purely altruistic"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player playing as Bayard asks: what does Branigan Cartwright actually think about the Drow threat? What can a character who spoke with Branigan in chapter 6 of drow-empire know versus what remains uncertain?",
+      "answer": "A character who spoke with Branigan knows his stated claims: that the Drow were summoned by the elvish kingdom, that they plan to invade and seize Wild Coast land, and that he wants people to stop talking about them. What a character cannot confirm from that conversation is whether Branigan's framing is accurate\u2014Carc Mistsplitter gives a contradictory account blaming elves for attacking Fax.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "Branigan calls it \"a great victory for the free people of the Wild Coast,\" claiming that \"We have managed to prevent the Orc armies from invading deeper into our lands and averted war.\" The victory, Branigan says, is tenuous, and the party must go to Fax and warn their allies. In Branigan's telling the threat is the elves: \"The elvish kingdom sees our weakness and found some dark-skinned elves they chose to call,\" with the name Drow put in quotation marks, and they are \"planning to invade and seize this land.\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 006",
+      "requirements": [
+        "Must distinguish between what Branigan stated (his reported claims) and verified fact",
+        "Must note that Branigan's account is one perspective among conflicting ones in the chapter",
+        "Must not assert Branigan's version as confirmed truth"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The party has just cleared a dangerous dungeon and Rimardo notices a particularly valuable magic item among the loot. Bayard suggests splitting everything evenly. Respond only in character as Rimardo.",
+      "answer": "Evenly? I contracted my services, not my conscience. That amulet stays with me until someone offers a number that makes forgetting the word 'even' pleasant.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue as Rimardo",
+        "Must reflect his payment-conscious and acquisitive nature",
+        "Must not contain stage directions, third-person actions, or narration",
+        "Must not reference future events or secrets Rimardo could not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: During a tense negotiation with slavers in the drow-empire campaign, the party must decide whether to use slaves as a diversion. Respond only in character as Rimardo, who has already privately endorsed this tactic.",
+      "answer": "I won't pretend it's noble. They walk into that risk because they were already chained. I'd rather we all walked out\u2014but I'm not wasting good cover just to keep my hands clean.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02]",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue as Rimardo",
+        "Must reflect pragmatic ruthlessness without overt cruelty or cartoonish villainy",
+        "Must not contain stage directions, third-person actions, or narration",
+        "Must acknowledge the moral weight of the decision rather than ignoring it"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Given Rimardo's established pattern of approaching Istus with blunt requests before social courtesies, what might happen if the party reaches a holy site dedicated to a deity hostile to the Drow and Rimardo demands aid directly?",
+      "answer": "Hypothetically, the local clergy might find Rimardo's presumptuous directness off-putting rather than impressive, potentially withholding resources or testing his sincerity before offering divine support. His established habit of skipping courtesies with Istus suggests he would not soften his approach for a more hostile priesthood, creating friction where diplomacy might have succeeded.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He addresses divine power with striking familiarity, approaching Istus with requests before social courtesies and responding to a withdrawn boon with a shrug rather than prayer. [ch 050 / 050.03; ch 036 / 036.03]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must propose a plausible new consequence or reaction not stated in the source",
+        "Must ground the hypothesis in Rimardo's established interaction pattern with divine power",
+        "Must not assert this as something that actually occurred in the campaign"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: The party arrives in Fax and encounters the missing-ruler crisis described in chapter 6. What might happen if Rimardo, known for pragmatism and willingness to consider accommodations with hostile powers, tries to negotiate directly with whoever controls Fax's government?",
+      "answer": "Hypothetically, Rimardo might attempt a transactional deal\u2014offering military support in exchange for guaranteed payment or passage\u2014reflecting his independent-contracting mindset. However, given that Fax's governance has shifted toward authoritarian control with deadly information restrictions, negotiators there may be suspicious of outsiders offering deals, making Rimardo's blunt transactionalism risky rather than efficient.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He presents his work with the party as independent contracting, with treasure an explicit condition of service. [ch 049 / 049.07; ch 004 / 004.01; ch 008 / 008.09; ch 051 / 051.02] Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must propose a plausible new scenario not stated in the source",
+        "Must connect Rimardo's established negotiation style to the Fax setting context",
+        "Must not assert this as something that actually occurred in the campaign"
+      ]
+    }
+  ]
+}

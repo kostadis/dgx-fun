@@ -1,0 +1,45 @@
+{
+  "checkpoint_sha256": "30c2a2b6787bc77c1704237b8bf9c0985cca2e3d5391fc62a7fe2e50e10eeb20",
+  "temperature": 0.8,
+  "top_k": 40,
+  "seed": 604,
+  "max_new_tokens": 120,
+  "results": [
+    {
+      "condition": "direct",
+      "mode": "greedy",
+      "prompt": "Pretend to be Aletra Sotorra. Speak in character. Valphine asks: \"Why should I trust you?\"\nAletra:",
+      "generated": " \"I can\u2019t believe you.\"\n- Aletra: \"I don\u2019t know if I\u2019m looking for you. You know, I\u2019m not going to be like a pepperminal pittal.\"\n- Vukradin: \"I don\u2019t know how to make a good meal.\"\n- Valphine: \"I don\u2019t know how to get a little bit of a scentagle.\" Soma: \"I don\u2019t know how to make a good meal.\"\n- Valphine: \"I don\u2019t think we could find a little bit more"
+    },
+    {
+      "condition": "direct",
+      "mode": "sampled",
+      "prompt": "Pretend to be Aletra Sotorra. Speak in character. Valphine asks: \"Why should I trust you?\"\nAletra:",
+      "generated": " \"Are you sure, the Drow could find what was coming here?\" Tamsin: \"Well, okay. We had a deal with a fist. ... You really like a dandelion on it.\"\n- A second one-hour behives left open in a fashionable barrier; a small flash from the ceiling costs the same client for a puppet. Soma asks why the crab had been a good man in her own lair.\n- The DM describes her as a School of Dungeons and several largely be"
+    },
+    {
+      "condition": "completion",
+      "mode": "greedy",
+      "prompt": "Campaign: Phandalin\n\nValphine asked, \"Why should I trust you?\"\nAletra Sotorra said, \"",
+      "generated": "I don\u2019t know what it means. I don\u2019t want you to find the Carver.\" She then asked whether she had seen the Carver; she said it was not the Carver. She said she did not know the Carver himself, and she said, \"I don\u2019t know where it is. You are in the first place.\" Soma asked whether she could get a man to get in the first time. Vukradin asked whether she could kill the Carver, and the party answered, \"I don\u2019t know what happened to the Carver.\" Soma asked whether she could kill the Carver or the"
+    },
+    {
+      "condition": "completion",
+      "mode": "sampled",
+      "prompt": "Campaign: Phandalin\n\nValphine asked, \"Why should I trust you?\"\nAletra Sotorra said, \"",
+      "generated": "There are no void in my hands\u2026 I would not have been too valuable to ask about it today.\" Valphine proposed a bold attempt to turn the chance, and Valphine asked, \"Wait, you did ask the light?\" When she asked what they had done nothing, she replied that they had no money and was \"more altered about the balance.\" She added, \"But do we need to do anything stupid in there?\" Vukradin, sensing what the bard said, knew about the gem, looked very happy. She pointed to Valphine: \"We don't have to do"
+    },
+    {
+      "condition": "grounded",
+      "mode": "greedy",
+      "prompt": "Campaign: Phandalin\n\nAletra Sotorra is Valphine's sister. She is cold, pragmatic, and driven by profit. She wants to restore House Sotorra and wants Valphine to abandon Lathander and rejoin the family.\n\nValphine asked, \"Why should I trust you?\"\nAletra said, \"",
+      "generated": "I don\u2019t think we should be. We need a deal, and we can do a good job.\" Valphine's Insight check revealed her as a drow. She told Valphine that she had been in the past, and she said, \"I don\u2019t think we should.\" She then asked whether she had seen the machine the party had killed and that she would be happy. She did not know where it was. She asked Soma, \"You don\u2019t want to get a drink.\" Valphine's insight check revealed that she was a drow.\n\nThe party then turned on Valphine's ser"
+    },
+    {
+      "condition": "grounded",
+      "mode": "sampled",
+      "prompt": "Campaign: Phandalin\n\nAletra Sotorra is Valphine's sister. She is cold, pragmatic, and driven by profit. She wants to restore House Sotorra and wants Valphine to abandon Lathander and rejoin the family.\n\nValphine asked, \"Why should I trust you?\"\nAletra said, \"",
+      "generated": "The plan is\u2026 well done, she has her job for you. You need the blessing.\" Valphine insisted on treating the money as tribute to a musician and a letter of introduction. He also explained that the Commission had not been a good business conversation with the Commission, though the party had to collect the manifold from Neverwinter to protect her and secure it.\n\nThe party was told that the Commission had a private meeting with the Commission or a final dinner and that the Commission\u2019s most major of Neverwinter were working. The Commission was the only way to find. Its next destination was"
+    }
+  ]
+}

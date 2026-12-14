@@ -1,0 +1,35 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what does Rimardo present his adventuring role with the party as, and what condition does he attach to his service?",
+      "answer": "Rimardo presents his work with the party as independent contracting, with treasure as an explicit condition of service. He is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service.",
+      "epistemic_status": "established_fact",
+      "actor": "Rimardo",
+      "timeline": "chapters 4-52",
+      "requirements": [
+        "Identify Rimardo's presented role as independent contracting",
+        "Mention that treasure is an explicit condition of his service",
+        "Do not conflate this with his later character development regarding compassion or financial motives"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign during Chapter 6, how do Branigan Cartwright and Alexia Boulderdown each describe the safest route to Fax, and what reasoning does each give?",
+      "answer": "Branigan Cartwright advises that 'The road is safest.' Alexia Boulderdown contradicts this, saying 'The river is the safest. Every criminal element uses the road.' The party ultimately follows Alexia's advice and travels by river.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "Branigan closes with a plea, \"please stop talking about the Drow,\" and with travel advice: \"The road is safest.\" [...] Her advice contradicts the other two: \"The river is the safest. Every criminal element uses the road.\" Following Alexia's advice that the safest travel is by the rivers, the party arrives in Fax after an uneventful journey.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 6 \u2013 Journey to Fax",
+      "requirements": [
+        "Correctly attribute 'the road is safest' to Branigan Cartwright",
+        "Correctly attribute 'the river is the safest' to Alexia Boulderdown",
+        "Include Alexia's reasoning about criminal elements using the road",
+        "Do not attribute either travel advice to Carc Mistsplitter"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "seconds": 122.3404748680041,
+      "first_token_seconds": 47.487500628005364,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "total_tokens": 142697,
+        "completion_tokens": 3187,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "payload_sha256": "df1c5719280f1b70aac89a50553313040a59d9ec7029ec55fbbc555f41530d2d",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "602af9f410eae7280c64b94c6940379d2104ba552b4a8c6c8d77468a65e21b16",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    },
+    {
+      "trial": 2,
+      "seconds": 69.08241678601189,
+      "first_token_seconds": 0.23031043900118675,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "total_tokens": 142403,
+        "completion_tokens": 2893,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "payload_sha256": "df1c5719280f1b70aac89a50553313040a59d9ec7029ec55fbbc555f41530d2d",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "6b8993fbbb7c165c0ef806b3317153eedcb0b8a9998e8d4dff8e23a21826df6a",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    },
+    {
+      "trial": 3,
+      "seconds": 65.50470766599756,
+      "first_token_seconds": 0.23347871800069697,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 139510,
+        "total_tokens": 142261,
+        "completion_tokens": 2751,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "payload_sha256": "df1c5719280f1b70aac89a50553313040a59d9ec7029ec55fbbc555f41530d2d",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "90667ea48ab3b997a58d3e8accccf8de92e2ca44e4a44723cbfb06f1cfd6a312",
+      "reasoning_chars": 0,
+      "normal_stop": true
+    }
+  ],
+  "target_words": 3702,
+  "messages_identical_to_qwen38": true,
+  "model_and_sampler_changed": true,
+  "total_seconds": 256.92759932001354,
+  "median_seconds": 69.08241678601189,
+  "normal_stops": 3,
+  "planned_trials": 3,
+  "attempted_trials": 3,
+  "unattempted_trials": []
+}

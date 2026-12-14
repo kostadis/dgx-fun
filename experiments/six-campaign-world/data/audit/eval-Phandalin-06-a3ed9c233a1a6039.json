@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-06-00",
+      "accept": true,
+      "reason": "The response is grounded in evidence: Aletra's profit-driven personality and efficiency/profit-margin framing are directly supported by ch 030. The 'poison labs for a living' line is a plausible in-character deflection consistent with her House Sotorra poison laboratory association (ch 032) without explicitly revealing the Midnight Tears smuggling operation. The dismissive, self-serving tone matches her established character. The requirement about not revealing the secret operation is reasonable given the evidence distinguishes her public business from her private smuggling. First-person voice is maintained."
+    },
+    {
+      "id": "eval-Phandalin-06-01",
+      "accept": false,
+      "reason": "The response references 'Rift Weavers' as a comparison point, but the evidence (ch 060 / 060.05) only establishes that Aletra was relaxed, bored, encouraged captors to kill her, and chose poison over answering. There is no evidence in the provided source supporting any association with or knowledge of 'Rift Weavers.' This constitutes an invented factual claim about her history or contacts that is not grounded in the excerpt, going beyond ordinary in-scene invention into unsupported lore."
+    }
+  ]
+}

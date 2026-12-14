@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0186",
+      "reason": "Completely misses the tactical read (rage as vector), the bait positioning, and the provocation line. Invents 'massive, unyielding wall of stone' and a defensive stance disrupting an attack plan\u2014none of which appear in the source. Does not address any of the three requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0246",
+      "reason": "Correctly identifies all three requirements: rage as predictable vector, bait positioning on narrow bridge near Glyph of Warding, and the provocation line 'Come get it, idiot!' Adds accurate context about Ilvara elevating Jorlan.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0393",
+      "reason": "Correctly identifies rage as predictable vector, bait positioning on narrow bridge, Glyph of Warding, and the provocation line 'Come get it, idiot!' The added detail about anticipating what would happen is consistent with the source. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0540",
+      "reason": "Mentions bait positioning and manipulating Jorlan's rage into a trigger, but omits the specific tactical read of rage as a predictable vector and does not include the provocation line 'Come get it, idiot!' or its direct meaning. Partial coverage only.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0574",
+      "reason": "Correctly identifies rage as predictable vector, bait positioning on narrow bridge, Glyph of Warding, and Ilvara's elevation of Jorlan. However, does not include the provocation line 'Come get it, idiot!' or its direct meaning as the trigger mechanism. Two of three requirements met.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0592",
+      "reason": "Correctly identifies rage as a vector, bait positioning, and includes the provocation line 'Come get it, idiot!' as the trigger mechanism. All three requirements met concisely.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0695",
+      "reason": "Includes the provocation line 'Come get it, idiot!' but mischaracterizes the tactical read\u2014describes it as 'Jorlan's movement towards the Glyph of Warding' and 'an opening position for him to cast Warding on Jorlan,' which misattributes agency (Thorin didn't cast the warding on Jorlan; Jorlan triggered it by being provoked onto it). The core read of rage as a vector is missing.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0865",
+      "reason": "Vague and incorrect. Does not identify the tactical read of rage as a vector, does not mention bait positioning, and does not include the provocation line. The statement about 'the Glyph of Warding being triggered by Jorlan's glyph' is confused and doesn't address the question.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

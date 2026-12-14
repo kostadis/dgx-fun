@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-05-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Falcon admitted to being a scavenger who took items from Iymrith's hoard after her death rather than slaying a dragon. All three requirements are met\u2014scavenging is stated, Iymrith is named, and the dragon-slaying story is not presented as true. The 'want to believe' detail is a minor embellishment not directly in the evidence but is a plausible characterization consistent with the 'fabricated reputation' language and does not contradict the source."
+    },
+    {
+      "id": "eval-Phandalin-05-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Valphine found signs of battle, determined Don-Jon fell during a fight (not killed by a carrion crawler as Zeleen claimed), the crawler consumed his corpse afterward, and dwarf footprints led away from the scene. All three requirements are satisfied\u2014distinguishing Zeleen's claim from physical evidence, mentioning the fall during a fight, and referencing the dwarf footprints."
+    }
+  ]
+}

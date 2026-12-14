@@ -1,0 +1,28 @@
+{
+  "question": "What is KP's motivation?",
+  "mode": "First action MUST ask_subagent with no evidence. Then search a campaign before finishing. You may ask the sub-agent again with retrieved evidence. Remaining search calls: 3; remaining sub-agent calls: 1.",
+  "history": [
+    {
+      "role": "controller",
+      "action": {
+        "action": "ask_subagent",
+        "question": "What is KP's motivation?",
+        "query": "",
+        "evidence_ids": [],
+        "answer": "",
+        "campaign": "",
+        "wing": ""
+      }
+    },
+    {
+      "tool": "ask_subagent",
+      "result": {
+        "answer": "KP wants to become a self-described 'interplanar-vampire-killer, trained by the great van Richten.' His frustration with the current system pushes him to prove his own competence through independent work.",
+        "finish_reason": "stop",
+        "input_tokens": 70,
+        "output_tokens": 42
+      }
+    }
+  ],
+  "remaining_actions": 6
+}

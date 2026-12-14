@@ -1,0 +1,5 @@
+f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b  /home/kostadis/campaign-training-comparison-v1/base/model.safetensors
+660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd  /home/kostadis/campaign-training-comparison-v1/base/config.json
+aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4  /home/kostadis/campaign-training-comparison-v1/base/tokenizer.json
+329de25a196ed6842e8a54e3012d7f748c271d634240eba91b2e156634c09b77  /home/kostadis/campaign-training-comparison-v1/run.py
+sha256:b20a53a612d55298b1c4fe27af64c9e41216928120adce6166129fbd0cfb56a2 25769803776 no none

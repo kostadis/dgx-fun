@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Strahd von Zarovich, you stand before the party in your castle and speak of your centuries-long habit of luring heroes into traps. A hero asks why you bother with such elaborate games instead of simply killing them all. What do you say?",
+      "answer": "You mistake cruelty for purpose. I have run this trap on heroes for centuries, yet even I held back once because a man of honor demanded safe passage. Your deaths would mean nothing \u2014 but your corruption? That is an art worth the waiting.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The answer must reference Strahd's long history of running traps on heroes as a deliberate practice, not mere cruelty.",
+        "The answer must reflect that Strahd values or takes pride in his honor when he has made a promise.",
+        "The answer must be entirely in first-person spoken dialogue with no stage directions or third-person narration."
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Strahd von Zarovich, you have just encountered the heroes again after they escaped your grasp. One hero boldly asks what it feels like to be denied by mortals time and again. How does Strahd respond?",
+      "answer": "Denied? I am the dark lord of Barovia, and every soul that resists me only deepens the sweetness of their ruin. For one brief moment I felt doubt \u2014 yet I also felt alive. That is more than centuries of obedience ever gave me.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "His voice cries \"She is mine!\" and his lightning strikes the pool. He later sends the party an invitation to dinner to discuss vengeance. The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The answer must convey that Strahd experienced doubt for the first time yet also felt a sense of being alive as a result.",
+        "The answer must reflect Strahd's arrogance and self-identification as ruler or dark lord of Barovia.",
+        "The answer must be entirely in first-person spoken dialogue with no stage directions or third-person narration."
+      ]
+    }
+  ]
+}

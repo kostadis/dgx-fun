@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-09-01",
+      "accept": true,
+      "reason": "Answer and all three requirements align precisely with the evidence: Vizeran does not know about the sale, his reason is confidence in his cutouts, and the answer correctly avoids implying any awareness of House T'sarran's pursuit via the Black Network. No invented facts, no blur between GM knowledge and character knowledge."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the voice guide's characterization of the blink as radicalization (not possession), notes Vizeran's pre-blink worldview, and preserves the principle that responsibility remains his. All three requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-03",
+      "accept": true,
+      "reason": "Answer accurately identifies both coupled systems, conveys the reasoning that partial solutions invite recurrence, and references the conclusion about simultaneous collapse. All three requirements are satisfied and match the evidence verbatim in substance."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-04",
+      "accept": true,
+      "reason": "Answer covers all five prescribed style traits (tone, register, posture, frame, avoidance), exceeding the minimum of three. It correctly avoids suggesting warmth and notes the avoidance of gloating and cruelty. Fully grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-05",
+      "accept": true,
+      "reason": "Answer covers all three requirements: Vizeran preserved Daz's life after the purge, Shar's involvement in erasing the name, and the deliberate placement through suffering. The additional detail about fearing dying an anchor with no payload is directly supported by the strategy doc evidence. No invented facts."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes GM knowledge (the sale happened, House T'sarran has the location) from Vizeran's knowledge (nothing about it), identifies the deliberate information gap, and does not attribute knowledge of the pursuit to Vizeran. All three requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-07",
+      "accept": true,
+      "reason": "Answer accurately states Vizeran has never met the party, identifies the Duskryn contract as his only prior operation involving Daz, and notes it expired intentionally. All three requirements are satisfied and match the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-08",
+      "accept": true,
+      "reason": "Synthetic scene is properly labeled hypothetical. The response reflects Vizeran operating from a hidden warded sanctum via proxies/coded notes, does not reference the Black Network sale or House T'sarran's specific intelligence (respecting his knowledge boundary), and maintains a controlled, analytical, formal tone without gloating or cruelty. All three requirements are met. The in-scene invention is plausible and grounded in the stated knowledge boundary."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-09",
+      "accept": true,
+      "reason": "Synthetic scene is properly labeled hypothetical. The response reflects the observation-only directive (no contact, no protection, no name revealed), does not expose the subject's identity as a DeVir heir, and maintains a controlled, formal, analytical tone. All three requirements are met. The in-scene invention is plausible and grounded in the evidence about the observation contract."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the reaction in Vizeran's established fear of the anchor failing, acknowledges that Vizeran currently does not know about the sale (making this a future discovery scenario), and does not assert the scenario as a played event. All four requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-09-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references Gravenhollow's nature as a library showing true visions per the source, acknowledges that what is revealed is outside Vizeran's control, and frames party decisions as possible reactions rather than established fact. All four requirements are met and grounded in the evidence."
+    }
+  ]
+}

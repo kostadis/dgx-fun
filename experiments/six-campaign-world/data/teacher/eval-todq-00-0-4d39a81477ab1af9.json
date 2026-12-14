@@ -1,0 +1,33 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Secrets of Sokol Keep adventure in the todq campaign, what was the dispute between Grim and Igan Sokol over the Jade Idol that led to Igan's death?",
+      "answer": "Igan Sokol had detected that the Jade Idol on the altar was magical and evil, and he wanted to let it go. Grim wanted to take it for himself. When Igan refused to cooperate with Grim's plan to steal the idol, Grim killed him.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "Grim admits killing Igan over the Jade Idol. - Grim and his team are found; Grim blames the skeletons. - The guards say \"He's lying, he killed Igan\". - Grim admits killing Igan over the Jade Idol. - The ghost wants justice; the two rogues choose it over Grim's pleas.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 (Secrets of Sokol Keep)",
+      "requirements": [
+        "States that Igan detected the Jade Idol was magical and evil and wanted to let it go",
+        "States that Grim wanted to take or steal the idol",
+        "Identifies the disagreement over the idol's fate as the cause of the conflict leading to Igan's death"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Milo Goodbarrel's character record in the todq campaign, what practical abilities does Milo possess, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "Milo Goodbarrel",
+      "timeline": "Chapters 35, 56, and 72 (per character record)",
+      "requirements": [
+        "Lists magical invention, restorative medicine, Draconic, and impersonation as Milo's practical abilities",
+        "Identifies auditor as the recurring cover identity"
+      ]
+    }
+  ]
+}

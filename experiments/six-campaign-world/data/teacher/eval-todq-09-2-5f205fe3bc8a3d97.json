@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel has spent considerable time and resources documenting the party's adventures in his book. If a rival author published a competing account that significantly misrepresents those events, how might Milo likely respond given his personality and values as established in the campaign?",
+      "answer": "Hypothetically, Milo would probably channel his frustration into an even more elaborate public rebuttal\u2014perhaps publishing a corrected edition with embellished footnotes defending the essence of events while subtly undermining his rival's credibility. Given his tendency to exploit institutional rules and his concern for artistic success, he might also seek official endorsement from the Order of the Gauntlet to discredit the competing work, all while quietly lobbying for increased compensation tied to his authoritative version.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]\n\nHe favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Milo's established tendency to defend embellishment and value artistic success",
+        "Response incorporates his preference for planning, persuasion, or exploiting institutional rules rather than physical confrontation",
+        "Does not fabricate specific rival authors, titles, or events not present in the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel is offered a position that would require him to permanently abandon his travels with the party and settle into a single city as a painting instructor. Given what we know about his ethics, motivations, and history of protecting prisoners and considering redemption, how might he react to this offer?",
+      "answer": "Hypothetically, Milo would likely be genuinely torn\u2014he values artistic success and already teaches through his book on his painting school, so the professional appeal is real. But his commitment to documenting the party's adventures and his ongoing ethical engagements suggest he would decline or negotiate a compromise, perhaps proposing to split his time or recruit students to continue his work remotely rather than abandon causes he considers morally urgent.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]\n\nHis practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges Milo's established identity as an artist and author who already runs a painting school",
+        "Response reflects tension between his artistic ambitions and his ongoing commitments rather than treating either as sole motivation",
+        "Does not assert a definitive single outcome as if it were a recorded event"
+      ]
+    }
+  ]
+}

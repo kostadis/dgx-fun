@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-02-00",
+      "accept": true,
+      "reason": "Answer and requirements match evidence exactly: full name Knazreponnium Ketternoppapux and gnome identification are both stated in the source."
+    },
+    {
+      "id": "train-drow-empire-02-01",
+      "accept": true,
+      "reason": "Answer correctly identifies Kron Hills, gnomish libraries, and patron-privacy system, all directly stated in evidence."
+    },
+    {
+      "id": "train-drow-empire-02-02",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: minor merchant lord of Fax, promise of Vallaki as fiefdom for Humph's head, and party killing him."
+    },
+    {
+      "id": "train-drow-empire-02-03",
+      "accept": true,
+      "reason": "Answer faithfully reproduces evidence about Nerpotel's bandit-king background, loss in Fax, plunder ambitions, and plot to seize Fax through Drow favor."
+    },
+    {
+      "id": "train-drow-empire-02-04",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: black leather patch with golden slash, and party had not seen it before."
+    },
+    {
+      "id": "train-drow-empire-02-05",
+      "accept": true,
+      "reason": "Answer directly mirrors evidence on KP's problem-solving approach (experimentation, contractual loopholes, economic incentives) and the specific proposal range cited."
+    },
+    {
+      "id": "train-drow-empire-02-06",
+      "accept": true,
+      "reason": "Correctly avoids asserting KP has a confirmed overthrow plan, acknowledges what is established (theories, proposals) without overstatement, and preserves uncertainty about whether this constitutes a coherent plan against the drow empire."
+    },
+    {
+      "id": "train-drow-empire-02-07",
+      "accept": true,
+      "reason": "Properly distinguishes between chronicle narration of Nerpotel's ambitions and what the character demonstrably knows, and does not confirm or deny Corrin's knowledge without source support."
+    },
+    {
+      "id": "train-drow-empire-02-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in KP's established methodology (contractual loopholes, monopoly rents, free trade, artisanal class). The specific scenario is a plausible in-scene invention consistent with character. No future events or secrets revealed."
+    },
+    {
+      "id": "train-drow-empire-02-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects KP's scholarly identity, Kron Hills library background, and concern for written rebuttal. First-person voice maintained. No future plot events or GM secrets revealed."
+    },
+    {
+      "id": "train-drow-empire-02-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds reaction in KP's established knowledge-seeking and information-exchange priorities, and does not assert the scenario as campaign fact."
+    },
+    {
+      "id": "train-drow-empire-02-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' correctly references Alejandro's dual motivations (pleasing Drow and claiming fiefdom) from evidence, and does not assert survival or recurring antagonism as fact."
+    }
+  ]
+}

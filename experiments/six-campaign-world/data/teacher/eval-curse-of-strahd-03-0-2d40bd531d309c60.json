@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what did Urwin report to the heroes at St. Andral's Church in Chapter 13 about Strahd von Zarovich's actions inside the church?",
+      "answer": "According to Urwin's report in Chapter 13, Strahd entered the Church, killed Lucian and Ismark (Father Lucian), and was about to take Ireena when the heroes arrived. Urwin warned the party that 'The Devil himself, Strahd' was coming and urged them to find the bones before dark.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Named as \"The Devil himself.\" Per Urwin, he entered the Church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. [ch 013 / entry]",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "The answer must identify that Urwin reported Strahd killed Lucian and Ismark inside the church.",
+        "The answer must note this is what Urwin reported (not independently confirmed narration).",
+        "The answer must mention Ireena as the target Strahd was about to take."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd Chapter 13, why did Father Lucian insist that there were vampires outside his church, and what did he say about his own knowledge of such creatures?",
+      "answer": "Father Lucian turned pale when bats swarmed into St. Andral's Church and screamed that there were vampires outside. He insisted on his lifelong familiarity with such threats, declaring: 'I have lived here my whole life. I know the sound and signs a vampire makes. There are vampires outside of my Church.'",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "Father Lucian turns pale: \"Vampires! THERE ARE VAMPIRES OUTSIDE!\" Merrin is unconvinced, and he screams, \"I have lived here my whole life. I know the sound and signs a vampire makes. There are vampires outside of my Church.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "The answer must state that Father Lucian identified the threat as vampires based on his lifelong experience in Barovia.",
+        "The answer must reference his claim to know the sounds and signs of vampires.",
+        "The answer should reflect that this occurred during the bat swarm incident at St. Andral's Church."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "trials": [
+    {
+      "trial": "hall-1",
+      "claims": 29,
+      "quotation_spans": 1,
+      "checks_complete": true,
+      "issues": 2,
+      "omitted_claims": 0,
+      "audit_errors": []
+    },
+    {
+      "trial": "hall-2",
+      "claims": 32,
+      "quotation_spans": 1,
+      "checks_complete": true,
+      "issues": 2,
+      "omitted_claims": 0,
+      "audit_errors": []
+    },
+    {
+      "trial": "philemon-1",
+      "claims": 21,
+      "quotation_spans": 4,
+      "checks_complete": true,
+      "issues": 2,
+      "omitted_claims": 0,
+      "audit_errors": [
+        "claim_checks/3: inexact evidence quote",
+        "claim_checks/9: inexact evidence quote",
+        "claim_checks/10: inexact evidence quote",
+        "issues/1: inexact evidence quote"
+      ]
+    },
+    {
+      "trial": "philemon-2",
+      "claims": 22,
+      "quotation_spans": 4,
+      "checks_complete": true,
+      "issues": 2,
+      "omitted_claims": 0,
+      "audit_errors": []
+    }
+  ],
+  "manual_review": "Read complete target paragraphs and all four extracted lists. Both relevant historical claims explicitly extracted and flagged in both repetitions. All sentences represented. Lists are highly fragmented/redundant and include inferred presuppositions; this is not a formal proof of semantic exhaustiveness. Hall outputs add reciter-attribution concern; Philemon outputs add scrolls/rolls and dawn-rites wording concern. These extra findings remain unadjudicated."
+}

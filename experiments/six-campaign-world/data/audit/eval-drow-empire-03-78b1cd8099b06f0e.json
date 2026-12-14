@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-03-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Bayard rejects bows on principle and prefers entering an enemy castle openly rather than adopting a disguise. Requirements are grounded in the source text and do not invent facts or impose unreasonable constraints."
+    },
+    {
+      "id": "eval-drow-empire-03-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Jaezton revealed Namyn of House Illal as the general in charge (distinguishing from Nimh), that the full power of the Drow Empire was still hidden, and gave up Namyn's current location. All three requirements are directly supported by the source excerpt."
+    }
+  ]
+}

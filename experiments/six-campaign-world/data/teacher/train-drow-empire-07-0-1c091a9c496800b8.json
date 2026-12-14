@@ -1,0 +1,186 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what is Rimardo's relationship to divine power? How does he interact with Istus in practice?",
+      "answer": "Rimardo is a cleric of Istus. He addresses divine power with striking familiarity, approaching Istus with requests before social courtesies and responding to a withdrawn boon with a shrug rather than prayer.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He addresses divine power with striking familiarity, approaching Istus with requests before social courtesies and responding to a withdrawn boon with a shrug rather than prayer. [ch 050 / 050.03; ch 036 / 036.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 36 and 50",
+      "requirements": [
+        "Identifies Rimardo as a cleric of Istus",
+        "Mentions his casual or familiar manner with divine power",
+        "References at least one specific behavior such as approaching Istus before courtesies or shrugging at a withdrawn boon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Rimardo present his adventuring work to the party in the drow-empire campaign, and what are his core motivations regarding compensation?",
+      "answer": "Rimardo presents his work with the party as independent contracting, with treasure an explicit condition of service. He is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 15, 25, and 40",
+      "requirements": [
+        "Describes Rimardo as acquisitive or payment-conscious",
+        "Mentions his objection to unpaid commitments or pursuit of additional compensation",
+        "Does not claim he freely works without expecting payment"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Describe the evolution of Rimardo's compassion and financial motivations across the drow-empire campaign, citing specific turning points.",
+      "answer": "Rimardo's compassion develops unevenly but materially. The deaths of slaves leave him grieving and uninterested in treasure; later, he sacrifices potential treasure for the greater good and accepts that glory can outweigh money. Financial motives nevertheless persist throughout the campaign.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "His compassion develops unevenly but materially. The deaths of slaves leave him grieving and uninterested in treasure; later, he sacrifices potential treasure for the greater good and accepts that glory can outweigh money. Financial motives nevertheless persist. [ch 032 / 032.04; ch 039 / 051.04; ch 052 / 052.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 32, 39, 51, and 52",
+      "requirements": [
+        "Acknowledges that Rimardo's compassion develops unevenly rather than linearly",
+        "References the impact of slave deaths on his grief or disinterest in treasure",
+        "Notes that financial motives persist despite his growth"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 37 of drow-empire, what information does Selzyt reveal about Tathdax and the political situation in the Feywild?",
+      "answer": "Selzyt reveals that Tathdax has a tower ten miles into the Feywild. He states that Tathdax has disrupted the careful balance between the Unseelie and Seelies as he attempts to carve out an empire of his own, causing war to break out. What power Tathdax acquired to make this possible remains unclear.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "Selzyt talks. \"Tathdax has a tower 10 miles into the Feywild.\" The Feywild has magical effects that can affect humans, and the Governor-General \"has disrupted the careful balance between the Unseelie and Seelies as he attempts to carve out an empire of his own.\" War has broken out; \"What is unclear is what power he has acquired that has made this possible.\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Mentions Tathdax's tower located in the Feywild",
+        "References Tathdax disrupting the balance between Unseelie and Seelies or carving out his own empire",
+        "Notes that the source of Tathdax's power remains unclear"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happens when the drow-empire party first enters the Feywild in Chapter 37, and how do Rimardo and KP react to being poisoned?",
+      "answer": "The air of the Feywild is toxic: the heroes are poisoned, lose three points of constitution, and are immediately weakened. KP recalls his mentor Ronbar Dorhik wrote that a mortal entering the Feywild would be cursed. Both the mage and cleric stare at each other waiting for the other to cast remove curse. Rimardo sighs, \"I suppose I shouldn't have memorized bestow curse.\"",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "But the very air is toxic: the heroes are poisoned, lose three points of constitution and are immediately weakened. KP recalls that his mentor, the great sage Ronbar Dorhik, wrote that a mortal entering the Feywild would be cursed. The mage and the cleric stare at each other, each waiting for the other's remove curse. KP: \"I didn't memorize it. You were supposed to be the one with all the buff spells.\" Rimardo sighs, \"I suppose I shouldn't have memorized bestow curse.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "States that the Feywild air poisons the party and causes constitution loss or weakness",
+        "Mentions the mutual assumption between KP and Rimardo about who would cast remove curse",
+        "Includes or paraphrases Rimardo's remark about having memorized bestow curse instead"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 37 of drow-empire, what tactical discovery does the griffon make about Drow armor during combat near the portal?",
+      "answer": "The griffon discovers to his horror that the Drow are wearing armor that makes them immune to piercing attacks. However, they are not resistant to slashing damage, so the griffon inflicts 11 points of damage with slashing attacks.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "The griffon attacks a Drow from a flanking position and \"discovers to his horror that the Drow are wearing armor that makes them immune to piercing attacks\"; they are not resistant to slashing, though, and the griffon inflicts 11 points of damage.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Identifies that Drow armor grants immunity to piercing attacks",
+        "Notes that slashing damage remains effective against the armor",
+        "Does not claim the Drow are immune to all physical or magical damage"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: as a fellow party member in Chapter 37, what do you actually know about Tathdax's true loyalty and his exact capabilities in the Feywild? What is established versus reported?",
+      "answer": "The party has only Selzyt's report on Tathdax. Selzyt claims Tathdax has disrupted the balance between Unseelie and Seelies to carve out his own empire, but even Selzyt admits it is unclear what power Tathdax acquired. The Drow soldiers fighting the party did not share Tathdax's questionable loyalty, suggesting they remain fully committed. Beyond this report and direct combat experience, the party has no established knowledge of Tathdax's true capabilities or exact plans.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "They have learned that Tathdax, the governor-general of the Drow Empire, is not as loyal as other Drow, but \"the Drow force that was desperately trying to kill our heroes did not share Tathdax's questionable loyalty.\" Selzyt talks. \"Tathdax has a tower 10 miles into the Feywild.\" The Feywild has magical effects that can affect humans, and the Governor-General \"has disrupted the careful balance between the Unseelie and Seelies as he attempts to carve out an empire of his own.\" War has broken out; \"What is unclear is what power he has acquired that has made this possible.\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Distinguishes Selzyt's report from confirmed knowledge",
+        "Notes that the source of Tathdax's power is explicitly unclear even per the report",
+        "Does not assert certainty about Tathdax's exact capabilities or plans beyond what Selzyt stated"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Rimardo's private consideration of an accommodation with the Drow was ever acted upon or confirmed as a real plan in the drow-empire campaign.",
+      "answer": "The record states that Rimardo privately considered an accommodation with the Drow, but this is listed among his pragmatism and ruthless calculations, not as a completed event. The source explicitly warns that plans and reports are not completed events. There is no evidence in the available record that this consideration was ever acted upon or formalized into a real plan.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He favors leverage, negotiation, and practical assessment of danger. His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02]",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapters 13, 15, 26, and 29",
+      "requirements": [
+        "Acknowledges that Rimardo privately considered accommodation with the Drow",
+        "Does not assert this consideration was acted upon or became a confirmed plan",
+        "Notes the distinction between private thought and completed action"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The drow-empire party has just cleared a dungeon room. Corrin loots a jeweled crown worth a fortune while Bayard insists they split everything evenly. Rimardo watches the exchange with arms crossed. Respond as Rimardo.",
+      "answer": "Even splits are fine by me, but someone better put a number on that crown before Corrin decides it's a trophy. I didn't toll the dead for free just to watch treasure evaporate into goodwill.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue reflects Rimardo's payment-conscious and acquisitive nature",
+        "Contains only first-person spoken words with no stage directions or third-person actions",
+        "Does not reference events, secrets, or future plot points not established in the scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: In the drow-empire campaign, the party rests after a brutal fight. KP mentions he needs to prepare buffs for the next dungeon level. Rimardo overhears and knows KP expects him to handle most curative magic. Respond as Rimardo.",
+      "answer": "Look, I'll cast what I need to, but last time we both assumed the other had remove curse ready and we nearly dissolved in Feywild air. If you want buffs prepped, bring your own spell slots for once.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "The mage and the cleric stare at each other, each waiting for the other's remove curse. KP: \"I didn't memorize it. You were supposed to be the one with all the buff spells.\" Rimardo sighs, \"I suppose I shouldn't have memorized bestow curse.\"",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue references the shared assumption about spell preparation between Rimardo and KP",
+        "Contains only first-person spoken words with no stage directions or third-person actions",
+        "Does not reveal future events or secrets beyond what the Chapter 37 experience establishes"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for drow-empire: given Rimardo's established pragmatism and his private consideration of accommodation with the Drow, hypothesize a new possible consequence if the party encounters a Drow emissary offering terms in a future chapter.",
+      "answer": "Hypothetically, Rimardo would be the first to entertain the emissary's offer, framing engagement as independent contracting rather than party allegiance. His pragmatism and history of privately considering accommodation with the Drow suggest he would weigh the terms on practical merit before consulting Bayard. However, his developed compassion and grief over slave deaths might create tension if the offered terms involve harming innocents, potentially causing him to reject what his earlier self would have accepted.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He favors leverage, negotiation, and practical assessment of danger. His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02] His compassion develops unevenly but materially.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the hypothesis in Rimardo's established pragmatism and prior consideration of Drow accommodation",
+        "Acknowledges his character development regarding compassion as a countervailing factor",
+        "Does not assert this outcome as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for drow-empire: given that Selzyt reported Tathdax disrupted the balance between Unseelie and Seelies, hypothesize a new possible consequence if the party's path through the Feywild is affected by this power vacuum.",
+      "answer": "Hypothetically, with Tathdax carving out his own empire and warring against both Unseelie and Seelie courts, neither faction would offer the party safe passage. The power vacuum might force local fey entities into temporary alliances with travelers out of mutual desperation, or it could make the region more dangerous as displaced forces lash out at anyone unfamiliar. Rimardo's practical assessment of danger would likely push the group toward whichever faction offers the least immediate threat rather than either side ideologically.",
+      "source": "drow-empire/summaries/037-the-porciperson-and-the-unseelie/session-summary.md",
+      "evidence": "The Feywild has magical effects that can affect humans, and the Governor-General \"has disrupted the careful balance between the Unseelie and Seelies as he attempts to carve out an empire of his own.\" War has broken out; \"What is unclear is what power he has acquired that has made this possible.\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Builds on Selzyt's report about Tathdax disrupting the Unseelie-Seelie balance",
+        "Proposes a plausible new consequence rather than restating known events",
+        "Does not assert certainty about Tathdax's unknown power source"
+      ]
+    }
+  ]
+}

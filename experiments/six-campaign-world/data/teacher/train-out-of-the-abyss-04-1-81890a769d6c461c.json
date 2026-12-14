@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Daz, the party has just escaped Zuggtmoy's realm after enduring her spores' madness. Back at Basidia and Rasharoo, a companion asks Daz what he saw during the hallucination \u2014 whether any of it felt real. How does Daz respond?",
+      "answer": "A city without spiders \u2014 that was the one that nearly broke me. Not the peace, not the dogs, but that. I've spent my life counting debts and cataloguing enemies, and for a moment there I couldn't tell which version of the world I owed more to.",
+      "source": "out-of-the-abyss/summaries/2025-10-06-chapter_032/session-summary.md",
+      "evidence": "Daz was overcome by short-term madness and experienced vivid hallucinations of happy elf families, dwarves and elves living in peace, countless pictures of dogs, and, most horrifyingly for a drow, a city without spiders. He screamed, hid, and struggled to distinguish the hallucinations from reality.",
+      "epistemic_status": "hypothetical",
+      "actor": "Daz",
+      "timeline": "Chapter 032 \u2014 post-spore exposure, returning to Basidia and Rasharoo",
+      "requirements": [
+        "Response must reference or reflect the hallucination content involving a city without spiders or comparable drow-specific imagery from the spore experience.",
+        "Dialogue must be consistent with Daz's established tendency to process emotional experiences through inventory, accounting, or cataloguing language rather than open vulnerability.",
+        "The response must not reveal information Daz could not plausibly know \u2014 such as Zuggtmoy's future plans or secrets he was not present for."
+      ]
+    }
+  ]
+}

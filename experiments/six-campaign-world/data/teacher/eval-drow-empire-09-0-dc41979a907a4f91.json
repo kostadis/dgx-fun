@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Bayard has just learned that House Illal abandoned the party in the open sector, leaving them to face General Xaren's mages alone. As GM, propose a new plausible reaction or consequence for Bayard in the aftermath of this betrayal, grounded in his established personality and values.",
+      "answer": "Hypothetically, Bayard might channel his sense of violated honour into a rigid vow to never again rely on Drow noble houses, insisting instead that the party forge entirely independent alliances. Given his tendency toward conspicuous courage and public declarations, he could frame this as a formal oath before the Knights of the Dagger's ideals\u2014something visible and sworn rather than quietly pragmatic. However, his established flexibility under pressure suggests this vow would eventually bend when necessity demanded compromise, perhaps leading to internal tension between his idealistic declaration and later decisions.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "Chapter 47 \u2013 Part 2 Empress, Soldier, Merchant, Priest, Friend",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is clearly labeled as a GM proposal, not a historical event",
+        "The proposed reaction references at least one of Bayard's established traits: honour, glory-seeking, conspicuous courage, or his flexibility under pressure",
+        "The answer does not assert the hypothetical outcome as a confirmed future event or played scene"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "After Xaren escapes into the sewers and Rimardo and Corrin express dissatisfaction, Bayard reflects on the party's repeated failures to kill their pursuer. As GM, propose a new plausible consequence or shift in Bayard's leadership approach following this battle, grounded in his established character.",
+      "answer": "Hypothetically, Bayard might respond to Xaren's repeated escapes by pushing the group toward more aggressive, less cautious tactics\u2014perhaps insisting on open confrontation rather than stealth or negotiation. His preference for entering enemy strongholds openly and his discomfort with compromise could intensify after seeing allies injured by lightning and tentacles. Yet given his track record of reconsidering violent decisions when their aftermath troubles him, this hardening might prove temporary, especially if civilian casualties mount as a result.",
+      "source": "drow-empire/summaries/047-part-2-empress-soldier-merchant-priest-friend/session-summary.md",
+      "evidence": "Frustrated that \"His plan is not going according to plan,\" Xaren sneaks up on Rimardo for 54 Hp of damage, and owls heal him further. KP, entangled, \"breathes in deeply, savoring the poison,\" misty-steps to a roof, and uses magic missile to trigger the injured mage's death ward; Bayard kills the revived mage, leaving Xaren alone. \"Damn you!\" he screams. Rimardo heals the party, Corrin bounds across the roofs and hits him, and Xaren disengages (\"I shall have my revenge!\"), jumps to the ground and slithers into a sewer. He has escaped again, and Rimardo and Corrin are dissatisfied.",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "Chapter 47 \u2013 Part 2 Empress, Soldier, Merchant, Priest, Friend",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is framed as a GM proposal rather than a narrated event",
+        "The proposed consequence connects to Bayard's documented tendency toward open confrontation or his pattern of reconsidering after violence",
+        "The answer does not fabricate specific new plot events, NPCs, or locations not established in the sources"
+      ]
+    }
+  ]
+}

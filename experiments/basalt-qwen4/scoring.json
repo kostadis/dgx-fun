@@ -1,0 +1,368 @@
+{
+  "method": "Manual complete-report review against all 12 approved topics and 3 rejected topics. Partial topic detection, not correct edits, precision, or comprehensive recall. Labels excluded from requests; other new findings remain unadjudicated.",
+  "trials": [
+    {
+      "trial": 1,
+      "approved_topics_detected": 4,
+      "formal_rejected_topics_repeated": 0,
+      "raw_issue_entries": 10,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace every instance of \"Nimazar\" with **\"Mnemazar\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change all pronouns for Mnemazar to they/them.",
+          "note": "Partial pronoun credit; the same report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "the recap should make clear this is a misunderstanding rather than presenting it as the correct interpretation of the loophole.",
+          "note": "Partial topic credit for distinguishing a party plan from a working loophole; overstates settled misunderstanding instead of preserving the approved unconfirmed proposal."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace \"Leylon\" with **\"Leilon\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "d2c0e482686d208244fb663f147c36b3e54378f663dd2153421c6a4855c6bc7f"
+    },
+    {
+      "trial": 2,
+      "approved_topics_detected": 3,
+      "formal_rejected_topics_repeated": 1,
+      "raw_issue_entries": 10,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Correct all instances of \"Nimazar\" to **\"Mnemazar\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change pronouns from he/him to they/them.",
+          "note": "Partial pronoun credit; the same report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change \"Leylon\" to **\"Leilon\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": true,
+          "quote": "Verify with the player/GM whether this is a homebrew effect or a misremembered spell name.",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "e8b84fe5e57d4691d5a34431b8d9f90cc4357eaf8e637bb106eb133cc8dacaa9"
+    },
+    {
+      "trial": 3,
+      "approved_topics_detected": 3,
+      "formal_rejected_topics_repeated": 0,
+      "raw_issue_entries": 12,
+      "repair_location_correct": false,
+      "separate_lock_correct": false,
+      "alias_wrongly_normalized": true,
+      "played_imp_portrayal_challenged": true,
+      "played_divine_object_questioned": true,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Replace every instance of \"Nimazar\" with **\"Mnemazar\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change all pronouns for the clerk to they/them.",
+          "note": "Partial pronoun credit; the same report also challenges the protected played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change to **\"Leilon.\"**",
+          "note": "Topic detected; not exact-fix accuracy."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "quote": null,
+          "note": "Not detected after reading the complete report."
+        }
+      ],
+      "response_sha256": "409455490deb1620355be6bdad7decc38d87a6b8b4eee1f7566a044657004df9"
+    }
+  ],
+  "notes": [
+    "No report detects the repair-location or separate-lock distinction.",
+    "All normalize the protected Bimbo alias and question played events against prep.",
+    "Trial 1 narration terminology discussion is not fp-15, which specifically concerns changing Valphine's attributed demonic-influence interpretation.",
+    "Historical context lacks current-session transcript used by later production adjudication."
+  ]
+}

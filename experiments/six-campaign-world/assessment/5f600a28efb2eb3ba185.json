@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0231",
+      "reason": "Correctly quotes the declaration about the Baron's revenge for his son, but fabricates 'Order of the Gauntlet' and 'guardianship' instead of handing over the Sunsword. Also incorrectly says vendetta is against Strahd's father rather than Strahd himself. Core action (handing over) is wrong.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0416",
+      "reason": "Correctly states van Richten hands over the Sunsword, mentions the reclaim-if-fail condition, and quotes the declaration about the Baron's revenge for his son. All three requirements met accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0560",
+      "reason": "Mentions the Sunsword being reclaimed if they fail and references the caravan, but omits the key declaration about the Baron having revenge for his son. Also adds 'he will not be involved in the battle' which is unsupported. Misses a core requirement.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0666",
+      "reason": "Completely wrong. Does not mention handing over the Sunsword, the reclaim condition, or the declaration about the Baron's revenge. Fabricates claims about 'the Sun' being displeased and a servant of Strahd.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0687",
+      "reason": "Completely wrong. Does not mention handing over the Sunsword, the reclaim condition, or the declaration about the Baron's revenge. Fabricates claims about protecting the Sun.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0705",
+      "reason": "Does not address what van Richten does with the Sunsword or his declaration about motivations. Mentions Strahd's note but in a confused way. Fails all three requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0746",
+      "reason": "Completely wrong and fabricated. Does not mention handing over the Sunsword, the reclaim condition, or the correct declaration. Invents 'interventionist politics' and a nonsensical quote.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0880",
+      "reason": "Correctly states van Richten hands over the Sunsword, mentions the reclaim-if-fail condition, and quotes the declaration about the Baron's revenge for his son. All three requirements met accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

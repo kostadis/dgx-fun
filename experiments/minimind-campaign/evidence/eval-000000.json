@@ -1,0 +1,34 @@
+{
+  "step": 0,
+  "loss": {
+    "train": 9.121313571929932,
+    "validation": 9.130451202392578
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at pir pir pir pir pir pir pir pir pir shap pir appears appears appears appears appears appears appears appears appears appears appears statue appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears appears piece piece piece piece piece piece piece lecture lecture lecture piece piece piece piece pieceument breath breath breath breath breath breath breath breath breath breath breath"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith wasBecauseBecause drinking drinking drinking drinking drinking drinking drinking drinking drinking drinking drinking drinking drinking drinking Ambush care care care care care care care care care care care care care care care care care care care care careoveredortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortortort"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \" fireballs\u0007\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime slime crypt slime crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt crypt stonespe stonespe stone appear appear appear appear"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd acts Ost stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands stands treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas treas"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to currently bre bre law law law law law law Dick.** currently currently currently currently currently currently currently currently currently o currently o currently o currently oandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylandesylationsationsationsationsationsationsationsations 12 12 12 12 12 12 12 12 12 12 12 12mochmochmochmochationsations"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar armor armor armor armor armor armor armor armor armor armor armor armor armor armoround traps 020ound traps Hillsteranteranteranteranteranteranteranteranteranteranteranteranteran assum assum assum assum assum assum assum assum assum em em em em em em em em em em em em em em em em em em master master master master master master master master master master master master master master master master master master master ho"
+    }
+  ],
+  "elapsed_seconds": 2.421430975664407
+}

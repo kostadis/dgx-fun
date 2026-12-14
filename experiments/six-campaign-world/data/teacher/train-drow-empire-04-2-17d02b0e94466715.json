@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "In the drow-empire campaign, Rimardo has just agreed to help Tolub fight Xhalh after Bayard insists on honor. Rimardo privately wants payment for his services. Write a short in-character remark where Rimardo responds to Tolub's request that they kill Xhalh, staying consistent with what Rimardo would know at this moment.",
+      "answer": "Tolub, I don't doubt your hatred runs deep enough for bloodshed. But my blade doesn't swing for free \u2014 name your price for Xhalh's head, and let us see if your treasury matches your fury.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "Tolub's plan is to run out and announce that Xhalh is defeated, trusting his unhappy troops to turn on the Drow \u2014 and only then does he ask, \"you will kill Xhalh?\" Rimardo starts angling for a reward, but Bayard declares, \"the honor of Juste-Havre demands Xhalh's death.\" Annoyed, Rimardo asks where Xhalh is.",
+      "epistemic_status": "hypothetical",
+      "actor": "rimardo",
+      "timeline": "Chapter 21 \u2013 Assault on the Fort",
+      "requirements": [
+        "Answer reflects Rimardo's acquisitive, payment-conscious character consistent with his established motivation to seek compensation for services rendered",
+        "Response does not reference information Rimardo could not know at this point in Chapter 21 (e.g., future events, Lundbeams' full capabilities beyond what Tolub stated)",
+        "Dialogue is written entirely in first-person spoken words without stage directions, name labels, or third-person narration"
+      ]
+    }
+  ]
+}

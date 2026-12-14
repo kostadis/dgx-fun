@@ -1,0 +1,1 @@
+82d6bdee6ec49ecf56ba38c55265d698d0954070ca8089c368820c14bfdd9371  /home/kostadis/basalt-trial/Qwen4-35B-A3B-NVFP4.basalt

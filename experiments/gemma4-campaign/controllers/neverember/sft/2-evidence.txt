@@ -1,0 +1,157 @@
+
+============================================================
+  Results for: "Neverember long-term ambitions motive consolidate rule Neverwinter North rebuild trade Leilon Phandalin mayoralty Wave Echo Cave gold Lord Protector legitimacy Dagult dossier"
+  Wing: prep
+============================================================
+
+  [1] prep / world
+      Source: 01_aldus_mayoral_appointment.md
+      Match:  cosine_sim=0.622  bm25=3.869
+
+      arged to lend their aid to Leilon, in service
+      of the safety of Phandalin and the surrounding region.
+      
+      The Mayor may entrust the day-to-day administration
+      of the town to whomever he chooses. Such delegation
+      does not discharge his responsibility for its welfare.
+      
+      The Mayor may call an election for the office at his
+      own discretion. This power belongs to him upon his
+      appointment and does not require a further grant.
+      
+      Given at Neverwinter under the Lord Protector's seal.
+      
+      Dagult Neverember
+      Lord Protector of Neverwinter
+      
+      Prepared and attested by
+      Aldus Hern
+      Steward to the Lord Protector
+      ```
+      
+      ---
+
+  --------------------------------------------------------
+  [2] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.655  bm25=3.419
+
+      ler.)*
+      
+      This event is referred to simply as *the cataclysm*.
+      
+      ---
+      
+      ## New Neverwinter (1467–1489 DR)
+      
+      **1467 DR** — Dagult Neverember, Lord of Waterdeep, arrives in the ruined city with Mintarn mercenaries and proclaims himself *Lord Protector* of Neverwinter. He claims descent from the Alagondar royal line. His *New Neverwinter* movement begins the commercial and physical reconstruction of the city. The **Neverwinter Commission** is established as the administrative and commercial apparatus of reconstruction.
+      
+      **1474 DR** — The *Sons of Alagondar* form as a nationalist opposition to Neverember's rule. Two factions:
+      - **The Nashers** — violent, seeking to remove Neverember by force
+      - **The Graycloaks** — political and subversive, seeking to depose him through law and subterfuge
+
+  --------------------------------------------------------
+  [3] prep / general
+      Source: player_quest_log_valphine.md
+      Match:  cosine_sim=0.626  bm25=2.975
+
+      udience winning an argument. That was a poor allocation.
+      
+      ---
+      
+      ## Unfinished Business in Neverwinter
+      
+      **Dinner with the Lord Protector.** Arranged through Aldus, who confirmed nervously that it will happen. Still no date. Neverember wishes to discuss how much gold we have been circulating and what we did to Phandalin's government without consulting him. He also approached me privately to admire my focus on eliminating enemies of the light, proposed that we could work wonders together, and walked away muttering about power and the necessity of exercising it. He is the Commission's majority holder. He is offering me a partnership. Both of these are true at once and I intend to arrive prepared for both.
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20261002_chapter_54_that_s_not_a_dinner_knife.md
+      Match:  cosine_sim=0.623  bm25=1.696
+
+      mayor “the Scent of Phandalin.” Do not impose disadvantage or mechanical punishment.
+      
+      ### NPC notes
+      
+      - **Neverember** — wants the party to leave believing the city is governable and he is governing it. He respects useful results and hates visible uncertainty. His small goal is an accepted line of communication after the party leaves for Leilon.
+      - **Aldus** — wants everyone fed, clean, scheduled, and still speaking. He is a fan, not a fool. He never contradicts Neverember in the room.
+      
+      ---
+      
+      ## Scene 2 — Cassian's Case
+      
+      ### Setup
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: castle_never.md
+      Match:  cosine_sim=0.615  bm25=1.478
+
+      ove Neverember from Neverwinter and install a puppet they control in both Neverwinter and Waterdeep.
+      
+      ### The Dead Rats (Wererat Thieves' Guild)
+      Operating from the sewers around Bluelake. An offshoot of Luskan's thieves' guild. Leader: **Rsolk**, a one-eyed wererat. Goal: use Neverwinter as a hub for criminal activity across the Sword Coast.
+      
+      ---
+      
+      ## Neverember's Restoration
+      
+      Lord Dagult Neverember has made Castle Never's restoration a city priority — a symbolic pursuit of Neverwinter's rejuvenation, likely to take years or decades, funded by high taxation.
+      
+      The first functional area restored: the **dungeons ("The Holes")**. High-crime convicts are sent there; executions happen daily at noon, two days after sentencing.
+      
+      ---
+      
+      ## Adventure Hooks
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.573  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [2] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.537  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [3] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.517  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [4] prep / general
+      Source: protectors_enclave.md
+      Theme:  similarity=0.511  generated_by=unknown
+
+      built from stone|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      protector's enclave — reference|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      overview|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: player_quest_log.md
+      Theme:  similarity=0.491  generated_by=unknown
+
+      the manifold and the dead noblewoman|Vukradin;Neverwinter;Margaster;Cullen;Sharpe|2026-09-18:L1-L16|→drawer_prep_general_1514bb0b747db8f983e2965f,drawer_prep_general_2403ba0c72c5b9c7087b1aaa,drawer_prep_general_2514a56998bb03e9a58cc2be
+      paid work|Vukradin;Neverwinter;Margaster;Cullen;Sharpe|2026-09-18:L1-L16|→drawer_prep_general_1514bb0b747db8f983e2965f,drawer_prep_general_2403ba0c72c5b9c7087b1aaa,drawer_prep_general_2514a56998bb03e9a58cc2be
+      unfinished business in neverwinter|Vukradin;Neverwinter
+
+  ────────────────────────────────────────────────────────
+

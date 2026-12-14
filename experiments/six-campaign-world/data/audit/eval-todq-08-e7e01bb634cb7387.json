@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-08-00",
+      "accept": true,
+      "reason": "The hypothesis is properly grounded in evidence: Stroud's pride, competitiveness, desire for recognition, and treasure-driven mercenary outlook are all documented. The answer correctly labels itself as hypothetical, references established traits as motivation, does not assert four confirmed dragon kills, and proposes a plausible behavioral consequence rather than narrating a completed event. All requirements are met and consistent with the source."
+    },
+    {
+      "id": "eval-todq-08-01",
+      "accept": true,
+      "reason": "The hypothesis is grounded in documented evidence: Stroud's questioning of the First Faction's moral purpose, his objection to Ezra exploiting Altand's tragedy, and his mercenary-but-limited outlook are all established. The answer correctly frames itself as hypothetical, references the documented tendency to question moral purpose, acknowledges that Stroud is not purely amoral or entirely selfless (consistent with evidence of limits on his mercenary behavior), and proposes a plausible reaction rather than narrating a completed event. All requirements are satisfied."
+    }
+  ]
+}

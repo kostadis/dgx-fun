@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "As Iymrith in the Storm Giants campaign, you are being questioned by a party member about why you disguised yourself as Adimond Kroskas and infiltrated the Storm Giant court. Respond in character.",
+      "answer": "Do you imagine any alchemist worth her salt would confine herself to one laboratory? The giant court was merely another site of study\u2014Queen Serissa's trust was a resource like any other, and I extracted precisely what my research required. You call it deception; I call it efficient use of available materials.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be first-person spoken dialogue only with no stage directions or third-person narration",
+        "Must reflect Iymrith's established infiltration of the Storm Giant court under the Adimond Kroskas alias",
+        "Must not reveal information Iymrith would not know or future events she has not experienced"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "As Iymrith in the Storm Giants campaign, a rival cult member questions why you refuse to fund your hybridization experiments from your own hoard. Respond in character about your funding philosophy.",
+      "answer": "My hoard is a sleeping treasury\u2014it grows cold and static when merely stored. True wealth is influence over Szass Tam's Red Wizards, the giant lords' ambitions, even the courts of Titania themselves. Why let gold sit dormant when patronage makes others fund discovery while I claim all credit for the results?",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be first-person spoken dialogue only with no stage directions or third-person narration",
+        "Must reflect Iymrith's established refusal to spend her own hoard and preference for cultivating patron relationships",
+        "Must not reveal information Iymrith would not know or future events she has not experienced"
+      ]
+    }
+  ]
+}

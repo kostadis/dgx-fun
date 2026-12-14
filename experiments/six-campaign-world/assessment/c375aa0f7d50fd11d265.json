@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0010",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Claims the information is unknown/unknown/unknown. The source clearly contains Harshnag's statements about his age and living situation. Fails to identify any of the required elements."
+    },
+    {
+      "sample_id": "answer-0028",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates specific details (170 years old, Queen Neri, descendant of Ortho, Van Richten family) not found in the evidence. The evidence only mentions Harshnag denying being old by giant reckoning and the source stating he was old. Presents fabricated claims as established fact."
+    },
+    {
+      "sample_id": "answer-0180",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not reference Harshnag's own statements about his age/living situation. Fabricates details about a cave in the mountains and Storm Giant tribe seniority. Fails to distinguish character claims from narrator assertions or note the contradiction with the source record."
+    },
+    {
+      "sample_id": "answer-0421",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Partially captures Harshnag's denial of age by giant reckoning, but fabricates '120 years' which is not in the evidence. Does not mention the source's separate statement that he was old, nor address the reliability question. Does not discuss his living situation."
+    },
+    {
+      "sample_id": "answer-0430",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Fabricates specific details (17 years old, wife lived 73 years ago, interplanar-vampire-killer, van Richten) not in the evidence. Does mention treating statements as character claims, but the fabricated content is so extensive it cannot be scored correct. Cut off mid-sentence."
+    },
+    {
+      "sample_id": "answer-0451",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies Harshnag's denial of being old by giant reckoning and the source's statement that he was old. However, incorrectly concludes the statements 'are considered reliable narration of his condition,' which contradicts the requirement to treat self-statements as unreliable. Does not mention living situation."
+    },
+    {
+      "sample_id": "answer-0841",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly notes Harshnag denies being old by giant reckoning, but fabricates 'goliath of a half-orc' claim not in evidence. Does not mention the source's separate statement that he was old. Does not address reliability of his statements or his living situation."
+    },
+    {
+      "sample_id": "answer-0846",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly notes Harshnag denies being old by giant reckoning, but fabricates 'older than most dragons,' '70 years old,' dragon attack details not in evidence. Does not clearly address the contradiction between his denial and the source's statement that he was old, nor his living situation."
+    }
+  ]
+}

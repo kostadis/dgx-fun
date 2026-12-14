@@ -1,0 +1,92 @@
+{
+  "evaluation-composites/cross-01": {
+    "text": "SOURCE: Phandalin/docs/KP.md\n**Race:** Gnome. Wizard, scholar, theorist of interplanar economics.\n**Status:** At large; offstage but campaign-shaping. Not a near-term combat encounter — a distant, structural pressure whose footprint shows up in cult precision, planar leakage, and the work of his agents.\n**Tracking mechanic:** Planar Distortion Score (see `Aletra.md`). Aletra is his primary on-screen agent.\n**Player-character (META — GM/table, out-of-fiction):** KP is **Gary's** player character, created in the **Drow Conspiracy** campaign. He is *not* a doomed NPC. He is a PC walking a dangerous path, and **the way out is reserved to Gary.** Everything below frames the Darklord ending as the *worst-case attractor*, never as destiny — see the META note in the Elevated Spine.\n\nSOURCE: drow-empire/docs/npcs/kp.md\n## Identity\nKP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome. He is a spellcaster whose repertoire includes destructive magic, protective barriers and planar travel. [ch 004 / 004.01; ch 013 / 013.08; ch 051 / 051.02; ch 051 / 051.05]\n\nA scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power. [ch 024 / 024.02; ch 033 / 033.01; ch 047 / 047.07]",
+    "split": "eval_reference",
+    "campaign": "cross-campaign",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "Phandalin/docs/KP.md",
+        "excerpt": "**Race:** Gnome. Wizard, scholar, theorist of interplanar economics.\n**Status:** At large; offstage but campaign-shaping. Not a near-term combat encounter — a distant, structural pressure whose footprint shows up in cult precision, planar leakage, and the work of his agents.\n**Tracking mechanic:** Planar Distortion Score (see `Aletra.md`). Aletra is his primary on-screen agent.\n**Player-character (META — GM/table, out-of-fiction):** KP is **Gary's** player character, created in the **Drow Conspiracy** campaign. He is *not* a doomed NPC. He is a PC walking a dangerous path, and **the way out is reserved to Gary.** Everything below frames the Darklord ending as the *worst-case attractor*, never as destiny — see the META note in the Elevated Spine."
+      },
+      {
+        "source": "drow-empire/docs/npcs/kp.md",
+        "excerpt": "## Identity\nKP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome. He is a spellcaster whose repertoire includes destructive magic, protective barriers and planar travel. [ch 004 / 004.01; ch 013 / 013.08; ch 051 / 051.02; ch 051 / 051.05]\n\nA scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power. [ch 024 / 024.02; ch 033 / 033.01; ch 047 / 047.07]"
+      }
+    ],
+    "sha256": null
+  },
+  "evaluation-composites/cross-02": {
+    "text": "SOURCE: Phandalin/docs/KP.md\n## WHAT THE PARTY ACTUALLY KNOWS (GM ruling 2026-08-15, as of ch48)\n\n**Read this before writing any narration, recap or dossier line that touches KP.** The\nplayer/character split on KP is asymmetric and it is easy to leak.\n\n| | Knows KP exists | Knows KP is a **gnome** | Links KP to the Neverwinter manifold sabotage |\n|---|---|---|---|\n| **The party (in-fiction)** | Yes | **No** | **No** |\n| **Dave (Vukradin's player, out-of-fiction)** | Yes | Yes | Suspects it |\n| **Vukradin (the character)** | Yes | **No** | **No** |\n\nDave played KP's era at the table in a previous campaign and knows exactly who he is.\n**Vukradin does not.** When Dave speaks from that knowledge, it is table talk, not a\ncharacter beat.\n\n**The ch48 instance, and why it matters.** Cullen Sharpe revealed that *a gnome* was hired\nto \"fix, or was it improve\" the interplanar displacement manifold, and that it stopped\nworking after that tinkering. Dave then said, out of character, *\"I have a feeling I know\nwho the gnome is\"* (Zoom l.5443; re-transcription l.4708). The ch48 recap and scene\nextractions originally rendered this as **\"Vukradin, aside\"** — an in-character line. That\nis wrong and was corrected on 2026-08-15. Rendering it in-character would have put GM-side\nknowledge into Vukradin's head and quietly collapsed the reveal that this arc is built on.\n\n**Standing rule:** the gnome behind the manifold is an open question *for the party*.\nDo not narrate any PC as suspecting KP, recognising the pattern, or \"having a feeling,\"\nand do not let a recap or grounding doc record the connection as party knowledge, until\nit is established on screen. Cullen has promised the gnome's name \"the following day\" —\nthat is the earliest the party can legitimately learn anything.\n\n---",
+    "split": "eval_reference",
+    "campaign": "cross-campaign",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "Phandalin/docs/KP.md",
+        "excerpt": "## WHAT THE PARTY ACTUALLY KNOWS (GM ruling 2026-08-15, as of ch48)\n\n**Read this before writing any narration, recap or dossier line that touches KP.** The\nplayer/character split on KP is asymmetric and it is easy to leak.\n\n| | Knows KP exists | Knows KP is a **gnome** | Links KP to the Neverwinter manifold sabotage |\n|---|---|---|---|\n| **The party (in-fiction)** | Yes | **No** | **No** |\n| **Dave (Vukradin's player, out-of-fiction)** | Yes | Yes | Suspects it |\n| **Vukradin (the character)** | Yes | **No** | **No** |\n\nDave played KP's era at the table in a previous campaign and knows exactly who he is.\n**Vukradin does not.** When Dave speaks from that knowledge, it is table talk, not a\ncharacter beat.\n\n**The ch48 instance, and why it matters.** Cullen Sharpe revealed that *a gnome* was hired\nto \"fix, or was it improve\" the interplanar displacement manifold, and that it stopped\nworking after that tinkering. Dave then said, out of character, *\"I have a feeling I know\nwho the gnome is\"* (Zoom l.5443; re-transcription l.4708). The ch48 recap and scene\nextractions originally rendered this as **\"Vukradin, aside\"** — an in-character line. That\nis wrong and was corrected on 2026-08-15. Rendering it in-character would have put GM-side\nknowledge into Vukradin's head and quietly collapsed the reveal that this arc is built on.\n\n**Standing rule:** the gnome behind the manifold is an open question *for the party*.\nDo not narrate any PC as suspecting KP, recognising the pattern, or \"having a feeling,\"\nand do not let a recap or grounding doc record the connection as party knowledge, until\nit is established on screen. Cullen has promised the gnome's name \"the following day\" —\nthat is the earliest the party can legitimately learn anything.\n\n---"
+      }
+    ],
+    "sha256": null
+  },
+  "evaluation-composites/vizeran-cage": {
+    "text": "SOURCE: out-of-the-abyss/notes/vizeran-devir_strategy.md\n- **If the party tries to kill him:** he leaves before the fight turns (D1, D4). If they succeed after Tripod activation, the cage drops (guardrails); before it, the reconstruction branch from his deadman notes.",
+    "split": "eval_reference",
+    "campaign": "out-of-the-abyss",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+        "excerpt": "- **If the party tries to kill him:** he leaves before the fight turns (D1, D4). If they succeed after Tripod activation, the cage drops (guardrails); before it, the reconstruction branch from his deadman notes."
+      }
+    ],
+    "sha256": null
+  },
+  "evaluation-composites/vizeran-choice": {
+    "text": "SOURCE: out-of-the-abyss/notes/vizeran-devir_strategy.md\n- **If Daz refuses the name at the West Wall:** he does not force it (he can't; unwilling blood). He bargains, then waits, then, if the anchor is out of time, he plays the failure ending's arithmetic openly: \"If you will not, no one chooses.\"\n- **If cornered with no exit:** he tells the truth, all of it, to Daz alone, because the only weapon he has left is the boy's choice.",
+    "split": "eval_reference",
+    "campaign": "out-of-the-abyss",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+        "excerpt": "- **If Daz refuses the name at the West Wall:** he does not force it (he can't; unwilling blood). He bargains, then waits, then, if the anchor is out of time, he plays the failure ending's arithmetic openly: \"If you will not, no one chooses.\"\n- **If cornered with no exit:** he tells the truth, all of it, to Daz alone, because the only weapon he has left is the boy's choice."
+      }
+    ],
+    "sha256": null
+  },
+  "evaluation-composites/cross-03": {
+    "text": "SOURCE: Phandalin/docs/npcs/iymrith.md\n## Personality and Motivations\nThe evidence is silent on Iymrith’s specific personality traits or active motivations. However, Falcon claims that clerics of Talos regard her as favored by their god and seek pieces of her treasure as offerings [ch 021 / entry; ch 021 / 021.02; ch 022 / 022.01]. Falcon the Hunter describes her as “fearsome” [ch 021 / 021.02]. Vukradin theorizes that Iymrith was not necessarily the rightful owner of the lightning ring, suggesting she may have stolen it herself [ch 022 / entry; ch 022 / 022.01].\n\nSOURCE: stormgiants/docs/npcs/iymrith.md\n## Personality and Motivations\nIymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].\n\nShe displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07]. While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03].",
+    "split": "eval_reference",
+    "campaign": "cross-campaign",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "Phandalin/docs/npcs/iymrith.md",
+        "excerpt": "## Personality and Motivations\nThe evidence is silent on Iymrith’s specific personality traits or active motivations. However, Falcon claims that clerics of Talos regard her as favored by their god and seek pieces of her treasure as offerings [ch 021 / entry; ch 021 / 021.02; ch 022 / 022.01]. Falcon the Hunter describes her as “fearsome” [ch 021 / 021.02]. Vukradin theorizes that Iymrith was not necessarily the rightful owner of the lightning ring, suggesting she may have stolen it herself [ch 022 / entry; ch 022 / 022.01]."
+      },
+      {
+        "source": "stormgiants/docs/npcs/iymrith.md",
+        "excerpt": "## Personality and Motivations\nIymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].\n\nShe displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07]. While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03]."
+      }
+    ],
+    "sha256": null
+  },
+  "evaluation-composites/cross-04": {
+    "text": "SOURCE: out-of-the-abyss/voice/vizeran_voice.md\n## Motivation Doctrine (Canonical)\n\nVizeran's doctrine is not \"vengeance\" and not \"chaos for its own sake.\"\n\nHe believes two systems are now coupled:\n- demonic contagion in the Underdark, and\n- clerical-political tyranny in Menzoberranzan.\n\nConclusion:\n- If demons are suppressed but the regime survives, the cycle returns.\n- If the regime falls but demonic ecology persists, the cycle returns.\n- Therefore only one operation matters: a coordinated collapse that breaks both systems at once.\n\nThis is what makes him villainous:\n- he accepts city-scale sacrifice as a valid anti-recurrence strategy,\n- he treats people as inputs to a systems problem,\n- and he calls that moral clarity.\n\nSOURCE: stormgiants/docs/npcs/iymrith.md\n## Personality and Motivations\nIymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].\n\nShe displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07]. While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03].",
+    "split": "eval_reference",
+    "campaign": "cross-campaign",
+    "label": "source_composite_for_evaluation",
+    "parents": [
+      {
+        "source": "out-of-the-abyss/voice/vizeran_voice.md",
+        "excerpt": "## Motivation Doctrine (Canonical)\n\nVizeran's doctrine is not \"vengeance\" and not \"chaos for its own sake.\"\n\nHe believes two systems are now coupled:\n- demonic contagion in the Underdark, and\n- clerical-political tyranny in Menzoberranzan.\n\nConclusion:\n- If demons are suppressed but the regime survives, the cycle returns.\n- If the regime falls but demonic ecology persists, the cycle returns.\n- Therefore only one operation matters: a coordinated collapse that breaks both systems at once.\n\nThis is what makes him villainous:\n- he accepts city-scale sacrifice as a valid anti-recurrence strategy,\n- he treats people as inputs to a systems problem,\n- and he calls that moral clarity."
+      },
+      {
+        "source": "stormgiants/docs/npcs/iymrith.md",
+        "excerpt": "## Personality and Motivations\nIymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania’s approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].\n\nShe displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07]. While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03]."
+      }
+    ],
+    "sha256": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "neverember": {
+    "method": "case-insensitive substring in prompt or answer; KP count may include incidental substrings",
+    "count": 1,
+    "ids": [
+      "train-Phandalin-00-07"
+    ]
+  },
+  "soma_and_adabra": {
+    "method": "case-insensitive substring in prompt or answer; KP count may include incidental substrings",
+    "count": 1,
+    "ids": [
+      "train-Phandalin-02-03"
+    ]
+  },
+  "kp": {
+    "method": "case-insensitive substring in prompt or answer; KP count may include incidental substrings",
+    "count": 39,
+    "ids": [
+      "train-drow-empire-02-00",
+      "train-drow-empire-02-01",
+      "train-drow-empire-02-05",
+      "train-drow-empire-02-06",
+      "train-drow-empire-02-08",
+      "train-drow-empire-02-09",
+      "train-drow-empire-02-10",
+      "train-drow-empire-04-01",
+      "train-drow-empire-04-03",
+      "train-drow-empire-04-11",
+      "train-drow-empire-05-00",
+      "train-drow-empire-05-01",
+      "train-drow-empire-05-04",
+      "train-drow-empire-05-05",
+      "train-drow-empire-05-06",
+      "train-drow-empire-05-07",
+      "train-drow-empire-05-08",
+      "train-drow-empire-05-09",
+      "train-drow-empire-05-10",
+      "train-drow-empire-05-11",
+      "train-drow-empire-06-05",
+      "train-drow-empire-06-07",
+      "train-drow-empire-07-03",
+      "train-drow-empire-07-09",
+      "train-drow-empire-08-01",
+      "train-drow-empire-08-02",
+      "train-drow-empire-08-03",
+      "train-drow-empire-08-04",
+      "train-drow-empire-08-05",
+      "train-drow-empire-08-06",
+      "train-drow-empire-08-07",
+      "train-drow-empire-08-08",
+      "train-drow-empire-08-09",
+      "train-drow-empire-08-10",
+      "train-drow-empire-08-11",
+      "train-Phandalin-06-06",
+      "train-Phandalin-06-10",
+      "train-curse-of-strahd-09-03",
+      "train-curse-of-strahd-09-10"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "session": "2026-10-12-chapter_72",
+    "turns": 4,
+    "seconds": 60.379926919937134,
+    "finished": true,
+    "findings": 13,
+    "search_queries": 6,
+    "read_records": 2
+  },
+  {
+    "session": "2026-10-19-chapter_73",
+    "turns": 5,
+    "seconds": 48.600780963897705,
+    "finished": true,
+    "findings": 2,
+    "search_queries": 6,
+    "read_records": 6
+  },
+  {
+    "session": "2026-10-26-chapter_74",
+    "turns": 6,
+    "seconds": 60.50996446609497,
+    "finished": true,
+    "findings": 5,
+    "search_queries": 8,
+    "read_records": 5
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what self-proclaimed title has Stroud adopted recently, and what does the source say about whether it reflects actual dragon kills?",
+      "answer": "Stroud's latest self-proclaimed title is \"Stroud of the Four Dragons!\" The source explicitly notes that the title alone does not establish four distinct dragon kills. He cultivates a public identity around dragon slaying and his chess victory over Protanther, but the claim remains unverified.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 62, 65, and 73",
+      "requirements": [
+        "Must include the exact title 'Stroud of the Four Dragons'",
+        "Must convey that the source does not confirm four actual dragon kills behind the title"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: during the caravan events in Chapter 37, what does Stroud know about Valeria Severin and the stone? What information is available to Stroud at that point, and what remains uncertain from his perspective?",
+      "answer": "Stroud was told by Whistler\u2014disguised as Ezra\u2014that Valeria Severin has the stone in her bags. He also observed alongside Malfire and Cassyt that Valeria seemed very happy for Milo. However, Stroud does not know Whistler's suspicion that 'there is another thief,' since that was Whistler's private aside. The source does not confirm whether Stroud drew any further conclusions about Valeria beyond what he witnessed.",
+      "source": "todq/summaries/037-the-hoper-and-the-first-faction/session-summary.md",
+      "evidence": "Still disguised as Ezra, Whistler the Kenku tells Malfire, Cassyt and Stroud about Valeria, then flies in doing his best Ezra imitation: \"it's a good thing that I am here! You'd lose your eyes if they weren't attached to you!\" Milo looks annoyed, shouts \"YOU ARE SO RIGHT! WHAT WOULD I DO WITHOUT YOU!\" and apologizes to Longnose. Malfire, Cassyt and Stroud notice that Valeria is very happy for Milo, and Whistler muses, \"Damnit, there is another thief.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Must identify that Stroud received the stone information from Whistler disguised as Ezra",
+        "Must note that Whistler's 'another thief' musing was not necessarily shared with Stroud",
+        "Must acknowledge uncertainty about what Stroud concluded beyond the witnessed scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The First Faction camps near a crossroads. Stroud spots a heavily jeweled pendant on a sleeping merchant's belt and nudges Malfire, wanting to take it while the man rests. Respond as Stroud only.",
+      "answer": "Oi, look at that glimmer around his neck\u2014pure gold work, I'm telling you. Don't give me that look; nobody's waking him up. A little appreciation for a dwarf's refined eye is all I'm asking, and he won't even miss it until morning.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances. [ch 051 / 051.02; ch 053 / 053.04; ch 072 / 072.04] His mercenary outlook has limits: he questions the First Faction's moral purpose and objects when Ezra treats Altand's tragedy as an opportunity for career advancement.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken words with no stage directions or third-person actions",
+        "Must reflect Stroud's established tendency to steal small valuables and pursue treasure",
+        "Must not reveal future events, GM secrets, or information Stroud could not know in the scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: After a hard fight, a tavern patron loudly praises Stroud as a genuine dragon slayer. Stroud wants to bask in the attention but also can't resist embellishing. Respond as Stroud only.",
+      "answer": "Four dragons, mark my words\u2014four! And that's just the ones I've gotten around to counting. You think any rogue with a blade walks away from Protanther's chessboard? Sit down, drink up, and let a man enjoy his reputation.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Stroud is proud, competitive, and eager for recognition. His frustration with relying on Whistler pushes him to prove his own scouting ability, while his dragon exploits and chess victory become recurring subjects of public celebration. [ch 047 / 047.01; ch 058 / 058.01; ch 065 / 065.02] He cultivates a public identity around dragon slaying and his chess victory over Protanther.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken words with no stage directions or third-person actions",
+        "Must reflect Stroud's pride, competitiveness, and tendency to embellish his dragon-slaying reputation",
+        "Must reference or allude to his chess victory over Protanther as part of his self-image"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Given Stroud's established habit of stealing small valuables even during dangerous investigations, what is a plausible new consequence if he pockets something during an upcoming infiltration mission and the party later gets searched?",
+      "answer": "Hypothetically, Stroud's pocketed item could trigger a guard's suspicion during a search, escalating tension the party cannot defuse through diplomacy alone. The source establishes that Stroud steals small valuables even while investigating dangerous circumstances, making this a grounded risk rather than an invented character flaw. It could also create friction between Stroud and companions who object to the First Faction's moral compromises, since he has previously questioned their purpose.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances. [ch 051 / 051.02; ch 053 / 053.04; ch 072 / 072.04] His mercenary outlook has limits: he questions the First Faction's moral purpose and objects when Ezra treats Altand's tragedy as an opportunity for career advancement.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must propose a new consequence not directly stated in the source",
+        "Must ground the hypothesis in Stroud's established theft tendency from the source evidence"
+      ]
+    }
+  ]
+}

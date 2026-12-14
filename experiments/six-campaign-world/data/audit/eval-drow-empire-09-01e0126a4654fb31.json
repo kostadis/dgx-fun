@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-09-00",
+      "accept": true,
+      "reason": "The answer is properly labeled as hypothetical and grounded in Bayard's documented traits: honour, glory-seeking, and conspicuous courage are all supported by the evidence. The reference to 'flexibility under pressure' is not directly in the provided evidence excerpt, but it is a mild extrapolation from his character profile rather than a fabricated historical claim, and the answer frames it as a possibility ('suggests this vow would eventually bend'). The proposed reaction (vowing independence from Drow noble houses) is a plausible in-scene invention consistent with his values. Requirements are reasonable and do not contradict evidence."
+    },
+    {
+      "id": "eval-drow-empire-09-01",
+      "accept": true,
+      "reason": "The answer is properly labeled as hypothetical and connects to Bayard's documented preference for open confrontation (rejecting bows, entering castles openly) from the character evidence. The reference to 'reconsidering violent decisions when their aftermath troubles him' is not directly supported by the provided evidence excerpt (which covers only the battle scene), but it is framed as a known character pattern rather than a specific invented event, and the answer does not fabricate new plot events, NPCs, or locations. The battle details (lightning, tentacles, allies injured) are loosely consistent with the evidence describing Xaren's attacks. Requirements are reasonable and grounded."
+    }
+  ]
+}

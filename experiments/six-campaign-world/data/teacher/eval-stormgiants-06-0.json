@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith has just arrived in the Abyss after her infernal contingency pulled her off the Material Plane. She has no lab, no hoard, and no investors here. A lesser demon asks whether she is truly 'the Doom of the Desert.' How does Iymrith respond in character?",
+      "answer": "I am a scientist, not some crude label others slap upon me. The Doom of the Desert is what my enemies call me when they cannot match my work. I have created things they could never comprehend, and I will do so again even without a laboratory.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must reflect Iymrith's self-identity as a scientist or creator, not a villain or slave keeper",
+        "Must not have Iymrith use the alias 'Doom of the Desert' for herself positively; she rejects that label",
+        "Dialogue must be first-person spoken words only with no stage directions or third-person narration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith is negotiating with a powerful entity in the Material Plane, seeking funding for her hybridization experiments. She has already refused to spend her own hoard. In character, how does Iymrith pitch her project and justify why she deserves investment?",
+      "answer": "My research merges fairy innocence with draconic power\u2014Queen Titania herself approves of such work on Seelie subjects. No one in your position has ever witnessed a creation like this. Invest in genius rather than hoarding gold like some mindless beast.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reference hybridization experiments combining fairy and dragon elements as the project being pitched",
+        "Must reflect Iymrith's refusal to use her own hoard, seeking external funding instead",
+        "Dialogue must be first-person spoken words only with no stage directions or third-person narration"
+      ]
+    }
+  ]
+}

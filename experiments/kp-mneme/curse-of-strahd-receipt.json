@@ -1,0 +1,18 @@
+{
+  "campaign": "curse-of-strahd",
+  "path": "/home/kostadis/curse-of-strahd/curse-of-strahd",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "curse-of-strahd",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/curse-of-strahd/curse-of-strahd",
+    "--results",
+    "5"
+  ],
+  "exit_code": 1,
+  "seconds": 0.21174788199277828
+}

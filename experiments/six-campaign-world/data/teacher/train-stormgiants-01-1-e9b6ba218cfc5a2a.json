@@ -1,0 +1,35 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Harshnag has just joined the party and is traveling through the Storm Giants' region. A control-room giant tells his comrades that Harshnag hides needed items inside a temple specifically to test little people. Based on what the record establishes, can we confirm that Harshnag actually does this? What can and cannot be verified about this claim?",
+      "answer": "The claim originates from a control-room giant who stated it while Harshnag was not present. The source explicitly labels this as \"that giant's account\" rather than confirmed behavior. While the record does establish that Harshnag tests would-be heroes \u2014 refusing to defend the party against frost giants and treating the fight as a trial \u2014 no source passage confirms he hides items in temples as a deliberate test mechanism. We cannot verify the specific temple-hiding claim from available evidence.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "The control-room giant claimed that Harshnag hides needed items in the temple to test little people. This is that giant's account; Harshnag was not present [ch 059 / entry; ch 059 / 059.07].",
+      "epistemic_status": "reported_belief",
+      "actor": "harshnag",
+      "timeline": "chapter 059",
+      "requirements": [
+        "Answer must identify the claim as originating from a control-room giant's account rather than confirmed fact",
+        "Answer must note that Harshnag was not present when the claim was made, or otherwise acknowledge the secondhand nature of the report",
+        "Answer must not assert the temple-hiding claim as established truth"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Suppose Harshnag learns that Mama Manyknuckles' gang signed up with Bad Fruul and that her death gaze killed Orsik before the party overwhelmed her. How might Harshnag react if this news reached him while he is still guiding the party toward the Oracle at the Eye of the All-Father?",
+      "answer": "Hypothetically, Harshnag would likely frame Mama Manyknuckles' alliance with Bad Fruul as yet another symptom of the broken Ordning and Tiamat's chaos spreading through giant-kind. Given his tendency to read events as signs from the All-Father, he might declare that Orsik's death is a warning meant to steel the party rather than a loss to mourn. He would probably push the party onward toward the Oracle more urgently, berating them for lingering on grief when greater questions demand answers.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01]. He blames Tiamat's bid for power for its sundering [ch 039 / 039.03]. He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06]. He berated them for spending Oracle questions on trivial matters [ch 046 / 046.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' or an equivalent explicit hypothetical marker",
+        "Answer must connect Harshnag's reaction to his established concern for the Ordning or Tiamat's disruption of giant-kind",
+        "Answer must reflect Harshnag's known tendency to push the party toward the Oracle or treat events through a religious lens",
+        "Answer must not present the hypothetical scenario as a historical event that actually occurred"
+      ]
+    }
+  ]
+}

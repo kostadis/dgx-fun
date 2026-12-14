@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-04-00",
+      "accept": true,
+      "reason": "Answer accurately lists combat abilities (rapier, hand ax, firebolt, lightning bolt, protection from evil) and physical description (rapier, longsword, Vistani dress, mechanical leg) directly from evidence. Requirements are grounded: mentioning three of five combat items is reasonable, and the prohibition on inventing additional weapons/spells beyond the source is a valid fidelity constraint."
+    },
+    {
+      "id": "train-curse-of-strahd-04-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces all details from evidence: protection from evil, rapier, handaxe, 24 HP damage, failed bite, laughter, knock spell, dismissive Vistani salute, and the quote to Marron. Requirements are well-grounded: the bite-failure detail is in evidence, referencing two combat actions is reasonable, and not claiming she defeated Strahd is a valid fidelity guard since evidence never states that."
+    },
+    {
+      "id": "train-curse-of-strahd-04-03",
+      "accept": true,
+      "reason": "Answer accurately conveys Alenka's dismissive attitude toward rogue Vistani ('fools,' 'Strahd is a monster'), the Madam Eva reference, and the Tatyana revelation. The note about heroes connecting Ireena to Tatyana matches evidence. Requirements are grounded: Tatyana by name is in evidence, Alenka's dismissiveness is established, and not claiming prior knowledge of Tatyana is consistent with evidence showing this was new information for the heroes."
+    },
+    {
+      "id": "train-curse-of-strahd-04-04",
+      "accept": true,
+      "reason": "Answer correctly quotes Strahd's taunt ('runt, you spawn of van Richten') and his intent to turn her, both directly from evidence. The interpretive addition about viewing her through her van Richten connection is a reasonable inference from the taunt. Requirements are well-grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-04-05",
+      "accept": true,
+      "reason": "Answer accurately covers all chapter 25 details from evidence: coffin maker identification, guardsman persuasion, combat actions (rapier, hand ax, lightning bolt, knock), five-nothing mockery, party member addresses (Gaxim, Slerdax), and wolf pack declaration. Requirements are grounded: coffin maker identification is in evidence, naming two party members is reasonable, and not attributing other chapters' actions is a valid fidelity constraint."
+    },
+    {
+      "id": "train-curse-of-strahd-04-06",
+      "accept": true,
+      "reason": "Answer correctly acknowledges the source does not confirm Ezmerelda's awareness of the Tatyana-Ireena connection, notes she first appears in chapter 22, and appropriately states uncertainty. Requirements are well-calibrated: acknowledging the source gap and not asserting definitive knowledge are both valid boundary constraints."
+    },
+    {
+      "id": "train-curse-of-strahd-04-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Strahd's established intent ('means to turn her') from the outcome (bite failed), and notes the source does not characterize this as a bluff. Both points are directly supported by evidence. Requirements are well-grounded."
+    },
+    {
+      "id": "train-curse-of-strahd-04-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is grounded in established character traits: confident personality, training under van Richten (from evidence), French-inflected speech patterns (Monsieur, zee), and combative attitude. The reference to Strahd as a monster is consistent with her stated mission. No invented historical claims or unsupported secret knowledge. Requirements are reasonable for in-character roleplay."
+    },
+    {
+      "id": "train-curse-of-strahd-04-09",
+      "accept": true,
+      "reason": "The synthetic dialogue acknowledges the mechanical leg (established in evidence) without fabricating a specific backstory event. The vague reference to 'an encounter I will not soon forget' is ordinary in-scene invention, not a specific historical claim. The proud, combative tone matches established personality. French-inflected speech is consistent. Requirements are well-calibrated."
+    },
+    {
+      "id": "train-curse-of-strahd-04-10",
+      "accept": true,
+      "reason": "The hypothesis is properly framed with 'Hypothetically,' and grounded in established chapter 24 events: chosen target status, 'spawn of van Richten' taunt, and intent to turn her. The inference about her significance to Strahd is a reasonable extrapolation from evidence. The answer does not present the hypothesized reaction as confirmed. Requirements are well-grounded."
+    },
+    {
+      "id": "train-curse-of-strahd-04-11",
+      "accept": true,
+      "reason": "The hypothesis correctly begins with 'Hypothetically,' identifies the Sunsword and Madam Eva's prophecies as enabling conditions directly from evidence ('Because the heroes have found the Sunsword and respect Madam Eva's prophecies'), and proposes a plausible outcome without asserting it definitively. The reasoning that Alenka's sharing was conditional on these factors is well-grounded in the source's causal language."
+    }
+  ]
+}

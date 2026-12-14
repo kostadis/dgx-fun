@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0064",
+      "reason": "Directly contradicts the evidence: the gem is NOT safe to use because any summoned elemental would go mad and attack everything. The answer asserts safety confidently, which is wrong. No mention of the curse, Gyrgum's warning, or the scroll.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0100",
+      "reason": "Misses the core point entirely. The question asks about what Thorin can tell the party regarding summoning an Earth Elemental here (the curse/madness warning from Gyrgum). This answer focuses on the past encounter and fails to mention Gyrgum's recall about the curse, the madness effect, or the scroll. It incorrectly states Thorin 'cannot explain how to handle it safely' when the evidence shows Gyrgum provided key information.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0355",
+      "reason": "Correctly identifies the core fact: summoning an Earth Elemental here could result in madness and attacks, attributed to Gyrgum's explanation. This captures the essential warning. However, it does not mention the scroll or the uncertainty around it, though the prompt asks what Thorin can confidently tell the party, and the madness warning is the confident part. The answer is brief but hits the key point with proper attribution to Gyrgum.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0455",
+      "reason": "States Thorin 'cannot explain the shaman's warning about using it as a weapon,' which contradicts the evidence that Gyrgum (presumably the shaman) recalled the curse and madness effect. The answer incorrectly frames Thorin as lacking access to this information. Also fails to mention the curse, madness, or scroll.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0537",
+      "reason": "Directly contradicts the evidence: summoning here would cause madness and attack everything. The answer asserts safe summoning is possible with 'required equipment and knowledge,' which is fabricated and wrong. No mention of the curse or Gyrgum's warning.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0696",
+      "reason": "Fabricates a claim that 'the party has not yet learned how to summon an Earth Elemental' \u2014 this is not supported by the evidence, which states the gem is capable of summoning another Earth Elemental. The answer also misses the core point about Gyrgum's curse warning and madness effect. The invented quote and reasoning are unsupported.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0717",
+      "reason": "Vague and misses the core information. Fails to mention Gyrgum's recall about the curse, the madness effect, or the scroll. States Thorin 'has no idea why' the gem could be a weapon, which contradicts the evidence that Gyrgum provided specific information about the curse and madness. The answer is incoherent regarding what the gem does.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0844",
+      "reason": "Fabricates that the Earth Elemental was 'summoned from the Underdark' \u2014 not supported by evidence. Also mischaracterizes the gem's use as being against 'the elemental or its allies' rather than the actual concern about the curse causing madness. Misses the curse, Gyrgum's warning, and the scroll entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

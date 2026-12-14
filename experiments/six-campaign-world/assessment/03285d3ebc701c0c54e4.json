@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0039",
+      "reason": "Misses both core requirements: no mention of the Charisma save threat or the finer scabbard offer. Fabricates details ('take whatever she needs to take,' 'small fee,' Zalthir and Ardragon rejecting terms) not in the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0066",
+      "reason": "Mentions Charisma save and scabbard but distorts the threat: the Charisma save was Dawnbringer's threat, not something Thorin 'agreed to.' Also says 'receiving a new scabbard' when Thorin was the one offering it. Partially correct elements but misattributed roles.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0155",
+      "reason": "Completely misses the core exchange. No mention of the Charisma save threat or the finer scabbard offer. Fabricates details about the Well of Dragons and Dawnbringer being 'not a magical device.'",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0242",
+      "reason": "Correctly identifies both the Charisma save threat and the finer scabbard offer. Appropriately notes that the full nature of Dawnbringer's demands is not established. The additional quoted phrases ('agreed to let us in,' 'demanded a cooperation that would make her content') are not in the provided evidence and may be fabricated, but the core answer is accurate and appropriately qualified.",
+      "correctness": 2,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0260",
+      "reason": "Mentions Charisma save and scabbard but heavily distorts the exchange. Claims Dawnbringer 'threatened to turn the room into a shrine to her' (fabricated), misattributes the scabbard demand as Dawnbringer's threat rather than Thorin's offer, and fabricates Thorin's dialogue and internal reasoning about 'precise wording.'",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0310",
+      "reason": "Correctly identifies the finer scabbard demand and cooperation exchange but omits the Charisma save threat, which is a required element. Core is partially correct.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0579",
+      "reason": "Completely misses both core requirements. No mention of the Charisma save threat or the finer scabbard offer. Fabricates dialogue and details about 'the full name of the person inside' and 'the key' that are not in the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0819",
+      "reason": "Misses both core requirements. No mention of the Charisma save threat or the finer scabbard offer. Fabricates a demand about 'returning to the world' not found in the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 1,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 2,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-00",
+    "attempt": 0,
+    "index": 0,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-02",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-02",
+    "attempt": 1,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 1,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-09",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-09",
+    "attempt": 1,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-01",
+    "attempt": 0,
+    "index": 0,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-06",
+    "attempt": 0,
+    "index": 0,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 0,
+    "index": 0,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 1,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-09",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "id": "eval-Phandalin-03-00",
+    "error": "duplicate prompt"
+  }
+]

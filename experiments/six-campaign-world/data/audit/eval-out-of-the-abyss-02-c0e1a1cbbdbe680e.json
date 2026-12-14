@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-02-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Thorin read Jorlan's rage as a vector, planted himself as bait on the narrow bridge near the Glyph of Warding, and used the provocation line 'Come get it, idiot!' to draw Jorlan onto the trigger. All three requirements are grounded in the source text."
+    },
+    {
+      "id": "eval-out-of-the-abyss-02-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Plinki is identified as a derro savant, she was mutating the embryo into a two-headed creature, and the goal connects to Demogorgon as the intended recipient. All three requirements are directly supported by the source text."
+    }
+  ]
+}

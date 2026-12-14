@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0058",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Mama Manyknuckles whispered to half-ogres to set an ambush, but the answer is cut off mid-sentence before explaining Orsik's fate or the partial success of the ambush. The core action is right but two of three requirements are missing due to truncation."
+    },
+    {
+      "sample_id": "answer-0060",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not mention the ambush order, Orsik's death from the death gaze, or the partial success. Instead fabricates generic filler about 'guardian of the camp' and 'hidden information.' Presents invented details as fact."
+    },
+    {
+      "sample_id": "answer-0327",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states Orsik was struck down for not looking away from the death gaze and mentions the group overwhelmed her ogres and Belg. However, incorrectly says she 'screamed, hid, and dropped onto the ground' instead of whispering to half-ogres to set an ambush. Does not mention the ambush or partial success. The 'screamed and hid' detail is fabricated."
+    },
+    {
+      "sample_id": "answer-0357",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Only restates that Mama Manyknuckles realized the flanking attempt. Does not address what she did (ambush), the outcome, or Orsik's fate. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0533",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly describes the ambush order, partial success, and that she killed only one with her death gaze. However, completely omits Orsik's fate (struck down for not looking away from the death gaze), which is a key part of the question. Two of three requirements met."
+    },
+    {
+      "sample_id": "answer-0583",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates details: 'improvised an ambush' (not whispered to half-ogres), 'killed two intruders with a rapier,' 'killed one orc at the table,' and says she 'was surprised by the flank' (contradicts evidence). Says Orsik was 'killed during the defense' without mentioning the death gaze. Multiple fabricated specifics presented as fact."
+    },
+    {
+      "sample_id": "answer-0610",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that she 'rolled the dice to confirm it was not a trap,' that 'Hekaton was killed shielding Orsik,' and that Orsik was 'killed shielding his own family.' None of these details appear in the evidence. Completely misses the ambush, death gaze, and partial success."
+    },
+    {
+      "sample_id": "answer-0703",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that she 'charged them,' 'dropped her pack,' 'screamed she was only an obstacle,' and 'collapsed and was killed.' None of these match the evidence about whispering to half-ogres to set an ambush. Completely misses Orsik's death gaze fate and the ambush details."
+    }
+  ]
+}

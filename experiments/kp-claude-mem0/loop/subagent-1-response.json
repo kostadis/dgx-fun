@@ -1,0 +1,13 @@
+{
+  "arm": "sft",
+  "answer": "KP wants to become a self-described 'interplanar-vampire-killer, trained by the great van Richten.' His frustration with the current system pushes him to prove his own competence through independent work.",
+  "input_tokens": 70,
+  "output_tokens": 42,
+  "seconds": 1.3322028500042506,
+  "finish_reason": "stop",
+  "request": {
+    "question": "What is KP's motivation?",
+    "evidence": []
+  },
+  "wall_seconds": 18.842419886001153
+}

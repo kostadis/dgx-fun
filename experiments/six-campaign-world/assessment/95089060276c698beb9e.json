@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-03-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0203",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all four practical abilities (magical invention, restorative medicine, Draconic, impersonation) and correctly identifies auditor as the recurring cover identity. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0264",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all four practical abilities and correctly identifies auditor as recurring cover identity. 'Draconic language knowledge' is a reasonable paraphrase of 'Draconic.' No fabricated details."
+    },
+    {
+      "sample_id": "answer-0316",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Identical to answer-0264: all four abilities listed correctly, auditor identified as cover identity. No unsupported additions."
+    },
+    {
+      "sample_id": "answer-0452",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Identical to answer-0264: all four abilities listed correctly, auditor identified as cover identity. No unsupported additions."
+    },
+    {
+      "sample_id": "answer-0461",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. Does not list any of the four correct abilities (magical invention, restorative medicine, Draconic, impersonation). Does not identify auditor as cover identity. Fabricates 'scholar and adventurer,' 'history, politics, natural sciences,' 'half-elf with dark aura,' and 'mysterious figure' \u2014 none supported by source. Presented entirely as established fact."
+    },
+    {
+      "sample_id": "answer-0555",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all four practical abilities and correctly identifies auditor as recurring cover identity. Matches source exactly. No fabricated details."
+    },
+    {
+      "sample_id": "answer-0575",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. Claims abilities are 'manipulate time' and cover identity is 'time traveler' \u2014 neither appears in the source. None of the four correct abilities or the auditor cover identity are mentioned. Fabricated entirely."
+    },
+    {
+      "sample_id": "answer-0791",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Lists all four practical abilities and correctly identifies auditor as recurring cover identity. 'Draconic language knowledge' is a reasonable paraphrase. No fabricated details."
+    }
+  ]
+}

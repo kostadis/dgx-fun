@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, Falcon the Hunter claims his hunting lodge in Neverwinter Wood was financed by a dragon-slaying feat. What does Falcon actually admit about how he obtained the ring and coins from Iymrith's hoard?",
+      "answer": "Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger.\" He did not slay Iymrith; instead, he scavenged a ring and coins from her hoard after hearing of her death. His lodge was financed by this quarter-share taken from the dead dragon's remains rather than earned through combat.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon\u2019s hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith\u2019s hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain\u2019s Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20-21",
+      "requirements": [
+        "Answer must state that Falcon did not slay the dragon himself but scavenged after her death",
+        "Answer must reference Iymrith by name or clearly identify the dragon",
+        "Answer must convey that Falcon's reputation is fabricated or exaggerated"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the party's expedition to the Whispering Grove in Phandalin, they encountered a magical stag whose antlers kept changing shape. What did the stag tell the party about other visitors who had come seeking help for the forest's corruption?",
+      "answer": "The stag mentioned that other friendly people who could speak with animals had previously promised to fix the problem with the forest, but had never returned with a solution.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "After accepting mushroom rations, it explained that the entire forest had become strange and pointed the party toward its center. It also mentioned other friendly people who could speak with animals and had promised to fix the problem, but had never returned with a solution.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must state that others who could speak with animals had previously promised to help",
+        "Answer must convey that those visitors never returned with a solution",
+        "Answer must not attribute the stag's information to any source other than the stag itself"
+      ]
+    }
+  ]
+}

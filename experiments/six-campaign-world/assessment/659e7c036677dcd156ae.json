@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-03-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0289",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies bows but fabricates 'natural portal,' 'longsword charge,' and claims he refuses violence and prefers diplomacy\u2014directly contradicting the source's description of conspicuous courage and open confrontation."
+    },
+    {
+      "sample_id": "answer-0296",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "'Clueless weapons' is nonsensical and fails to identify bows. The tactical preference for confronting openly is correct but the core weapon answer is wrong."
+    },
+    {
+      "sample_id": "answer-0462",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Bayard rejects bows on principle, prefers entering openly rather than adopting a disguise, and correctly characterizes this as conspicuous courage favoring direct confrontation."
+    },
+    {
+      "sample_id": "answer-0475",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Invents 'drow's blade' and 'drow's sword' as rejected weapons and fabricates a preference for 'light and swift movement'\u2014neither bows nor open entry are mentioned."
+    },
+    {
+      "sample_id": "answer-0562",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates rejection of 'magic weapons (crossbows and magic missiles)' with invented reasoning about army waste. Source says bows, not magic weapons, and gives no such rationale."
+    },
+    {
+      "sample_id": "answer-0601",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies bows and open entry but omits the disguise contrast and the characterization of conspicuous courage, making it incomplete."
+    },
+    {
+      "sample_id": "answer-0800",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies bows and frontal assault but fabricates reasoning about summoned magic, mage's traps, and 'practical assessment of risk'\u2014none of which appear in the source."
+    },
+    {
+      "sample_id": "answer-0869",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states bows rejected on principle, open entry preferred over disguise, and identifies conspicuous courage. Redundant repetition but all content is accurate."
+    }
+  ]
+}

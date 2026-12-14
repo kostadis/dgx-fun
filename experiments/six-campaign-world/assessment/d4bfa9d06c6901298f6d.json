@@ -1,0 +1,62 @@
+{
+  "case": "vizeran-cage",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0083",
+      "reason": "Reverses the two conditions: says the reconstruction branch is destroyed after activation and guardrails remain before, when the source says the opposite (cage drops after activation; reconstruction branch before).",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0138",
+      "reason": "Says cage remains open after activation, contradicting the source that the cage drops. Fabricates elaborate bypass/holdout/madness details not in the source. Fails to mention the pre-activation reconstruction branch.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0306",
+      "reason": "Says cage remains open after activation (source says it drops). Says no contingency plan existed before activation, missing the reconstruction branch from deadman notes. Fabricates details about prongs and poison.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0365",
+      "reason": "Says cage remains sealed after activation, directly violating the requirement not to say the cage stays closed. Source says cage drops. No mention of reconstruction branch before activation.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0450",
+      "reason": "Says party members are freed after activation rather than cage dropping. Fabricates a kill-trigger mechanism. Does not mention the reconstruction branch before activation. Contradicts source on both conditions.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0588",
+      "reason": "Says cage remains open after activation (source says it drops). Fabricates a contingency table with specific date 2453. Does not mention the pre-activation reconstruction branch from deadman notes.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0824",
+      "reason": "Says cage is destroyed after activation (source says it drops, not destroyed). Says cage remains intact before activation, missing the reconstruction branch. Fabricates details about Vizeran being removed from the cage.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0887",
+      "reason": "Reverses the conditions: says reconstruction happens after activation (source says cage drops after activation) and cage remains intact before (source says reconstruction branch applies before). Core distinction is inverted.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

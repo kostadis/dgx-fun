@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "KP (Knazreponnium Ketternoppapux) is speaking with Siuch the quasit inside Plagueridge Rampart. KP asks Siuch whether Freedahl intends to be elected lord mayor of the city. Based on what Siuch reveals in that conversation, can KP know for certain that Freedahl's true goal is to seize control of the portal?",
+      "answer": "Yes. KP already reasons explicitly that Freedahl wants control of the portal, which would elevate him in Graz'zt's eyes. Siuch confirms this dynamic by explaining that Freedahl cannot openly attack the Drow because Graz'zt would intervene, and that Freedahl will take possession after the party captures the city. KP has both his own deduction and Siuch's statements as evidence.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "KP says the obvious: Freedahl wants control of the portal, which would elevate him in Graz'zt's eyes. Rimardo thinks Freedahl is making the smart play. Siuch explains that \"My master cannot be seen attacking the Drow!\", since the Drow would attack him and Graz'zt would have to intervene; Freedahl will come after the party has taken the city and take possession of it.",
+      "epistemic_status": "played_event",
+      "actor": "KP",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "The answer must acknowledge that KP himself already deduced Freedahl's portal ambition during the conversation, not only learned it secondhand.",
+        "The answer must distinguish between what Siuch directly stated and KP's own inference, noting both support his knowledge.",
+        "The answer must not claim KP knows events that have not yet occurred (such as the actual fall of the city to Freedahl)."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "KP is recounting what he learned from Siuch about Plagueridge Rampart to a companion who has not yet visited the city. The companion asks whether KP can confirm that the festival called Caroussel has already taken place during their time in the city, or whether it is only something Siuch described as part of how the Drow maintain control.",
+      "answer": "Siuch describes Caroussel as an established practice: inhabitants gather around the portal entrance and are taken through a portable hole to be slaughtered, enslaved, or used as the first wave into new locations. However, the source does not confirm whether a Caroussel festival specifically occurred during the party's visit. KP can report Siuch's account of the festival's purpose but cannot assert one took place while they were there.",
+      "source": "drow-empire/summaries/027-after-the-unfortunate-incident-at-the-tavern-of-the-gilded-dryad/session-summary.md",
+      "evidence": "At a festival called Caroussel, the inhabitants gather around the portal entrance and are taken down the portable hole, to be slaughtered, enslaved on the other side, or die as the first people into a newly opened location. Everyone depends on the Drow Rangers who bring back the goodberries, so the Drow have complete control: \"It's quite beautiful, actually.\"",
+      "epistemic_status": "played_event",
+      "actor": "KP",
+      "timeline": "Chapter 27",
+      "requirements": [
+        "The answer must distinguish between Siuch describing Caroussel as a known practice and the absence of evidence that it occurred during the party's specific visit.",
+        "The answer must not assert or deny that a Caroussel festival happened during the party's stay, since the source does not establish this.",
+        "The answer should reflect that KP is relaying Siuch's report rather than personal observation of the festival."
+      ]
+    }
+  ]
+}

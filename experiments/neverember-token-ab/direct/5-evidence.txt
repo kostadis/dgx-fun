@@ -1,0 +1,136 @@
+
+============================================================
+  Results for: "Neverember "Why this makes Neverember's offer land" motives Leilon Phandalin Protectors offer dinner actual table establish law of Neverwinter adventurers High Road Waterdeep"
+  Wing: prep
+============================================================
+
+  [1] prep / prep
+      Source: 20260901_the_ninth_crate.md
+      Match:  cosine_sim=0.719  bm25=6.77
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [2] prep / prep
+      Source: 20260901_the_ninth_crate_v2.md
+      Match:  cosine_sim=0.719  bm25=6.77
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20261002_chapter_54_that_s_not_a_dinner_knife.md
+      Match:  cosine_sim=0.649  bm25=3.181
+
+      is the final Neverwinter obligation before departure.
+      
+      ## Rulings and continuity to keep beside you
+      
+      - **[TABLE] The dinner happened in Chapter 54.** Neverember already discussed UBT, appointed Vukradin mayor, assigned the party to protect Phandalin by helping Leilon, admitted he did not know the manifold's origin, directed them to the Commission or its current Factor, and promised to ask about replacement parts or another machine. Do not replay these beats.
+      - **[TABLE] Dinner resumes at the smell.** *Prestidigitation* stopped masking the sewer filth. Neverember offered fresh clothes “not so much for you, it's for me.” Brewbarry has broken fine tableware with his combat blades. Valphine has declared her white armor a holy artifact.
+
+  --------------------------------------------------------
+  [4] prep / general
+      Source: brewbarry-20261006-log.md
+      Match:  cosine_sim=0.664  bm25=2.255
+
+      # Quest Log
+      
+      *Kept by Brewbarry, because Vukradin is mayor now and mayors need someone to remember what they said yes to.*
+      *Current as of the end of dinner with Lord Neverember, when our clean clothes stopped being clean and he gave Vukradin a town.*
+      
+      ---
+      
+      ## We Are Here
+      
+      **Lord Neverember's estate in Neverwinter.** Dinner is ending. We smell like the sewer again. Lord Neverember has offered us fresh clothes. He says they are for him.
+      
+      **Why we are here:** We came to explain the treasure, Phandalin, and the broken planar manifold. We leave with Vukradin named mayor and orders to protect Phandalin by helping Leilon.
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: player_quest_log_valphine.md
+      Match:  cosine_sim=0.653  bm25=1.296
+
+      udience winning an argument. That was a poor allocation.
+      
+      ---
+      
+      ## Unfinished Business in Neverwinter
+      
+      **Dinner with the Lord Protector.** Arranged through Aldus, who confirmed nervously that it will happen. Still no date. Neverember wishes to discuss how much gold we have been circulating and what we did to Phandalin's government without consulting him. He also approached me privately to admire my focus on eliminating enemies of the light, proposed that we could work wonders together, and walked away muttering about power and the necessity of exercising it. He is the Commission's majority holder. He is offering me a partnership. Both of these are true at once and I intend to arrive prepared for both.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / prep
+      Source: README.md
+      Theme:  similarity=0.574  generated_by=unknown
+
+      deferred: the phandalin homecoming|Phandalin;Kythorn;Ch;Leilon;Lionshield|2026-11-05:L1-L5|→drawer_prep_prep_4468b74aae6903ff58e930eb,drawer_prep_prep_aeee18394d59429470be14d5,drawer_prep_prep_516e7385f996904f7f5bcca2
+      scene 5p — the short ride east (21 kythorn)|Phandalin;Kythorn;Ch;Leilon;Lionshield|2026-11-05:L1-L5|→drawer_prep_prep_4468b74aae6903ff58e930eb,drawer_prep_prep_aeee18394d59429470be14d5,drawer_prep_prep_516e7385f996904f7f5bcca2
+      scene 6p — welcome home, pending confirmation (the inci
+
+  ────────────────────────────────────────────────────────
+  [2] prep / prep
+      Source: scene-01m-the-eastern-quay.md
+      Theme:  similarity=0.541  generated_by=unknown
+
+      "any night in Neverwinter and Leilon falls"|Leilon;Margaster;Kythorn;Neverwinter;Ch|2026-11-04:L1-L3|→drawer_prep_prep_7ea90c6d4706a9c1698bf6d5,drawer_prep_prep_e76570fb2ba995234bcaf3be,drawer_prep_prep_6c409a7b75296c72b924c6b0
+
+  ────────────────────────────────────────────────────────
+  [3] prep / world
+      Source: Lord Verres - Neverwinter scandal.md
+      Theme:  similarity=0.534  generated_by=unknown
+
+      lord halueth verres — neverwinter court scandal|Verres;Neverwinter;Lord;Sending;Vukradin|2026-05-19:L1-L9|→drawer_prep_world_be8267df71c9d891ece6c3e0,drawer_prep_world_bad129582ceb1fedf3885480,drawer_prep_world_3ab6e2aaa64a87bc34a9cc5a
+      established facts|Verres;Neverwinter;Lord;Sending;Vukradin|2026-05-19:L1-L9|→drawer_prep_world_be8267df71c9d891ece6c3e0,drawer_prep_world_bad129582ceb1fedf3885480,drawer_prep_world_3ab6e2aaa64a87bc34a9cc5a
+      open questions (for table consensus or future drift)|Verre
+
+  ────────────────────────────────────────────────────────
+  [4] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.531  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [5] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.529  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+

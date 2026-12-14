@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hekaton has just returned to the Maelstrom after his rescue from the Kraken Society. Hypothetically, if a lesser giant envoy arrives at the Maelstrom demanding concessions before joining Hekaton's proposed alliance against common threats, how might Hekaton react given his established personality and political priorities?",
+      "answer": "Hypothetically, Hekaton would likely listen to the envoy's terms with visible impatience but ultimately refuse any concession that might suggest he is not the senior authority. He would frame compliance as weakness unworthy of a king, insisting instead that the lesser giant prove loyalty through submission first. His stated priority of restoring Storm Giant dominance and his insistence on speaking first in council suggest he would turn the envoy's demand into a test of fealty rather than negotiate as an equal.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "post-chapter 082 return to the Maelstrom",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Hekaton's established dominance and refusal to treat other giants as equals",
+        "Response connects to his goal of restoring Storm Giant supremacy or the Ordning",
+        "No fabricated quotes from source dialogue are reused verbatim"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Iymrith has arrived in Avernus after her infernal pact triggered. Hypothetically, if Zariel offers Iymrith a powerful new weapon or army in exchange for service, how might Iymrith's established identity as a scientist-creator shape her response, based on what the campaign records show about her self-image?",
+      "answer": "Hypothetically, Iymrith would likely reject any framing that casts her as a mere instrument or soldier. Her recorded self-conception as an artist and creator means she would reinterpret Zariel's offer as an opportunity to design something novel\u2014perhaps a new hybrid experiment\u2014rather than accept the role of weapon. She would seek to flatter herself into believing she is still the scientist directing the work, not the brute being deployed.",
+      "source": "stormgiants/docs/zariel_agent_iymrith_transformation_strategy_opus_avernus.md",
+      "evidence": "She told the 3HPP: \"I am a scientist... I am not a slave keeper. I am an artist,\" and she wants to be known as \"an artiste, a creator.\" Her real fear is to be remembered as \"the Dragon that got lucky with drakes\" (ch 084). Even when she put on the full posture of a terrifying ancient blue to make the point, the point was about her reputation as a creator (ch 084).",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Iymrith's established identity as scientist/creator rather than warrior",
+        "Response acknowledges her resistance to being treated as a mere weapon or brute",
+        "No assertion that Iymrith has already acted on this in recorded events"
+      ]
+    }
+  ]
+}

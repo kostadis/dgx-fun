@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard, the party has reached Giuht Caverns through the trans-dimensional portal and must clear out the Drow forces within 24 hours before the portal moves. A companion suggests using stealth and a flanking approach to minimize slave casualties. How would Bayard respond in character?",
+      "answer": "Stealth is for assassins and thieves \u2014 we march through the front gate with steel drawn and banner raised. The Drow at Giuht Caverns will see us coming, and that terror is half our victory before a single blade is swung.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "hypothetical",
+      "actor": "Bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response reflects Bayard's preference for open, conspicuous combat over stealth or disguise tactics",
+        "Dialogue is entirely in first person with no stage directions or third-person narration",
+        "Bayard does not reference future events beyond the Giuht Caverns assault itself"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: During the fight at Giuht Caverns, Bayard is critically wounded by a quaggoth and near death. What might happen if Rimardo's prayer to Istus for divine intervention were answered this time, unlike in the earlier encounter where it was denied?",
+      "answer": "Hypothetically, if Istus granted Rimardo's plea at Giuht Caverns, a divine gate could open beneath the fleeing slaves, providing an escape route that would preserve lives lost to hellish rebuke and buy time for the party to focus on killing the quaggoths rather than shielding collapsing civilians. This would diverge from the established pattern where Istus denied Rimardo's earlier request, suggesting she may weigh the stakes differently when more innocents are at immediate risk.",
+      "source": "drow-empire/summaries/032-rimardo-the-hero/session-summary.md",
+      "evidence": "Rimardo prays to Istus for divine intervention, asking her to create a gate that will let the slaves escape from this deathtrap. Istus ponders his request and ultimately denies it. KP's magic missile finishes the quaggoth Corrin had brought to death's door and hits the one facing Bayard for five points of damage, and his sword slashes it for 18. Corrin kills that monster with 11 points of damage, and when it recovers using its death ward, he stabs it dead again.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is explicitly labeled as a proposed scenario, not a historical event",
+        "The proposed consequence logically follows from the established fact that Istus previously denied Rimardo's prayer for a gate",
+        "No assertion is made that Istus would definitely answer; the response remains speculative about divine motivation"
+      ]
+    }
+  ]
+}

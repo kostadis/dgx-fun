@@ -1,0 +1,176 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What are Milo Goodbarrel's professional roles and what works has he produced, according to his character record in the todq campaign?",
+      "answer": "Milo Goodbarrel is an artist, author, and member of the First Faction. His work includes paintings, a book on his painting school, and accounts of the party's adventures.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 1\u201373 (identity section)",
+      "requirements": [
+        "Must mention Milo Goodbarrel's roles as artist, author, and member of the First Faction",
+        "Must reference at least two of his works: paintings, a book on his painting school, or accounts of the party's adventures"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What practical abilities does Milo Goodbarrel possess according to his character record, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 35\u201372 (identity section)",
+      "requirements": [
+        "Must list at least three of Milo Goodbarrel's abilities: magical invention, restorative medicine, Draconic, or impersonation",
+        "Must identify auditor as his recurring cover identity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Milo Goodbarrel relate to payment and artistic success according to his character record? What ethical tensions are noted?",
+      "answer": "Milo combines public service with persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 34\u201364 (personality and motivations section)",
+      "requirements": [
+        "Must mention Milo Goodbarrel's concern for payment, expenses, or artistic success",
+        "Must note that he treats compensation as compatible with doing good or commits proceeds to relief efforts"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of the todq campaign at Sokol Keep, what did Grim confess to and why?",
+      "answer": "Grim confessed that he killed Igan Sokol over the Jade Idol. Igan had detected the idol was magical and evil and wanted to let it go, but Grim wanted to take it. After Grim's lie collapsed when other guards turned on him, he admitted the murder.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "Grim admits killing Igan over the Jade Idol. - Igan Sokol \"the young lad\", Grim's partner from House Sokol. His notes opened the sealed door. He detected the idol was magical and evil and wanted to let it go; killed by Grim, he is found as one of the zombies.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 (Secrets of Sokol Keep)",
+      "requirements": [
+        "Must state that Grim killed Igan Sokol",
+        "Must connect the motive to the Jade Idol being magical and evil, with Grim wanting it and Igan wanting to let it go"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened when Sergeant Hurn returned to port after the heroes brought Grim as a prisoner in Chapter 1 of todq?",
+      "answer": "At the port, Sergeant Hurn and Liela the Sokol administrator met the heroes. Liela demanded Grim be punished. Hurn, who had been counting on a fat bribe from Grim, had to let the trial proceed with Liela watching. Walking away, Hurn took credit for restoring the light and solving Igan's disappearance, claiming he knew there was a problem and recruited the heroes.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "At the port, Sergeant Hurn and Liela the Sokol administrator meet them as heroes. Liela demands Grim be punished; Hurn, who \"was counting on a fat bribe from Grim\", must let the trial proceed with Liela watching. Walking away, Hurn takes credit for restoring the light and solving Igan's disappearance, claiming he knew there was a problem and recruited the heroes.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 (Return to Port)",
+      "requirements": [
+        "Must mention that Hurn had been counting on a bribe from Grim",
+        "Must note that Hurn took credit for the heroes' work or claimed he recruited them"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Milo Goodbarrel's tribal initiation name, and what rank does he hold in the Order of the Gauntlet?",
+      "answer": "Milo Goodbarrel's tribal initiation name is Vedorn. He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 70\u201373 (identity section)",
+      "requirements": [
+        "Must state Milo Goodbarrel's tribal initiation name as Vedorn",
+        "Must identify his rank as Vindicator in the Order of the Gauntlet"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Milo Goodbarrel know that Sergeant Hurn was counting on a bribe from Grim during the Chapter 1 events at Sokol Keep? What can we determine from the source?",
+      "answer": "The source establishes that Hurn was counting on a fat bribe from Grim and had to let the trial proceed when Liela arrived. However, the source does not explicitly state whether Milo Goodbarrel was aware of Hurn's expectation of a bribe. The summary records Hurn's internal circumstance but does not confirm what information Milo received about it. We cannot assert that Milo knew this detail.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "At the port, Sergeant Hurn and Liela the Sokol administrator meet them as heroes. Liela demands Grim be punished; Hurn, who \"was counting on a fat bribe from Grim\", must let the trial proceed with Liela watching. Walking away, Hurn takes credit for restoring the light and solving Igan's disappearance, claiming he knew there was a problem and recruited the heroes.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 1 (Return to Port)",
+      "requirements": [
+        "Must acknowledge that the source does not confirm Milo Goodbarrel's awareness of Hurn's bribe expectation",
+        "Must distinguish between what the source records about Hurn and what can be attributed to Milo's knowledge"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Milo Goodbarrel's rank of Vindicator was already held during Chapter 1 at Sokol Keep. What does the source indicate about when this status applies?",
+      "answer": "The character record cites Milo Goodbarrel's Vindicator rank with a chapter reference of ch 073 / 073.02, indicating it is established by Chapter 73. The source does not confirm whether he already held that rank during Chapter 1. We cannot assume the rank was active at the campaign's start based on this evidence.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 73 (identity section reference)",
+      "requirements": [
+        "Must note that the source cites Chapter 73 for the Vindicator rank",
+        "Must not assert the rank was held during Chapter 1 without evidence"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Milo Goodbarrel is asked by a fellow artist in Phlan why he charges for his paintings when he claims to donate proceeds to relief efforts. Respond as Milo Goodbarrel in 1\u20133 sentences of dialogue only.",
+      "answer": "Art without compensation is just decoration, my friend \u2014 and I've got expenses, you know. Every copper I earn goes straight to those who need it most, so the art pays for itself twice over: once in beauty, and once in bread for the hungry.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Milo Goodbarrel's established view that payment and charity are compatible",
+        "Must not reveal future plot events or secrets the character would not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Milo Goodbarrel is confronted by a scribe who accuses him of embellishing his published accounts of the party's adventures. Respond as Milo Goodbarrel in 1\u20133 sentences of dialogue only.",
+      "answer": "You mistake embellishment for distortion, friend \u2014 I merely sharpen what already happened into something worthy of the telling. The essence of every event remains untouched; I simply refuse to let truth die in dull hands.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Milo Goodbarrel's defense of embellishment as consistent with the essence of events",
+        "Must not reveal future plot events or secrets the character would not know"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might happen if Milo Goodbarrel's auditor cover identity were recognized by someone in Phlan who remembers him from a previous adventure? Propose a plausible consequence grounded in his established traits.",
+      "answer": "Hypothetically, Milo would likely deflect with rapid impersonation and charm, redirecting suspicion toward bureaucratic paperwork or an invented inspection schedule. Given his preference for exploiting institutional rules and his history of using the auditor identity as cover, he might proactively file fake documentation to legitimize his presence, turning the confrontation into a delay tactic rather than a direct conflict.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05] He favors planning, persuasion, and exploiting institutional rules.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Milo Goodbarrel's impersonation ability or auditor cover identity as part of the proposed reaction",
+        "Must not present the scenario as a historical event that already occurred"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might happen if Milo Goodbarrel learned that the party's intervention in a past encounter inadvertently caused a massacre? Propose a plausible emotional or behavioral consequence grounded in his established character.",
+      "answer": "Hypothetically, Milo Goodbarrel would express genuine alarm and distress upon learning his party's actions caused a massacre, consistent with his established reaction to that possibility. Given his ethical tension between protecting prisoners and proposing harsh treatment of captives, he might oscillate between guilt-driven advocacy for the affected and pragmatic justifications, potentially becoming more rigid in planning or pushing for institutional accountability.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must connect the proposed consequence to Milo Goodbarrel's established alarm about the party causing a massacre or his ethical tensions",
+        "Must not present the scenario as a confirmed historical event"
+      ]
+    }
+  ]
+}

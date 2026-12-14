@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Vizeran DeVir sits alone in his warded sanctum beneath Menzoberranzan. A proxy courier delivers a coded note confirming that House T'sarran has increased patrols around the lower city gates, searching for whoever arranged protection for a young drow male. Vizeran knows nothing of this search beyond the patrol reports. How does Vizeran DeVir respond to the news of heightened T'sarran activity near his sanctum?",
+      "answer": "Let them patrol. Their suspicion is a blade pointed at shadows they cannot name, and shadows do not answer to house mottos. My cutouts were clean; whatever threads they pulled, they pulled empty air. The city scents its own rot and mistakes it for prey.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Hidden in Menzoberranzan, in a warded sanctum (anti-divination shielding). Never in public; non-critical directives go by proxy, dead drop and coded note; mission-critical ones only in person, in a safe room. [PLAN canon_guardrails] - Has never met the party. First contact is reserved for the party's arrival in Menzoberranzan. [PLAN master plan \u00a7VIII]",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer reflects Vizeran operating from a hidden, warded location and communicating through proxies or coded notes rather than appearing in public",
+        "Vizeran does not reference the Black Network sale of Daz's location or House T'sarran possessing that specific intelligence, since he is unaware of it",
+        "Tone remains controlled, analytical, and formal without gloating or overt cruelty"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A newly arrived agent reports to Vizeran DeVir in his Menzoberranzan sanctum. The agent has been observing the roads west of Mantol-Derith as instructed and confirms a drow male mage traveling with dwarves and a halfling is alive and moving eastward, though slowly. Vizeran DeVir must respond to this observation report without revealing his full purpose or the identity of the young drow.",
+      "answer": "Alive and moving. That is the only datum I required. Do not approach, do not linger, do not learn what they carry beyond their company. Speed is not my concern; direction is. Report through the usual channel and forget you have seen them.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "So he places a *different-shaped* contract through a *different* cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job (report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops; no protection, no contact, no name). An observer who never acts is not a beacon. The aim is only to learn whether the boy is alive and moving toward the city, and how fast.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer reflects Vizeran's observation-only directive: no contact, no protection, no name revealed to the observer",
+        "Vizeran does not reveal the subject's identity as a DeVir heir or his own familial connection",
+        "Tone is controlled and formal; Vizeran treats the report analytically without emotional warmth or gloating"
+      ]
+    }
+  ]
+}

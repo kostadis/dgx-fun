@@ -1,0 +1,13 @@
+{
+  "arm": "sft",
+  "answer": "Soma turned against Adabra because the Queen forbade her from becoming a member of the Cult of the Dragon. Soma was deeply offended by this and subsequently attacked Adabra.",
+  "input_tokens": 80,
+  "output_tokens": 37,
+  "seconds": 1.2056403919996228,
+  "finish_reason": "stop",
+  "request": {
+    "question": "In the Phandalin campaign, why did Soma turn against Adabra?",
+    "evidence": []
+  },
+  "wall_seconds": 18.305270616998314
+}

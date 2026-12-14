@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-07-00",
+      "accept": true,
+      "reason": "The answer faithfully embodies all three requirements: it shows resentment toward the new conscience ('Milo would have something to say about all this, wouldn't he? Ugh.'), rationalizes theft as a lingering habit ('noting its weight distribution for future reference'), and references Milo as a moral guide. All claims are grounded in the evidence about Whistler's werebear-induced moral conflict and persistent pilfering habit. The hypothetical scene is plausible and within the character's knowledge boundary."
+    },
+    {
+      "id": "eval-todq-07-01",
+      "accept": true,
+      "reason": "The answer satisfies all three requirements: it reflects wealth/payment motivation ('Double pay... that figure has my attention'), shows interest in profitability rather than dismissal, and demonstrates a cautious reconnaissance approach ('Tell me more about what we're walking into before I commit to anything'). All behavioral traits are grounded in the evidence about Whistler treating dangerous missions as payment opportunities. The hypothetical scenario is plausible and within the character's knowledge boundary."
+    }
+  ]
+}

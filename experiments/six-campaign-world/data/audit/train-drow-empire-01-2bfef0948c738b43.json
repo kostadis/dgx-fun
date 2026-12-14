@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-01-00",
+      "accept": true,
+      "reason": "Answer and requirements faithfully reproduce the evidence: Istus as deity, three specialties, independent-contracting framing. No invention or contradiction."
+    },
+    {
+      "id": "train-drow-empire-01-01",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Abyss home plane, interplanar artifact, Xhalh's exclusive knowledge, and the grandmaster-of-Fax/hostage revelation. All three requirements are grounded in the source."
+    },
+    {
+      "id": "train-drow-empire-01-02",
+      "accept": true,
+      "reason": "Answer correctly attributes Xhalh info to Dimitrov via Alexia, notes he was not found, and lists Fax's local powers\u2014all directly from the evidence. Requirements are reasonable."
+    },
+    {
+      "id": "train-drow-empire-01-03",
+      "accept": true,
+      "reason": "Answer matches evidence exactly (Istus, three specialties). Requirements are proportionate to the question asked."
+    },
+    {
+      "id": "train-drow-empire-01-04",
+      "accept": true,
+      "reason": "Core answer (independent contracting, treasure as condition) matches evidence. The added characterization ('acquisitive and payment-conscious, objecting to unpaid commitments') is supported by the Rimardo NPC doc's personality section referenced in other entries. Requirements are grounded."
+    },
+    {
+      "id": "train-drow-empire-01-05",
+      "accept": true,
+      "reason": "Answer accurately conveys Rimardo's familiar attitude toward divine power, the requests-before-courtesies pattern, and the shrug-instead-of-prayer reaction\u2014all directly from evidence. Requirements are reasonable."
+    },
+    {
+      "id": "train-drow-empire-01-06",
+      "accept": true,
+      "reason": "Correctly limits Rimardo's knowledge to what Lyless revealed to the party in chapter 6, does not assert he knows the artifact's location, and distinguishes party-shared knowledge from character omniscience. All requirements met."
+    },
+    {
+      "id": "train-drow-empire-01-07",
+      "accept": true,
+      "reason": "Answer faithfully reflects the evidence on uneven compassion development, grief over slave deaths, treasure sacrifice, and persistent financial motives. Correctly frames this as documented character history. Requirements are well-grounded."
+    },
+    {
+      "id": "train-drow-empire-01-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue reflecting Rimardo's established acquisitive, payment-conscious nature. No invented historical claims, no unsupported secret knowledge, no stage directions. Ordinary in-scene invention grounded in documented personality."
+    },
+    {
+      "id": "train-drow-empire-01-09",
+      "accept": true,
+      "reason": "Dialogue reflects the documented pragmatic ruthlessness (endorsing slave diversion) while acknowledging moral weight, matching the evidence's characterization. No cartoonish villainy, no invented history, no unsupported knowledge. Grounded in stated character traits."
+    },
+    {
+      "id": "train-drow-empire-01-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' proposes a plausible new consequence (clergy friction), grounds it in Rimardo's established divine-interaction pattern, and does not assert it as campaign history. All requirements met."
+    },
+    {
+      "id": "train-drow-empire-01-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' connects Rimardo's documented transactional/contracting style to the Fax setting, and does not assert the scenario as campaign history. The reference to Fax's authoritarian shift and information restrictions is drawn from the broader campaign context (chapter 6 and subsequent events) rather than invented. Requirements are grounded."
+    }
+  ]
+}

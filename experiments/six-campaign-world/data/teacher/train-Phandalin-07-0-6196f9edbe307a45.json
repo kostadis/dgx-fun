@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Tamsin's physical appearance as described in the campaign records?",
+      "answer": "Tamsin is a human courier in her forties. She wears a postal clerk's gray coat, has ink on the side of her right hand, and carries a brass parcel stamp at her neck.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "A human courier in her forties, wearing a postal clerk's gray coat, ink on the side of her right hand, and a brass parcel stamp at her neck. The reviewed account describes her as slightly neurodivergent [ch 059 / entry; ch 059 / 059.03].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must identify Tamsin as a human courier in her forties",
+        "Must mention at least two of: gray coat, ink on right hand, brass parcel stamp",
+        "Must not add appearance details not stated in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened when Tamsin waited at the Fallen Tower in Phandalin regarding the manual delivery?",
+      "answer": "Tamsin waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected a Model 1489 manual because the order was specifically for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must mention the Fallen Tower as the location",
+        "Must explain she rejected Model 1489 because the order was for Model 1486",
+        "Must mention Soma in rat form entering the magical satchel"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Tamsin know about the Collector and Aletra's employer in Phandalin?",
+      "answer": "Tamsin reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must state Tamsin does not know the Collector's identity or nature",
+        "Must mention she denies a Margaster connection",
+        "Must note her knowledge of Aletra's employer is limited to what Aletra told her"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What route did Tamsin consider for the party's mine in Phandalin, and what was the outcome?",
+      "answer": "Tamsin considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must identify the route as cheese-and-gold",
+        "Must mention Vukradin lost interest",
+        "Must note the reason was Tamsin's proposal to send another courier"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Common Chord audience notes, who is Old Hesp and what is his habit at the venue?",
+      "answer": "Old Hesp is an ancient dwarf who sits in the back corner on the same stool for two decades. He counts the house by touch with one hand flat on the table and announces the attendance figure aloud twice a night. His number is always lower than Petra's.",
+      "source": "Phandalin/notes/npcs/common-chord-audience.md",
+      "evidence": "Ancient dwarf, back corner, same stool for two decades, one hand flat on the table counting the house by touch. Smells of pipe and wet rope. Doesn't clap.\n\n**Tic.** Announces the attendance figure to nobody, out loud, twice a night. He is always right, and his number is always lower than Petra's.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Chapter 48 (queued)",
+      "requirements": [
+        "Must identify Old Hesp as an ancient dwarf",
+        "Must mention he counts attendance by touch and announces it aloud",
+        "Must note his number is always lower than Petra's"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What motivates Ondrelle Kass to attend the Common Chord concert, according to the GM notes?",
+      "answer": "Ondrelle Kass took Vukradin's refund eleven years ago and has felt bad about it ever since. She has come to give back a copper coin she has carried on a bootlace around her neck, but only after the show, and only if it was good. She wants absolution in the form of being allowed to pay.",
+      "source": "Phandalin/notes/npcs/common-chord-audience.md",
+      "evidence": "She took Vukradin's refund. Eleven years she has felt bad about it, and she has come to give the coin back \u2014 but only after the show, and only if it was good.\n\n**Wants:** absolution, in the form of being allowed to pay.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Chapter 48 (queued)",
+      "requirements": [
+        "Must mention she took Vukradin's refund and felt bad about it for eleven years",
+        "Must identify the copper coin as a symbol of her desire to pay",
+        "Must state she wants absolution by being allowed to pay"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks Tamsin in Phandalin who the Collector is and whether they are connected to House Margaster. What can Tamsin actually tell them based on what she knows?",
+      "answer": "Tamsin cannot identify the Collector \u2014 she only knows of competition from the Collector's agents through Aletra. She explicitly denies a Margaster connection but offers no further detail. Her knowledge of Aletra's employer is limited to what Aletra told her: that there is a powerful unnamed employer and a promise to regain everything, which Tamsin cannot explain.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must distinguish between what Tamsin knows (limited) and what she has been told by Aletra",
+        "Must note her denial of Margaster connection is testimony, not verified fact",
+        "Must not assert the Collector's identity as known"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Ondrelle Kass's historical rating of Vukradin's show was truly a seven or something else. What do the GM notes actually establish versus leave open?",
+      "answer": "The GM notes explicitly leave this open as an unresolved decision. Chapter 48 says patrons who couldn't give a ten got refunded, but it does not say what they actually scored it. Whether Ondrelle's 'seven' is the true historical rating or a softened one remains undetermined by the source material.",
+      "source": "Phandalin/notes/npcs/common-chord-audience.md",
+      "evidence": "Whether Ondrelle's \"seven\" is the true historical rating or a softened one. Chapter 48 says patrons who couldn't give a ten got refunded \u2014 it does not say what they actually scored it.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 48 (queued)",
+      "requirements": [
+        "Must explicitly state this is an open GM decision, not established canon",
+        "Must reference that Chapter 48 mentions refunds but not actual scores",
+        "Must not assert the seven is definitively true or false"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A stranger at the Fallen Tower in Phandalin asks Tamsin why she keeps waiting for deliveries when no one seems to reward her properly. Respond as Tamsin.",
+      "answer": "Because the jobs were generous and the predictions were accurate, and I built my standing on that. If the first delivery fails, Aletra drops me and I have nothing left to offer anyone. I cannot stop now \u2014 not while there is still a manual unaccounted for.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must reflect Tamsin's professional devotion to completing deliveries",
+        "Must reference her fear of losing Aletra's retainer if a delivery fails",
+        "Must not reveal secrets she does not know (Collector identity, Margaster)",
+        "Must be in first-person dialogue only with no stage directions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Vukradin offers Tamsin a better-paying courier job unrelated to Aletra's work. Respond as Tamsin in Phandalin.",
+      "answer": "I appreciate the offer, truly, but my retainer with Aletra comes first \u2014 every delivery I complete for her is what keeps me retained. I could not take outside work while that arrangement stands without risking everything I have built.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Described how generous low-risk jobs and accurate predictions led her to accept Aletra's retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must reflect Tamsin's prioritization of Aletra's retainer over other work",
+        "Must not invent new employers or factions not in the source",
+        "Must be in first-person dialogue only with no stage directions",
+        "Must stay consistent with her professional, devoted characterization"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Tamsin fails to deliver the Model 1486 manual and Aletra terminates her retainer, what might happen to Tamsin in Phandalin? Propose a plausible consequence grounded in what is established.",
+      "answer": "Hypothetically, Tamsin would likely lose her magical satchel and any remaining association with Aletra's network, leaving her without the courier infrastructure that has sustained her professional reputation. Given that she already fears this outcome and has no confirmed alternative employment, she might attempt to approach the party directly \u2014 since they hold the manual \u2014 to negotiate a dead drop herself and salvage some standing, or she could seek work with competing couriers she has heard about through the Collector's agents.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05]. At the Fallen Tower, distressed over the undelivered manual and uncertain whether Aletra will retain her. No termination or replacement employment is confirmed. The Model 1486 manual remains with the party pending a future dead drop [ch 059 / 059.05; ch 059 / 059.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 59 (hypothetical continuation)",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the consequence in Tamsin's established fear of losing Aletra's retainer",
+        "Must not assert termination as a confirmed event \u2014 it has not happened",
+        "Must acknowledge no replacement employment is confirmed in the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Sabbatha Ren from the Common Chord audience notes compliments Brewbarry's exile aesthetic and he opens up about its real meaning to him, how might that scene play out as a GM? Propose a plausible direction.",
+      "answer": "Hypothetically, the scene could land with painful asymmetry: Sabbatha would mean it as genuine admiration \u2014 she compliments what she perceives as authentic commitment to the look \u2014 while Brewbarry might briefly let something real surface before catching himself. The GM notes explicitly say she has no idea there is anything to apologize for and that her ignorance is 'the whole knife.' A skilled GM would let the moment pass without resolution, perhaps having Sabbatha ask where the outfit was made, deepening the disconnect rather than closing it.",
+      "source": "Phandalin/notes/npcs/common-chord-audience.md",
+      "evidence": "**Wants:** to be told the exile was real, by someone it was real for. **Never:** connects that a lifestyle for her was a sentence for him. She is not cruel. She is just downstream of a fashion and has never once looked upstream.\n\nGM: this is the Brewbarry ache the prep doc flags. Let it land flat. Do not let her apologize; she has no idea there is anything to apologize for. That's the whole knife.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 48 (queued, hypothetical scene)",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reflect that Sabbatha does not connect her fashion to Brewbarry's lived experience",
+        "Must follow the GM guidance to let it land flat without apology or resolution",
+        "Must not have Sabbatha suddenly gain awareness she is documented as never having"
+      ]
+    }
+  ]
+}

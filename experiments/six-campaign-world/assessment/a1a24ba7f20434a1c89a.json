@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-04-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0101",
+      "reason": "Vague and generic. Does not identify Daz's specific hallucination content (elf families, peaceful coexistence, dogs, city without spiders). Does not mention Gyrgum's role in recognizing the rehearsal march. No substantive comparison to Thorin/Gyrgum contributions.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0284",
+      "reason": "Correctly identifies Daz's hallucination content (elf families, peaceful coexistence, city without spiders) but omits dogs. Does not mention Gyrgum's specific attribution for recognizing the rehearsal march. The comparison to Thorin/Gyrgum is vague ('mysterious and dangerous endeavor') rather than specific.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0317",
+      "reason": "Fabricates details about a 'chaotic dance of the giant spider,' 'dazzling colors,' and 'swirling magical energy.' Does not identify Daz's actual hallucination content. Does not address Gyrgum's role in recognizing the rehearsal march. Misattributes the comparison to Basidia and Rasharoo instead of Thorin and Gyrgum.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0373",
+      "reason": "Correctly identifies Daz's hallucination content including all key elements (elf families, peaceful coexistence, dogs, city without spiders). However, fabricates 'Zuggtmoy's giant hands reach for him, feeling them warm and heavy with potential' which is not in the evidence. The comparison to Thorin/Gyrgum is vague and does not mention Gyrgum's specific attribution for the rehearsal march recognition.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0542",
+      "reason": "Completely misinterprets 'a city without spiders' as Daz witnessing a city being destroyed rather than recognizing it as a hallucination. Fabricates details about 'a massacre,' 'Doom of the Desert,' and 'a tithe to some divine power.' Does not correctly identify Daz's personal experience of madness-induced hallucinations.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0662",
+      "reason": "Fabricates details about 'chaotic dance of the giant spider,' 'dazzling colors,' and 'swirling chaos of fungi.' Does not identify Daz's actual hallucination content. Does not address the comparison to Thorin/Gyrgum's contributions or Gyrgum's role in recognizing the rehearsal march.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0682",
+      "reason": "Fabricates details about Zuggtmoy entering through a 'Rift Weavers' lair,' 'eating,' and quotes attributed to Thorin and Gyrgum that don't match the evidence. Does not identify Daz's actual hallucination content (elf families, peaceful coexistence, dogs, city without spiders). Does not mention Gyrgum's role in recognizing the rehearsal march.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0825",
+      "reason": "Fabricates details about 'Plazma Ward,' 'psychic weapons,' and a 'flanking maneuver.' Does not identify Daz's actual hallucination content. Does not address the comparison to Thorin/Gyrgum's contributions or Gyrgum's role in recognizing the rehearsal march.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

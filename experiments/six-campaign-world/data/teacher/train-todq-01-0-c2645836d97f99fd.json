@@ -1,0 +1,153 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what race and class is Whistler, and which factions is he associated with?",
+      "answer": "Whistler is a Kenku rogue. He is associated with the First Faction and the Zhentarim, and his latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon. [ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "range 1-73",
+      "requirements": [
+        "Identifies Whistler as a Kenku rogue",
+        "Names both the First Faction and the Zhentarim as associated organizations",
+        "Mentions Ardragon as his confirmed rank"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What capabilities does Whistler possess in todq, and what notable magical item did he acquire?",
+      "answer": "Whistler's capabilities include psychic blades, telepathic communication, voice mimicry, forgery, and aerial scouting. He acquired boots of flying earlier in the campaign.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. [ch 020 / 020.03; ch 016 / 016.01; ch 045 / 045.03; ch 046 / 046.03; ch 066 / 066.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "range 1-73",
+      "requirements": [
+        "Lists at least three of Whistler's five stated capabilities (psychic blades, telepathy, voice mimicry, forgery, aerial scouting)",
+        "Mentions boots of flying as a notable acquired item"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Whistler's motivations and moral outlook change later in the todq campaign?",
+      "answer": "Werebear lycanthropy turned Whistler away from his evil path without his initial knowledge. He began using Milo as a moral guide but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows the change has not eliminated that habit.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit. [ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 69-72",
+      "requirements": [
+        "Identifies werebear lycanthropy as the cause of Whistler's moral shift",
+        "Notes that Milo serves as a moral guide for Whistler",
+        "Indicates Whistler still struggles with theft tendencies despite the change"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 8 of todq, what quest did the heroes accept at Madame Freona's Tea House in Phlan, and who posted it?",
+      "answer": "The heroes found a flyer requesting help from Doomguide Yovir, the high priest of Kelemvor and caretaker of Valhingen Graveyard. The graveyard had been infested with zombies. They accepted the quest, agreed not to steal anything, and agreed to take novice Cassyt along as a guide.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They find a flyer requesting help from Doomguide Yovir, caretaker of Valhingen Graveyard. - They discover the graveyard has been infested with Zombies. - They accept the quest, agree not to steal anything, and agree to take novice Cassyt as a guide.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 8 (Dues for the Dead)",
+      "requirements": [
+        "Names Doomguide Yovir as the quest poster",
+        "Identifies the problem as a zombie infestation in Valhingen Graveyard",
+        "Mentions at least one condition of acceptance (no stealing or taking Cassyt as guide)"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: during the Chapter 8 crypt exploration, did Whistler actually steal anything from the macabre settings? What does the source record support saying about his behavior there?",
+      "answer": "The source records that Whistler ponders theft after the party agreed not to steal anything. It does not record him actually committing any theft during this chapter. We can confirm he considered it, but whether he followed through is not established by the available evidence.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They go deeper into the crypt and find where the wealthy are \"staged in macabre settings.\" - Whistler ponders theft. - A side passage leads down a hallway; further down are ghouls.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 8 (Dues for the Dead)",
+      "requirements": [
+        "Distinguishes between pondering theft and actually committing it",
+        "Does not assert that Whistler stole or did not steal in this chapter",
+        "Acknowledges the limits of what the source establishes"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Whistler's werebear lycanthropy completely cured his kleptomania. What does the todq record actually support saying about this?",
+      "answer": "The record establishes that lycanthropy turned Whistler away from his evil path, but explicitly states his pilfering shows the change has not eliminated that habit. He resents his new conscience and searches for permissible exceptions to theft restrictions. The cure is partial, not complete.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 69-72",
+      "requirements": [
+        "States that the lycanthropy changed Whistler but did not fully eliminate theft habits",
+        "References his ongoing struggle or search for exceptions",
+        "Does not claim the change was either total or ineffective"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: During a long rest, a party member asks Whistler why he keeps looking at a locked chest they found. Respond only as Whistler in dialogue.",
+      "answer": "I'm just assessing its structural integrity for security purposes. Someone's got to keep this group alive, and if that means knowing exactly how much coin is inside before bandits find us, well \u2014 that's leadership.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "Whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely first-person dialogue with no stage directions or third-person narration",
+        "Reflects Whistler's established interest in wealth and equipment without being overtly confessional",
+        "Does not reference events, locations, or NPCs not established by the prompt"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: A party member confronts Whistler about pocketing a silver spoon from an abandoned camp. Respond only as Whistler in dialogue.",
+      "answer": "Look, I told Milo I'd stop \u2014 and I have stopped. Mostly. But the camp was already abandoned, nobody's missed it, and honestly a conscience doesn't run itself. Consider it a tithe to my better nature.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "Whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely first-person dialogue with no stage directions or third-person narration",
+        "Reflects Whistler's post-lycanthropy tension between conscience and lingering theft habits",
+        "References Milo or his moral struggle in a way consistent with established character dynamics"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: If Whistler encountered a locked strongbox containing only coins during Chapter 8's crypt exploration, how might his established behavior pattern predict his reaction?",
+      "answer": "Hypothetically, Whistler would likely be drawn to the strongbox given his established motivation by wealth and equipment, but the party's explicit agreement not to steal anything creates social pressure against opening it. His documented tendency to ponder theft even under such agreements suggests he might attempt forgery or manipulation to get another party member to open it rather than doing so himself.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the prediction in Whistler's established wealth motivation and theft tendencies",
+        "Does not assert a specific outcome as what actually happened"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: If a future todq scenario placed Whistler in a situation where stealing would directly endanger Milo's safety, how might his established character dynamics predict his decision?",
+      "answer": "Hypothetically, Whistler would likely resist the theft despite his ingrained habits, because he has begun using Milo as a moral guide. His resentment of the new conscience suggests internal conflict, but the direct threat to Milo's safety would probably override his search for permissible exceptions, since his protective actions toward Milo are already documented.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "References Whistler's relationship with Milo as a moral guide",
+        "Acknowledges the tension between his habits and his emerging conscience without asserting certainty about the outcome"
+      ]
+    }
+  ]
+}

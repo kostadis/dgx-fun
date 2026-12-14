@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What aliases does Iymrith use in the Stormgiants campaign, and what role does she play within the storm giant court?",
+      "answer": "Iymrith is an ancient blue dragon who uses the aliases Adimond Kroskas and the Doom of the Desert. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067-081",
+      "requirements": [
+        "Must mention at least two of the three aliases: Adimond Kroskas, Doom of the Desert, or Iymrith's true identity as an ancient blue dragon",
+        "Must state that she infiltrates the storm giant court disguised as a human male alchemist",
+        "Must reference her relationship to Queen Serissa"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Iymrith's primary motivation for her hybridization experiments, and how does she fund them?",
+      "answer": "Iymrith's primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067-084",
+      "requirements": [
+        "Must state that her experiments aim to combine fairies with dragons",
+        "Must mention she refuses to use her own hoard for funding",
+        "Must reference at least one external entity or group she cultivates relationships with for funding"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Iymrith view herself, and what is her temperament according to the campaign record?",
+      "answer": "Iymrith views herself as a manipulative scientist and artist who considers herself a creator rather than a slave keeper or villain. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by failures such as her inability to transform the fairy Laela into a dragon.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 084",
+      "requirements": [
+        "Must convey that Iymrith sees herself as a creator or scientist, not a villain",
+        "Must mention her volatile or dramatic temperament",
+        "Must reference at least one specific trigger of her frustration, such as financial implications or the Laela transformation failure"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 01 of Stormgiants, what rumors about giant activity did Vardis report to the group near Parnast, and how did Unla Key respond?",
+      "answer": "Vardis reported rumors of Giant activity including rune-covered boulders, huge footprints, and missing livestock. Unla Key dismissed these reports, stating that giants this far south was unheard of.",
+      "source": "stormgiants/summaries/001-there-are-no-magic-traps-in-that-cave/session-summary.md",
+      "evidence": "Vardis reported, \"our travels were uneventful, but there were rumors of Giant activity \u2013 rune-covered boulders, huge footprints, and missing livestock.\" Unla Key dismissed it: \"Giants this far south is unheard of.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 01",
+      "requirements": [
+        "Must list at least two specific signs of giant activity Vardis reported (from: rune-covered boulders, huge footprints, missing livestock)",
+        "Must state that Unla Key dismissed the reports",
+        "Must convey Unla Key's reasoning that giants are unheard of this far south"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was the political situation in the North after the War of the Cult of the Dragon, as described by Great Sage Konstantinious the 12th?",
+      "answer": "After Tiamat was defeated at the Well of Dragons, the unity that had forced factions together did not last. The divisions between the Harpers, Zhentarim, Lords' Alliance, Order of the Gauntlet, and Emerald Enclave reemerged, common ground evaporated, towns were rebuilding from destruction, and the realms were ultimately at peace with the Cult destroyed and its dracolich project over.",
+      "source": "stormgiants/summaries/001-there-are-no-magic-traps-in-that-cave/session-summary.md",
+      "evidence": "Tiamat had been defeated at the Well of Dragons, a victory for the people of the North won only because the threat of extinction forced the factions into unity. That unity did not last. The divisions that kept the Harpers, Zhentarim, Lords' Alliance, Order of the Gauntlet, and Emerald Enclave apart \"reared their ugly heads\", and the common ground \"evaporated as quickly as the portal summoning the Queen of Dragons.\" Towns across the North were rebuilding, many having been destroyed or plundered to build the hoard meant to entice Tiamat, and villagers waited to see how much of the recovered treasure would come home. The evil dragons were defeated, the armies of the North too battered for war, the Cult destroyed and its project of the dracolich over: \"In short, the realms were at peace.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 01",
+      "requirements": [
+        "Must mention that Tiamat was defeated at the Well of Dragons",
+        "Must convey that factional unity did not last and divisions reemerged",
+        "Must reference at least two named factions or the general state of rebuilding/peace"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What political ambitions does Iymrith display beyond her scientific experiments, according to the campaign record?",
+      "answer": "Beyond her experiments, Iymrith is politically ambitious. She has attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power. While she claims to be just an alchemist, her actions demonstrate broader political maneuvering within the storm giant court.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 069-081",
+      "requirements": [
+        "Must mention Iymrith's attempt to recruit Hekaton",
+        "Must reference her manipulation of Serissa involving hybridization weapons",
+        "Must note the contrast between her claimed identity as just an alchemist and her actual political ambitions"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Iymrith know that Queen Serissa is being manipulated by Adimond Kroskas, or does she genuinely believe the alchemist is trustworthy? What does the campaign record establish about Serissa's awareness?",
+      "answer": "The campaign record establishes that Iymrith manipulated Serissa by offering hybridization weapons to retain storm giant power, but it does not explicitly state whether Queen Serissa sees through the deception or remains unaware. The record confirms Iymrith's manipulative intent but leaves Serissa's level of awareness ambiguous from the available source material.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "While she claims to be \"just an alchemist,\" she is politically ambitious, having attempted to recruit Hekaton and manipulated Serissa by offering hybridization weapons to retain storm giant power [ch 069 / 069.06; ch 081 / 081.04]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapters 067-081",
+      "requirements": [
+        "Must acknowledge that the source confirms Iymrith's manipulation of Serissa",
+        "Must explicitly state that Serissa's awareness or level of deception is not established by the provided source",
+        "Must not assert as fact whether Serissa knows or does not know about the disguise"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player playing as Thistle Wendrod asks: Do I know anything about Iymrith's true identity as a blue dragon, or is that something only revealed later in the campaign?",
+      "answer": "Based on the available source material, Chapter 01 shows Thistle driven by vengeance against the Cult of the Dragon and searching for someone important to him. However, the provided sources do not establish what Thistle knows about Iymrith's true identity as a blue dragon at any specific point. The character record confirms Iymrith is linked to the Cult of the Dragon, but whether Thistle has that knowledge in play is not established by the excerpts available.",
+      "source": "stormgiants/summaries/001-there-are-no-magic-traps-in-that-cave/session-summary.md",
+      "evidence": "Thistle Wendrod, a fairy, was searching for someone \u2014 \"he had to find her\" \u2014 driven by conviction, by the stories his uncle had told him, and by a burning desire for vengeance on the Cult that had imprisoned him for a long time. A guy he knew, who happened to be a Harper, had told him Veradaa was the real deal.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 01",
+      "requirements": [
+        "Must acknowledge what Thistle's motivations are established as (vengeance against the Cult, searching for someone)",
+        "Must explicitly state that the source does not establish whether Thistle knows Iymrith's true identity",
+        "Must not fabricate specific knowledge Thistle possesses about Iymrith"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Iymrith, still disguised as Adimond Kroskas, has just been asked by a storm giant guard why her latest experimental materials arrived from an unfamiliar supplier. Respond in character as Iymrith.",
+      "answer": "Ah, the eastern trade route, dear guard \u2014 nothing exotic, merely rare reagents for my alchemical work. Queen Serissa herself encouraged my research into strengthening our people's arsenal. If the suppliers seem unfamiliar, perhaps it is because I deal only with those who value discretion over reputation.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07]. Her true form is that of a massive blue dragon, though she has also been observed in the form of a storm giant [ch 069 / 069.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be spoken entirely in first person as Iymrith/Adimond Kroskas",
+        "Must maintain the disguise persona of an alchemist without revealing her true dragon nature",
+        "Must not reference future events or secrets not established in the scene (such as her Cult leadership or hybridization goals being known to the guard)",
+        "Must contain no stage directions, name labels, or third-person actions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Iymrith is alone in her private laboratory after a failed experiment with a fairy subject. She vents her frustration aloud about the costs and the lack of results. Respond in character as Iymrith.",
+      "answer": "Do you have any idea what these materials cost? And for what \u2014 another failure, another creature that refuses to ascend! I will not dip into my hoard for this nonsense when there are far greater patrons willing to underwrite genuine progress. The fairy simply lacks the fortitude, and now I have wasted weeks on nothing.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be spoken entirely in first person as Iymrith",
+        "Must convey frustration about failure and/or financial costs consistent with her established temperament",
+        "Must reflect her refusal to use her own hoard or her desire for external patronage",
+        "Must contain no stage directions, name labels, or third-person actions"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If the party were to present evidence of Iymrith's Cult of the Dragon leadership to Queen Serissa while she is still disguised as Adimond Kroskas, what might realistically happen based on her established character traits?",
+      "answer": "Hypothetically, Iymrith would likely respond with extreme violence rather than diplomacy. The source establishes that she is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat threats. Given her volatile temperament and political ambition regarding the storm giant court, exposure would trigger a defensive transformation rather than a reasoned retreat, potentially endangering everyone in proximity including Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the predicted reaction in her established trait of violence when cover is blown",
+        "Must reference at least one specific mechanism she uses (dragon fear, physical transformation) or temperament (volatile/dramatic)",
+        "Must not present the hypothesized outcome as a historical event that actually occurred"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If Iymrith's funding sources \u2014 Szass Tam, the Red Wizards, or the Seelie Court \u2014 were to discover she has been deceiving them about her experiments, how might they react based on what is established about her relationships with these entities?",
+      "answer": "Hypothetically, at least one patron would likely sever funding or pursue Iymrith directly. The source establishes that Iymrith cultivates relationships with Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords specifically by deceiving them to avoid spending her own hoard. Entities of this caliber \u2014 particularly a lich like Szass Tam or an organized mage collective like the Red Wizards \u2014 would not tolerate being used, potentially redirecting their resources against her experiments or cutting off her supply lines.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference at least one specific entity from her established list of deceived patrons (Szass Tam, Red Wizards, Seelie Court, Unseelie Court, or giant lords)",
+        "Must ground the hypothesized reaction in the established fact that she deceives these entities for funding",
+        "Must not present the hypothesized outcome as a historical event that actually occurred"
+      ]
+    }
+  ]
+}

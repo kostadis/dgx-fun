@@ -1,0 +1,11 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Tue_Sep_01_08:47:20_PDT_2026
+Cuda compilation tools, release 13.4, V13.4.92
+Build cuda_13.4.r13.4/compiler.38855100_0
+	libninfer_ops.so => /trial/ninfer/build/dgx-spark-cuda134/apps/../lib/libninfer_ops.so (0x0000fe4531800000)
+	libninfer_core.so => /trial/ninfer/build/dgx-spark-cuda134/apps/../lib/libninfer_core.so (0x0000fe4531770000)
+	libninfer_cpu.so => /trial/ninfer/build/dgx-spark-cuda134/apps/../lib/libninfer_cpu.so (0x0000fe4531740000)
+	libcudart.so.13 => /usr/local/cuda/lib64/libcudart.so.13 (0x0000fe452ed60000)
+	libcuda.so.1 => /lib/aarch64-linux-gnu/libcuda.so.1 (0x0000fe4528b90000)
+	libicudata.so.74 => /lib/aarch64-linux-gnu/libicudata.so.74 (0x0000fe45205e0000)

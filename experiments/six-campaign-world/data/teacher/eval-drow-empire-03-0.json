@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what weapons or combat styles does Bayard reject on principle, and what alternative approach does he prefer when facing an enemy stronghold?",
+      "answer": "Bayard rejects bows on principle. He prefers entering an enemy castle openly rather than adopting a disguise, favouring conspicuous courage over stealth or ranged tactics.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "Bayard",
+      "timeline": "Chapter 46",
+      "requirements": [
+        "Answer must state that Bayard rejects bows on principle",
+        "Answer must mention his preference for open confrontation over disguise or stealth",
+        "Answer must not attribute these preferences to any other character"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the battle at Vallaki in chapter 16 of the drow-empire campaign, what happened when Bayard charged toward Jaezton of House Illal, and how did the party support that charge?",
+      "answer": "Bayard charged directly at Jaezton from some 600 yards away, startling him. The party supported with volleys of arrows and Corrin's own attacks. Drow darkness couldn't save them due to sheer dumb luck, and KP isolated Jaezton in Otiluke's resistant sphere, leaving him trapped while his soldiers died.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "Jaezton was some 600 yards away. The party first thought to advance quietly; instead, Bayard charged. This startled Jaezton, who wondered what \"the adamantine-clad fighter\" was doing charging straight at him, and whether it was one of his own guards he had forgotten. As Bayard charged, the party loosed a volley of arrows, and Corrin unleashed volleys of his own. Jaezton used darkness to thwart them, but \"Sheer dumb luck allowed the arrows to hit the Drow hiding in the dark,\" so by the time Bayard arrived the Drow were badly weakened. KP isolated the commander from his troops with Otiluke's resistant sphere, and trapped inside it Jaezton \"helplessly watched his soldiers die.\"",
+      "epistemic_status": "played_event",
+      "actor": "Bayard",
+      "timeline": "Chapter 16",
+      "requirements": [
+        "Answer must mention Bayard charging toward Jaezton rather than advancing quietly",
+        "Answer must reference the party's ranged support (arrows and/or Corrin's attacks)",
+        "Answer must mention KP isolating Jaezton with Otiluke's resistant sphere or equivalent trapping effect"
+      ]
+    }
+  ]
+}

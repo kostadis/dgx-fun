@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-00-00",
+      "accept": true,
+      "reason": "The answer accurately lists abilities (divine smiting, healing, curing poison, aura of courage) and correctly states Bayard's rejection of bows and preference for entering an enemy castle openly. All claims are directly supported by the evidence text. Requirements are reasonable and grounded in the source."
+    },
+    {
+      "id": "eval-drow-empire-00-01",
+      "accept": true,
+      "reason": "The answer correctly identifies Bayard's protective convictions (risking himself for civilians, demanding a proper trial, believing Drow can be redeemed) and the two severe compromises (using slaves as a diversion despite warnings of slaughter, supporting Freedahl's conquest to protect his own plane). All claims match the evidence verbatim. Requirements are grounded and reasonable."
+    }
+  ]
+}

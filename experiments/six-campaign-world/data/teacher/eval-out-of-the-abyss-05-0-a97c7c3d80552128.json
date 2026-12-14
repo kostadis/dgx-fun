@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Thorin has just found the yellow diamond gem from the defeated Earth Elemental in Chapter 41. He asks Gyrgum whether they can safely use it as a weapon against their enemies. Based on what Thorin actually knows at that moment, what can he confidently tell the party about summoning an Earth Elemental here?",
+      "answer": "Thorin can relay that Gyrgum recalled the area is cursed by a malevolent entity and any elemental summoned here would go mad and attack everything around it. He also knows they possess a scroll that might remove the curse, but he cannot confirm whether that scroll works on this gem's curse \u2014 that remains uncertain.",
+      "source": "out-of-the-abyss/summaries/2025-12-15-chapter_41-mirror-mirror-on-the-wall-whos-the-maddest-of-them-all/session-summary.md",
+      "evidence": "Among the remains of the defeated elemental, the party discovered a yellow diamond gem capable of summoning another Earth Elemental. However, Gyrgum recalled that the entire area was cursed by a malevolent entity. Any elemental summoned here would go mad and attack everything around it. The party realized this could potentially be used as a weapon against their enemies; Zalthir called it \"a super handy kind of bomb.\" They also possessed a scroll that might remove the curse.",
+      "epistemic_status": "established_fact",
+      "actor": "Thorin",
+      "timeline": "Chapter 41",
+      "requirements": [
+        "Answer must distinguish between what Gyrgum reported (the curse and madness effect) and what remains unverified (whether the scroll can remove it)",
+        "Answer must not assert that Thorin personally witnessed or confirmed the curse \u2014 he received this information from Gyrgum's recall",
+        "Answer must acknowledge uncertainty about the scroll's effectiveness rather than stating it definitively works"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In Chapter 41, Thorin negotiated with his sword Dawnbringer to enter darkness. A new party member asks Thorin afterward: 'What exactly did Dawnbringer agree to do, and what did she demand?' What can Thorin accurately report about that exchange based on what actually happened?",
+      "answer": "Thorin can report that Dawnbringer threatened to impose her will through a Charisma save if he didn't cooperate, and that he promised her a finer scabbard in exchange for her cooperation. He cannot confirm whether she was fully satisfied with the promise or whether any binding agreement beyond the scabbard offer exists.",
+      "source": "out-of-the-abyss/summaries/2025-12-15-chapter_41-mirror-mirror-on-the-wall-whos-the-maddest-of-them-all/session-summary.md",
+      "evidence": "Thorin then negotiated with his intelligent sword Dawnbringer about entering the darkness. Dawnbringer threatened that she could impose her will through a Charisma save, and Thorin promised her a finer scabbard in exchange for her cooperation.",
+      "epistemic_status": "established_fact",
+      "actor": "Thorin",
+      "timeline": "Chapter 41",
+      "requirements": [
+        "Answer must include both Dawnbringer's threat (Charisma save to impose her will) and Thorin's offer (a finer scabbard)",
+        "Answer must not fabricate additional terms, conditions, or emotional reactions from Dawnbringer beyond what the source states",
+        "Answer must acknowledge that the full nature of any binding agreement is not established by the source"
+      ]
+    }
+  ]
+}

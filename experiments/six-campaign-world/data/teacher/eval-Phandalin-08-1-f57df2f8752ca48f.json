@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, a new group of adventurers arrives at Falcon's Hunting Lodge in Neverwinter Wood seeking the renowned dragon-slayer. Given what is known about Falcon's fabricated reputation and his volatile temperament after losing his lodge, how might Falcon react if they openly question whether he truly slew Iymrith? Describe a plausible reaction as GM.",
+      "answer": "Hypothetically, Falcon would likely oscillate between arrogant bravado and bitter deflection. His established pattern shows he leans on guests who 'want to believe' his legend, so he would probably double down with theatrical boasting rather than admit the truth. However, given his history of shifting into nihilistic despair when confronted about losses, sustained skepticism might trigger a defensive outburst or an abrupt withdrawal from conversation, protecting both his ego and his business interests.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' or equivalent hypothetical framing",
+        "References Falcon's fabricated dragon-slaying reputation as the basis for his reaction",
+        "Reflects at least one established behavioral pattern (bravado, deflection, or volatility) without asserting it as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, Ninsel the Moonstone Mask server encounters Falcon the Hunter entering The Moonstone Mask in Protector's Enclave for the first time. Given Ninsel's established approach to guests and her house's anonymity convention, how might she handle a high-profile guest like Falcon who is accustomed to being recognized? Propose a plausible interaction as GM.",
+      "answer": "Hypothetically, Ninsel would greet Falcon with her signature 'Utmost Discretion' drink already in his hand before he registers her approach, immediately establishing control. She would treat him with the same calibrated courtesy she offers any guest\u2014neither fawning nor dismissive\u2014which would unsettle a man whose entire identity depends on being noticed and admired. Per house convention, she would never acknowledge him by name or reference his reputation, leaving Falcon to perform for an audience that pointedly refuses to recognize his legend.",
+      "source": "Phandalin/notes/npcs/ninsel.md",
+      "evidence": "Delivers \"Utmost Discretion\" (the house drink, per *Puncheons and Flagons*) before a guest has said a word \u2014 greeting-as-threat, courtesy-as-control. The drink is always already in your hand by the time you notice her approach \u2014 she never breaks stride to pour it in front of you. Per canon (the \"Beauty Mark\" cocktail bit), guests are *not supposed to* be able to tell servers apart by appearance \u2014 play her distinctness through behavior only, never physical description.",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' or equivalent hypothetical framing",
+        "Incorporates Ninsel's established method of serving the drink before the guest is aware of her approach",
+        "Respects the house anonymity convention\u2014Ninsel does not single out Falcon by name, reputation, or appearance"
+      ]
+    }
+  ]
+}

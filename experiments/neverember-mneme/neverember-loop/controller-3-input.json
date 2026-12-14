@@ -1,0 +1,54 @@
+{
+  "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+  "mode": "First action MUST ask_subagent with no evidence. Then search a campaign before finishing. You may ask the sub-agent again with retrieved evidence. Remaining search calls: 2; remaining sub-agent calls: 1.",
+  "history": [
+    {
+      "role": "controller",
+      "action": {
+        "action": "ask_subagent",
+        "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+        "query": "",
+        "evidence_ids": [],
+        "answer": "",
+        "campaign": "",
+        "wing": ""
+      }
+    },
+    {
+      "tool": "ask_subagent",
+      "result": {
+        "answer": "Lord Neverember wants to unify the divided realms of the North into a single, ordered state governed by a single authority. He believes that the divisions are a result of the dragons' war and that only through this war can the realms be reconciled.",
+        "finish_reason": "stop",
+        "input_tokens": 86,
+        "output_tokens": 51
+      }
+    },
+    {
+      "role": "controller",
+      "action": {
+        "action": "campaign_search",
+        "question": "",
+        "query": "Lord Neverember North goals",
+        "evidence_ids": [],
+        "answer": "",
+        "campaign": "Phandalin",
+        "wing": ""
+      }
+    },
+    {
+      "tool": "campaign_search",
+      "result": [
+        {
+          "record_id": 1,
+          "campaign": "Phandalin",
+          "source": "mneme mp search output",
+          "text": "\n============================================================\n  Results for: \"Lord Neverember North goals\"\n============================================================\n\n  [1] prep / prep\n      Source: 20260818_neverwinter_consolidated_live_state.md\n      Match:  cosine_sim=0.573  bm25=1.18\n\n      # Neverwinter Notes — Consolidated Live/Dead State (as of end of ch47)\n      \n      *Synthesized 2026-08-18 from a full audit of notes/neverwinter/, notes/session_prep/ (Neverwinter-dated files), notes/npcs/aurelan-vance.md, notes/npcs/linene-graywind-motivation.md, notes/Lord Verres - Neverwinter scandal.md, notes/KP/Rimardo and Corrin Cameos for Neverwinter Expansionism.md, and notes/handouts/player_quest_log.md — cross-checked against docs/campaign_state.md, docs/world_state.md, docs/planning.md, docs/party.md at ch47.*\n\n  --------------------------------------------------------\n  [2] summaries / npcs\n      Source: freshness.json\n      Match:  cosine_sim=0.601  bm25=0.0\n\n      er\": [\n            {\n              \"digest\": \"5d6940a02635704c641c302c8729bf07185c976b589860e2ccb641a2f5ebd4e4\",\n              \"key\": \"docs/npcs/summary_native/ch002-063/gm/npc_dagult_neverember.md\",\n              \"kind\": \"composition\"\n            },\n            {\n              \"digest\": \"f1579c8486008f7a9a871b15e05c009dbd219cb55fcb1cf0feb2a229c4a11820\",\n              \"key\": \"docs/npcs/summary_native/ch002-063/draft/npc_dagult_neverember.md\",\n              \"kind\": \"draft\"\n            },\n            {\n              \"digest\": \"7753b46ad9fae2c400a7ac4c3fbd6c8d84a1c48f921eaa6aa081d22bfef45f47\",\n              \"key\": \"docs/npcs/summary_native/ch002-063/evidence/npc_dagult_neverember.md\",\n              \"kind\": \"evidence\"\n            },\n            {\n              \"digest\": \"6bf755832aa5ede1f6f7506b1c5b46675bf79507b16d03832a0f7ebcbd6a0d52\",\n              \"key\": \"docs/entity_registry.yaml\",\n\n  --------------------------------------------------------\n  [3] summaries / npcs\n      Source: plan-8dfd4851c4c6d3ed.json\n      Match:  cosine_sim=0.59  bm25=0.0\n\n      rna-nightbreeze\",\n            \"subject\": \"Inverna Nightbreeze\"\n          },\n          {\n            \"baseline_status\": \"ok\",\n            \"disposition\": \"absent_from_selected\",\n            \"evidence\": [],\n            \"needs_review\": false,\n            \"reasons\": [],\n            \"ruling\": \"rule: not present in selected sources\",\n            \"slug\": \"iymrith\",\n            \"subject\": \"Iymrith\"\n          },\n          {\n            \"baseline_status\": null,\n            \"disposition\": \"absent_from_selected\",\n            \"evidence\": [],\n            \"needs_review\": false,\n            \"reasons\": [],\n            \"ruling\": \"rule: not present in selected sources\",\n            \"slug\": \"jabarl-the-orc-biter\",\n            \"subject\": \"Jabarl the Orc-Biter\"\n          },\n          {\n            \"baseline_status\": null,\n            \"disposition\": \"absent_from_selected\",\n            \"evidence\": [],\n            \"needs_review\": false,\n            \"reasons\": [],\n\n  --------------------------------------------------------\n  [4] summaries / npcs\n      Source: preview.json\n      Match:  cosine_sim=0.568  bm25=0.0\n\n      2ea1/npc/npc_corrin.spans.json\": \"031c0af38b77ab53ad44d2ddf942459c742473d19b54213e424f78189092c0b5\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_harbin_wester.spans.json\": \"f533d6acce677e09ff28bd31b13e8c6d4b2a7a81730e31b57ec9c9d40c2ae67b\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_martisha_vinetalker.spans.json\": \"764f01be76759d45ed3d61d34100f8b77911616b8683afad15eee6c347c234a5\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_prutha.spans.json\": \"7d76934f0d3a2a960133623e255c2ba29fc506ebb60aafa47e3f5d850f3f1571\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_rimardo.spans.json\": \"576abb9ca543fb6c7031afa1bb751d86269b0a306d458b4ed0c405de1230f989\",\n\n  --------------------------------------------------------\n  [5] summaries / npcs\n      Source: 10d7abe8af2e3b818aff843fc953162688f2448e9bb5aa06800079a41d3c7d7b.json\n      Match:  cosine_sim=0.568  bm25=0.0\n\n      2ea1/npc/npc_corrin.spans.json\": \"031c0af38b77ab53ad44d2ddf942459c742473d19b54213e424f78189092c0b5\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_harbin_wester.spans.json\": \"f533d6acce677e09ff28bd31b13e8c6d4b2a7a81730e31b57ec9c9d40c2ae67b\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_martisha_vinetalker.spans.json\": \"764f01be76759d45ed3d61d34100f8b77911616b8683afad15eee6c347c234a5\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_prutha.spans.json\": \"7d76934f0d3a2a960133623e255c2ba29fc506ebb60aafa47e3f5d850f3f1571\",\n          \"docs/summaries/delta/plan-13dc09d663b42ea1/npc/npc_rimardo.spans.json\": \"576abb9ca543fb6c7031afa1bb751d86269b0a306d458b4ed0c405de1230f989\",\n\n  --------------------------------------------------------\n\n============================================================\n  Related (LLM-tagged themes — review before drilling in)\n============================================================\n\n  [1] prep / prep\n      Source: 20260623_neverwinter_locations_cheatsheet.md\n      Theme:  similarity=0.548  generated_by=unknown\n\n      location index by district|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee\n      bluelake district (quieter, nocturnal, nasher-watched)|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee\n      river / tower district|Location;Neverwinter;Vu\n\n  ────────────────────────────────────────────────────────\n  [2] npcs / npcs\n      Source: narux.md\n      Theme:  similarity=0.531  generated_by=unknown\n\n      secrets|Narux;Circle;Thunder;Talos;He|2026-10-14:L1-L16|→drawer_npcs_npcs_2aeb3083465ba88e2bb6c06c,drawer_npcs_npcs_f6c877c69a8bd1192c0e415b,drawer_npcs_npcs_8dc2191600f819a458e5bb7f\n\n  ────────────────────────────────────────────────────────\n  [3] summaries / npcs\n      Source: npc_dagult_neverember.spans.json\n      Theme:  similarity=0.526  generated_by=unknown\n\n      fixed by it|Vukradin;Neverwinter;Brewbarry;Soma;Dave|2026-11-21:L1-L11|→drawer_summaries_npcs_9c2c296f6d6245af807bd638,drawer_summaries_npcs_817332d6a9f282b32279168b,drawer_summaries_npcs_4db634d916d61a0d86aa5a2b\n      \": [\n          {\n            \"|Vukradin;Neverwinter;Brewbarry;Soma;Dave|2026-11-21:L1-L11|→drawer_summaries_npcs_9c2c296f6d6245af807bd638,drawer_summaries_npcs_817332d6a9f282b32279168b,drawer_summaries_npcs_4db634d916d61a0d86aa5a2b\n      \"docs/npcs/summary_native/ch002-061/evidence/npc_dagult_neverember.\n\n  ────────────────────────────────────────────────────────\n  [4] prep / general\n      Source: valphine-20260915-chapter-53-log.md\n      Theme:  similarity=0.524  generated_by=unknown\n\n      the manifold and elara meliamne|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a\n      immediate obligations in neverwinter|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a\n      protect bimble|Bimble;Commission;Harpers;Rat;Pack|202\n\n  ────────────────────────────────────────────────────────\n  [5] prep / npcs\n      Source: bluelake_district.md\n      Theme:  similarity=0.514  generated_by=unknown\n\n      house of a thousand faces|Neverwinter;Bluelake;Harper;Hazel;District|2026-09-12:L1-L9|→drawer_prep_npcs_aebbd80a849b2556d06cf90c,drawer_prep_npcs_2a53cd08bc8727edc91f20fe,drawer_prep_npcs_3dc27c7a5e34e270e208e5f5\n\n  ────────────────────────────────────────────────────────\n\n",
+          "error": "",
+          "query": "Lord Neverember North goals",
+          "wing": ""
+        }
+      ]
+    }
+  ],
+  "remaining_actions": 5
+}

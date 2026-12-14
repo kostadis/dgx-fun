@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0078",
+      "reason": "Misses all three core requirements: no mention of the rage-filled quest for revenge/Neri's death, no mention of Serissa's condemnation, no mention of divination. Fabricates details about 'risky projects over safe ones' and 'Iymrith's threat' not in the evidence. Presents unsupported claims as established record.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0151",
+      "reason": "Partially captures guilt and the shattering of the Ordning, but fabricates 'loss of power,' 'acts on instinct to protect those he cares for,' and 'ignoring the council's advice.' Misses Serissa's condemnation, the rage-filled quest for revenge, and divination as the documented coping mechanism. Presents fabricated behavioral details as established record.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0156",
+      "reason": "Completely fabricated content: 'purge of the First Faction,' 'deliberately provoked Serissa into rebellion,' 'war as a recurring theme' \u2014 none of these appear in the evidence. Misses all three core requirements. Presents invented history as established record.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0195",
+      "reason": "Fabricates specific scenarios: 'prioritizes the larger mission over immediate rescue of family members,' 'refused to let Serissa change his mind.' Misses the rage-filled quest, Serissa's condemnation as abandonment, and divination. Presents invented dialogue/scenes as established record.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0586",
+      "reason": "Accurately covers all three core requirements: the rage-filled quest and Neri's death, Serissa's condemnation, and reliance on divination when pride traps him. Includes correct citations. Truncated at end but core content is complete and correct.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0694",
+      "reason": "Does not address any of the three core requirements. Merely states Serissa is presenting evidence without explaining what the record establishes about Hekaton's guilt processing or decision-making. Non-answer to the question asked.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0721",
+      "reason": "Misses all core requirements: no mention of the rage-filled quest, Serissa's condemnation, or divination. Fabricates 'prioritizing his reputation and power,' 'self-doubt and moral ambiguity,' 'indecision or reluctance to act in his true self.' Presents unsupported claims as established record.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0827",
+      "reason": "Correctly identifies divination as the mechanism and 'avoiding losing face' as the pride-related behavior. However, omits the rage-filled quest for revenge, Neri's death, and Serissa's condemnation. Partially correct on the decision-making aspect but misses key documented details.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

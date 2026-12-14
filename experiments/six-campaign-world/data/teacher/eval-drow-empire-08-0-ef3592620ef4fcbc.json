@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In the drow-empire campaign, KP has spent years with the gnomish libraries of the Kron Hills developing a system to preserve patron privacy. Hypothetically, if a powerful drow house offered KP exclusive access to their personal spell archives in exchange for implementing his patron-privacy system, how would KP likely react given his established personality and motivations?",
+      "answer": "Hypothetically, KP would almost certainly accept the offer despite obvious danger, because the source establishes that knowledge is his recurring priority \u2014 he purchases spells as investments and exchanges valuable magic for information. His enthusiasm can become recklessness, and companions have had to restrain his appetite for risky decisions. He would likely see the drow archives as an unprecedented research opportunity and rush in without adequately weighing the political risks of collaborating with drow nobility.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "Knowledge is KP's recurring priority: he purchases spells as investments, exchanges valuable magic for information and pursues questions until his sources lose patience. Libraries, research and publication repeatedly shape his decisions. [ch 008 / 008.07; ch 024 / 024.06; ch 025 / 025.09; ch 039 / 039.03; ch 052 / 052.05] He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class. [ch 024 / 024.05; ch 047 / 047.06] His enthusiasm can become recklessness: companions restrain his appetite for fireballs, and his curiosity about mind flayers offends potential allies.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' to mark it as a synthetic GM proposal, not a historical event.",
+        "The rationale must reference KP's established prioritization of knowledge or spell acquisition as motivation for accepting the offer.",
+        "The answer must acknowledge KP's tendency toward recklessness or insufficient caution as a likely consequence.",
+        "No specific drow house names or invented plot events are asserted as canonical fact."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "In the drow-empire campaign, KP's scholarship is described as extensive but fallible, including confused book entries and imperfect recollections. Hypothetically, if during a critical negotiation with a devil KP misquoted a contractual clause from memory \u2014 believing he recalled it correctly \u2014 what downstream consequence might follow for the party, grounded in what we know about KP's personality?",
+      "answer": "Hypothetically, KP would likely double down on his misquotation rather than concede error, because his enthusiasm can become recklessness and his scholarship, while extensive, is explicitly fallible. He might attempt to exploit a 'precise terms' loophole based on the wrong clause, creating a contractual trap for himself. The party would then face consequences of a botched deal with a devil, forcing KP to eventually acknowledge his error \u2014 possibly only after significant damage has been done.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class. [ch 024 / 024.05; ch 047 / 047.06] His enthusiasm can become recklessness: companions restrain his appetite for fireballs, and his curiosity about mind flayers offends potential allies. His scholarship is extensive but fallible, including confused book entries and imperfect recollections. [ch 010 / 010.05; ch 015 / 015.05; ch 025 / 025.04; ch 046 / 046.09; ch 050 / 050.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' to mark it as a synthetic GM proposal, not a historical event.",
+        "The rationale must connect KP's fallible scholarship (confused entries or imperfect recollections) to the misquotation scenario.",
+        "The answer must reference KP's tendency to use contractual loopholes or economic reasoning as part of his approach.",
+        "No specific devil names, contract terms, or canonical negotiation outcomes are asserted as established events."
+      ]
+    }
+  ]
+}

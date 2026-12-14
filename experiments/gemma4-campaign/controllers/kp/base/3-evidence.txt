@@ -1,0 +1,108 @@
+
+============================================================
+  Results for: ""KP" "multiverse" stagnation circulation optimization theory reduce suffering hoarding motivation"
+  Wing: prep
+============================================================
+
+  [1] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.612  bm25=1.992
+
+      P's later cosmic ambitions are not a departure from his origins; they are their monstrous expansion.
+      
+      He begins as someone who organizes information. Over time, that instinct scales upward. A library becomes a planar archive. Patron privacy becomes information control. Cataloging becomes modeling. Trade routes become knowledge routes. Portals become circulation systems. Eventually, the multiverse itself becomes, in KP's mind, a vast disorderly library whose shelves need to be corrected.
+
+  --------------------------------------------------------
+  [2] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.689  bm25=1.49
+
+      and people as local variables. In his mind, he is not conquering the multiverse. He is improving it.
+      
+      This makes him the opposite pole from the CounterForce. KP represents fate as optimization: the belief that sufficient knowledge, sufficient modeling, and sufficient infrastructure can make the multiverse predictable. Rimardo and Corrin, as comedy and mortal choice, represent the thing KP cannot properly model: agency, pity, timing, improvisation, and the absurd refusal of living beings to remain variables.
+
+  --------------------------------------------------------
+  [3] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.719  bm25=1.347
+
+      t the comedy should not make it harmless. KP's regulations are the seed of multiversal optimization.
+      
+      At some point, his work with planar routes and magical potential energy produces enormous consequences, including the isolation or trapping of Mindflayers on Toril. Whether this is an accident, a calculated side effect, or something KP later rationalizes as acceptable remains open. What matters is that KP's solutions do not stay local. They reshape the map on which everyone else lives.
+      
+      KP's Core Belief  
+      KP believes that the multiverse is mismanaged.
+
+  --------------------------------------------------------
+  [4] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.658  bm25=1.319
+
+      ntrip solving a problem grand theory missed, a player choosing something no god or villain expected.
+      
+      KP's great failure is that he treats such moments as anomalies to be absorbed into a better model. The campaign's answer is that those moments are the source of power.
+      
+      KP in the Current Arc  
+      For the Neverwinter / ruinstone campaign, KP should be understood as a distant but active pressure.
+      
+      He is trying to optimize fate into a controllable multiversal system. The ruinstone matters because it represents the pursuit of fate as an object, tool, or controllable force. KP's interest is not merely to possess it. Possession is crude. KP wants to understand what it does, integrate it into his model, and use it as part of a larger system of multiversal prediction and correction.
+
+  --------------------------------------------------------
+  [5] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.658  bm25=0.376
+
+      from that adventure convinced that the planes were not merely mystical realms but economic systems waiting to be mapped, regulated, and optimized.
+      
+      KP is brilliant, comic, vain, useful, dangerous, and often wrong in ways that only a very intelligent person can be wrong. He is not primarily motivated by cruelty. His danger comes from abstraction. He sees worlds as systems, portals as infrastructure, artifacts as regulatory problems, gods as stakeholders, and people as local variables. In his mind, he is not conquering the multiverse. He is improving it.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / general
+      Source: 20261023_correction_1489_guide.md
+      Theme:  similarity=0.487  generated_by=unknown
+
+      correction: you still have the axeholm manual|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "Why does this thing have a moral compass?"|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "use only if KP isn't watching."|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+
+  ────────────────────────────────────────────────────────
+  [2] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Theme:  similarity=0.473  generated_by=unknown
+
+      prep/world/KP Biography - CounterForce and Multiver|He;Drow;Conspiracy;Knazreponnium;Ketternoppapux|2026-11-14:L1-L8|→drawer_prep_world_897197b6be46d8378106a6b6,drawer_prep_world_d7751b7c401fa820b8189870,drawer_prep_world_883a6423a5d5772360090088
+
+  ────────────────────────────────────────────────────────
+  [3] prep / world
+      Source: vukradin_arc.md
+      Theme:  similarity=0.458  generated_by=unknown
+
+      built on iymrith|He;Vukradin;Corbin;Iymrith;Kaella|2026-08-31:L1-L10|→drawer_prep_world_0d65b083f1cdd0cd3f7eadf0,drawer_prep_world_6668b20a7ffd62a8abb92072,drawer_prep_world_6ac4965e001c74197f95aedc
+      custom arc: vukradin's ledger|He;Vukradin;Corbin;Iymrith;Kaella|2026-08-31:L1-L10|→drawer_prep_world_0d65b083f1cdd0cd3f7eadf0,drawer_prep_world_6668b20a7ffd62a8abb92072,drawer_prep_world_6ac4965e001c74197f95aedc
+      the core|He;Vukradin;Corbin;Iymrith;Kaella|2026-08-31:L1-L10|→drawer_prep_world_0d65b083f
+
+  ────────────────────────────────────────────────────────
+  [4] prep / prep
+      Source: 20260728_linene_margaster.md
+      Theme:  similarity=0.442  generated_by=unknown
+
+      built a fund that routes 5|Margaster;Linene;Vukradin;Brewbarry;He|2026-08-31:L1-L11|→drawer_prep_prep_527b545c635882818bcc61f0,drawer_prep_prep_889d9f6f2e70ca18023ede40,drawer_prep_prep_15f480a276928f8d0fd3b031
+      the only viable shipper|Margaster;Linene;Vukradin;Brewbarry;He|2026-08-31:L1-L11|→drawer_prep_prep_527b545c635882818bcc61f0,drawer_prep_prep_889d9f6f2e70ca18023ede40,drawer_prep_prep_15f480a276928f8d0fd3b031
+      where we are|Margaster;Linene;Vukradin;Brewbarry;He|2026-08-31:L1-L11|→drawer_pre
+
+  ────────────────────────────────────────────────────────
+  [5] prep / world
+      Source: kp_identity_attribution.md
+      Theme:  similarity=0.438  generated_by=unknown
+
+      the problem|Ketternopappux;Kostadinious;Sage;Kazneporium;Barovia|2026-11-14:L1-L3|→drawer_prep_world_9ad79b4c1e6377a0e5e06cdc,drawer_prep_world_7984579d82bc1f8630920627,drawer_prep_world_66bf0eafe4cc44228477d9ee
+      ground truth|Ketternopappux;Kostadinious;Sage;Kazneporium;Barovia|2026-11-14:L1-L3|→drawer_prep_world_9ad79b4c1e6377a0e5e06cdc,drawer_prep_world_7984579d82bc1f8630920627,drawer_prep_world_66bf0eafe4cc44228477d9ee
+      why the hallucination happens|Ketternopappux;Kostadinious;Sage;Kazneporium;
+
+  ────────────────────────────────────────────────────────
+

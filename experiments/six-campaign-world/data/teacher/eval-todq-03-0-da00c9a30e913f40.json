@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what are Milo Goodbarrel's practical abilities and recurring cover identity, as described in his character record?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "milo-goodbarrel",
+      "timeline": "chapters 35, 56, and 72",
+      "requirements": [
+        "Must list magical invention, restorative medicine, Draconic, and impersonation as Milo Goodbarrel's practical abilities.",
+        "Must identify 'auditor' as his recurring cover identity.",
+        "Must not add abilities or cover identities not mentioned in the source."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 22 of todq, what happens to Markoth Hasselpond (Fat Mar) during the confrontation outside the Laughing Goblin in Phlan?",
+      "answer": "Fat Mar runs out with a butcher knife and kills one hobgoblin rounding up food for the Green Dragon. However, he is described as 'a better talker than he was a fighter,' and the remaining hobgoblin kills him.",
+      "source": "todq/summaries/022-the-scroll-thief-tyranny-in-phlan-12-oct-2021/session-summary.md",
+      "evidence": "\"A powerful Green Dragon showed up.\" Just outside the Laughing Goblin, \"a group of very bad people\" are \"rounding up food for the monster.\" The heroes watch this from the second floor. While they decide what to do, Fat Mar \"runs out with a butcher knife and kills one of the hobgoblins rounding up people.\" But \"Fat Mar was a better talker than he was a fighter,\" and the remaining hobgoblin kills him. The heroes jump out and attack.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 22",
+      "requirements": [
+        "Must state that Fat Mar killed one hobgoblin with a butcher knife before being killed himself.",
+        "Must convey that he was better at talking than fighting, as the source characterizes him.",
+        "Must not attribute his death to any cause other than the remaining hobgoblin."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, Milo Goodbarrel is asked by a local magistrate to paint a propaganda portrait glorifying the party's latest battle, but he privately believes the battle was avoidable and caused civilian casualties. How might Milo respond, given his known values about embellishment, payment, and ethical tension?",
+      "answer": "Hypothetically, Milo would likely negotiate a fee steep enough to justify the moral compromise, then paint the scene with deliberate embellishment that flatters the party while subtly embedding details suggesting the tragedy's scale \u2014 perhaps painting refugees in the background or giving the battle an ominous, pyrrhic tone. He might rationalize that his artistic license preserves the 'essence' of what truly happened, even if the official narrative differs, and that the payment could fund relief efforts for those affected.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is a synthetic illustration, not a quote from source",
+        "Response reflects Milo's concern for payment/compensation as a factor in his decision",
+        "Response incorporates his defense of embellishment as consistent with the essence of events",
+        "Response connects to his ethical tension between public service and moral compromise"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, during a tense council meeting in Tyranny of Dragons where political bargaining has stalled urgent collective action against a dragon cult, Milo Goodbarrel loses patience with authority. What might he do or say based on his established personality traits?",
+      "answer": "Hypothetically, Milo would likely bypass the deadlock by appealing directly to institutional rules or rallying allies outside formal channels \u2014 perhaps invoking his Order of the Gauntlet rank as Vindicator to assert authority, or using his skill in impersonation to present himself as an official auditor with jurisdiction. He might frame his intervention as procedural necessity rather than open defiance, consistent with favoring persuasion and exploiting institutional rules when patience with obstruction runs out.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is a synthetic illustration, not a quote from source",
+        "Response reflects Milo's tendency to favor planning, persuasion, and exploiting institutional rules",
+        "Response connects his impatience specifically to political bargaining obstructing collective action",
+        "Response does not fabricate abilities or ranks beyond those established in the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, after learning that the party's intervention may have inadvertently caused a massacre, Milo Goodbarrel expresses alarm. How might this event shift his future dealings with the party, given his established ethical tensions and concern for consequences?",
+      "answer": "Hypothetically, Milo would likely continue working alongside the party but begin documenting events more meticulously in his accounts, perhaps insisting on recording dissenting opinions or civilian perspectives he fears are being overlooked. He might privately push harder for redemption frameworks even when others want harsher measures, while still not abandoning his willingness to use coercion \u2014 reflecting his unresolved tension between protecting prisoners and proposing tough treatment of captives.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre. [ch 025 / 025.02; ch 016 / 016.01; ch 040 / 040.04; ch 047 / 047.06]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is a synthetic illustration, not a quote from source",
+        "Response acknowledges Milo's alarm at the possibility of the party causing a massacre",
+        "Response reflects his ethical tension between protecting prisoners and proposing harsh treatment of captives",
+        "Response does not assert that the massacre definitely occurred \u2014 only that Milo expressed alarm at its possibility"
+      ]
+    }
+  ]
+}

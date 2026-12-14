@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what role did Harshnag serve for the party regarding the spirit mounds, and what specific knowledge did he contribute?",
+      "answer": "Harshnag served as the party's guide to the Oracle at the Eye of the All-Father. He knew the names and locations of all nine spirit mounds and drew a map of them that the party later used on their journey.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Role toward the party: Guide to the Oracle at the Eye of the All-Father [ch 037 / 037.04; ch 038 / 038.01]. He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 37-38 (initial guide role) and chapters 46/52 (map usage)",
+      "requirements": [
+        "Identify Harshnag's role as guide to the Oracle at the Eye of the All-Father",
+        "State that he knew the names and locations of all nine spirit mounds",
+        "Mention that he drew a map the party later used"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Storm Giants campaign records, what is Harshnag's stated attitude toward the Ordning, and what does he blame for its collapse?",
+      "answer": "Harshnag frames the Ordning as the system that has kept the peace for many centuries among giants. He blames Tiamat's bid for power for sundering it, and his main concern throughout the campaign is the broken Ordning and the resulting giant war.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Main concern: the broken Ordning and the giant war. He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01]. He blames Tiamat's bid for power for its sundering [ch 039 / 039.03]. He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 38-40 (stated concerns and blame)",
+      "requirements": [
+        "State that Harshnag views the Ordning as having kept peace for centuries",
+        "Identify Tiamat's bid for power as what he blames for sundering it",
+        "Connect his concern to the broken Ordning and giant war"
+      ]
+    }
+  ]
+}

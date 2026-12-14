@@ -1,0 +1,70 @@
+{
+  "request": {
+    "model": "qwen4-basalt-trial",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return an object with answer equal to 42."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "answer",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "answer": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "answer"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-58b638d62d874f498806b0a5",
+    "object": "chat.completion",
+    "created": 1796629156,
+    "model": "qwen4-basalt-trial",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"answer\": 42}"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 34,
+      "completion_tokens": 8,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 34,
+      "prompt_ms": 136.0,
+      "prompt_per_token_ms": 4.0,
+      "prompt_per_second": 250.0,
+      "predicted_n": 8,
+      "predicted_ms": 50.3,
+      "predicted_per_token_ms": 6.287,
+      "predicted_per_second": 159.0,
+      "draft_n": 7,
+      "draft_n_accepted": 6
+    }
+  },
+  "seconds": 0.21528694999869913
+}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c4-bb35-7e90-9fee-f9d3e845fa3c"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"Lord Dagult Neverember goals motives plans for the North Neverwinter Phandalin political strategy\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":22951,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":42,"reasoning_output_tokens":0}}

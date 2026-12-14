@@ -1,0 +1,177 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what is Whistler's race and class according to his character record?",
+      "answer": "Whistler is a Kenku rogue in the todq campaign. His character record identifies him as belonging to these categories under the Identity section of his derived character record.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon. [ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Identity section of derived character record",
+      "requirements": [
+        "Answer must identify Whistler as a Kenku",
+        "Answer must identify Whistler's class as rogue"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Which factions is Whistler associated with in the todq campaign, and what is his latest confirmed rank?",
+      "answer": "Whistler is associated with the First Faction and the Zhentarim. His latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon. [ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Identity section of derived character record",
+      "requirements": [
+        "Answer must mention both the First Faction and the Zhentarim",
+        "Answer must state Ardragon as his latest confirmed rank"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What capabilities does Whistler possess according to his character record in todq, and what notable item did he acquire?",
+      "answer": "Whistler's capabilities include psychic blades, telepathic communication, voice mimicry, forgery, and aerial scouting. He also acquired boots of flying earlier in the campaign.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. [ch 020 / 020.03; ch 016 / 016.01; ch 045 / 045.03; ch 046 / 046.03; ch 066 / 066.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Identity section of derived character record",
+      "requirements": [
+        "Answer must list at least three of Whistler's capabilities (psychic blades, telepathy, voice mimicry, forgery, aerial scouting)",
+        "Answer must mention the boots of flying as a notable acquired item"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Whistler receive lycanthropy in the todq campaign, and from whom?",
+      "answer": "Whistler received werebear lycanthropy from a werebear friend of Delaan. This transformation occurred later in the campaign.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He later received werebear lycanthropy from a werebear friend of Delaan. [ch 069 / 069.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Identity section of derived character record",
+      "requirements": [
+        "Answer must specify werebear lycanthropy as the type received",
+        "Answer must identify the source as a werebear friend of Delaan"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What motivates Whistler according to his character record in todq, and how does his willingness to kill manifest?",
+      "answer": "Wealth, equipment, and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder. His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them. [ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Personality and Motivations section of derived character record",
+      "requirements": [
+        "Answer must identify wealth, equipment, or personal advantage as key motivations",
+        "Answer must describe Whistler's killing as transactional, tied to whether victims had money"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did werebear lycanthropy affect Whistler's behavior and moral outlook in the todq campaign?",
+      "answer": "Werebear lycanthropy turned Whistler away from his evil path without his initial knowledge. He began using Milo as a moral guide but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows the change has not eliminated that habit.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit. [ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Personality and Motivations section of derived character record",
+      "requirements": [
+        "Answer must state that lycanthropy turned Whistler away from his evil path",
+        "Answer must mention Milo as a moral guide or conscience reference",
+        "Answer must indicate Whistler still struggles with theft habits despite the change"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player in todq asks: 'Does Whistler know he has been turned into a werebear by Delaan's friend?' What can you confirm from the character record about what Whistler knows versus what is GM knowledge?",
+      "answer": "The character record states that werebear lycanthropy turned Whistler away from his evil path 'without his initial knowledge.' This means the record distinguishes between what Whistler knew at first and what he learned later. However, the exact moment Whistler became aware of his condition is not specified in this record \u2014 that would require consulting the specific chapter scenes.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit. [ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Personality and Motivations section of derived character record",
+      "requirements": [
+        "Answer must acknowledge the record states Whistler lacked initial knowledge of the transformation",
+        "Answer must not assert certainty about when or how Whistler discovered his condition beyond what the record states"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In todq, a player asks whether the planning document reveals any confirmed future events for Whistler's storyline. What does the planning source actually contain?",
+      "answer": "The planning document (docs/planning.md) contains only empty template sections: Threat Tracker, NPC Dossiers, Faction States, Active Plots, and DM Notes \u2014 all with placeholder text like 'Add current threats' or 'Add private planning notes.' It does not contain any confirmed future events or specific plot details for Whistler or any other character.",
+      "source": "todq/docs/planning.md",
+      "evidence": "# Planning \u2014 todq\n\n## Threat Tracker\n_Add current threats._\n## NPC Dossiers\n_Add NPC plans._\n## Faction States\n_Add faction plans._\n## Active Plots\n_Add active plots._\n## DM Notes\n_Add private planning notes._",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Planning document structure",
+      "requirements": [
+        "Answer must state that the planning document contains only empty template sections with no actual content",
+        "Answer must not fabricate any specific plans or events from this source"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene in todq: Whistler has just found a locked chest full of gold in an abandoned camp. Milo is watching from a distance. Respond as Whistler, reacting to the discovery.",
+      "answer": "Ohhh, now this is what I'm talking about \u2014 shiny, heavy, and nobody around to argue about who it belongs to. Just a little skim for expenses, surely nobody will miss a few coins from some dead camper's stash.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them. [ch 046 / 046.07]",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Answer must reflect Whistler's motivation toward wealth and plunder",
+        "Answer must not reference future events or secrets not established in the scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene in todq: A Zhentarim contact asks Whistler to scout a dangerous fortress. Whistler wants payment but fears direct confrontation. Respond as Whistler, negotiating the task.",
+      "answer": "A fortress? Fine, I'll scope it out \u2014 from the air, at a distance, where the arrows can't reach. But my rate for aerial reconnaissance is triple what I charge for ground work, and I want half up front. No coin, no flight.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He also shows practical caution and resourcefulness, favouring bypasses, disguises and reconnaissance when direct confrontation seems unprofitable or dangerous. [ch 029 / 029.01; ch 029 / 029.02; ch 045 / 045.02] He can commit resources and take risks for the party, including paying a dragon and extracting Milo from an attack. [ch 050 / 050.02; ch 051 / 051.04]",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Answer must reflect Whistler's preference for reconnaissance and caution over direct confrontation",
+        "Answer must show Whistler's transactional approach to payment"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq: Given Whistler's post-lycanthropy struggle with theft and his use of Milo as a moral guide, what might happen if Whistler encounters an ally who is also stealing during a mission?",
+      "answer": "Hypothetically, Whistler might confront the other thief with unexpected self-righteousness, projecting judgment he resents in himself. This could create tension since his record shows he actively searches for permissible exceptions to theft restrictions \u2014 seeing someone else do it might trigger either genuine disapproval or bitter hypocrisy, depending on whether Milo is present to influence him.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit. [ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must reference Whistler's established tension between his new conscience and lingering theft habits",
+        "Answer must not assert a definitive outcome but propose a plausible reaction or consequence"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq: Whistler has boots of flying and aerial scouting abilities. What might be a plausible complication if he uses them to scout near Zhentarim territory without authorization?",
+      "answer": "Hypothetically, unauthorized aerial scouting near Zhentarim airspace could trigger an encounter with their patrols or magical sentries, putting Whistler in a position where his instinct to flee for personal safety conflicts with his Ardragon rank obligations. His record shows he favors bypasses and reconnaissance over confrontation, so he might attempt to talk or disguise his way out rather than fight \u2014 but the Zhentarim may not accept that excuse from someone flying overhead uninvited.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "He also shows practical caution and resourcefulness, favouring bypasses, disguises and reconnaissance when direct confrontation seems unprofitable or dangerous. [ch 029 / 029.01; ch 029 / 029.02; ch 045 / 045.02] He can commit resources and take risks for the party, including paying a dragon and extracting Milo from an attack. [ch 050 / 050.02; ch 051 / 051.04]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must connect to Whistler's established scouting abilities or preference for evasion over confrontation",
+        "Answer must not assert a definitive outcome but propose a plausible complication"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "categories": {
+    "generation": {
+      "requests": 260,
+      "prompt_tokens": 757679,
+      "completion_tokens": 437298,
+      "total_tokens": 1194977,
+      "missing_usage": 0
+    },
+    "source_critique": {
+      "requests": 121,
+      "prompt_tokens": 333468,
+      "completion_tokens": 67894,
+      "total_tokens": 401362,
+      "missing_usage": 0
+    },
+    "grading": {
+      "requests": 114,
+      "prompt_tokens": 185992,
+      "completion_tokens": 96420,
+      "total_tokens": 282412,
+      "missing_usage": 0
+    }
+  },
+  "total": {
+    "requests": 495,
+    "prompt_tokens": 1277139,
+    "completion_tokens": 601612,
+    "total_tokens": 1878751,
+    "missing_usage": 0
+  },
+  "scope": "Recorded local API responses, including superseded generation and failed audit responses; duplicate archived copies counted once by response ID. Excludes any failed request without saved response and primary-agent token usage. No paid per-token inference API used; electricity/hardware cost not measured."
+}

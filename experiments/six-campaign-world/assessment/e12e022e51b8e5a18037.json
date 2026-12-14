@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0263",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: identifies attackers as Storm Giants and says the party was captured. The source clearly states Uthgardt raiders who were defeated. Fabricated details presented as fact."
+    },
+    {
+      "sample_id": "answer-0473",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies Uthgardt raiders (black-haired, blue-eyed) and that it ended poorly for them. However, fabricates details about 'Knazre being enraged by the first spell cast' and 'the party being nearly defeated' \u2014 the source says Unla Key tried to intimidate them and the raiders were enraged, not that the party was nearly defeated."
+    },
+    {
+      "sample_id": "answer-0498",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: describes Iymrith's agents, not Uthgardt raiders. All details are fabricated and unrelated to the source material about the ambush on the road to Yartar."
+    },
+    {
+      "sample_id": "answer-0510",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: identifies ambushers as Fairhaven's guards with fabricated quotes and details. The source clearly states Uthgardt raiders ambushed the party."
+    },
+    {
+      "sample_id": "answer-0543",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: identifies attackers as storm giants defeated by a storm giant king. The source states they were Uthgardt raiders (black-haired, blue-eyed) with an elk totem."
+    },
+    {
+      "sample_id": "answer-0642",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: describes a 2 a.m. bridge ambush with a half-orc screaming and Ezmerelda fleeing. None of this matches the source, which describes Uthgardt raiders on the road to Yartar."
+    },
+    {
+      "sample_id": "answer-0706",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Uthgardt as the attackers, states the encounter ended poorly for them, mentions Unla Key's intimidation attempt enraging them, and notes they had nothing of value. All key requirements met accurately."
+    },
+    {
+      "sample_id": "answer-0790",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies black-haired, blue-eyed Uthgardt raiders, states the encounter ended poorly for them, mentions their hatred of magic users, Unla Key's intimidation attempt, and that they had nothing of value. Fully accurate and meets all requirements."
+    }
+  ]
+}

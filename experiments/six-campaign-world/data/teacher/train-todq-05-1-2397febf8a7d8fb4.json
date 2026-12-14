@@ -1,0 +1,48 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, Stroud claims a specific self-proclaimed title related to dragons. What is that title, and does the source confirm he actually killed four dragons?",
+      "answer": "Stroud's latest self-proclaimed title is \"Stroud of the Four Dragons!\" The source explicitly states that the title alone does not establish four distinct dragon kills. It is a claim Stroud cultivates as part of his public identity around dragon slaying and his chess victory over Protanther.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills.",
+      "epistemic_status": "established_fact",
+      "actor": "stroud",
+      "timeline": "chapters 62-73 range",
+      "requirements": [
+        "Must include the exact title 'Stroud of the Four Dragons'",
+        "Must state that the source does not confirm four actual dragon kills"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "During a campfire rest in the todq campaign, Stroud discovers a jeweled pendant left unattended near Valeria Severin's supplies. He is alone with it and no one is watching. Respond as Stroud.",
+      "answer": "Well now, if nobody's claimed this pretty little thing, surely a sword-using rogue of Stroud's caliber can appreciate fine craftsmanship. Ortho would have called this treasure-hunting. Besides, who would miss what they never knew was there?",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Stroud's established tendency to steal small valuables",
+        "Must be in first-person dialogue only with no stage directions or third-person actions",
+        "Must not reference future events beyond what Stroud would plausibly know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "In the todq campaign, Samardag the Hoper has just arrived after the hobgoblin raiders were already defeated. The party is gathered around. Respond as Stroud commenting on Samardag's late arrival to the fight.",
+      "answer": "Hah, and here comes our great hero right after all the fun is over! Someone ought to tell Samardag that showing up late doesn't count as bravery, no matter how loudly he calls his own faction. We did the bleeding so he could take the bow.",
+      "source": "todq/summaries/037-the-hoper-and-the-first-faction/session-summary.md",
+      "evidence": "Samardag rushes forward only after the hobgoblins are dead or fleeing. The merchant is going to Waterdeep, and Samardag promises that the First Faction will help him get there.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "Chapter 37 context \u2014 post-hobgoblin encounter",
+      "requirements": [
+        "Must reference or allude to Samardag arriving after the fight was effectively over",
+        "Must be in first-person dialogue only with no stage directions or third-person actions",
+        "Must reflect Stroud's provocative humor without quoting exact source dialogue"
+      ]
+    }
+  ]
+}

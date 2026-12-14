@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-03-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Urwin reported Strahd killed Lucian and Ismark, was about to take Ireena, and was named 'The Devil himself.' The answer correctly frames this as Urwin's report. The parenthetical '(Father Lucian)' after 'Lucian' is a minor editorial gloss but does not contradict the evidence. All three requirements are met."
+    },
+    {
+      "id": "eval-curse-of-strahd-03-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Father Lucian's pale reaction, the bat swarm context, his scream about vampires, and his claim of lifelong familiarity with vampire sounds and signs. The quoted dialogue matches the evidence verbatim. All three requirements are satisfied."
+    }
+  ]
+}

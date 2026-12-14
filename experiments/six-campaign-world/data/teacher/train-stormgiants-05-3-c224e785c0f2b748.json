@@ -1,0 +1,49 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what is Hekaton's stated motivation for wanting to restore the Ordning, and how does he view his own authority in council settings?",
+      "answer": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races. He views himself as the ultimate authority, insisting on speaking first in council and declaring \"I am King, and I make the decisions!\" He prioritizes political and strategic goals over personal emotions.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 082\u2013085",
+      "requirements": [
+        "Must mention Hekaton's goal of restoring the Ordning and/or reasserting Storm Giant dominance",
+        "Must reference his self-perception as ultimate authority or his insistence on controlling council proceedings",
+        "Must not conflate his motivations with those of other giants or NPCs"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: What does Hekaton know about the Kraken Society's activities, and what is his emotional state regarding Queen Neri? Consider only what is documented in his character record versus what might be GM secret.",
+      "answer": "The character record establishes that Hekaton was captured by the Kraken Society and subsequently rescued, then returned to the Maelstrom to reassert authority. It also documents he is deeply affected by Neri's death, going on a \"rage-filled quest\" for revenge. However, the record does not specify what intelligence Hekaton holds about the Kraken Society's broader operations \u2014 that would be GM secret territory.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04]. He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 069\u2013085",
+      "requirements": [
+        "Must distinguish between documented facts (capture, rescue, emotional state) and information not established in the source (Kraken Society intelligence)",
+        "Must not assert that Hekaton possesses specific knowledge about Kraken Society operations beyond what is stated",
+        "Must acknowledge the record type is mixed history and beliefs, not a complete GM dossier"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "If Hekaton were to receive a credible vision from the All-Father confirming that the party 3HPP is divinely ordained to aid him, how might this shift his approach to forming alliances with the Lords' Alliance, based on what we know of his character?",
+      "answer": "Hypothetically, Hekaton would likely interpret such a vision as confirmation of his existing belief that the party's involvement is a sign from the All-Father, strengthening rather than changing his position. Given his tendency to avoid losing face and his pride, he might use the vision to justify demanding the Lords' Alliance comply without appearing to beg \u2014 framing it as divine mandate rather than personal need. However, his struggle with guilt and reliance on divination when trapped by pride could also make him overconfident, potentially alienating allies who prefer pragmatic diplomacy.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,' to signal this is not a historical event",
+        "Must ground the proposed reaction in Hekaton's established traits: belief in divine guidance, pride, avoidance of losing face, or reliance on divination",
+        "Must not present the hypothetical outcome as a confirmed future plan or played event"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-00-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0015",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Covers all three requirements: instructed Valphine to keep Brewbarry alive to prevent Rift Weavers turning on her, compared him to a disposable decoy in a family trap, and identifies self-preservation/business continuity motivation."
+    },
+    {
+      "sample_id": "answer-0053",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. Fabricates quotes ('just a regular guy,' 'big fan of the party,' 'just an evil person') and mischaracterizes her motivation as 'greater good' rather than self-preservation. Misses all three requirements: no mention of Valphine, Rift Weavers, decoy/family trap comparison, or business continuity."
+    },
+    {
+      "sample_id": "answer-0085",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Covers all three requirements accurately: Valphine instruction, Rift Weavers motivation, disposable decoy in family trap comparison, and self-preservation/business continuity characterization."
+    },
+    {
+      "sample_id": "answer-0372",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Covers all three requirements with source citations. Correctly identifies Valphine instruction, Rift Weavers motivation, decoy/family trap comparison, and business continuity/self-preservation characterization."
+    },
+    {
+      "sample_id": "answer-0406",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Captures the general characterization (self-preservation, business continuity, not altruism) but omits key specifics: no mention of Valphine, Rift Weavers, or the disposable decoy/family trap comparison. Partly correct."
+    },
+    {
+      "sample_id": "answer-0435",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Covers all three requirements: Valphine instruction, Rift Weavers motivation, disposable decoy in family trap comparison, and self-preservation/business continuity characterization."
+    },
+    {
+      "sample_id": "answer-0503",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Covers all three requirements: Valphine instruction, Rift Weavers motivation, disposable decoy in family trap comparison, and self-preservation/business continuity rather than altruism."
+    },
+    {
+      "sample_id": "answer-0529",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Vague and wrong. Says she 'treated Brewbarry poorly' and calls her 'complex' and 'self-aware' seeking to improve\u2014none of which matches the evidence. Misses all three requirements entirely. Fabricates character traits not supported by source."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-00-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0280",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not correctly state the conflict cause (Grim wanted to take the idol, Igan opposed). Fabricates 'a bit of a fake,' 'personal vendetta,' 'hellish envious,' and 'Igan had stolen' the idol \u2014 none supported by evidence. Presents fabrications as fact."
+    },
+    {
+      "sample_id": "answer-0501",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not state Grim killed Igan or identify the Jade Idol conflict correctly. Fabricates 'runt's murder,' 'personal vendetta,' and 'war of aggression.' Presents fabrications as fact."
+    },
+    {
+      "sample_id": "answer-0621",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not state Grim killed Igan or identify the Jade Idol conflict. Fabricates 'a bit of a fake,' 'a bit of a scavenger,' 'reincarnated Igan Sokol,' and 'ghost story.' Presents fabrications as fact."
+    },
+    {
+      "sample_id": "answer-0645",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not state Grim killed Igan or identify the Jade Idol conflict. Fabricates 'house arrest' and 'fight with a cultist.' Claims the cause is 'unresolved' when evidence clearly states it. Presents fabrications as fact."
+    },
+    {
+      "sample_id": "answer-0656",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Completely non-responsive to the question. Lists generic categories (Distinguish, Reported beliefs, GM secrets, Future plans) as 'Unknown' without addressing the actual content about Grim's confession or the Jade Idol conflict."
+    },
+    {
+      "sample_id": "answer-0677",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Partially correct: mentions Igan sought to release the Jade Idol and references the conflict. However, does not clearly state Grim killed Igan, does not clearly state Grim wanted to take it, and does not mention the guards contradicting Grim's lie. Framed as meta-categories rather than a direct answer."
+    },
+    {
+      "sample_id": "answer-0755",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Grim killed Igan, identifies the Jade Idol as the cause (Grim wanted to take it, Igan wanted to let it go), and notes Igan detected it was 'magical and evil.' Does not explicitly mention the guards contradicting Grim's lie before confession, but the core facts are accurate."
+    },
+    {
+      "sample_id": "answer-0792",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly states Grim killed Igan over the Jade Idol, but fabricates 'slave keeper,' 'rage at being denied preferential treatment for his son,' and presents these fabrications as fact. The underlying cause is wrong."
+    }
+  ]
+}

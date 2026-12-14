@@ -1,0 +1,8 @@
+{
+  "corpus.json": "b5e05c1a2b4a5128e10391370a903eab46f328ba8b90c987fbe7fe4d02410eb7",
+  "eval-freeze.json": "af4fe8309b786644ccdea49840ede8c2aa8872ca5001bc902f78d0f0d50cc070",
+  "corpus-manifest.json": "163a0c25f9592d97445f6aec97bcd9e800b2d7cbeddceb63280470d4c5b4dae6",
+  "sources.json": "17050bf85b9baf5ab298d7cdc23d5253b4d90ba0fcd98068fcd72a1b86fdf622",
+  "eval.json": "c3041423566be91141eff2a9681bfb7116e9469aa1f92dc6e9bddd565726fea6",
+  "evaluation-errata.json": "e763bee8cc7b052cecd213635352b0f44c1213a12fa356a9895373f7a07be55c"
+}

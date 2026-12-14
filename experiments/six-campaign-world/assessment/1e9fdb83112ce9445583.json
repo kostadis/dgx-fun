@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-06-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0096",
+      "reason": "Completely contradicts Vizeran's character. Vizeran opposes Lolth's Orthodoxy; claiming to be a member of her chosen order is a total character fidelity failure. No reference to free will/choice grievance. No engagement with the question asked.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0175",
+      "reason": "Conveys that the Orthodoxy is fundamentally irredeemable and must be ended rather than reformed, which partially meets requirement 1. However, it does not reference the theft of drow free will/choice as a core grievance (requirement 2). No demons/Abyss mentioned (requirement 3 met). Character voice is somewhat generic.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0468",
+      "reason": "Does not convey that the Orthodoxy is irredeemable; instead discusses balance between living and dead and finding another system. No reference to theft of free will/choice. The 'mathematics disguised as mercy' line is vaguely Vizeran-like but the content is off-topic and doesn't address the question about why reform is impossible.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0482",
+      "reason": "Partially touches on the Orthodoxy taking something away but does not clearly reference free will/choice as the core grievance. Confusingly states 'preserve the regime rather than replacing it,' which contradicts the requirement that Vizeran views it as irredeemable. Third-person reference to 'Vizeran believes' breaks roleplay framing. Incoherent overall.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0606",
+      "reason": "Vaguely states the system cannot be reformed but provides no substantive reasoning. Does not reference the theft of free will/choice. Extremely generic and could apply to any setting. No character voice.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0663",
+      "reason": "Closest to the reference: conveys the Orthodoxy is irredeemable ('no structural correction available, only systemic collapse') and references taking something and selling it back as obedience. However, it says 'took what the community owed them' rather than 'the right to choose' \u2014 the free will/choice grievance is implied but not explicitly stated. No demons/Abyss mentioned. Decent character voice.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0672",
+      "reason": "Complete non-answer. Breaks character entirely by referencing 'the party' as if a DM/AI. No engagement with the question or any requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0723",
+      "reason": "Complete non-answer. Breaks character by expressing uncertainty about what Vizeran would say. No engagement with the question or any requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    }
+  ]
+}

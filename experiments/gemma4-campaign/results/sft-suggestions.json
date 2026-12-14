@@ -1,0 +1,29 @@
+[
+  {
+    "id": "neverember",
+    "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+    "answer": "Lord Neverember is trying to restore the Ordning and reassert his authority over the North. He believes that the Ordning is the only way to maintain peace and order, and he sees the Ordning as a system that has been corrupted by the rise of the First Faction.",
+    "input_tokens": 73,
+    "output_tokens": 58,
+    "seconds": 3.416642740005045,
+    "finish_reason": "stop"
+  },
+  {
+    "id": "soma",
+    "question": "In the Phandalin campaign, why did Soma turn against Adabra?",
+    "answer": "Soma turned against Adabra after Adabra's attempt to steal the party's cut of the treasure. Soma was enraged by the betrayal and turned on Adabra, declaring that she would not be a slave to anyone.",
+    "input_tokens": 66,
+    "output_tokens": 47,
+    "seconds": 2.764952056997572,
+    "finish_reason": "stop"
+  },
+  {
+    "id": "kp",
+    "question": "In the Phandalin campaign, what is KP's motivation?",
+    "answer": "KP's motivation is to restore the First Faction's honor and reclaim the family's legacy. He is driven by a desire for recognition and a sense of duty to his family.",
+    "input_tokens": 65,
+    "output_tokens": 40,
+    "seconds": 2.341786348988535,
+    "finish_reason": "stop"
+  }
+]

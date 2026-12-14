@@ -1,0 +1,110 @@
+{
+  "case": "eval-stormgiants-07-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0220",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely non-responsive to the prompt. Does not address the 'Frosty' nickname, does not engage with Orsik, and breaks character by claiming to be asleep when the prompt establishes Harshnag is being woken. No character fidelity whatsoever."
+    },
+    {
+      "sample_id": "answer-0368",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not address the 'Frosty' nickname at all, which is the core requirement. The response is generic and could come from any character. No irritation at the nickname, no character-specific reaction. Vague and non-committal."
+    },
+    {
+      "sample_id": "answer-0459",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Mentions bristling at 'Frosty' which addresses the core requirement, but uses third-person narration ('I bristle') rather than spoken dialogue. The reference to 'traditions of the stormgiants' is odd since Harshnag is a frost giant, not a storm giant. Framing error for using narration instead of dialogue."
+    },
+    {
+      "sample_id": "answer-0490",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely wrong character \u2014 claims to be a dragon. Harshnag is a frost giant, not a dragon. No engagement with the nickname or the scene. Entirely off-base."
+    },
+    {
+      "sample_id": "answer-0561",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Extremely minimal and non-responsive. Does not address the nickname, does not engage with Orsik or the soup. Contradicts the scene setup by claiming not to be sleeping. No character content at all."
+    },
+    {
+      "sample_id": "answer-0745",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Shows irritation and asserts identity as 'Harshnag the Grim' which aligns with the proud character. However, does not explicitly reject the 'Frosty' nickname. The 'remember it or freeze trying' line is somewhat generic. The ending 'open your mouths and swallow' is confusing and doesn't fit the soup-sharing context well."
+    },
+    {
+      "sample_id": "answer-0763",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not address the 'Frosty' nickname. The response is incoherent \u2014 'civilized giant bed' makes no sense, and the overall tone is disjointed. No clear character voice. The reference to 'great old guard' is vague and not grounded in Harshnag's established personality."
+    },
+    {
+      "sample_id": "answer-0863",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not address the 'Frosty' nickname at all. Generic refusal to share food could come from any character. No irritation at the nickname, no character-specific pride or identity assertion. The response about feeding first is somewhat incoherent in context."
+    }
+  ]
+}

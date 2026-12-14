@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-09-00",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Strahd killed Lucian and Ismark, was about to take Ireena, and is called 'The Devil himself' per Urwin. Correctly frames this as Urwin's reported account, not independently confirmed. All three requirements are met."
+    },
+    {
+      "id": "train-curse-of-strahd-09-01",
+      "accept": true,
+      "reason": "Answer accurately quotes Strahd's stated desire ('I want to corrupt your souls'), references specific interactions (temper at Slerdax, letter), and correctly presents the behavior as enacted at the dinner rather than merely planned. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-09-02",
+      "accept": true,
+      "reason": "Answer covers all three requirements: Strahd's first-time internal doubt, Gaxim resisting his charm and Ezmerelda breaking his hold, and Strahd feeling alive despite the setback. All details match the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-09-03",
+      "accept": true,
+      "reason": "Answer correctly identifies the scrying-via-dinner mechanism, KP's reaction and realization, and confirms the heroes ate at the castle. All three requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-09-04",
+      "accept": true,
+      "reason": "Answer accurately states the docent's claim about killing Artimus to protect secrets, notes the skeleton showed no signs of violence (contradicting the claim), and identifies the docent as lying. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-09-05",
+      "accept": true,
+      "reason": "Answer mentions multiple specific hostile actions (fireballing Marron, polymorphing Slerdax's horse, raising Druids and Berserkers), references Strahd calling Ireena 'Tatyana,' and places events at Yester Hill. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-09-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes between what was shown directly to players (Strahd's reasoning, honor code) versus hidden GM secrets, and references the promise of safe passage as key motivation. The evidence explicitly states 'His reasoning is shown directly,' supporting the answer's claim."
+    },
+    {
+      "id": "train-curse-of-strahd-09-07",
+      "accept": true,
+      "reason": "Answer correctly states that Strahd's internal doubt is not observable by player characters, distinguishes between observable behavior and internal emotional states, and does not claim the character has access to Strahd's private thoughts. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-09-08",
+      "accept": true,
+      "reason": "The response is entirely in first-person spoken dialogue with no stage directions. It reflects Strahd's established condescending and manipulative personality. It does not reveal secrets the character wouldn't know or future events. It does not directly quote source dialogue. The 'gnome chewing through stone' is plausible in-scene invention for a hypothetical scenario, not an invented historical claim."
+    },
+    {
+      "id": "train-curse-of-strahd-09-09",
+      "accept": true,
+      "reason": "Response is entirely in first-person spoken dialogue with no stage directions. It reflects Strahd's established courteous-yet-menacing personality, amused by defiance. It does not reference specific future plot events or concealed secrets. It does not directly quote source dialogue. The wine and walls references are plausible in-scene invention."
+    },
+    {
+      "id": "train-curse-of-strahd-09-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' proposes a new possible consequence (elaborate false-alarm traps, repositioning forces), is grounded in the established scrying-via-dinner mechanism, and does not present the hypothesis as confirmed. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-09-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' proposes a new possible behavioral change (more cautious, relying on proxies), is grounded in the established fact of Strahd's first-time doubt in chapter 26, and does not present the hypothesis as confirmed or as a GM plan. All requirements met."
+    }
+  ]
+}

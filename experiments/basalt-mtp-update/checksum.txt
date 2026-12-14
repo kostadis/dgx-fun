@@ -1,0 +1,1 @@
+09bc931b1a7b8e2544fcc2b9d8c567f72e778fd4b4cbad0d7c21f7a74e3d07c0  /home/kostadis/basalt-trial/mtp-update-4fb875b2/Qwen4-35B-A3B-NVFP4.basalt

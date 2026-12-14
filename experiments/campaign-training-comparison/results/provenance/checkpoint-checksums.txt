@@ -1,0 +1,7 @@
+/results/cpt-sft/model/model.safetensors
+/results/cpt/model/model.safetensors
+/results/sft/model/model.safetensors
+/results/cpt/checkpoint-1054/model.safetensors
+c5a13f37bedf5069d62bbd9a8e3490c303e3379db0f695e630d774a9e94cdd01  /home/kostadis/campaign-training-comparison-v1/results/cpt/model/model.safetensors
+725ad9e1d0d39315a03eac45f2f4694011232515e85d185c8228fa25b51a01cf  /home/kostadis/campaign-training-comparison-v1/results/sft/model/model.safetensors
+09e90d671e28ed343d66ca9725b12deaec29f27a1d320169ab6d519ea080e4c1  /home/kostadis/campaign-training-comparison-v1/results/cpt-sft/model/model.safetensors

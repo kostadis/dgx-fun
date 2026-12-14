@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In the Storm Giants campaign, Hekaton believes his actions are guided by the All-Father and that the party's involvement is a divine sign. Hypothetically, if a powerful new giant rival emerged to challenge his authority over the Ordning, how might Hekaton react given his established personality traits of pride, political calculation, and reliance on divination?",
+      "answer": "Hypothetically, Hekaton would likely first consult the All-Father through divination before acting, attempting to confirm whether this new rival is part of a divine plan or an aberration to be crushed. Given his insistence on being ultimate authority and his history of bullying weaker giants into submission, he would probably demand immediate loyalty oaths from any giant who acknowledged the challenger, using political pressure rather than direct confrontation. His pride would make public concession unlikely, but if divination proved ambiguous, he might cautiously seek the party's help again, framing their assistance as further evidence of divine will.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response begins with 'Hypothetically,' and does not present the scenario as a historical event",
+        "Response reflects Hekaton's established reliance on divination and pride without inventing new canonical facts",
+        "Response acknowledges his political-strategic prioritization over emotional reactions as shown in source"
+      ]
+    }
+  ]
+}

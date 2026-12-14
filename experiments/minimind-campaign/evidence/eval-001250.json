@@ -1,0 +1,34 @@
+{
+  "step": 1250,
+  "loss": {
+    "train": 3.5351726412773132,
+    "validation": 4.359009861946106
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn.\n\n## Locations\n\n### Phandalin\n\nA town where the party arrives at the Stonehill Inn. The party\u2019s return to Phandalin, where the party\u2019s return to Phandalin.\n\n### Phandalin\n\nA town where the party\u2019s return to Phandalin. The party\u2019s return to Phandalin is to the town where"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was a cleric of the Crag, and the party\u2019s owns were not established.\n\n### The Prime\nA magical ring found in the temple\u2019s quarters, where the party\u2019s arrival and the party\u2019s arrival.\n\n### The Dining Hall\nA magical ring found in the temple\u2019s quarters, where the party discusses their next destination.\n\n### The"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I am a cleric of the Dragon.\"\n- The party decides to take the night to the castle; the party is delighted to have a new job.\n- The party decides to take the castle to the castle.\n- The party decides to take the castle to the castle; the party is not established.\n\n### The Road to the Laughing Goblin\n#### The party enters the"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow, a large cavern, and a large cavern. The party had not yet been taken.\n\n### The Battle of the Welcome Wench\n\n#### The party encounters a secret door to the south, where the party encounters a secret door.\n\n- The party enters a chamber filled with a large cavern containing a large cavern, a large cavern, a large cavern, a large cavern, and"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to be a new leader.\n\n### The Freeing of the Hidestrom\n#### The party enters a large chamber where the party is about to find a secret door.\n- The party enters a large chamber where the party is about to reach the temple.\n- The party enters a chamber where the party is about to reach the temple.\n- The DM notes that the party"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe party is a merchant of the Chrome Guard and the First Faction. The First Faction is described as a \"toose of the cult of the Dragon,\" and a member of the Gauntlet. [ch 056 / 056.02]\n\n## Personality and Motivations\n\nNo private motivation is inferred beyond the attributed conduct, recollections or memorial descriptions in the cited"
+    }
+  ],
+  "elapsed_seconds": 177.17105207266286
+}

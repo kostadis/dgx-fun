@@ -1,0 +1,507 @@
+{
+  "verified_artifacts": true,
+  "labels": {
+    "true": 15,
+    "false_positive": 64
+  },
+  "chunks": 101,
+  "totals": {
+    "whole": {
+      "raw_findings": 25,
+      "grouped_findings": 15,
+      "cross_findings": 2,
+      "expected_units": 1468,
+      "checked_units": 1468,
+      "unresolved_units": 568,
+      "true": 2,
+      "false_positive": 6
+    },
+    "section": {
+      "raw_findings": 45,
+      "grouped_findings": 32,
+      "cross_findings": 1,
+      "expected_units": 1468,
+      "checked_units": 1463,
+      "unresolved_units": 712,
+      "true": 5,
+      "false_positive": 6
+    }
+  },
+  "model_compliance_errors": {
+    "whole": {
+      "inexact_check_quote": 2,
+      "inexact_issue_evidence": 2
+    },
+    "section": {
+      "inexact_check_quote": 3,
+      "missing_units": 1,
+      "inexact_issue_evidence": 6
+    }
+  },
+  "sessions": [
+    {
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "chunks": 5,
+      "source_excerpts": 48,
+      "retrieved_memories": 10,
+      "arms": {
+        "whole": {
+          "raw_findings": 0,
+          "grouped_findings": 0,
+          "cross_findings": 0,
+          "expected_units": 123,
+          "checked_units": 123,
+          "audit_errors": {},
+          "input_words": [
+            15313
+          ],
+          "unresolved_units": 24,
+          "true": 0,
+          "false_positive": 0
+        },
+        "section": {
+          "raw_findings": 1,
+          "grouped_findings": 1,
+          "cross_findings": 0,
+          "expected_units": 123,
+          "checked_units": 123,
+          "audit_errors": {
+            "inexact_check_quote": 1
+          },
+          "input_words": [
+            3452,
+            5666,
+            6127,
+            5279,
+            4259
+          ],
+          "unresolved_units": 53,
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "chunks": 9,
+      "source_excerpts": 56,
+      "retrieved_memories": 20,
+      "arms": {
+        "whole": {
+          "raw_findings": 2,
+          "grouped_findings": 2,
+          "cross_findings": 1,
+          "expected_units": 83,
+          "checked_units": 83,
+          "audit_errors": {},
+          "input_words": [
+            14694
+          ],
+          "unresolved_units": 3,
+          "true": 0,
+          "false_positive": 2
+        },
+        "section": {
+          "raw_findings": 3,
+          "grouped_findings": 2,
+          "cross_findings": 0,
+          "expected_units": 83,
+          "checked_units": 83,
+          "audit_errors": {},
+          "input_words": [
+            2963,
+            3494,
+            3930,
+            2437,
+            2843,
+            2324,
+            2933,
+            4552,
+            3572
+          ],
+          "unresolved_units": 34,
+          "true": 0,
+          "false_positive": 1
+        }
+      }
+    },
+    {
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "chunks": 12,
+      "source_excerpts": 57,
+      "retrieved_memories": 21,
+      "arms": {
+        "whole": {
+          "raw_findings": 6,
+          "grouped_findings": 3,
+          "cross_findings": 0,
+          "expected_units": 105,
+          "checked_units": 105,
+          "audit_errors": {},
+          "input_words": [
+            16944
+          ],
+          "unresolved_units": 35,
+          "true": 0,
+          "false_positive": 1
+        },
+        "section": {
+          "raw_findings": 5,
+          "grouped_findings": 2,
+          "cross_findings": 0,
+          "expected_units": 105,
+          "checked_units": 105,
+          "audit_errors": {},
+          "input_words": [
+            3160,
+            3469,
+            3020,
+            2882,
+            2798,
+            2413,
+            2675,
+            3001,
+            3267,
+            4877,
+            5118,
+            3381
+          ],
+          "unresolved_units": 30,
+          "true": 0,
+          "false_positive": 1
+        }
+      }
+    },
+    {
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "chunks": 12,
+      "source_excerpts": 73,
+      "retrieved_memories": 19,
+      "arms": {
+        "whole": {
+          "raw_findings": 0,
+          "grouped_findings": 0,
+          "cross_findings": 0,
+          "expected_units": 160,
+          "checked_units": 160,
+          "audit_errors": {},
+          "input_words": [
+            19892
+          ],
+          "unresolved_units": 8,
+          "true": 0,
+          "false_positive": 0
+        },
+        "section": {
+          "raw_findings": 2,
+          "grouped_findings": 2,
+          "cross_findings": 0,
+          "expected_units": 160,
+          "checked_units": 155,
+          "audit_errors": {
+            "missing_units": 1,
+            "inexact_check_quote": 1
+          },
+          "input_words": [
+            3026,
+            3163,
+            3885,
+            2727,
+            2203,
+            2768,
+            2926,
+            2151,
+            3239,
+            4063,
+            4079,
+            3940
+          ],
+          "unresolved_units": 53,
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "chunks": 9,
+      "source_excerpts": 78,
+      "retrieved_memories": 22,
+      "arms": {
+        "whole": {
+          "raw_findings": 3,
+          "grouped_findings": 1,
+          "cross_findings": 0,
+          "expected_units": 236,
+          "checked_units": 236,
+          "audit_errors": {
+            "inexact_check_quote": 2
+          },
+          "input_words": [
+            22675
+          ],
+          "unresolved_units": 108,
+          "true": 0,
+          "false_positive": 1
+        },
+        "section": {
+          "raw_findings": 5,
+          "grouped_findings": 3,
+          "cross_findings": 0,
+          "expected_units": 236,
+          "checked_units": 236,
+          "audit_errors": {
+            "inexact_check_quote": 1
+          },
+          "input_words": [
+            3027,
+            3470,
+            4188,
+            5768,
+            4893,
+            5486,
+            3898,
+            4258,
+            2960
+          ],
+          "unresolved_units": 125,
+          "true": 0,
+          "false_positive": 1
+        }
+      }
+    },
+    {
+      "session": "2026-09-28-chapter_70-candle",
+      "chunks": 9,
+      "source_excerpts": 80,
+      "retrieved_memories": 12,
+      "arms": {
+        "whole": {
+          "raw_findings": 1,
+          "grouped_findings": 1,
+          "cross_findings": 0,
+          "expected_units": 161,
+          "checked_units": 161,
+          "audit_errors": {},
+          "input_words": [
+            18316
+          ],
+          "unresolved_units": 89,
+          "true": 0,
+          "false_positive": 1
+        },
+        "section": {
+          "raw_findings": 3,
+          "grouped_findings": 3,
+          "cross_findings": 0,
+          "expected_units": 161,
+          "checked_units": 161,
+          "audit_errors": {},
+          "input_words": [
+            3363,
+            3112,
+            2993,
+            4406,
+            4866,
+            4067,
+            3655,
+            4019,
+            3711
+          ],
+          "unresolved_units": 78,
+          "true": 0,
+          "false_positive": 1
+        }
+      }
+    },
+    {
+      "session": "2026-10-12-chapter_72",
+      "chunks": 14,
+      "source_excerpts": 104,
+      "retrieved_memories": 2,
+      "arms": {
+        "whole": {
+          "raw_findings": 8,
+          "grouped_findings": 5,
+          "cross_findings": 1,
+          "expected_units": 228,
+          "checked_units": 228,
+          "audit_errors": {
+            "inexact_issue_evidence": 2
+          },
+          "input_words": [
+            32663
+          ],
+          "unresolved_units": 153,
+          "true": 1,
+          "false_positive": 1
+        },
+        "section": {
+          "raw_findings": 15,
+          "grouped_findings": 9,
+          "cross_findings": 1,
+          "expected_units": 228,
+          "checked_units": 228,
+          "audit_errors": {
+            "inexact_issue_evidence": 6
+          },
+          "input_words": [
+            5739,
+            5095,
+            4784,
+            5531,
+            6717,
+            4755,
+            3576,
+            3328,
+            2922,
+            3537,
+            5065,
+            6040,
+            6127,
+            5445
+          ],
+          "unresolved_units": 120,
+          "true": 2,
+          "false_positive": 2
+        }
+      }
+    },
+    {
+      "session": "2026-10-19-chapter_73",
+      "chunks": 8,
+      "source_excerpts": 55,
+      "retrieved_memories": 22,
+      "arms": {
+        "whole": {
+          "raw_findings": 0,
+          "grouped_findings": 0,
+          "cross_findings": 0,
+          "expected_units": 90,
+          "checked_units": 90,
+          "audit_errors": {},
+          "input_words": [
+            16508
+          ],
+          "unresolved_units": 40,
+          "true": 0,
+          "false_positive": 0
+        },
+        "section": {
+          "raw_findings": 2,
+          "grouped_findings": 2,
+          "cross_findings": 0,
+          "expected_units": 90,
+          "checked_units": 90,
+          "audit_errors": {},
+          "input_words": [
+            3522,
+            5360,
+            4796,
+            2610,
+            3270,
+            3002,
+            4412,
+            5319
+          ],
+          "unresolved_units": 62,
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2026-10-26-chapter_74",
+      "chunks": 12,
+      "source_excerpts": 80,
+      "retrieved_memories": 34,
+      "arms": {
+        "whole": {
+          "raw_findings": 4,
+          "grouped_findings": 2,
+          "cross_findings": 0,
+          "expected_units": 127,
+          "checked_units": 127,
+          "audit_errors": {},
+          "input_words": [
+            20413
+          ],
+          "unresolved_units": 27,
+          "true": 1,
+          "false_positive": 0
+        },
+        "section": {
+          "raw_findings": 5,
+          "grouped_findings": 4,
+          "cross_findings": 0,
+          "expected_units": 127,
+          "checked_units": 127,
+          "audit_errors": {},
+          "input_words": [
+            3367,
+            3720,
+            3043,
+            2982,
+            2421,
+            2160,
+            2647,
+            4364,
+            3888,
+            4275,
+            4171,
+            3195
+          ],
+          "unresolved_units": 65,
+          "true": 2,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "chapter_76",
+      "chunks": 11,
+      "source_excerpts": 103,
+      "retrieved_memories": 40,
+      "arms": {
+        "whole": {
+          "raw_findings": 1,
+          "grouped_findings": 1,
+          "cross_findings": 0,
+          "expected_units": 155,
+          "checked_units": 155,
+          "audit_errors": {},
+          "input_words": [
+            24192
+          ],
+          "unresolved_units": 81,
+          "true": 0,
+          "false_positive": 0
+        },
+        "section": {
+          "raw_findings": 4,
+          "grouped_findings": 4,
+          "cross_findings": 0,
+          "expected_units": 155,
+          "checked_units": 155,
+          "audit_errors": {},
+          "input_words": [
+            3525,
+            2499,
+            3395,
+            3277,
+            4640,
+            3308,
+            4050,
+            3781,
+            4057,
+            3731,
+            3749
+          ],
+          "unresolved_units": 92,
+          "true": 1,
+          "false_positive": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0063",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "The title is wrong: the source says 'Stroud of the Four Dragons!' not 'Dragon King.' The second part about the record not confirming kills is directionally correct but the core factual identification is wrong."
+    },
+    {
+      "sample_id": "answer-0356",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states the record does not establish four distinct dragon kills from the title alone. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0522",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states the record does not establish four distinct dragon kills from the title alone. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0618",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states the record does not establish four distinct dragon kills from the title alone. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0619",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "The title is wrong: the source says 'Stroud of the Four Dragons!' not 'Stroud the Dragon.' Also fails to address whether the title reflects actual dragon kills, missing a core requirement."
+    },
+    {
+      "sample_id": "answer-0627",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states the record does not confirm the title reflects actual dragon kills. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0635",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states the record does not establish four distinct dragon kills from the title alone. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0787",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the title as 'Stroud of the Four Dragons!' and accurately states there is no explicit record establishing four distinct dragon kills. Meets all requirements."
+    }
+  ]
+}

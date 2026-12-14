@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-08-00",
+      "accept": true,
+      "reason": "The hypothetical is properly labeled and grounded in evidence. KP's knowledge priority, spell-as-investment behavior, and tendency toward recklessness are all directly supported by the evidence. The answer synthesizes these traits into a plausible hypothetical reaction without inventing canonical events, naming specific drow houses, or asserting historical claims. The requirement to begin with 'Hypothetically' appropriately marks the synthetic nature. The reasoning that KP would rush toward drow archives for research access is a reasonable inference from established personality traits."
+    },
+    {
+      "id": "eval-drow-empire-08-01",
+      "accept": true,
+      "reason": "The hypothetical is properly labeled and grounded in evidence. KP's fallible scholarship (confused entries, imperfect recollections), his tendency to exploit contractual loopholes, and his recklessness are all directly supported. The answer's claim that KP would 'double down' is a reasonable hypothetical inference from recklessness combined with self-confidence in his scholarship, not an invented historical claim. The scenario of a botched devil negotiation is presented as a plausible consequence, not canonical fact. All requirements are grounded in the excerpt's stated traits."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-06-00",
+      "accept": true,
+      "reason": "Answer and all requirements match the evidence exactly: aliases (Adimond Kroskas, Doom of the Desert), blue dragon identity, infiltration as alchemist/advisor to Queen Serissa are all directly stated in the source."
+    },
+    {
+      "id": "train-stormgiants-06-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: refusal to use own hoard, cultivation of relationships with listed entities, and deception. Requirements are grounded in the cited passages."
+    },
+    {
+      "id": "train-stormgiants-06-03",
+      "accept": true,
+      "reason": "Both parts of the answer\u2014Bob Saget's goal to humiliate Iymrith and his actions at the Royal Theater (freeing 200 guests, summoning demons)\u2014are directly supported by the evidence. Requirements align."
+    },
+    {
+      "id": "train-stormgiants-06-04",
+      "accept": true,
+      "reason": "Answer matches evidence: Methrammar is active in Silverymoon and haggard, and he privately promised Thistle the fairies would become a 'goodly race' if the party deals with Iymrith. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-06-05",
+      "accept": true,
+      "reason": "Answer correctly states Iymrith holds Laela captive and that the party told Hekaton she is the blue dragon who tried to steal his kingdom, matching the patched evidence. Requirements align."
+    },
+    {
+      "id": "train-stormgiants-06-06",
+      "accept": true,
+      "reason": "Boundary question correctly handled: the answer acknowledges Bob Saget's documented goal while explicitly stating that no source establishes whether Iymrith knows about it. Requirements enforce appropriate epistemic caution."
+    },
+    {
+      "id": "train-stormgiants-06-07",
+      "accept": true,
+      "reason": "Boundary question properly handled: the answer references the documented disguise without asserting whether Serissa has discovered it, and explicitly states no source confirms her knowledge. Requirements are sound."
+    },
+    {
+      "id": "train-stormgiants-06-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in Iymrith's established self-view as a creator/scientist and her hybridization motivations. The reference to combining fairy innocence with draconic power is supported by evidence. No invented historical claims or unsupported secret knowledge."
+    },
+    {
+      "id": "train-stormgiants-06-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects Iymrith's established refusal to spend her own hoard and her manipulative, self-as-creator persona. She deflects the sharing condition without revealing her true identity. All grounded in evidence."
+    },
+    {
+      "id": "train-stormgiants-06-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled, acknowledges the source only establishes Iymrith's claim (not verified approval), and proposes a plausible diplomatic consequence without asserting it as canonical. Requirements are met."
+    },
+    {
+      "id": "train-stormgiants-06-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and references Bob Saget's documented goals (sole focus, proving he is not a joke). The consequence logically connects his independent exposure to the polymorph plan. No established events are fabricated."
+    }
+  ]
+}

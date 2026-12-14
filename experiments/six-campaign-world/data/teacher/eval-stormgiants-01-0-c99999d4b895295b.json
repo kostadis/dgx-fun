@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, how did Harshnag describe his own living situation when the party asked about it, and how did the other characters refer to him by a familiar nickname?",
+      "answer": "Harshnag told the party he has no fixed home, declaring: \"My roof is the stars, my walls are the trees, and my bed is the ground.\" Orsik and Vardis called him \"Frosty,\" a nickname he privately resented as disrespectful.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Home:** He told the party he has no fixed home: \"My roof is the stars, my walls are the trees, and my bed is the ground\" [ch 045 / 045.05].\n- **Personality and Motivations**\n- **Proud and easily needled.**\n  - He privately resents \"Frosty\" as disrespectful [ch 038 / moment].\n  - He bristles at being called homeless or old [ch 045 / 045.05; ch 045 / 045.06].",
+      "epistemic_status": "established_fact",
+      "actor": "harshnag",
+      "timeline": "chapters 38 and 45",
+      "requirements": [
+        "Must include Harshnag's exact quote about his roof, walls, and bed",
+        "Must identify Orsik and Vardis as the characters who used the nickname 'Frosty'",
+        "Must note that Harshnag privately resented or disliked the nickname"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the battle at Mama Manyknuckles' camp in Chapter 10 of Storm Giants, what did she do when she realized the intruders were trying to flank her from the south, and what was the outcome for Orsik?",
+      "answer": "Mama Manyknuckles whispered to her half-ogres to set an ambush. The ambush partially succeeded: the invaders were surprised and frightened, but their will was too strong. Mama Manyknuckles killed only one of them with her death gaze. Orsik was struck down because he did not look away in time from her death gaze.",
+      "source": "stormgiants/summaries/010-the-seer/session-summary.md",
+      "evidence": "When she hears them trying to flank her from the south, she whispers to her half-ogres to set an ambush. The ambush is a partial success: the invaders are surprised and frightened, but their will is too strong and she can kill only one with her death gaze. Mama Mia reveals herself as a hag. Orsik is struck down when he does not look away in time, but the rest of the group overwhelms and kills her ogres and her beloved Belg.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 10",
+      "requirements": [
+        "Must state that Mama Manyknuckles ordered her half-ogres to set an ambush upon hearing the flanking attempt",
+        "Must explain that Orsik was struck down specifically because he failed to look away from her death gaze",
+        "Must note that the ambush was only partially successful and she could kill only one invader"
+      ]
+    }
+  ]
+}

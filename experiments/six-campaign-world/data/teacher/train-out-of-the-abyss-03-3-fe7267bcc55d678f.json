@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the out-of-the-abyss campaign, imagine that House T'sarran traces the expired Duskryn shadow-protection contract back through Vizeran DeVir's cutout chain and identifies him as the patron who once paid to protect Daz. What might Vizeran do in response, given his current position in Menzoberranzan?",
+      "answer": "Hypothetically, Vizeran would treat T'sarran's discovery not as a personal threat but as a data point revealing that his cutout architecture has degraded. He would immediately sever the identified broker chain and accelerate his blind observation contract through an entirely new route, possibly the Sharran-aligned broker in the Braeryn, while refusing to renew any Duskryn-style engagement. His priority remains confirming whether Daz is alive and moving toward Menzoberranzan before the anchor window closes; a compromised cutout merely means fewer eyes, not a change of objective.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "The Duskryn contract is spent and must not be renewed: the same principal hiring again for the same target is the pattern T'sarran is fishing for. So he places a *different-shaped* contract through a *different* cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job (report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops; no protection, no contact, no name). An observer who never acts is not a beacon. The aim is only to learn whether the boy is alive and moving toward the city, and how fast.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and presents a plausible reaction rather than asserting a played event",
+        "Response reflects Vizeran's established doctrine of avoiding pattern repetition through cutouts and never renewing the Duskryn contract",
+        "The proposed action prioritizes observation of Daz over retaliation or direct engagement, consistent with his strategic frame",
+        "No revelation of information Vizeran does not possess, such as T'sarran already having Daz's location via the Black Network sale"
+      ]
+    }
+  ]
+}

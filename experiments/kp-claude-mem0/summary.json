@@ -1,0 +1,75 @@
+{
+  "loop": {
+    "seconds": 75.51945513099781,
+    "steps": 4,
+    "searches": 2,
+    "subagent_calls": 1,
+    "retrieved_ids": [
+      65,
+      68,
+      69,
+      77,
+      137,
+      139
+    ],
+    "cited_ids": [
+      65,
+      137
+    ],
+    "controller_usage": {
+      "inputTokens": 8,
+      "outputTokens": 931,
+      "cacheReadInputTokens": 3108,
+      "cacheCreationInputTokens": 22941,
+      "thinkingTokens": 0
+    },
+    "controller_models": [
+      "claude-sonnet-5-5"
+    ],
+    "estimated_list_cost_usd": 0.1014008,
+    "controller_wall_seconds": 10.025733288988704,
+    "search_seconds": 46.19979551999859,
+    "subagent_metrics": [
+      {
+        "input_tokens": 70,
+        "output_tokens": 42,
+        "seconds": 1.3322028500042506,
+        "wall_seconds": 18.842419886001153,
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  "memory_only": {
+    "seconds": 8.728745927997807,
+    "steps": 3,
+    "searches": 2,
+    "subagent_calls": 0,
+    "retrieved_ids": [
+      65,
+      66,
+      68,
+      69,
+      77,
+      137,
+      139
+    ],
+    "cited_ids": [
+      66,
+      65
+    ],
+    "controller_usage": {
+      "inputTokens": 8,
+      "outputTokens": 803,
+      "cacheReadInputTokens": 10543,
+      "cacheCreationInputTokens": 20642,
+      "thinkingTokens": 0
+    },
+    "controller_models": [
+      "claude-sonnet-5-5"
+    ],
+    "estimated_list_cost_usd": 0.0916683,
+    "controller_wall_seconds": 8.47864742299862,
+    "search_seconds": 0.24810105400683824,
+    "subagent_metrics": []
+  }
+}

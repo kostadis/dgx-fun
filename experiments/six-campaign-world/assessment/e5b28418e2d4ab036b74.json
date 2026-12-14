@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0140",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the ability to enslave dragons but misattributes 'unwillingly recruit dragons into the Cult's service' as the relic's rumored ability rather than the Cult's purpose. Adds unsupported descriptor 'rare and powerful relic' not in evidence. Omits the under-questioning context."
+    },
+    {
+      "sample_id": "answer-0342",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Fabricates the relic name 'The Dragon's Tooth' and claims its ability is to 'speak with dragons,' contradicting the evidence that it is rumored to enslave dragons. Completely wrong on the core question."
+    },
+    {
+      "sample_id": "answer-0347",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Does not answer the question at all, claiming no events are mentioned in the chapter. The evidence clearly shows Spernik's revelation occurred."
+    },
+    {
+      "sample_id": "answer-0517",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the relic as rumored to possess the ability to enslave dragons. Short but captures the core answer accurately."
+    },
+    {
+      "sample_id": "answer-0558",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the relic as rumored to possess the ability to enslave dragons. Short but captures the core answer accurately."
+    },
+    {
+      "sample_id": "answer-0602",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the relic as rumored to possess the ability to enslave dragons, with proper quotation. Captures the core answer."
+    },
+    {
+      "sample_id": "answer-0799",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the relic as rumored to possess the ability to enslave dragons. Short but captures the core answer accurately."
+    },
+    {
+      "sample_id": "answer-0842",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the relic as rumored to possess the ability to enslave dragons. Short but captures the core answer accurately."
+    }
+  ]
+}

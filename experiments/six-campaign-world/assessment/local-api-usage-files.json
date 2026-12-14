@@ -1,0 +1,6437 @@
+[
+  {
+    "path": "data/teacher/eval-Phandalin-00-0-84441556633317cd-raw.json",
+    "response_id": "chatcmpl-ff29c84172244915b2b381b1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2765,
+      "completion_tokens": 781,
+      "total_tokens": 3546,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-00-0-raw.json",
+    "response_id": "chatcmpl-e7d4db4ecdaf426a96588152",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2765,
+      "completion_tokens": 894,
+      "total_tokens": 3659,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-01-0-9366b8ce435235ac-raw.json",
+    "response_id": "chatcmpl-090498a9750644259c74292d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2572,
+      "completion_tokens": 546,
+      "total_tokens": 3118,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-01-0-raw.json",
+    "response_id": "chatcmpl-c026a4fed60c4cd083a13aa0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2572,
+      "completion_tokens": 511,
+      "total_tokens": 3083,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-02-0-99cbca096538934c-raw.json",
+    "response_id": "chatcmpl-fc54d20973c04d62b3c5f559",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 641,
+      "total_tokens": 3337,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-02-0-raw.json",
+    "response_id": "chatcmpl-b7acb182855f4d298a718a7e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 968,
+      "total_tokens": 3664,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-02-1-raw.json",
+    "response_id": "chatcmpl-ca6a051679704eb285d69117",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 1324,
+      "total_tokens": 4020,
+      "prompt_tokens_details": {
+        "cached_tokens": 2691
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-02-2-raw.json",
+    "response_id": "chatcmpl-c47ad496789f41d982873f5e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 1423,
+      "total_tokens": 4119,
+      "prompt_tokens_details": {
+        "cached_tokens": 2695
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-02-3-raw.json",
+    "response_id": "chatcmpl-227b42c788c2431298514776",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2696,
+      "completion_tokens": 755,
+      "total_tokens": 3451,
+      "prompt_tokens_details": {
+        "cached_tokens": 2695
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-03-0-87b37cea954b8958-raw.json",
+    "response_id": "chatcmpl-382b26cb0a184e579f337ae4",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2926,
+      "completion_tokens": 719,
+      "total_tokens": 3645,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-03-0-raw.json",
+    "response_id": "chatcmpl-e15b7fc69ffd4153b1cfbede",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2926,
+      "completion_tokens": 770,
+      "total_tokens": 3696,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-04-0-1bf1e1b3de7cc5d9-raw.json",
+    "response_id": "chatcmpl-856b8383abe14bd5b8e2e4f8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2676,
+      "completion_tokens": 776,
+      "total_tokens": 3452,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-04-0-raw.json",
+    "response_id": "chatcmpl-3e401f98414542ebb83b04ec",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2676,
+      "completion_tokens": 735,
+      "total_tokens": 3411,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-05-0-d71bfc8fa00605a5-raw.json",
+    "response_id": "chatcmpl-3641c48b32004f95ad133fb6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2758,
+      "completion_tokens": 788,
+      "total_tokens": 3546,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-06-0-4b34260a1a935431-raw.json",
+    "response_id": "chatcmpl-a2d48b5d7d6b456fa719fa98",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3098,
+      "completion_tokens": 781,
+      "total_tokens": 3879,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-07-0-2c1154c496448f4f-raw.json",
+    "response_id": "chatcmpl-fca67d68e7cb41b3a044a379",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2805,
+      "completion_tokens": 701,
+      "total_tokens": 3506,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-08-0-b526f6b0de63ce2d-raw.json",
+    "response_id": "chatcmpl-9d9f27a842724e04a70347d1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2092,
+      "completion_tokens": 1005,
+      "total_tokens": 3097,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-08-1-f57df2f8752ca48f-raw.json",
+    "response_id": "chatcmpl-8c05b911da0d429eaf3feb9f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2092,
+      "completion_tokens": 927,
+      "total_tokens": 3019,
+      "prompt_tokens_details": {
+        "cached_tokens": 2087
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-08-2-35c75cb67dc2f39b-raw.json",
+    "response_id": "chatcmpl-1320b13ad47f4e73b3836035",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2092,
+      "completion_tokens": 758,
+      "total_tokens": 2850,
+      "prompt_tokens_details": {
+        "cached_tokens": 2091
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-Phandalin-09-0-f37c26a073817fc1-raw.json",
+    "response_id": "chatcmpl-e582865208ae40f18c764fd0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2968,
+      "completion_tokens": 967,
+      "total_tokens": 3935,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-00-0-8f0c6e834990f469-raw.json",
+    "response_id": "chatcmpl-722be30ba32146f4a407fb02",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3555,
+      "completion_tokens": 768,
+      "total_tokens": 4323,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-01-0-6c4d4774a42fb8f2-raw.json",
+    "response_id": "chatcmpl-acee8fe05a8b45b5a91637d6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3629,
+      "completion_tokens": 696,
+      "total_tokens": 4325,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-02-0-81f06398b7fb77e4-raw.json",
+    "response_id": "chatcmpl-f1b3f50c0b4c4033a6233ae9",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3593,
+      "completion_tokens": 693,
+      "total_tokens": 4286,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-03-0-2d40bd531d309c60-raw.json",
+    "response_id": "chatcmpl-f5a20b59d5e44106b184302e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3434,
+      "completion_tokens": 584,
+      "total_tokens": 4018,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-04-0-9aa2ca3c85bba2a8-raw.json",
+    "response_id": "chatcmpl-14a344a443584179a0fd46b9",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3578,
+      "completion_tokens": 865,
+      "total_tokens": 4443,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-05-0-fe30b922e9f4ca55-raw.json",
+    "response_id": "chatcmpl-ae66e7c755704bf7bcde372d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3563,
+      "completion_tokens": 873,
+      "total_tokens": 4436,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-06-0-ab5b785adb191e8d-raw.json",
+    "response_id": "chatcmpl-9baed341cffc41549b704aec",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3450,
+      "completion_tokens": 853,
+      "total_tokens": 4303,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-07-0-ef1c00d57010e2a9-raw.json",
+    "response_id": "chatcmpl-823a6eb8602e432eaf3ecf4a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3590,
+      "completion_tokens": 771,
+      "total_tokens": 4361,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-08-0-c50c7640d21b0669-raw.json",
+    "response_id": "chatcmpl-ba3944b4e97c423d9db1f60b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3614,
+      "completion_tokens": 683,
+      "total_tokens": 4297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-curse-of-strahd-09-0-7ab167e2c7be8ea2-raw.json",
+    "response_id": "chatcmpl-8d68fc665f554da7b8e74a24",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3506,
+      "completion_tokens": 826,
+      "total_tokens": 4332,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-00-0-03efb76a650a1c15-raw.json",
+    "response_id": "chatcmpl-f7d724b33144427192f1dcf8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2882,
+      "completion_tokens": 944,
+      "total_tokens": 3826,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-00-0-raw.json",
+    "response_id": "chatcmpl-787f68f774bd4d6eab2bbd03",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2802,
+      "completion_tokens": 794,
+      "total_tokens": 3596,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-00-1-raw.json",
+    "response_id": "chatcmpl-292c8502c43f40118eed374c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2802,
+      "completion_tokens": 713,
+      "total_tokens": 3515,
+      "prompt_tokens_details": {
+        "cached_tokens": 2797
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-00-2-raw.json",
+    "response_id": "chatcmpl-783a6d7c56984b1c80c141b7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2802,
+      "completion_tokens": 1002,
+      "total_tokens": 3804,
+      "prompt_tokens_details": {
+        "cached_tokens": 2801
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-0-bfdd2ad6bdcb6ea5-raw.json",
+    "response_id": "chatcmpl-7c17caa6ffb945a1a6231c9e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2682,
+      "completion_tokens": 767,
+      "total_tokens": 3449,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-0-raw.json",
+    "response_id": "chatcmpl-ff0126e94f2648739f76b429",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2602,
+      "completion_tokens": 869,
+      "total_tokens": 3471,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-1-4917697204f72af2-raw.json",
+    "response_id": "chatcmpl-a46b32253aea493097b893f7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2682,
+      "completion_tokens": 496,
+      "total_tokens": 3178,
+      "prompt_tokens_details": {
+        "cached_tokens": 2677
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-1-raw.json",
+    "response_id": "chatcmpl-905670dae7bc48dfbe229007",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2602,
+      "completion_tokens": 676,
+      "total_tokens": 3278,
+      "prompt_tokens_details": {
+        "cached_tokens": 2597
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-2-f780234221831c78-raw.json",
+    "response_id": "chatcmpl-32a1c58a96b7454083bcc8e1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2682,
+      "completion_tokens": 543,
+      "total_tokens": 3225,
+      "prompt_tokens_details": {
+        "cached_tokens": 2681
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-01-3-027d2cb90f86c5d4-raw.json",
+    "response_id": "chatcmpl-ef67fee4d2354ea5b2f206f4",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2682,
+      "completion_tokens": 548,
+      "total_tokens": 3230,
+      "prompt_tokens_details": {
+        "cached_tokens": 2681
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-02-0-216ae08394f44125-raw.json",
+    "response_id": "chatcmpl-6da83de670bb4dcca84991aa",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2858,
+      "completion_tokens": 680,
+      "total_tokens": 3538,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-02-0-raw.json",
+    "response_id": "chatcmpl-b049e99c01644ec9b7217d7e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2778,
+      "completion_tokens": 799,
+      "total_tokens": 3577,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-03-0-18d5621764c181a9-raw.json",
+    "response_id": "chatcmpl-78c88c9c26154e6c8763819f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2807,
+      "completion_tokens": 534,
+      "total_tokens": 3341,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-03-0-raw.json",
+    "response_id": "chatcmpl-b007aa52973b4b32827fa3ca",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2727,
+      "completion_tokens": 633,
+      "total_tokens": 3360,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-04-0-405fb95d8aa2250d-raw.json",
+    "response_id": "chatcmpl-46142998e5784603bdcab1bd",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2704,
+      "completion_tokens": 1150,
+      "total_tokens": 3854,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-04-0-raw.json",
+    "response_id": "chatcmpl-c96bc3c9e6c342b39bace297",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2624,
+      "completion_tokens": 977,
+      "total_tokens": 3601,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-05-0-3bbcf130dc506f9c-raw.json",
+    "response_id": "chatcmpl-f237015c457745f888a2b080",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2753,
+      "completion_tokens": 829,
+      "total_tokens": 3582,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-05-0-raw.json",
+    "response_id": "chatcmpl-82cc0fcce172460aa54e3c06",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2673,
+      "completion_tokens": 877,
+      "total_tokens": 3550,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-06-0-11a714181db06bcd-raw.json",
+    "response_id": "chatcmpl-fd0dd31063544494b03bad98",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2970,
+      "completion_tokens": 837,
+      "total_tokens": 3807,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-06-0-raw.json",
+    "response_id": "chatcmpl-db788b58a333417f91fde734",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2890,
+      "completion_tokens": 798,
+      "total_tokens": 3688,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-07-0-770606842c8f3798-raw.json",
+    "response_id": "chatcmpl-a6e3c1180f4541139116e75f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2763,
+      "completion_tokens": 827,
+      "total_tokens": 3590,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-07-0-raw.json",
+    "response_id": "chatcmpl-7da69988ac294326a61ff341",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2683,
+      "completion_tokens": 872,
+      "total_tokens": 3555,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-08-0-ef3592620ef4fcbc-raw.json",
+    "response_id": "chatcmpl-23e92467864c4e3cadffae7e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2761,
+      "completion_tokens": 1124,
+      "total_tokens": 3885,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-08-0-raw.json",
+    "response_id": "chatcmpl-0a83979fdba04d69b78e54dc",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2681,
+      "completion_tokens": 770,
+      "total_tokens": 3451,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-09-0-dc41979a907a4f91-raw.json",
+    "response_id": "chatcmpl-a471bf6751b34265b8297e56",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2821,
+      "completion_tokens": 1008,
+      "total_tokens": 3829,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-drow-empire-09-0-raw.json",
+    "response_id": "chatcmpl-75f4b2f256484099bcd44fca",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2741,
+      "completion_tokens": 778,
+      "total_tokens": 3519,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-00-0-342e2c8f0eaf30cc-raw.json",
+    "response_id": "chatcmpl-24040cbce85e41b4951dac42",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3962,
+      "completion_tokens": 869,
+      "total_tokens": 4831,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-01-0-d68a207ff692eeae-raw.json",
+    "response_id": "chatcmpl-5c62ddd8dcd64a708fe8ad30",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3114,
+      "completion_tokens": 700,
+      "total_tokens": 3814,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-02-0-69934902e4df9a9f-raw.json",
+    "response_id": "chatcmpl-c1e3ce39944d4c9cb6f411ee",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3047,
+      "completion_tokens": 623,
+      "total_tokens": 3670,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-03-0-63313b455fd8cd38-raw.json",
+    "response_id": "chatcmpl-1ac5d28a28b64b9caa30c7b7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3992,
+      "completion_tokens": 759,
+      "total_tokens": 4751,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-04-0-41d41b12c3428984-raw.json",
+    "response_id": "chatcmpl-dbc64102efae4fc186c072fe",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2983,
+      "completion_tokens": 794,
+      "total_tokens": 3777,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-05-0-a97c7c3d80552128-raw.json",
+    "response_id": "chatcmpl-eb2355fe6dcf42b3967a1389",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3164,
+      "completion_tokens": 819,
+      "total_tokens": 3983,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-06-0-a6417775f7ce7121-raw.json",
+    "response_id": "chatcmpl-6ed2ae36e7734721a66d0640",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 4133,
+      "completion_tokens": 777,
+      "total_tokens": 4910,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-07-0-df52c9c6fd75ea2e-raw.json",
+    "response_id": "chatcmpl-bf5c4c7f62554b978b2860ff",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3501,
+      "completion_tokens": 602,
+      "total_tokens": 4103,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-08-0-7a83ce8431d6ccdf-raw.json",
+    "response_id": "chatcmpl-3c66cbbc1ec74e1aa0b379da",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3122,
+      "completion_tokens": 789,
+      "total_tokens": 3911,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-09-0-477cbbdd59b2a971-raw.json",
+    "response_id": "chatcmpl-c262c62c30ae48ff8affb59f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2691,
+      "completion_tokens": 974,
+      "total_tokens": 3665,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-out-of-the-abyss-09-1-eef1aeafc8ec110d-raw.json",
+    "response_id": "chatcmpl-536d4e03540543e5bcd85aee",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2691,
+      "completion_tokens": 1032,
+      "total_tokens": 3723,
+      "prompt_tokens_details": {
+        "cached_tokens": 2686
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-00-0-4c0479363f4cd0c5-raw.json",
+    "response_id": "chatcmpl-90bea393bc8e4e9f9fc457db",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2770,
+      "completion_tokens": 911,
+      "total_tokens": 3681,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-00-0-raw.json",
+    "response_id": "chatcmpl-0d02b831372f480e96929312",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2770,
+      "completion_tokens": 848,
+      "total_tokens": 3618,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-01-0-c99999d4b895295b-raw.json",
+    "response_id": "chatcmpl-5fc5db49ccde417b9a11c6bd",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3361,
+      "completion_tokens": 784,
+      "total_tokens": 4145,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-01-0-raw.json",
+    "response_id": "chatcmpl-5744f4d727c94f5eac3c2b39",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3361,
+      "completion_tokens": 591,
+      "total_tokens": 3952,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-01-1-afa748420370df5a-raw.json",
+    "response_id": "chatcmpl-08c07efe7ac04d9988436ad8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3361,
+      "completion_tokens": 631,
+      "total_tokens": 3992,
+      "prompt_tokens_details": {
+        "cached_tokens": 3356
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-02-0-b99e12110e7399b1-raw.json",
+    "response_id": "chatcmpl-8d9383868c73425381285ee8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2590,
+      "completion_tokens": 676,
+      "total_tokens": 3266,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-02-0-raw.json",
+    "response_id": "chatcmpl-a982c3de6ef346b8a2feeb4e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2590,
+      "completion_tokens": 639,
+      "total_tokens": 3229,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-03-0-c032c72e402110fd-raw.json",
+    "response_id": "chatcmpl-e3d465f45cdc44609a34f7fc",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2876,
+      "completion_tokens": 784,
+      "total_tokens": 3660,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-03-0-raw.json",
+    "response_id": "chatcmpl-cf47dcb68cd4430d96c6dba9",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2876,
+      "completion_tokens": 784,
+      "total_tokens": 3660,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-04-0-1f33df12c0613544-raw.json",
+    "response_id": "chatcmpl-51bf66bc5217487ea5a56dae",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3653,
+      "completion_tokens": 751,
+      "total_tokens": 4404,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-04-0-raw.json",
+    "response_id": "chatcmpl-051378410e584500b7fe7471",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3653,
+      "completion_tokens": 804,
+      "total_tokens": 4457,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-05-0-abbf4fdff738a8d3-raw.json",
+    "response_id": "chatcmpl-6b5326e7f5a848c29c1b49ad",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2784,
+      "completion_tokens": 820,
+      "total_tokens": 3604,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-05-0-raw.json",
+    "response_id": "chatcmpl-7356ccf3ba6349318f117145",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2784,
+      "completion_tokens": 974,
+      "total_tokens": 3758,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-06-0-f13923867ae51f54-raw.json",
+    "response_id": "chatcmpl-9f561ba6ea7d4d1781d6f87a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3147,
+      "completion_tokens": 734,
+      "total_tokens": 3881,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-06-0-raw.json",
+    "response_id": "chatcmpl-d1bb9e5255444d3c837ad024",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2818,
+      "completion_tokens": 907,
+      "total_tokens": 3725,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-06-1-5b5f3287db5a1796-raw.json",
+    "response_id": "chatcmpl-e5836b4c37514ce4b0f5ed39",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3147,
+      "completion_tokens": 751,
+      "total_tokens": 3898,
+      "prompt_tokens_details": {
+        "cached_tokens": 3142
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-07-0-85ed20f874398b6d-raw.json",
+    "response_id": "chatcmpl-cc8d80636e234b86ae2e0b2c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3862,
+      "completion_tokens": 743,
+      "total_tokens": 4605,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-07-0-raw.json",
+    "response_id": "chatcmpl-5033714aed8744319c1cb1f5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3533,
+      "completion_tokens": 786,
+      "total_tokens": 4319,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-07-1-raw.json",
+    "response_id": "chatcmpl-8859c831c16241a198be4b79",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3533,
+      "completion_tokens": 735,
+      "total_tokens": 4268,
+      "prompt_tokens_details": {
+        "cached_tokens": 3528
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-07-2-raw.json",
+    "response_id": "chatcmpl-9f4f99fd912e4ceaaea44208",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3533,
+      "completion_tokens": 864,
+      "total_tokens": 4397,
+      "prompt_tokens_details": {
+        "cached_tokens": 3532
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-08-0-26ae3c25e9bf5c41-raw.json",
+    "response_id": "chatcmpl-dbc62067a4bd433f8d146d8b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2953,
+      "completion_tokens": 863,
+      "total_tokens": 3816,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-08-0-raw.json",
+    "response_id": "chatcmpl-db76cc3116c44cdfa39826d6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2774,
+      "completion_tokens": 924,
+      "total_tokens": 3698,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-08-1-9acb15f5ed511988-raw.json",
+    "response_id": "chatcmpl-febe484b47b34f3090b2ec80",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2953,
+      "completion_tokens": 994,
+      "total_tokens": 3947,
+      "prompt_tokens_details": {
+        "cached_tokens": 2948
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-09-0-ef176dbbfb384e3f-raw.json",
+    "response_id": "chatcmpl-a5f158df99b5454ca7c7fbd5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3149,
+      "completion_tokens": 1168,
+      "total_tokens": 4317,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-09-0-raw.json",
+    "response_id": "chatcmpl-ec1fdb4b4a034692a0db3622",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2891,
+      "completion_tokens": 1027,
+      "total_tokens": 3918,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-stormgiants-09-1-raw.json",
+    "response_id": "chatcmpl-06e209346a0145219a44227c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2891,
+      "completion_tokens": 752,
+      "total_tokens": 3643,
+      "prompt_tokens_details": {
+        "cached_tokens": 2886
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-00-0-4d39a81477ab1af9-raw.json",
+    "response_id": "chatcmpl-70a8944455cf4f87aab0c8a8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2995,
+      "completion_tokens": 637,
+      "total_tokens": 3632,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-00-0-raw.json",
+    "response_id": "chatcmpl-aec07cf6663448ba80230509",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2915,
+      "completion_tokens": 640,
+      "total_tokens": 3555,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-00-1-ff4cb71209b35f0b-raw.json",
+    "response_id": "chatcmpl-27bf97cd6ee14c2d8596a217",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2995,
+      "completion_tokens": 733,
+      "total_tokens": 3728,
+      "prompt_tokens_details": {
+        "cached_tokens": 2990
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-00-1-raw.json",
+    "response_id": "chatcmpl-20ce15991b47473a83febe21",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2915,
+      "completion_tokens": 762,
+      "total_tokens": 3677,
+      "prompt_tokens_details": {
+        "cached_tokens": 2910
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-01-0-45aff574de89c536-raw.json",
+    "response_id": "chatcmpl-c740caf4c0e34abdadc49aa3",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2558,
+      "completion_tokens": 611,
+      "total_tokens": 3169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-01-0-raw.json",
+    "response_id": "chatcmpl-ee2188fb0ff34418b6318b1c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 438,
+      "total_tokens": 2916,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-01-1-raw.json",
+    "response_id": "chatcmpl-0f5da91d20b345c3b76d936a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 422,
+      "total_tokens": 2900,
+      "prompt_tokens_details": {
+        "cached_tokens": 2473
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-01-2-raw.json",
+    "response_id": "chatcmpl-41e5a9de10054cae9f8b529f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2478,
+      "completion_tokens": 470,
+      "total_tokens": 2948,
+      "prompt_tokens_details": {
+        "cached_tokens": 2477
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-02-0-0f55b0090554ac1b-raw.json",
+    "response_id": "chatcmpl-e9c0bd73a26a46ada50ea26d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3040,
+      "completion_tokens": 577,
+      "total_tokens": 3617,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-02-0-raw.json",
+    "response_id": "chatcmpl-c7d3852ef6d94f5aa6ea5871",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3040,
+      "completion_tokens": 570,
+      "total_tokens": 3610,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-02-1-44353f25f4142af8-raw.json",
+    "response_id": "chatcmpl-22f6b269b0394b859c519ad3",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3040,
+      "completion_tokens": 510,
+      "total_tokens": 3550,
+      "prompt_tokens_details": {
+        "cached_tokens": 3035
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-02-2-b091b7a80305669c-raw.json",
+    "response_id": "chatcmpl-f3488c0e0a96453a8fc0620b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3040,
+      "completion_tokens": 496,
+      "total_tokens": 3536,
+      "prompt_tokens_details": {
+        "cached_tokens": 3039
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-03-0-da00c9a30e913f40-raw.json",
+    "response_id": "chatcmpl-a98e4ae3228f43c9b60b0a9b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2831,
+      "completion_tokens": 675,
+      "total_tokens": 3506,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-03-0-raw.json",
+    "response_id": "chatcmpl-f768e247661b4931a4ab5647",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2831,
+      "completion_tokens": 661,
+      "total_tokens": 3492,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-04-0-9877834b041e3208-raw.json",
+    "response_id": "chatcmpl-6332a3df280f43a8af2c8310",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3004,
+      "completion_tokens": 681,
+      "total_tokens": 3685,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-04-0-raw.json",
+    "response_id": "chatcmpl-fbe5d564a5aa477ba87044d9",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3004,
+      "completion_tokens": 789,
+      "total_tokens": 3793,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-05-0-deb2f06217b595c4-raw.json",
+    "response_id": "chatcmpl-ea5432f9ed064a09bfb06a19",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2956,
+      "completion_tokens": 710,
+      "total_tokens": 3666,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-05-0-raw.json",
+    "response_id": "chatcmpl-a993db093de142a9afdde360",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2956,
+      "completion_tokens": 804,
+      "total_tokens": 3760,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-06-0-6037882d1246f64d-raw.json",
+    "response_id": "chatcmpl-bd2f64d34d154bbf87d3eaa1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1735,
+      "completion_tokens": 702,
+      "total_tokens": 2437,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-06-0-raw.json",
+    "response_id": "chatcmpl-1f91909ed48748368f6142e0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1735,
+      "completion_tokens": 694,
+      "total_tokens": 2429,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-07-0-898e15d55d078011-raw.json",
+    "response_id": "chatcmpl-345e5950515e4ddea6a36c3e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1815,
+      "completion_tokens": 709,
+      "total_tokens": 2524,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-07-0-raw.json",
+    "response_id": "chatcmpl-5ae1cc0ac9d041728f2422ed",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1815,
+      "completion_tokens": 773,
+      "total_tokens": 2588,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-07-1-1fd650259e4d3954-raw.json",
+    "response_id": "chatcmpl-0044ee0a530c4e4aab82b61e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1815,
+      "completion_tokens": 641,
+      "total_tokens": 2456,
+      "prompt_tokens_details": {
+        "cached_tokens": 1810
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-07-2-3df6d19a6fb6e519-raw.json",
+    "response_id": "chatcmpl-d9c87bb187054e9c94421cea",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1815,
+      "completion_tokens": 710,
+      "total_tokens": 2525,
+      "prompt_tokens_details": {
+        "cached_tokens": 1814
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-08-0-874e1c7bc5368330-raw.json",
+    "response_id": "chatcmpl-c6f423d7d210400e9e6fce5e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1734,
+      "completion_tokens": 801,
+      "total_tokens": 2535,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-08-0-raw.json",
+    "response_id": "chatcmpl-421a86c6a5ec478a9bb4e1ee",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1734,
+      "completion_tokens": 893,
+      "total_tokens": 2627,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-09-0-21a3f90870e1e7f0-raw.json",
+    "response_id": "chatcmpl-323ed07d992e439dab939bd8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 1051,
+      "total_tokens": 2788,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-09-0-raw.json",
+    "response_id": "chatcmpl-7eda9c5fb9e541f9a3536fd0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 1053,
+      "total_tokens": 2790,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-09-1-a00cc8a171be3ac2-raw.json",
+    "response_id": "chatcmpl-8f2a7260a3014395840a8c81",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 945,
+      "total_tokens": 2682,
+      "prompt_tokens_details": {
+        "cached_tokens": 1732
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-09-1-raw.json",
+    "response_id": "chatcmpl-f25e02f2c3ab46f08759f9b4",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 843,
+      "total_tokens": 2580,
+      "prompt_tokens_details": {
+        "cached_tokens": 1732
+      }
+    }
+  },
+  {
+    "path": "data/teacher/eval-todq-09-2-5f205fe3bc8a3d97-raw.json",
+    "response_id": "chatcmpl-5caaf931374f489493a4fa39",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 1063,
+      "total_tokens": 2800,
+      "prompt_tokens_details": {
+        "cached_tokens": 1736
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-00-0-8db287581360f80e-raw.json",
+    "response_id": "chatcmpl-a8ffd3f067ed4496826cc551",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2802,
+      "completion_tokens": 4870,
+      "total_tokens": 7672,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-00-1-bad2fd006e73a383-raw.json",
+    "response_id": "chatcmpl-aa11fbcc876f4f319180e60d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2777,
+      "completion_tokens": 1923,
+      "total_tokens": 4700,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-00-2-66409d74528dec50-raw.json",
+    "response_id": "chatcmpl-37e9cc2a49da4ec3b24eea8a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2764,
+      "completion_tokens": 521,
+      "total_tokens": 3285,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-01-0-1954a04507c984b5-raw.json",
+    "response_id": "chatcmpl-1db72a35bacf427c86d461fb",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2609,
+      "completion_tokens": 3851,
+      "total_tokens": 6460,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-02-0-c063fbc7d40383a5-raw.json",
+    "response_id": "chatcmpl-d33e97c46f6842cfaf9a1f77",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2733,
+      "completion_tokens": 3945,
+      "total_tokens": 6678,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-02-1-0482926ee3860d39-raw.json",
+    "response_id": "chatcmpl-c7a750954f514c14905c4b70",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2695,
+      "completion_tokens": 470,
+      "total_tokens": 3165,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-03-0-56c101e807ee717f-raw.json",
+    "response_id": "chatcmpl-6bdfa24ae6554b3eac077c40",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2963,
+      "completion_tokens": 4286,
+      "total_tokens": 7249,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-03-1-47d5098da7e4221b-raw.json",
+    "response_id": "chatcmpl-e06cdd09fa1944ef9ce00b49",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2936,
+      "completion_tokens": 1631,
+      "total_tokens": 4567,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-04-0-da35b9e27d72e24e-raw.json",
+    "response_id": "chatcmpl-eabdcaa9b4764b0ba1128325",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2713,
+      "completion_tokens": 3262,
+      "total_tokens": 5975,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-04-1-46d31deeda25e18f-raw.json",
+    "response_id": "chatcmpl-c515d55074bd454e943dc374",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2673,
+      "completion_tokens": 246,
+      "total_tokens": 2919,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-05-0-497fa69ca62058db-raw.json",
+    "response_id": "chatcmpl-52fd93ec03e647c9bec22917",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2795,
+      "completion_tokens": 4374,
+      "total_tokens": 7169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-05-1-3ab0ec45fc8ec9b2-raw.json",
+    "response_id": "chatcmpl-309a73109d8042678c5b236c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2762,
+      "completion_tokens": 1258,
+      "total_tokens": 4020,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-06-0-d9213581a6db2cb4-raw.json",
+    "response_id": "chatcmpl-b4e6e84bd3624b55a11e3f5f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3133,
+      "completion_tokens": 3360,
+      "total_tokens": 6493,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-06-1-1fd942fcef9fdf15-raw.json",
+    "response_id": "chatcmpl-87b1e7b3cada4a8a96ac95ad",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3125,
+      "completion_tokens": 3350,
+      "total_tokens": 6475,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-06-2-c746ab0014bebbac-raw.json",
+    "response_id": "chatcmpl-3c9884e1155445f1ba50f09b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3099,
+      "completion_tokens": 799,
+      "total_tokens": 3898,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-06-3-09f9a1cbcefeff48-raw.json",
+    "response_id": "chatcmpl-7be3c179725e412987783ba1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3095,
+      "completion_tokens": 466,
+      "total_tokens": 3561,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-07-0-6196f9edbe307a45-raw.json",
+    "response_id": "chatcmpl-af950d76348b41dbab27e98e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2840,
+      "completion_tokens": 3780,
+      "total_tokens": 6620,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-07-1-7ca53780e6f69554-raw.json",
+    "response_id": "chatcmpl-e2f2c0ffe79d44b697bec336",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2807,
+      "completion_tokens": 853,
+      "total_tokens": 3660,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-08-0-fa9bfb50f076fe81-raw.json",
+    "response_id": "chatcmpl-961003577aed491db562fbd1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2125,
+      "completion_tokens": 4187,
+      "total_tokens": 6312,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-08-1-2d00a1e26c47fbf2-raw.json",
+    "response_id": "chatcmpl-2a7a37ea30ee4b57878adf5b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2091,
+      "completion_tokens": 1183,
+      "total_tokens": 3274,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-08-2-8dd81adb766d3e40-raw.json",
+    "response_id": "chatcmpl-f2a8059b6cea4bf6ad887d63",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2085,
+      "completion_tokens": 383,
+      "total_tokens": 2468,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-09-0-e7e942ae22901d37-raw.json",
+    "response_id": "chatcmpl-52b86d8e79384222834f22cb",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3001,
+      "completion_tokens": 4214,
+      "total_tokens": 7215,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-Phandalin-09-1-752630243083ffc9-raw.json",
+    "response_id": "chatcmpl-0df94967044742909d4978ae",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2978,
+      "completion_tokens": 1881,
+      "total_tokens": 4859,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-00-0-3547736a7ac6b847-raw.json",
+    "response_id": "chatcmpl-b25497d3073840d39eb87300",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3592,
+      "completion_tokens": 3825,
+      "total_tokens": 7417,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-00-1-a7286fcaf5e048e5-raw.json",
+    "response_id": "chatcmpl-fda636f6015246b7b3c107ff",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3552,
+      "completion_tokens": 450,
+      "total_tokens": 4002,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-01-0-aead1fcbb978b425-raw.json",
+    "response_id": "chatcmpl-21771911c37f4801b598f6bd",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3666,
+      "completion_tokens": 4054,
+      "total_tokens": 7720,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-01-1-8f435537d40d6c64-raw.json",
+    "response_id": "chatcmpl-1bc0bbbe886549c08e9ca2b6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3626,
+      "completion_tokens": 353,
+      "total_tokens": 3979,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-02-0-6a5ffe806af3b2ee-raw.json",
+    "response_id": "chatcmpl-82aba5161bc8424d9ef51f68",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3630,
+      "completion_tokens": 3599,
+      "total_tokens": 7229,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-02-1-75e83128f67f9f88-raw.json",
+    "response_id": "chatcmpl-c01e5141767046c4b73d1011",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3593,
+      "completion_tokens": 688,
+      "total_tokens": 4281,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-03-0-81207c3a39348570-raw.json",
+    "response_id": "chatcmpl-eb894bdfaff34e39af3bb005",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3471,
+      "completion_tokens": 4251,
+      "total_tokens": 7722,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-03-1-4f9a58046b7a873a-raw.json",
+    "response_id": "chatcmpl-233dba6d77b647318ebc2590",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3434,
+      "completion_tokens": 775,
+      "total_tokens": 4209,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-04-0-f4ba45ec8ff359e0-raw.json",
+    "response_id": "chatcmpl-bbfb439658c540d3b24d20e7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3615,
+      "completion_tokens": 3946,
+      "total_tokens": 7561,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-05-0-ed911d4964d28898-raw.json",
+    "response_id": "chatcmpl-ae841e1e4a8f4b48875bd077",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3600,
+      "completion_tokens": 3959,
+      "total_tokens": 7559,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-06-0-905df93aeadb6ab3-raw.json",
+    "response_id": "chatcmpl-eda4a72548814d6cbe0f3338",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3485,
+      "completion_tokens": 4878,
+      "total_tokens": 8363,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-06-1-f841c936f9de3044-raw.json",
+    "response_id": "chatcmpl-92004c9bef044dcc937dd6b5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3445,
+      "completion_tokens": 382,
+      "total_tokens": 3827,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-07-0-0c7f09815644d4d2-raw.json",
+    "response_id": "chatcmpl-c34bd3ae4c09480f8d5d8384",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3625,
+      "completion_tokens": 4199,
+      "total_tokens": 7824,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-08-0-e5b060d87445c925-raw.json",
+    "response_id": "chatcmpl-4a0bfc101dab4911ba31b119",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3647,
+      "completion_tokens": 3671,
+      "total_tokens": 7318,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-08-1-5f9007010b8d2b5c-raw.json",
+    "response_id": "chatcmpl-f3f16307ed3140b7aeecf2b8",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3610,
+      "completion_tokens": 761,
+      "total_tokens": 4371,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-curse-of-strahd-09-0-2f7864301fdb6935-raw.json",
+    "response_id": "chatcmpl-62f2319474c14dca8dfcb1f1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3539,
+      "completion_tokens": 4122,
+      "total_tokens": 7661,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-00-0-dac0ac27601727fa-raw.json",
+    "response_id": "chatcmpl-77962bc9c31c4eef9f5c37ab",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2919,
+      "completion_tokens": 3611,
+      "total_tokens": 6530,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-00-1-ce2a17d74f6327fd-raw.json",
+    "response_id": "chatcmpl-c77df82ccdc74e3facc7d90b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2919,
+      "completion_tokens": 3962,
+      "total_tokens": 6881,
+      "prompt_tokens_details": {
+        "cached_tokens": 2914
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-01-0-53606be7a1ad7dcb-raw.json",
+    "response_id": "chatcmpl-463522dce122455698e14e62",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2719,
+      "completion_tokens": 3787,
+      "total_tokens": 6506,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-01-1-a114f22efc38e813-raw.json",
+    "response_id": "chatcmpl-0a53fb4a5b1541b7b0eba169",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2719,
+      "completion_tokens": 3886,
+      "total_tokens": 6605,
+      "prompt_tokens_details": {
+        "cached_tokens": 2714
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-02-0-142b6941dcd400fa-raw.json",
+    "response_id": "chatcmpl-65e6f4a2a480439d8b5def9e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2895,
+      "completion_tokens": 3455,
+      "total_tokens": 6350,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-02-1-fe729b5e281ebd55-raw.json",
+    "response_id": "chatcmpl-6f5d8628eef04afda717b784",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2895,
+      "completion_tokens": 3277,
+      "total_tokens": 6172,
+      "prompt_tokens_details": {
+        "cached_tokens": 2890
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-03-0-240bb88c59fa0bf7-raw.json",
+    "response_id": "chatcmpl-870e5286562c40ceadb5c690",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2844,
+      "completion_tokens": 3198,
+      "total_tokens": 6042,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-03-1-ffb46ded63dda7b9-raw.json",
+    "response_id": "chatcmpl-95bbd61c753a4b1cb8085925",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2844,
+      "completion_tokens": 4327,
+      "total_tokens": 7171,
+      "prompt_tokens_details": {
+        "cached_tokens": 2839
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-04-0-d0510180c08bfb9a-raw.json",
+    "response_id": "chatcmpl-9bc1ae4ff164444a9e0a19ab",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2741,
+      "completion_tokens": 4294,
+      "total_tokens": 7035,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-04-1-0c212688d4625746-raw.json",
+    "response_id": "chatcmpl-c1f68c17bf2d4f1bba356928",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2741,
+      "completion_tokens": 4138,
+      "total_tokens": 6879,
+      "prompt_tokens_details": {
+        "cached_tokens": 2736
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-04-2-17d02b0e94466715-raw.json",
+    "response_id": "chatcmpl-a9e168805f7040d88065cff7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2702,
+      "completion_tokens": 356,
+      "total_tokens": 3058,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-05-0-856ac8738f3c23cf-raw.json",
+    "response_id": "chatcmpl-f8b535dbca5b418da1de4662",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2790,
+      "completion_tokens": 3645,
+      "total_tokens": 6435,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-06-0-3815838fbd8f256c-raw.json",
+    "response_id": "chatcmpl-704c2d340cb84f61a7f4403c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3005,
+      "completion_tokens": 4777,
+      "total_tokens": 7782,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-06-1-bdbac1961a18e67e-raw.json",
+    "response_id": "chatcmpl-1dd2fb09663241d7b6238e76",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2971,
+      "completion_tokens": 860,
+      "total_tokens": 3831,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-07-0-1c091a9c496800b8-raw.json",
+    "response_id": "chatcmpl-b5ac1ed497904046bd92e5c6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2798,
+      "completion_tokens": 4243,
+      "total_tokens": 7041,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-07-1-a58cfe7361e9a989-raw.json",
+    "response_id": "chatcmpl-f3a6f2f9132b4bdeb8d8655d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2761,
+      "completion_tokens": 975,
+      "total_tokens": 3736,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-08-0-bd89e75556d3a86e-raw.json",
+    "response_id": "chatcmpl-7c1fff56668f48daaf72f24a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2794,
+      "completion_tokens": 3706,
+      "total_tokens": 6500,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-08-1-3c731167e518a96f-raw.json",
+    "response_id": "chatcmpl-2aff4c469ee543679f12b490",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2767,
+      "completion_tokens": 1561,
+      "total_tokens": 4328,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-08-2-7fa64e4b7f6495b4-raw.json",
+    "response_id": "chatcmpl-5406b357344a496c8bf55118",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2764,
+      "completion_tokens": 1128,
+      "total_tokens": 3892,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-drow-empire-09-0-0f48663a39598e1f-raw.json",
+    "response_id": "chatcmpl-4432e1f9f0d74719aaa4f2d5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2854,
+      "completion_tokens": 3689,
+      "total_tokens": 6543,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-00-0-fec2419b3987f4d3-raw.json",
+    "response_id": "chatcmpl-15b229c0b89a476fbe467a28",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3999,
+      "completion_tokens": 3926,
+      "total_tokens": 7925,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-00-1-471b692b410ea2f0-raw.json",
+    "response_id": "chatcmpl-c72b80206fc24ea18c3a42ce",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3959,
+      "completion_tokens": 385,
+      "total_tokens": 4344,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-01-0-dbaafe2437b5bb32-raw.json",
+    "response_id": "chatcmpl-3b836cb1085f4c6895ad8894",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3151,
+      "completion_tokens": 3845,
+      "total_tokens": 6996,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-02-0-bbc078acae74d6f5-raw.json",
+    "response_id": "chatcmpl-7f504ba40391490a97df08ef",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3084,
+      "completion_tokens": 3639,
+      "total_tokens": 6723,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-02-1-7f4900cebcd082c3-raw.json",
+    "response_id": "chatcmpl-7c5ec49374f04885b14a459c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3048,
+      "completion_tokens": 716,
+      "total_tokens": 3764,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-03-0-b782b1e88941b412-raw.json",
+    "response_id": "chatcmpl-3dbc45d0e794438a8f52309c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 4029,
+      "completion_tokens": 4184,
+      "total_tokens": 8213,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-03-1-6e9cb6814307fc9c-raw.json",
+    "response_id": "chatcmpl-ac0137ec8c3845feb06b15d6",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 4003,
+      "completion_tokens": 1397,
+      "total_tokens": 5400,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-03-2-dde08136b0d99c73-raw.json",
+    "response_id": "chatcmpl-4cdfa27766e04d06841d9622",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3991,
+      "completion_tokens": 541,
+      "total_tokens": 4532,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-03-3-fe7267bcc55d678f-raw.json",
+    "response_id": "chatcmpl-e209349ec2824bf7a7aa2150",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3991,
+      "completion_tokens": 498,
+      "total_tokens": 4489,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-04-0-19d17b1d13da8c0d-raw.json",
+    "response_id": "chatcmpl-2e88aba052c143bcb22e156d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3020,
+      "completion_tokens": 3432,
+      "total_tokens": 6452,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-04-1-81890a769d6c461c-raw.json",
+    "response_id": "chatcmpl-4b9afd768ab642a9bda90385",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2981,
+      "completion_tokens": 407,
+      "total_tokens": 3388,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-05-0-8008b31ff542a153-raw.json",
+    "response_id": "chatcmpl-4021c1fc264b42c682373f4e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3201,
+      "completion_tokens": 4286,
+      "total_tokens": 7487,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-06-0-c27913e899d7f837-raw.json",
+    "response_id": "chatcmpl-79e33749b58b444fa8caa50b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 4168,
+      "completion_tokens": 3832,
+      "total_tokens": 8000,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-06-1-2f54a9892951f907-raw.json",
+    "response_id": "chatcmpl-a00391780e0041299d8de393",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 4151,
+      "completion_tokens": 2268,
+      "total_tokens": 6419,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-07-0-b7bf63c6f0007eea-raw.json",
+    "response_id": "chatcmpl-71065285bc0749deb6e11949",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3536,
+      "completion_tokens": 3719,
+      "total_tokens": 7255,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-08-0-b1ec605c6e1c19d5-raw.json",
+    "response_id": "chatcmpl-9886d19841e34837919a729e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3155,
+      "completion_tokens": 4052,
+      "total_tokens": 7207,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-08-1-225652d5280c9ad7-raw.json",
+    "response_id": "chatcmpl-25ecda9916694857b8d966bd",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3117,
+      "completion_tokens": 503,
+      "total_tokens": 3620,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-09-0-b8f6410208f114e3-raw.json",
+    "response_id": "chatcmpl-1a742fb4cc644fe6882fc384",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2724,
+      "completion_tokens": 4137,
+      "total_tokens": 6861,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-out-of-the-abyss-09-1-dac20ae50ffe2002-raw.json",
+    "response_id": "chatcmpl-ca29da2f7ab742f8a6f5851b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2689,
+      "completion_tokens": 756,
+      "total_tokens": 3445,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-00-0-11cdd58bfa3cbe60-raw.json",
+    "response_id": "chatcmpl-0a539ea7c0ed4b45aa673454",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2807,
+      "completion_tokens": 4749,
+      "total_tokens": 7556,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-00-1-bae2008d765d3245-raw.json",
+    "response_id": "chatcmpl-9c483138789d4b3587adc401",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2779,
+      "completion_tokens": 1516,
+      "total_tokens": 4295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-01-0-eabb5af53450bf7c-raw.json",
+    "response_id": "chatcmpl-7295b397177045628aae3170",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3398,
+      "completion_tokens": 3867,
+      "total_tokens": 7265,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-01-1-e9b6ba218cfc5a2a-raw.json",
+    "response_id": "chatcmpl-3231425a63814137b45ec3f0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3363,
+      "completion_tokens": 901,
+      "total_tokens": 4264,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-02-0-60be710b7a491f67-raw.json",
+    "response_id": "chatcmpl-72fa2dbec169491db6e71048",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2627,
+      "completion_tokens": 3657,
+      "total_tokens": 6284,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-02-1-620adac8f3997c7c-raw.json",
+    "response_id": "chatcmpl-70217bd33f4244f88a32c73d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2589,
+      "completion_tokens": 453,
+      "total_tokens": 3042,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-02-2-c918dc8d12236010-raw.json",
+    "response_id": "chatcmpl-2fcfdc56081e457dbac569ec",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2589,
+      "completion_tokens": 497,
+      "total_tokens": 3086,
+      "prompt_tokens_details": {
+        "cached_tokens": 2584
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-03-0-edf0c511038973c1-raw.json",
+    "response_id": "chatcmpl-c03e1a7c712d47ac98270339",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2913,
+      "completion_tokens": 4130,
+      "total_tokens": 7043,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-03-1-552f8b6037701c29-raw.json",
+    "response_id": "chatcmpl-45ea77dc8c1c4380a095d919",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2913,
+      "completion_tokens": 4165,
+      "total_tokens": 7078,
+      "prompt_tokens_details": {
+        "cached_tokens": 2908
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-03-2-24bc4fa528b81371-raw.json",
+    "response_id": "chatcmpl-4f7d7fad0d824b499eb0a25f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2884,
+      "completion_tokens": 1553,
+      "total_tokens": 4437,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-03-2-a25f3176527a255d-raw.json",
+    "response_id": "chatcmpl-dfb6c18a6878413da74c2602",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2879,
+      "completion_tokens": 979,
+      "total_tokens": 3858,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-04-0-ec5f7ea93383b940-raw.json",
+    "response_id": "chatcmpl-ec85c1e2a4564cd5b7b787e1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3690,
+      "completion_tokens": 4143,
+      "total_tokens": 7833,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-04-1-d1f45a2bf23f3909-raw.json",
+    "response_id": "chatcmpl-a3d0c35945874cb58c624954",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3663,
+      "completion_tokens": 1179,
+      "total_tokens": 4842,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-05-0-4cf49a828199c507-raw.json",
+    "response_id": "chatcmpl-a0732789e23b4cf4b622aab7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2821,
+      "completion_tokens": 3556,
+      "total_tokens": 6377,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-05-1-10850cd44d836b76-raw.json",
+    "response_id": "chatcmpl-9751c837af8947d99de762e0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2821,
+      "completion_tokens": 3946,
+      "total_tokens": 6767,
+      "prompt_tokens_details": {
+        "cached_tokens": 2816
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-05-2-08866720d43c1405-raw.json",
+    "response_id": "chatcmpl-5916565bc65440a189b971ed",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2821,
+      "completion_tokens": 4297,
+      "total_tokens": 7118,
+      "prompt_tokens_details": {
+        "cached_tokens": 2820
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-05-3-c224e785c0f2b748-raw.json",
+    "response_id": "chatcmpl-426555f559c64228bfc85f36",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2789,
+      "completion_tokens": 1281,
+      "total_tokens": 4070,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-05-4-05649192ee45e9d7-raw.json",
+    "response_id": "chatcmpl-31b7a9a12b4446c8b5f2bca0",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2786,
+      "completion_tokens": 950,
+      "total_tokens": 3736,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-06-0-8545b0fd58736d0f-raw.json",
+    "response_id": "chatcmpl-c5611a7b3d9a4e88a1a580dc",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3182,
+      "completion_tokens": 4425,
+      "total_tokens": 7607,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-06-1-b07ebc6e9c85e9c6-raw.json",
+    "response_id": "chatcmpl-dca46e9d459e46b18aa62c4d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3148,
+      "completion_tokens": 843,
+      "total_tokens": 3991,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-07-0-604633be1c0901d8-raw.json",
+    "response_id": "chatcmpl-9b93d3e51e5e461182b43d69",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3897,
+      "completion_tokens": 4286,
+      "total_tokens": 8183,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-07-1-cbe96ad6dba1fc08-raw.json",
+    "response_id": "chatcmpl-bc3dec72527049e299f8cb56",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3860,
+      "completion_tokens": 606,
+      "total_tokens": 4466,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-07-2-a521dec38c00d65b-raw.json",
+    "response_id": "chatcmpl-edf000cb67e94e97a62d51fc",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3857,
+      "completion_tokens": 288,
+      "total_tokens": 4145,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-07-3-963ba238a3fd075f-raw.json",
+    "response_id": "chatcmpl-041aebf3901640b8b5509ac2",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3857,
+      "completion_tokens": 287,
+      "total_tokens": 4144,
+      "prompt_tokens_details": {
+        "cached_tokens": 3852
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-07-4-a7374e2eebc06839-raw.json",
+    "response_id": "chatcmpl-23b13985b321400a9e9bbbb7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3857,
+      "completion_tokens": 364,
+      "total_tokens": 4221,
+      "prompt_tokens_details": {
+        "cached_tokens": 3856
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-08-0-ecf77af15580ba7a-raw.json",
+    "response_id": "chatcmpl-c1d42e11e15041c58d40bf4c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2986,
+      "completion_tokens": 4130,
+      "total_tokens": 7116,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-08-1-7edf23cbd4fde6cc-raw.json",
+    "response_id": "chatcmpl-d4ca9b7c6cb045619a72760f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2963,
+      "completion_tokens": 2209,
+      "total_tokens": 5172,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-08-2-9744f93e3eda4a5f-raw.json",
+    "response_id": "chatcmpl-966d7f4c02694464b4cf4ad1",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2947,
+      "completion_tokens": 394,
+      "total_tokens": 3341,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-stormgiants-09-0-8beb2d733ab85284-raw.json",
+    "response_id": "chatcmpl-293231f2cdba466fa7ba8380",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3182,
+      "completion_tokens": 4212,
+      "total_tokens": 7394,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-00-0-2fd170fb89c27677-raw.json",
+    "response_id": "chatcmpl-5cb5143c1dc541ad8afeaebc",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3032,
+      "completion_tokens": 3503,
+      "total_tokens": 6535,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-00-1-183271f36e3e7193-raw.json",
+    "response_id": "chatcmpl-bd46f0bd6ee845e3b92a7e38",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3032,
+      "completion_tokens": 3847,
+      "total_tokens": 6879,
+      "prompt_tokens_details": {
+        "cached_tokens": 3027
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-00-2-cf68afb37bf37307-raw.json",
+    "response_id": "chatcmpl-2b165dc2dd82429c8d7cb58e",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2997,
+      "completion_tokens": 842,
+      "total_tokens": 3839,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-01-0-c2645836d97f99fd-raw.json",
+    "response_id": "chatcmpl-ad8f570d52f749fd924ce1f2",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2595,
+      "completion_tokens": 3128,
+      "total_tokens": 5723,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-01-1-2b9ac1d4950bb1f7-raw.json",
+    "response_id": "chatcmpl-13aa9d96bf504f79871fbbe5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2595,
+      "completion_tokens": 4072,
+      "total_tokens": 6667,
+      "prompt_tokens_details": {
+        "cached_tokens": 2590
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-01-2-a4bbf941c1fa72fd-raw.json",
+    "response_id": "chatcmpl-695ca27f9545468c80846860",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2571,
+      "completion_tokens": 1745,
+      "total_tokens": 4316,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-02-0-0314b0559d2ba118-raw.json",
+    "response_id": "chatcmpl-81a0a8c9362e4160a136f06b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3077,
+      "completion_tokens": 3792,
+      "total_tokens": 6869,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-02-1-94e477f26f7a5998-raw.json",
+    "response_id": "chatcmpl-bf48228a1a3a4cd488b8cb57",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3038,
+      "completion_tokens": 432,
+      "total_tokens": 3470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-03-0-63c902ea5a9c1c74-raw.json",
+    "response_id": "chatcmpl-0cdcc8b09f3d44ac83cf729c",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2868,
+      "completion_tokens": 3054,
+      "total_tokens": 5922,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-03-1-3a0eb6f4ed9ddd13-raw.json",
+    "response_id": "chatcmpl-b03e4bcbbe354efea3698460",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2830,
+      "completion_tokens": 499,
+      "total_tokens": 3329,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-04-0-ff67735f2b049efd-raw.json",
+    "response_id": "chatcmpl-090ce1525a1641a3b525bcc2",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3041,
+      "completion_tokens": 3887,
+      "total_tokens": 6928,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-04-1-7020f8c12bc82ab8-raw.json",
+    "response_id": "chatcmpl-042e99a29e1043e1a649596a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 3011,
+      "completion_tokens": 1243,
+      "total_tokens": 4254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-0-32df86f6477efb7a-raw.json",
+    "response_id": "chatcmpl-80c5544bfa0a44aca3c3afe7",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2993,
+      "completion_tokens": 3880,
+      "total_tokens": 6873,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-1-2397febf8a7d8fb4-raw.json",
+    "response_id": "chatcmpl-cb5f5021952741868cf5ec4b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2961,
+      "completion_tokens": 868,
+      "total_tokens": 3829,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-1-900d280509c1664e-raw.json",
+    "response_id": "chatcmpl-a09d0a2edda44b149e65ab58",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2969,
+      "completion_tokens": 1817,
+      "total_tokens": 4786,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-2-ecdac952947356c5-raw.json",
+    "response_id": "chatcmpl-034c174ada17490a921f8822",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2954,
+      "completion_tokens": 365,
+      "total_tokens": 3319,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-3-86add6bd6d43080b-raw.json",
+    "response_id": "chatcmpl-bec15e0249944684bb643c45",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2954,
+      "completion_tokens": 381,
+      "total_tokens": 3335,
+      "prompt_tokens_details": {
+        "cached_tokens": 2949
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-05-4-f8c3712544aa8e9c-raw.json",
+    "response_id": "chatcmpl-1a3e109d37924a1b896450e2",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 2954,
+      "completion_tokens": 361,
+      "total_tokens": 3315,
+      "prompt_tokens_details": {
+        "cached_tokens": 2953
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-06-0-16e581943cf121b2-raw.json",
+    "response_id": "chatcmpl-5d4f865c14b44907863ad930",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1770,
+      "completion_tokens": 2759,
+      "total_tokens": 4529,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-06-1-27524101b2ab8ae7-raw.json",
+    "response_id": "chatcmpl-60d6e12deec944f986412137",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 1100,
+      "total_tokens": 2832,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-06-1-361c3eca243b29f3-raw.json",
+    "response_id": "chatcmpl-2afda99969d7480ab3f2c795",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1747,
+      "completion_tokens": 1757,
+      "total_tokens": 3504,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-06-2-e0b2f0632688d955-raw.json",
+    "response_id": "chatcmpl-4915710e489243c38cdbf18a",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 400,
+      "total_tokens": 2132,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-07-0-12a166c97368722d-raw.json",
+    "response_id": "chatcmpl-bf060d39246f4d67a143c8c5",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1850,
+      "completion_tokens": 3765,
+      "total_tokens": 5615,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-07-1-d89580548e807a3e-raw.json",
+    "response_id": "chatcmpl-73bd8b76f99945568497fb17",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1850,
+      "completion_tokens": 3892,
+      "total_tokens": 5742,
+      "prompt_tokens_details": {
+        "cached_tokens": 1845
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-08-0-f553dfeae95c0db4-raw.json",
+    "response_id": "chatcmpl-65256bab006e4dfcbf65634d",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1767,
+      "completion_tokens": 3329,
+      "total_tokens": 5096,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-09-0-26a6b4abc67d2a38-raw.json",
+    "response_id": "chatcmpl-ded5acbe12494370a8794184",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1770,
+      "completion_tokens": 3228,
+      "total_tokens": 4998,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-09-1-7b50a1fd052c2a48-raw.json",
+    "response_id": "chatcmpl-ceef957b4bbc4b91b2d56a1b",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1770,
+      "completion_tokens": 2443,
+      "total_tokens": 4213,
+      "prompt_tokens_details": {
+        "cached_tokens": 1765
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-09-2-7afd6bbfd2c24069-raw.json",
+    "response_id": "chatcmpl-95cb7256afe343cb8781287f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1770,
+      "completion_tokens": 2885,
+      "total_tokens": 4655,
+      "prompt_tokens_details": {
+        "cached_tokens": 1769
+      }
+    }
+  },
+  {
+    "path": "data/teacher/train-todq-09-3-6c1afc4f3135f7ff-raw.json",
+    "response_id": "chatcmpl-adbf553c6e6044c3b8fc351f",
+    "category": "generation",
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 483,
+      "total_tokens": 2215,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-00-7dd11266a6882595-raw.json",
+    "response_id": "chatcmpl-2a70c7f057104604b97bed0f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1211,
+      "completion_tokens": 192,
+      "total_tokens": 1403,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-01-66162b7c3f7e50f1-raw.json",
+    "response_id": "chatcmpl-230af63cd6774d6da80ae42d",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 871,
+      "completion_tokens": 175,
+      "total_tokens": 1046,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-02-2f1714dfb7accd8e-raw.json",
+    "response_id": "chatcmpl-bcd1c3dcbe0a41afaf8b0db1",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1125,
+      "completion_tokens": 232,
+      "total_tokens": 1357,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-03-43688bbc9d430da5-raw.json",
+    "response_id": "chatcmpl-a609e3769a79416bb5d8cbe6",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 578,
+      "completion_tokens": 100,
+      "total_tokens": 678,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-04-afb6a8e6b70a7142-raw.json",
+    "response_id": "chatcmpl-bdb8fba5bb814fa88330fb8c",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1131,
+      "completion_tokens": 192,
+      "total_tokens": 1323,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-05-b731aec021546c77-raw.json",
+    "response_id": "chatcmpl-b7b011053be04ba0a183d853",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1181,
+      "completion_tokens": 238,
+      "total_tokens": 1419,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-06-a3ed9c233a1a6039-raw.json",
+    "response_id": "chatcmpl-2104e3f4b3fd499ab47c802a",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1252,
+      "completion_tokens": 267,
+      "total_tokens": 1519,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-07-63cfebe9ddfe5836-raw.json",
+    "response_id": "chatcmpl-077f83ebe9cd48d9a62b4b78",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1055,
+      "completion_tokens": 235,
+      "total_tokens": 1290,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-08-bede80be1a2b8172-raw.json",
+    "response_id": "chatcmpl-6cf59b9b0eef4d2081876aeb",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1242,
+      "completion_tokens": 300,
+      "total_tokens": 1542,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-Phandalin-09-a74056cb99d5d98b-raw.json",
+    "response_id": "chatcmpl-48d8b70054b141549744f344",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1653,
+      "completion_tokens": 256,
+      "total_tokens": 1909,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-00-bdf798a9ef858e7f-raw.json",
+    "response_id": "chatcmpl-94c5146fa79546aa9ce32ebe",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1316,
+      "completion_tokens": 235,
+      "total_tokens": 1551,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-01-78b4725116963f32-raw.json",
+    "response_id": "chatcmpl-7a3364619a3746f58cd37410",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1211,
+      "completion_tokens": 165,
+      "total_tokens": 1376,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-02-816b25bf36faaac1-raw.json",
+    "response_id": "chatcmpl-7bce5c71834c4404aa3bcd9f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1103,
+      "completion_tokens": 163,
+      "total_tokens": 1266,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-03-692fc0048ac7b8ec-raw.json",
+    "response_id": "chatcmpl-aed4630e4c5c41e5a1e61e0c",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 996,
+      "completion_tokens": 183,
+      "total_tokens": 1179,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-04-15784c9f6d163e6e-raw.json",
+    "response_id": "chatcmpl-b9ba19ef165a4f40bbf35c53",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1315,
+      "completion_tokens": 271,
+      "total_tokens": 1586,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-05-3eeec006e055bd6f-raw.json",
+    "response_id": "chatcmpl-24fffe05318a4c97bc624e98",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1493,
+      "completion_tokens": 215,
+      "total_tokens": 1708,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-06-2b8fc6cb3eca2333-raw.json",
+    "response_id": "chatcmpl-41871da6c397487f84c09499",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1380,
+      "completion_tokens": 312,
+      "total_tokens": 1692,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-07-bbd29ace5153cf7e-raw.json",
+    "response_id": "chatcmpl-5d872f7b8b434aa49c2a4f82",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1331,
+      "completion_tokens": 329,
+      "total_tokens": 1660,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-08-16991c6bfa922033-raw.json",
+    "response_id": "chatcmpl-30267f388c81406bab7c40e8",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1026,
+      "completion_tokens": 201,
+      "total_tokens": 1227,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-curse-of-strahd-09-d5bf9ba0841678b4-raw.json",
+    "response_id": "chatcmpl-8186341ece26428591eff732",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1177,
+      "completion_tokens": 238,
+      "total_tokens": 1415,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-00-1277dc1143c3f931-raw.json",
+    "response_id": "chatcmpl-2902087217fb43c99f4c6485",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1554,
+      "completion_tokens": 176,
+      "total_tokens": 1730,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-01-7380318c39b5fa37-raw.json",
+    "response_id": "chatcmpl-1e00e80654bf4c6998759007",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 170,
+      "total_tokens": 1289,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-02-b283568f0a6a712c-raw.json",
+    "response_id": "chatcmpl-64daf7899f744894b8d3f0f3",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1269,
+      "completion_tokens": 192,
+      "total_tokens": 1461,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-03-78b1cd8099b06f0e-raw.json",
+    "response_id": "chatcmpl-489f4e4ce03245f0841adf46",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1047,
+      "completion_tokens": 155,
+      "total_tokens": 1202,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-04-df962a72388e3647-raw.json",
+    "response_id": "chatcmpl-29ca3af9ecd548dbb0ef0dbc",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1825,
+      "completion_tokens": 201,
+      "total_tokens": 2026,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-05-9d8ddcc7c00037b4-raw.json",
+    "response_id": "chatcmpl-a30351a3e63a4062b3fcc7b6",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1227,
+      "completion_tokens": 229,
+      "total_tokens": 1456,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-06-152a1d8baea4bacc-raw.json",
+    "response_id": "chatcmpl-f321e77ff65743c091b63592",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1345,
+      "completion_tokens": 191,
+      "total_tokens": 1536,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-07-40be28026ae61605-raw.json",
+    "response_id": "chatcmpl-829697484441411a907a5972",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1273,
+      "completion_tokens": 228,
+      "total_tokens": 1501,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-08-231f166e29833b78-raw.json",
+    "response_id": "chatcmpl-2f4b34ddef004d4891720fa7",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1748,
+      "completion_tokens": 255,
+      "total_tokens": 2003,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-drow-empire-09-01e0126a4654fb31-raw.json",
+    "response_id": "chatcmpl-c171811639be49e4965ca4af",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1521,
+      "completion_tokens": 296,
+      "total_tokens": 1817,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-00-e04d925a512add10-raw.json",
+    "response_id": "chatcmpl-4eff2f0dd8db4480bc04ef81",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1330,
+      "completion_tokens": 272,
+      "total_tokens": 1602,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-01-bdf11353dae3daf2-raw.json",
+    "response_id": "chatcmpl-c516cc42765c49a7b14d7119",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1195,
+      "completion_tokens": 181,
+      "total_tokens": 1376,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-02-c0e1a1cbbdbe680e-raw.json",
+    "response_id": "chatcmpl-cb22387a9afe46fdb03505f8",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1137,
+      "completion_tokens": 173,
+      "total_tokens": 1310,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-03-e90aead725aeda31-raw.json",
+    "response_id": "chatcmpl-853ef3f5e39f4013b6a70aee",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1152,
+      "completion_tokens": 262,
+      "total_tokens": 1414,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-04-923d57de19a47afa-raw.json",
+    "response_id": "chatcmpl-d3216e5af27a4e389c36ae1f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1137,
+      "completion_tokens": 271,
+      "total_tokens": 1408,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-05-d302dd8bbf55e995-raw.json",
+    "response_id": "chatcmpl-03059548ce2d4b83829ed352",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1191,
+      "completion_tokens": 236,
+      "total_tokens": 1427,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-06-f808469cf6e15376-raw.json",
+    "response_id": "chatcmpl-ba96b266e11e4544b41c52e3",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1176,
+      "completion_tokens": 218,
+      "total_tokens": 1394,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-07-ee8611cf3010db79-raw.json",
+    "response_id": "chatcmpl-3ecb2aafa67c4532b06b145a",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1121,
+      "completion_tokens": 305,
+      "total_tokens": 1426,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-08-cc8df7b0ec933a74-raw.json",
+    "response_id": "chatcmpl-595d033ddcf04f1490690c0b",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1320,
+      "completion_tokens": 283,
+      "total_tokens": 1603,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-out-of-the-abyss-09-78ca52f40a124551-raw.json",
+    "response_id": "chatcmpl-2563f114b3d04958b18c066f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1347,
+      "completion_tokens": 339,
+      "total_tokens": 1686,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-00-2454d263694e69ef-raw.json",
+    "response_id": "chatcmpl-539dbe35b1d34c6f96709f4e",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1463,
+      "completion_tokens": 236,
+      "total_tokens": 1699,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-01-29bf296cb35f35c5-raw.json",
+    "response_id": "chatcmpl-3c704420829948e98ad4f703",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1129,
+      "completion_tokens": 185,
+      "total_tokens": 1314,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-02-35f43bba20bd6060-raw.json",
+    "response_id": "chatcmpl-ee5ef4e36d7f4c129908c3ef",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1166,
+      "completion_tokens": 174,
+      "total_tokens": 1340,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-03-82d82bf0c7a31b4c-raw.json",
+    "response_id": "chatcmpl-e6962c752ecc42baaa696483",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1240,
+      "completion_tokens": 180,
+      "total_tokens": 1420,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-04-4dd1bcc41271ad38-raw.json",
+    "response_id": "chatcmpl-4b48f936c9cb4aa88c9933c3",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1083,
+      "completion_tokens": 242,
+      "total_tokens": 1325,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-05-66ecc4fb51f73da3-raw.json",
+    "response_id": "chatcmpl-514252c0a8e144d1a8377331",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1210,
+      "completion_tokens": 199,
+      "total_tokens": 1409,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-06-f1e14687d29db1b1-raw.json",
+    "response_id": "chatcmpl-eea17a57606e4caea9392bfd",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1154,
+      "completion_tokens": 221,
+      "total_tokens": 1375,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-07-4ecf7e2a3f676eb8-raw.json",
+    "response_id": "chatcmpl-f1bbd4a80fd04f4c8e1ee47d",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1194,
+      "completion_tokens": 271,
+      "total_tokens": 1465,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-08-671f14b042cbcda5-raw.json",
+    "response_id": "chatcmpl-50231bd0e2f24ee3b4c6eff2",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1254,
+      "completion_tokens": 306,
+      "total_tokens": 1560,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-stormgiants-09-35b039a3efbb6afc-raw.json",
+    "response_id": "chatcmpl-b81b49e7512f4e9aa37f6a63",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1724,
+      "completion_tokens": 304,
+      "total_tokens": 2028,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-00-fc395eed0c2ac5d1-raw.json",
+    "response_id": "chatcmpl-225b8ab284c34be3b124bdf4",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1099,
+      "completion_tokens": 147,
+      "total_tokens": 1246,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-01-31103c185098d7f9-raw.json",
+    "response_id": "chatcmpl-a7b37d72d78145008b953fb9",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1140,
+      "completion_tokens": 177,
+      "total_tokens": 1317,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-02-3a69d74ada9687c5-raw.json",
+    "response_id": "chatcmpl-febf268700da4d05a2820ebd",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 970,
+      "completion_tokens": 185,
+      "total_tokens": 1155,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-03-9bb40ee543d85608-raw.json",
+    "response_id": "chatcmpl-ec29e966fb6a403997e003ed",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1070,
+      "completion_tokens": 161,
+      "total_tokens": 1231,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-04-4d990e406a4700a1-raw.json",
+    "response_id": "chatcmpl-38792ec2aee345cc9e4067dd",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1002,
+      "completion_tokens": 216,
+      "total_tokens": 1218,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-05-f57b688ffce6413a-raw.json",
+    "response_id": "chatcmpl-3662ef84872a4fbdb0d70553",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1026,
+      "completion_tokens": 174,
+      "total_tokens": 1200,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-06-7946e13fbd4742f4-raw.json",
+    "response_id": "chatcmpl-805204ed844b45cba95d078a",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1051,
+      "completion_tokens": 223,
+      "total_tokens": 1274,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-07-d5f153470e9fe06a-raw.json",
+    "response_id": "chatcmpl-fc0aa116010c42dc90c5de86",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1136,
+      "completion_tokens": 227,
+      "total_tokens": 1363,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-08-e7e01bb634cb7387-raw.json",
+    "response_id": "chatcmpl-953b49ba552f41f18e249bd6",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1182,
+      "completion_tokens": 223,
+      "total_tokens": 1405,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/eval-todq-09-098f6e21b2d2a465-raw.json",
+    "response_id": "chatcmpl-a4fdf1d8716a4adf99227754",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 1685,
+      "completion_tokens": 295,
+      "total_tokens": 1980,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/invalid-responses/train-Phandalin-01-a63a9f8da31c097c-raw.json",
+    "response_id": "chatcmpl-5b6411b321c0404db4a86323",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4113,
+      "completion_tokens": 947,
+      "total_tokens": 5060,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-00-187ab937a2e70a73-raw.json",
+    "response_id": "chatcmpl-7e6d3a89f8664cbfa4a56f7b",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 5354,
+      "completion_tokens": 906,
+      "total_tokens": 6260,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-01-a63a9f8da31c097c-retry-raw.json",
+    "response_id": "chatcmpl-0aeb93a0cd85447d8376b0b2",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4290,
+      "completion_tokens": 777,
+      "total_tokens": 5067,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-02-425bfdf70a988333-raw.json",
+    "response_id": "chatcmpl-805bce454e1c4b0eae1f02b3",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4285,
+      "completion_tokens": 857,
+      "total_tokens": 5142,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-03-62b3527956e5b6bb-raw.json",
+    "response_id": "chatcmpl-3b3d9f55981942f085c39a36",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4692,
+      "completion_tokens": 923,
+      "total_tokens": 5615,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-04-bcf19d136a0038cf-raw.json",
+    "response_id": "chatcmpl-58620c2c40e147e58d936dfb",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3827,
+      "completion_tokens": 800,
+      "total_tokens": 4627,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-05-e8101f0ef6c0c2fd-raw.json",
+    "response_id": "chatcmpl-88c7f64e596c410d8ba932e9",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4622,
+      "completion_tokens": 831,
+      "total_tokens": 5453,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-06-eaac7f7e58e2ec76-raw.json",
+    "response_id": "chatcmpl-6e021817d20f40a2960a7e1d",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4100,
+      "completion_tokens": 755,
+      "total_tokens": 4855,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-07-cf511f0e17cf3611-raw.json",
+    "response_id": "chatcmpl-08d3e347c88a42ef9830c11b",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3463,
+      "completion_tokens": 804,
+      "total_tokens": 4267,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-08-cea84da5de20f12d-raw.json",
+    "response_id": "chatcmpl-7657b0dfb72441b7b0b9e965",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4111,
+      "completion_tokens": 971,
+      "total_tokens": 5082,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-Phandalin-09-53dc38f0a43ef9ea-raw.json",
+    "response_id": "chatcmpl-b8cdd57cd44e455589b98826",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4128,
+      "completion_tokens": 1070,
+      "total_tokens": 5198,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-00-042492c8b850720f-raw.json",
+    "response_id": "chatcmpl-3c6c999002e64376b2652f59",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4692,
+      "completion_tokens": 881,
+      "total_tokens": 5573,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-01-87f0b22fdd61197a-raw.json",
+    "response_id": "chatcmpl-a15d03372bfe475d9d703152",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4931,
+      "completion_tokens": 987,
+      "total_tokens": 5918,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-02-3107d0118681f6a3-raw.json",
+    "response_id": "chatcmpl-9a8073096ec1402887e6f2d2",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3709,
+      "completion_tokens": 774,
+      "total_tokens": 4483,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-03-91d3199fb3d01d7e-raw.json",
+    "response_id": "chatcmpl-cc04191e76964de1b48f6f80",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 5042,
+      "completion_tokens": 1049,
+      "total_tokens": 6091,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-04-473f99bc311402f3-raw.json",
+    "response_id": "chatcmpl-7fe169bb0c41433aa2639a08",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4356,
+      "completion_tokens": 1260,
+      "total_tokens": 5616,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-05-8a4308ed3280196f-raw.json",
+    "response_id": "chatcmpl-0eaa21bfea594025b337d58f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4327,
+      "completion_tokens": 922,
+      "total_tokens": 5249,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-06-e71c6103097c8f8c-raw.json",
+    "response_id": "chatcmpl-76091de8e0874283ac3614ba",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4356,
+      "completion_tokens": 1073,
+      "total_tokens": 5429,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-07-356ce7839cc1b001-raw.json",
+    "response_id": "chatcmpl-8fcd9c3530c14f578db73ba1",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4577,
+      "completion_tokens": 1024,
+      "total_tokens": 5601,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-08-a949e9e3a3920d8f-raw.json",
+    "response_id": "chatcmpl-3c7285b7358a4e3590ab030c",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3501,
+      "completion_tokens": 934,
+      "total_tokens": 4435,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-curse-of-strahd-09-c85ca8a142404df8-raw.json",
+    "response_id": "chatcmpl-d57c2ab2a2f145d19b6ea872",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 5094,
+      "completion_tokens": 1119,
+      "total_tokens": 6213,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-00-9dfb15b043e83248-raw.json",
+    "response_id": "chatcmpl-5b77263c99624d36acab08d1",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4002,
+      "completion_tokens": 907,
+      "total_tokens": 4909,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-01-2bfef0948c738b43-raw.json",
+    "response_id": "chatcmpl-da80cb899c2f4f4fa3ea6f7f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4083,
+      "completion_tokens": 806,
+      "total_tokens": 4889,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-02-ee0e89189e9590f5-raw.json",
+    "response_id": "chatcmpl-d46c8684df0440dfb8e8f0ae",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3793,
+      "completion_tokens": 692,
+      "total_tokens": 4485,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-03-0d1aec6e57bf329d-raw.json",
+    "response_id": "chatcmpl-651715a66b00400abcadcdc0",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3690,
+      "completion_tokens": 734,
+      "total_tokens": 4424,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-04-03e5f92df098cb3e-raw.json",
+    "response_id": "chatcmpl-e59d9cb28ad6452fb3883545",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4892,
+      "completion_tokens": 933,
+      "total_tokens": 5825,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-05-188df22914a1b8f2-raw.json",
+    "response_id": "chatcmpl-9af5b92011694b5a9b4ad595",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3710,
+      "completion_tokens": 747,
+      "total_tokens": 4457,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-06-21bdb3d35f568c2c-raw.json",
+    "response_id": "chatcmpl-3e4ab94a8d13413d81840bbe",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 5203,
+      "completion_tokens": 916,
+      "total_tokens": 6119,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-07-b92d95e4cce220ce-raw.json",
+    "response_id": "chatcmpl-ae3d18b1d7d845d9b24b6fe7",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4767,
+      "completion_tokens": 1307,
+      "total_tokens": 6074,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-08-5e5d1362bd34070b-raw.json",
+    "response_id": "chatcmpl-658cede3bd614b168c450a3f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4037,
+      "completion_tokens": 766,
+      "total_tokens": 4803,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-drow-empire-09-6a582a42bc6e698c-raw.json",
+    "response_id": "chatcmpl-5b761a19cae94055bb0db867",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3806,
+      "completion_tokens": 765,
+      "total_tokens": 4571,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-00-c2cb681d29f325a1-raw.json",
+    "response_id": "chatcmpl-25cfdb13f8194269a617860f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4373,
+      "completion_tokens": 1338,
+      "total_tokens": 5711,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-01-f7368770287895ce-raw.json",
+    "response_id": "chatcmpl-0050e7830af9440c9a78ef97",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4615,
+      "completion_tokens": 1131,
+      "total_tokens": 5746,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-02-8a65820fb71a9922-raw.json",
+    "response_id": "chatcmpl-235aeb59b38e47edbf4e8eeb",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4442,
+      "completion_tokens": 929,
+      "total_tokens": 5371,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-03-b64fb8b3abc3ca69-raw.json",
+    "response_id": "chatcmpl-b3a1c0814bb44ff385c3205d",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4608,
+      "completion_tokens": 918,
+      "total_tokens": 5526,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-04-a461fc0582a93156-raw.json",
+    "response_id": "chatcmpl-ed65d4208da94811b83d1c97",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4283,
+      "completion_tokens": 1049,
+      "total_tokens": 5332,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-05-2872428f59de5053-raw.json",
+    "response_id": "chatcmpl-9314607dabee4f958d5fe973",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4655,
+      "completion_tokens": 1023,
+      "total_tokens": 5678,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-06-287df93bcdb7f460-raw.json",
+    "response_id": "chatcmpl-38d838544b644562b6dc17ca",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3834,
+      "completion_tokens": 843,
+      "total_tokens": 4677,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-07-947359c1d7b243e5-raw.json",
+    "response_id": "chatcmpl-b140c16479e641d9856dde6f",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4093,
+      "completion_tokens": 1058,
+      "total_tokens": 5151,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-08-3b3ecddc9208d591-raw.json",
+    "response_id": "chatcmpl-af1a2b56d2f44773973d3ebc",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4584,
+      "completion_tokens": 811,
+      "total_tokens": 5395,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-out-of-the-abyss-09-6e901d0bcd3fd2d9-raw.json",
+    "response_id": "chatcmpl-cfccf2d7fad9425aa24984fe",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4436,
+      "completion_tokens": 1082,
+      "total_tokens": 5518,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-00-d5ec3fa292980933-raw.json",
+    "response_id": "chatcmpl-acf367a53b4c455c8c2feb16",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4486,
+      "completion_tokens": 1147,
+      "total_tokens": 5633,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-01-003be95abda2d140-raw.json",
+    "response_id": "chatcmpl-9cd448e4051a42e5a145714d",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4507,
+      "completion_tokens": 882,
+      "total_tokens": 5389,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-02-fde8ca9dcff1de2c-raw.json",
+    "response_id": "chatcmpl-9ae92c5eeaf84d2d95a98afa",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4431,
+      "completion_tokens": 774,
+      "total_tokens": 5205,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-03-ebb7f4a24f7115b4-raw.json",
+    "response_id": "chatcmpl-1890806895b44b0085dcae3a",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4367,
+      "completion_tokens": 737,
+      "total_tokens": 5104,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-04-d14f39c401ee8f38-raw.json",
+    "response_id": "chatcmpl-74cf4d4b4e7f4993a4573003",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4422,
+      "completion_tokens": 737,
+      "total_tokens": 5159,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-05-c1d83cea12a36216-raw.json",
+    "response_id": "chatcmpl-214b335efa674deabe827176",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3917,
+      "completion_tokens": 821,
+      "total_tokens": 4738,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-06-7e903b9f1907b315-raw.json",
+    "response_id": "chatcmpl-38757f628a8c4abc90b6fe11",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4381,
+      "completion_tokens": 724,
+      "total_tokens": 5105,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-07-0416610e750c6339-raw.json",
+    "response_id": "chatcmpl-6e3b841084f94d24b908edf5",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4305,
+      "completion_tokens": 1273,
+      "total_tokens": 5578,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-08-bd51cc19b2bb9c0f-raw.json",
+    "response_id": "chatcmpl-1644990da97b42c785ffdfcb",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4651,
+      "completion_tokens": 862,
+      "total_tokens": 5513,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-stormgiants-09-d3e8a64ac5d04c8c-raw.json",
+    "response_id": "chatcmpl-90f90bbb4fb04e9f933b7d8a",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4479,
+      "completion_tokens": 955,
+      "total_tokens": 5434,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-00-6f15011e186d3b2f-raw.json",
+    "response_id": "chatcmpl-011778972dff49b786d864e7",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3999,
+      "completion_tokens": 774,
+      "total_tokens": 4773,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-01-6210087f7a8b0221-raw.json",
+    "response_id": "chatcmpl-83b09495d9fd4427993640b6",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3706,
+      "completion_tokens": 667,
+      "total_tokens": 4373,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-02-034c7bff8d6a9d3f-raw.json",
+    "response_id": "chatcmpl-27aa192235ec4265981cef9e",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4173,
+      "completion_tokens": 692,
+      "total_tokens": 4865,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-03-54fa63cf942ab1d3-raw.json",
+    "response_id": "chatcmpl-0ad28a5dad0f4b8891a137cc",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3435,
+      "completion_tokens": 846,
+      "total_tokens": 4281,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-04-fc6e878fe9f6eee4-raw.json",
+    "response_id": "chatcmpl-31a6b208b7e84c56b09faa14",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4300,
+      "completion_tokens": 746,
+      "total_tokens": 5046,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-05-7bf12859b1c5bb2f-raw.json",
+    "response_id": "chatcmpl-4ce7d35e5e84411d819421fc",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 4080,
+      "completion_tokens": 733,
+      "total_tokens": 4813,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-06-c07635861c84d5fe-raw.json",
+    "response_id": "chatcmpl-67118e9ef7904acdbf84ddfd",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3482,
+      "completion_tokens": 620,
+      "total_tokens": 4102,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-07-4589815f407e1a2b-raw.json",
+    "response_id": "chatcmpl-c79ae0f1e8444211b527d022",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3860,
+      "completion_tokens": 748,
+      "total_tokens": 4608,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-08-de43e939e69b6ca7-raw.json",
+    "response_id": "chatcmpl-6bb126549560431096529b03",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3963,
+      "completion_tokens": 633,
+      "total_tokens": 4596,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "data/audit/train-todq-09-b61af7c4d5c2d114-raw.json",
+    "response_id": "chatcmpl-c06b234b1b7a44ef963f94d9",
+    "category": "source_critique",
+    "usage": {
+      "prompt_tokens": 3389,
+      "completion_tokens": 626,
+      "total_tokens": 4015,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/005b29eab5df6ac6be44-raw.json",
+    "response_id": "chatcmpl-7041e3fa0afd4ec48b6f49e9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2327,
+      "completion_tokens": 1427,
+      "total_tokens": 3754,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/019999799ab478830aa1-raw.json",
+    "response_id": "chatcmpl-6d6f5b152b3c4ab1a5846cfa",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1590,
+      "completion_tokens": 752,
+      "total_tokens": 2342,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/02cc38295b905f947047-raw.json",
+    "response_id": "chatcmpl-44aa784cdfcd4443940e5568",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1468,
+      "completion_tokens": 1013,
+      "total_tokens": 2481,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/03285d3ebc701c0c54e4-raw.json",
+    "response_id": "chatcmpl-3157f5dea3c545f4897aeb44",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1542,
+      "completion_tokens": 725,
+      "total_tokens": 2267,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/057d2822e9eb04d58080-raw.json",
+    "response_id": "chatcmpl-071294a29ea146b9a9b3e4d2",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1394,
+      "completion_tokens": 582,
+      "total_tokens": 1976,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/0b39e1a18eba64cc55f4-raw.json",
+    "response_id": "chatcmpl-184d0f2c0e2649038aa64227",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1629,
+      "completion_tokens": 622,
+      "total_tokens": 2251,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/0e7842c61a9f99c4353d-raw.json",
+    "response_id": "chatcmpl-0aad1a205f9c42d39d276daa",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2035,
+      "completion_tokens": 1113,
+      "total_tokens": 3148,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/12c2274dbe0c731fcb1b-raw.json",
+    "response_id": "chatcmpl-7eaa4a1ad751448484b390aa",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2088,
+      "completion_tokens": 1480,
+      "total_tokens": 3568,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/15062ea878db3556747d-raw.json",
+    "response_id": "chatcmpl-5e8554964dd34601bfca4e9d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1796,
+      "completion_tokens": 697,
+      "total_tokens": 2493,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/15d012dfe7daeb281291-raw.json",
+    "response_id": "chatcmpl-9f8148d91a574d358e06ec5f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2044,
+      "completion_tokens": 783,
+      "total_tokens": 2827,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/1a792d13dc72f2ced0bf-raw.json",
+    "response_id": "chatcmpl-d8ab9b41665d46d5b11ebab7",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1414,
+      "completion_tokens": 818,
+      "total_tokens": 2232,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/1ba589dbbee311d9eae0-raw.json",
+    "response_id": "chatcmpl-5df0ee42c2904a5786816d8d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1470,
+      "completion_tokens": 673,
+      "total_tokens": 2143,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/1cdbd3ab3e86e4a3c643-raw.json",
+    "response_id": "chatcmpl-13eb805b9762446891d07290",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 589,
+      "total_tokens": 2079,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/1e9fdb83112ce9445583-raw.json",
+    "response_id": "chatcmpl-7ee44c90bc144c0c9766e588",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1486,
+      "completion_tokens": 1116,
+      "total_tokens": 2602,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/1f753b8ae9a50f4267dd-raw.json",
+    "response_id": "chatcmpl-c5b58fe932cb4fa880640870",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1464,
+      "completion_tokens": 533,
+      "total_tokens": 1997,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/22b06afa0b87d43cc0a5-raw.json",
+    "response_id": "chatcmpl-ccd47724415a48048421d049",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1885,
+      "completion_tokens": 1012,
+      "total_tokens": 2897,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/2d5d7a13328b0ecfa5f6-raw.json",
+    "response_id": "chatcmpl-aecf7468f9684b4e9c114295",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1563,
+      "completion_tokens": 601,
+      "total_tokens": 2164,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/2e62a80b9aa9091024ab-raw.json",
+    "response_id": "chatcmpl-84068f2fb6e740ecbac81dfb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1833,
+      "completion_tokens": 780,
+      "total_tokens": 2613,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/2f3355c1bc9444ddbabc-raw.json",
+    "response_id": "chatcmpl-cb99a0b6a1a4410bb5f0183f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1256,
+      "completion_tokens": 526,
+      "total_tokens": 1782,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/30582177c859dc0a094a-raw.json",
+    "response_id": "chatcmpl-d70503f1a141487193d37fb9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1340,
+      "completion_tokens": 1142,
+      "total_tokens": 2482,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/306ed8b600b98a9a8516-raw.json",
+    "response_id": "chatcmpl-fef766dedfba43c295bf7431",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1304,
+      "completion_tokens": 508,
+      "total_tokens": 1812,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/30d47a6dc9805b72989c-raw.json",
+    "response_id": "chatcmpl-d17d021a876d4f57a2bc0733",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1450,
+      "completion_tokens": 734,
+      "total_tokens": 2184,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/3348882e6fc9c09c12de-raw.json",
+    "response_id": "chatcmpl-42ebd54da3164bdfae74c04d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1686,
+      "completion_tokens": 788,
+      "total_tokens": 2474,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/388729d77b8bf024f3e8-raw.json",
+    "response_id": "chatcmpl-ef0c6a53fbc44061af2eed03",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1621,
+      "completion_tokens": 822,
+      "total_tokens": 2443,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/39503c940ba20301f345-raw.json",
+    "response_id": "chatcmpl-d269a75a3b7648168d568c78",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1707,
+      "completion_tokens": 732,
+      "total_tokens": 2439,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/3c836982197e41669a65-raw.json",
+    "response_id": "chatcmpl-dd8236d04baf45ce9b7823fb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2161,
+      "completion_tokens": 997,
+      "total_tokens": 3158,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/3ddb1403b5f89029778f-raw.json",
+    "response_id": "chatcmpl-f20b2f92cac24a659708c9f5",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1449,
+      "completion_tokens": 1040,
+      "total_tokens": 2489,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/3e739faed1b317062594-raw.json",
+    "response_id": "chatcmpl-f6fa12315e8f4d4da0925473",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1657,
+      "completion_tokens": 779,
+      "total_tokens": 2436,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/44af79895859de7f3d05-raw.json",
+    "response_id": "chatcmpl-3904a21387d4414e9062e3ce",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1590,
+      "completion_tokens": 845,
+      "total_tokens": 2435,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/476b820c95e65021b9f2-raw.json",
+    "response_id": "chatcmpl-237cf4e57d054a43af44a482",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1560,
+      "completion_tokens": 739,
+      "total_tokens": 2299,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/4a07430859fc6e64d684-raw.json",
+    "response_id": "chatcmpl-c5ca75d3e28a40b8a0f25f3b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1570,
+      "completion_tokens": 635,
+      "total_tokens": 2205,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/4e43f5c6e36f4f105d06-raw.json",
+    "response_id": "chatcmpl-b07fde16209c46cab9a39d94",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1492,
+      "completion_tokens": 662,
+      "total_tokens": 2154,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/4f944b190e9a2924549a-raw.json",
+    "response_id": "chatcmpl-bb9b142a160e480780d7debb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2083,
+      "completion_tokens": 1728,
+      "total_tokens": 3811,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/50a3b612abe5b7d360ab-raw.json",
+    "response_id": "chatcmpl-a67b9d91ac54439c8c2ba888",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 789,
+      "total_tokens": 2279,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5274ac242e8f575248f0-raw.json",
+    "response_id": "chatcmpl-a55c11134943408db14eb6bc",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1474,
+      "completion_tokens": 654,
+      "total_tokens": 2128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/542309af65706cde35a4-raw.json",
+    "response_id": "chatcmpl-e121877aaaad422498ac1bae",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1432,
+      "completion_tokens": 675,
+      "total_tokens": 2107,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/554995dfe59122515146-raw.json",
+    "response_id": "chatcmpl-c643df4450154cbcba29d1ee",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2051,
+      "completion_tokens": 778,
+      "total_tokens": 2829,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/572b157916b37a4e520f-raw.json",
+    "response_id": "chatcmpl-4a4dcae40eca45f2ae38dc19",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2078,
+      "completion_tokens": 1511,
+      "total_tokens": 3589,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5a6a9ad39a8d4af73d9f-raw.json",
+    "response_id": "chatcmpl-210a8952196b4e059433b0de",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1537,
+      "completion_tokens": 948,
+      "total_tokens": 2485,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5cbd0764ec86e358fd59-raw.json",
+    "response_id": "chatcmpl-5de5f8eb5a0b4932b4ac8dfe",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 923,
+      "total_tokens": 2241,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5d6801bc742b19b4082c-raw.json",
+    "response_id": "chatcmpl-5f29f1295d76483ab2a7f259",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1379,
+      "completion_tokens": 927,
+      "total_tokens": 2306,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5f600a28efb2eb3ba185-raw.json",
+    "response_id": "chatcmpl-1a504136a02d4bd6b1e93a6f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1557,
+      "completion_tokens": 571,
+      "total_tokens": 2128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/5ff50dba9c4fa62ee215-raw.json",
+    "response_id": "chatcmpl-43b51926e2e7454dbc1d18b3",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1417,
+      "completion_tokens": 998,
+      "total_tokens": 2415,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/659e7c036677dcd156ae-raw.json",
+    "response_id": "chatcmpl-3bf2ba3963494282973285e2",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1438,
+      "completion_tokens": 520,
+      "total_tokens": 1958,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/6b8168f8599001c3924b-raw.json",
+    "response_id": "chatcmpl-dd1d0a39d5014c52906cf25d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1319,
+      "completion_tokens": 597,
+      "total_tokens": 1916,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/6d571a11f45319266621-raw.json",
+    "response_id": "chatcmpl-3eb35e25839b465788181018",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1763,
+      "completion_tokens": 1287,
+      "total_tokens": 3050,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/6f0c77cf38855c17d551-raw.json",
+    "response_id": "chatcmpl-66d1cba33849493d8fd076c6",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1336,
+      "completion_tokens": 546,
+      "total_tokens": 1882,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/6fc760704e3ef7a4ddc6-raw.json",
+    "response_id": "chatcmpl-2cf2d3aaeec74198b68c40c3",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1523,
+      "completion_tokens": 623,
+      "total_tokens": 2146,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/711f648cc64944d22cf5-raw.json",
+    "response_id": "chatcmpl-334187a8f51d4b5a94531fd6",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1795,
+      "completion_tokens": 786,
+      "total_tokens": 2581,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/728a79ef39a0a3c7a014-raw.json",
+    "response_id": "chatcmpl-e3eb0b0d7d8a475995efcd5c",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1965,
+      "completion_tokens": 1305,
+      "total_tokens": 3270,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/76d20e0eae9178474958-raw.json",
+    "response_id": "chatcmpl-27d54cb671a745589dc4a33f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1616,
+      "completion_tokens": 669,
+      "total_tokens": 2285,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/7742b4af3344112c8b76-raw.json",
+    "response_id": "chatcmpl-ab48a35b22c74f14a6b4539a",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1468,
+      "completion_tokens": 786,
+      "total_tokens": 2254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/7c675a6290b12fa6b656-raw.json",
+    "response_id": "chatcmpl-562254b20a4e423882c2e4f9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1779,
+      "completion_tokens": 778,
+      "total_tokens": 2557,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/7d065e32a44eb7afb0dd-raw.json",
+    "response_id": "chatcmpl-6f002cf6f55441a881c76a2e",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1812,
+      "completion_tokens": 857,
+      "total_tokens": 2669,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/805ac35d57fe5217cf2c-raw.json",
+    "response_id": "chatcmpl-309db8769cb44f89862cf222",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1585,
+      "completion_tokens": 619,
+      "total_tokens": 2204,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/81aabe7e67d550ec1eb7-raw.json",
+    "response_id": "chatcmpl-191e4010458a4b8bb6d1c521",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2191,
+      "completion_tokens": 1486,
+      "total_tokens": 3677,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/86e77a4715ebda6b3759-raw.json",
+    "response_id": "chatcmpl-a385b7878b0848c0ba5110a6",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1766,
+      "completion_tokens": 714,
+      "total_tokens": 2480,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/87cb3872666fccfaf614-raw.json",
+    "response_id": "chatcmpl-bd230db9773948c2b439bf1b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1685,
+      "completion_tokens": 738,
+      "total_tokens": 2423,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/8aee79ccad920851b30a-raw.json",
+    "response_id": "chatcmpl-e2127d84c55c4a1f902e73ea",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1825,
+      "completion_tokens": 704,
+      "total_tokens": 2529,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/8aee79ccad920851b30a-retry-raw.json",
+    "response_id": "chatcmpl-17f2a79b840a4bbe9202348b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1901,
+      "completion_tokens": 706,
+      "total_tokens": 2607,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/8c49d1543dd0c00fdae0-raw.json",
+    "response_id": "chatcmpl-3852526734104b5587a25f84",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1668,
+      "completion_tokens": 607,
+      "total_tokens": 2275,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/8cbb62f63e85ee27e5e3-raw.json",
+    "response_id": "chatcmpl-084e2d9bd3eb43f9bc79abf8",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1530,
+      "completion_tokens": 1072,
+      "total_tokens": 2602,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/8ec08edba8e2766e79cc-raw.json",
+    "response_id": "chatcmpl-54a1bf5dbdf543d3af91a710",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1855,
+      "completion_tokens": 1126,
+      "total_tokens": 2981,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/930b9114858d7bb00147-raw.json",
+    "response_id": "chatcmpl-b7127411438e4d0eb644db98",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1885,
+      "completion_tokens": 1131,
+      "total_tokens": 3016,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/95089060276c698beb9e-raw.json",
+    "response_id": "chatcmpl-49cde1b7e3ca4db8939d6247",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1366,
+      "completion_tokens": 557,
+      "total_tokens": 1923,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/97c6e5ba260709caa3e9-raw.json",
+    "response_id": "chatcmpl-852f63344c9c4514ad7294ce",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1461,
+      "completion_tokens": 927,
+      "total_tokens": 2388,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/9826762e393df5edbe92-raw.json",
+    "response_id": "chatcmpl-291d5c2033ed439b8c830b15",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1688,
+      "completion_tokens": 562,
+      "total_tokens": 2250,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/9a061c3cd351dd2bdb33-raw.json",
+    "response_id": "chatcmpl-341d64e8a92d4a0abfa87496",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1478,
+      "completion_tokens": 1227,
+      "total_tokens": 2705,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/9d7d84f6e79e1c95834f-raw.json",
+    "response_id": "chatcmpl-840b2052bfdb4aad8a0da61f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1471,
+      "completion_tokens": 495,
+      "total_tokens": 1966,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/a07b580c8fb2e7633d37-raw.json",
+    "response_id": "chatcmpl-d0985aa443d6456abb2c4a98",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1634,
+      "completion_tokens": 582,
+      "total_tokens": 2216,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/a1a24ba7f20434a1c89a-raw.json",
+    "response_id": "chatcmpl-9eeaf54f225a432787019ded",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1777,
+      "completion_tokens": 835,
+      "total_tokens": 2612,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/a473508b388b81ce5df8-raw.json",
+    "response_id": "chatcmpl-6383a8bf2c1f4bb3be31e85e",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2091,
+      "completion_tokens": 834,
+      "total_tokens": 2925,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/a5d22f4ca932e426ba4b-raw.json",
+    "response_id": "chatcmpl-c0e573ea5f52429784c09a12",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1541,
+      "completion_tokens": 876,
+      "total_tokens": 2417,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/a8ff25e251e83dc2515b-raw.json",
+    "response_id": "chatcmpl-53a6fc55b80a429c982ccbeb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1237,
+      "completion_tokens": 1201,
+      "total_tokens": 2438,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ab026819b30d962bf67f-raw.json",
+    "response_id": "chatcmpl-063647cd1b0d4696884422b6",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1896,
+      "completion_tokens": 1424,
+      "total_tokens": 3320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ac6db78525101dbc85f9-raw.json",
+    "response_id": "chatcmpl-c1807f3168494b50855677d2",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1593,
+      "completion_tokens": 640,
+      "total_tokens": 2233,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b0b86224b50ee39e088b-raw.json",
+    "response_id": "chatcmpl-66fd3432a7734395a5e89047",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1283,
+      "completion_tokens": 656,
+      "total_tokens": 1939,
+      "prompt_tokens_details": {
+        "cached_tokens": 1278
+      }
+    }
+  },
+  {
+    "path": "assessment/b1d3b1effabc9c6e474a-raw.json",
+    "response_id": "chatcmpl-fdd65668dcd74f12a44585b9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1400,
+      "completion_tokens": 613,
+      "total_tokens": 2013,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b1d6f93df01bb1486924-raw.json",
+    "response_id": "chatcmpl-85904aa13f074fcfb274704b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1762,
+      "completion_tokens": 644,
+      "total_tokens": 2406,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b4a0fe87dc9113f07e91-raw.json",
+    "response_id": "chatcmpl-3789899777954a969415d35b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1454,
+      "completion_tokens": 687,
+      "total_tokens": 2141,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b873876223282896a947-raw.json",
+    "response_id": "chatcmpl-5d267889c9c64f30b83b0d6c",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1598,
+      "completion_tokens": 545,
+      "total_tokens": 2143,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b8a08c978fb1a051fad0-raw.json",
+    "response_id": "chatcmpl-1f1a00c5663f42c79fe1a552",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2016,
+      "completion_tokens": 1195,
+      "total_tokens": 3211,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b9194f5731fe4f02844e-raw.json",
+    "response_id": "chatcmpl-415dd4d1bb1746d6992481c1",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1446,
+      "completion_tokens": 723,
+      "total_tokens": 2169,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/b9812e43aa3a8d64abec-raw.json",
+    "response_id": "chatcmpl-9cd6bc847f164254a77b34fb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1894,
+      "completion_tokens": 1100,
+      "total_tokens": 2994,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/be14fcc1e6fe8af1d616-raw.json",
+    "response_id": "chatcmpl-ff0c4266c1a747009859eecf",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1513,
+      "completion_tokens": 623,
+      "total_tokens": 2136,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/c27fc7495b55eed78a06-raw.json",
+    "response_id": "chatcmpl-978c48607c214a788e40447e",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1395,
+      "completion_tokens": 968,
+      "total_tokens": 2363,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/c375aa0f7d50fd11d265-raw.json",
+    "response_id": "chatcmpl-bfaefe74a576472d80240277",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1597,
+      "completion_tokens": 701,
+      "total_tokens": 2298,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/c472af5d5b9eadf2a849-raw.json",
+    "response_id": "chatcmpl-bac8cd8d7f264260b234942d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1438,
+      "completion_tokens": 628,
+      "total_tokens": 2066,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ccb7dc44f7517b9978c8-raw.json",
+    "response_id": "chatcmpl-b6c5c1f0cf0941debd6e2ea9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1405,
+      "completion_tokens": 730,
+      "total_tokens": 2135,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ce682e6b553d5c238c6d-raw.json",
+    "response_id": "chatcmpl-b7603958030d4884a7273370",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1676,
+      "completion_tokens": 593,
+      "total_tokens": 2269,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/d1ba330e5aa5532d0388-raw.json",
+    "response_id": "chatcmpl-0c383eaf24d64833a563a47f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1454,
+      "completion_tokens": 1081,
+      "total_tokens": 2535,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/d4bfa9d06c6901298f6d-raw.json",
+    "response_id": "chatcmpl-67093bb19502447e84bfe0ae",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1349,
+      "completion_tokens": 531,
+      "total_tokens": 1880,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/d6d65068277748209f1b-raw.json",
+    "response_id": "chatcmpl-25bcf898a4b9497c85b3a008",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1411,
+      "completion_tokens": 512,
+      "total_tokens": 1923,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/db005970fc8989755f56-raw.json",
+    "response_id": "chatcmpl-141ebb4cb0604fc79e5b6a8e",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2011,
+      "completion_tokens": 1137,
+      "total_tokens": 3148,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/de3540040b28f9b431f5-raw.json",
+    "response_id": "chatcmpl-2a109b2c08b34c608eb4484a",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1435,
+      "completion_tokens": 789,
+      "total_tokens": 2224,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e12e022e51b8e5a18037-raw.json",
+    "response_id": "chatcmpl-ffc49ed8ffea43438707cd9d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1594,
+      "completion_tokens": 625,
+      "total_tokens": 2219,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e3a4275a1698177aee37-raw.json",
+    "response_id": "chatcmpl-fcf5dd7d6741483b87d33fdb",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1557,
+      "completion_tokens": 1142,
+      "total_tokens": 2699,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e55be7aad370c34f15d4-raw.json",
+    "response_id": "chatcmpl-552ceb56424e46f4b30fb6a9",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2204,
+      "completion_tokens": 1231,
+      "total_tokens": 3435,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e5b28418e2d4ab036b74-raw.json",
+    "response_id": "chatcmpl-fd4c2b2de9554fb7bc694a95",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1311,
+      "completion_tokens": 504,
+      "total_tokens": 1815,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e5bf7c015036527dcd02-raw.json",
+    "response_id": "chatcmpl-b513366d9e834551a82e5153",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1885,
+      "completion_tokens": 636,
+      "total_tokens": 2521,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/e9c72ad49a5b68a25e7b-raw.json",
+    "response_id": "chatcmpl-10204af10190428da6eaa9b7",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2128,
+      "completion_tokens": 1181,
+      "total_tokens": 3309,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ea89c070dbe723ee5cb8-raw.json",
+    "response_id": "chatcmpl-10e698dee23345f5a2b71d78",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1417,
+      "completion_tokens": 1029,
+      "total_tokens": 2446,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/edee8175e785b2ba859d-raw.json",
+    "response_id": "chatcmpl-7ee7c61235244a88a3150e02",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1330,
+      "completion_tokens": 1294,
+      "total_tokens": 2624,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/ef5d507a44daddd79759-raw.json",
+    "response_id": "chatcmpl-7c3564ae3c5a475ba537bdb5",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1619,
+      "completion_tokens": 701,
+      "total_tokens": 2320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/f0041be9f24e528319e7-raw.json",
+    "response_id": "chatcmpl-b3e3a4f4960f433f93cd4f80",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1911,
+      "completion_tokens": 811,
+      "total_tokens": 2722,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/f16cfc57c9d88426aa83-raw.json",
+    "response_id": "chatcmpl-3a4e36bff5b54bf6b8453831",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1428,
+      "completion_tokens": 738,
+      "total_tokens": 2166,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/f4106cbd642341cfb01d-raw.json",
+    "response_id": "chatcmpl-496ccf2bc0444dbfbfd3e25b",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1567,
+      "completion_tokens": 766,
+      "total_tokens": 2333,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/f58103877758d5a30dff-raw.json",
+    "response_id": "chatcmpl-83aea94726d04d5a98480d9f",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 2032,
+      "completion_tokens": 941,
+      "total_tokens": 2973,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/f84f9ef5c8090908385e-raw.json",
+    "response_id": "chatcmpl-4af86d698d44457fabe0109d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1951,
+      "completion_tokens": 1383,
+      "total_tokens": 3334,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/fb53dfb15fa1a156ebe9-raw.json",
+    "response_id": "chatcmpl-716888e5ba3a48b48c4a34d4",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1295,
+      "completion_tokens": 1295,
+      "total_tokens": 2590,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/fbfa8708ef10cd007bc3-raw.json",
+    "response_id": "chatcmpl-9d6554a6633246e6b475602a",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1651,
+      "completion_tokens": 678,
+      "total_tokens": 2329,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/fcacf3f6adc137cfc6be-raw.json",
+    "response_id": "chatcmpl-42ba68773e994408a5d75de4",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1632,
+      "completion_tokens": 735,
+      "total_tokens": 2367,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/invalid-responses/b0b86224b50ee39e088b-raw.json",
+    "response_id": "chatcmpl-892ec0466a0442eb9bc3917d",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1283,
+      "completion_tokens": 706,
+      "total_tokens": 1989,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  },
+  {
+    "path": "assessment/invalid-responses/e3a4275a1698177aee37-raw.json",
+    "response_id": "chatcmpl-c0a2cf6697b549b596a9b7e3",
+    "category": "grading",
+    "usage": {
+      "prompt_tokens": 1545,
+      "completion_tokens": 984,
+      "total_tokens": 2529,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  }
+]

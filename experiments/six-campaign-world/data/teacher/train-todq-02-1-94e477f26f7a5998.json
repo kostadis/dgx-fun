@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Stroud has just heard from Spernik that the Cult of the Dragon sent him to recover a relic rumored to enslave dragons. Stroud turns to the party and reacts in character, drawing on his own dragon-slaying reputation and competitive pride.",
+      "answer": "Enslave dragons? Ha! That cult hasn't got a clue what they're messing with \u2014 I've already bested more than one scaled beast myself, Stroud of the Four Dragons doesn't need no relic to handle lizards. But if that thing really can force a dragon's obedience, someone ought to make sure it never falls into worse hands than mine.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Stroud is a dwarf and a sword-using rogue of the First Faction. He identifies himself as a descendant of Ortho, Protanther's old friend. [ch 039 / 039.01; ch 040 / moment; ch 060 / 060.05] He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills. [ch 062 / 062.01; ch 065 / 065.02; ch 073 / 073.06] Stroud is proud, competitive, and eager for recognition.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be in-character first-person dialogue only, with no stage directions or third-person narration",
+        "Must reference or allude to Stroud's dragon-slaying reputation or self-proclaimed title 'Stroud of the Four Dragons'",
+        "Must reflect Stroud's proud and competitive personality as established in the source",
+        "Must not claim certainty about the relic's actual power beyond what Spernik reported (rumored)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+
+============================================================
+  Results for: ""Neverember" North goals motives strategy unify realms dragons war"
+  Wing: prep
+============================================================
+
+  [1] prep / prep
+      Source: 20260915_chapter_52_combat_at_last.md
+      Match:  cosine_sim=0.61  bm25=0.141
+
+      mation; further cooperation should be transactional, not free.
+      
+      ---
+      
+      ## Anticipated player questions
+      
+      - **"Did we just open the door to Bimble by winning the fight?"** [TABLE, ruled] Yes — the corridor is open the moment the last weaver falls.
+      - **"Is the drow advisor Aletra?"** [TABLE, ruled] No — it's a misread of the ch48 Spire conversation, and the "advisor" is Valphine herself. Neverember doesn't know the rumor exists.
+      - **"Do we think Neverember is covering for Margaster?"** [TABLE] The party has real, witnessed grounds to suspect it (forged writ, forged provenance, Manifold profiteering) but no proof Neverember himself is complicit — that's the open question the dinner exists to probe, not settle for free.
+
+  --------------------------------------------------------
+  [2] prep / prep
+      Source: 20260818_neverwinter_consolidated_live_state.md
+      Match:  cosine_sim=0.599  bm25=0.142
+
+      s Margaster's eyes on it.
+      - Band name "Lathander's Death" is slated to be announced here (party.md).
+      
+      ### B. Private dinner with Lord Neverember
+      - **LIVE, unplayed:** `20260623_neverwinter_vukradin_present.md` Scene V4 "Neverember & the Studio" — full accept/negotiate/decline branches, the "comparisons... to a large reptile" dragon dig, in-person characterization. Nothing here has been spent.
+      - **LIVE, thematically unsurfaced:** `neverwinter/history_of_neverwinter.md`'s "Campaign Canon" layer — the Exile Aesthetic/Stroudism framing (Brewbarry as its unwilling authentic center, Vukradin as its commercial mirror) and the read that Neverember's studio-funding interest is "an attempt to purchase one of the question's most visible embodiments before the question becomes actionable." This explai
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20260623_neverwinter_vukradin_present.md
+      Match:  cosine_sim=0.652  bm25=0.127
+
+      the one thing he genuinely wants. Neverember is smooth, transactional, and not wrong about anything.
+      
+      ### What Neverember actually wants (GM-only)
+      - A visible, fundable cultural asset in the Phandalin hinterland = soft Neverwinter/Alliance presence on the same map the Orsik broadsheet drew a dotted line across. The studio is a flag.
+      - A bard who owes him a favor and circulates wealth on his terms. Solving "the Vukradin problem" and acquiring an asset are the same move.
+      - He will, at least once, make the dragon comparison Aldus Hern foreshadowed — gently, to watch Vukradin's face.
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20261002_chapter_54_that_s_not_a_dinner_knife.md
+      Match:  cosine_sim=0.59  bm25=0.132
+
+      mayor “the Scent of Phandalin.” Do not impose disadvantage or mechanical punishment.
+      
+      ### NPC notes
+      
+      - **Neverember** — wants the party to leave believing the city is governable and he is governing it. He respects useful results and hates visible uncertainty. His small goal is an accepted line of communication after the party leaves for Leilon.
+      - **Aldus** — wants everyone fed, clean, scheduled, and still speaking. He is a fan, not a fool. He never contradicts Neverember in the room.
+      
+      ---
+      
+      ## Scene 2 — Cassian's Case
+      
+      ### Setup
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.604  bm25=0.122
+
+      finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+      
+      > **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+      
+      ---
+      
+      ## Current State (~1495 DR)
+      
+      - **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+      - **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.556  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [2] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.55  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [3] prep / world
+      Source: zariel_and_the_breaking.md
+      Theme:  similarity=0.542  generated_by=unknown
+
+      why it hasn't worked (yet)|Iymrith;Zariel;Doom;Avernus;Ch|2026-12-06:L1-L9|→drawer_prep_world_5acabdc2d18e8f1d934a443f,drawer_prep_world_331ef3b6a7e81c8383a7db60,drawer_prep_world_55da8731a3e35b6439251078
+      background: the skt agent's strategy (gm 2026-12-06)|Iymrith;Zariel;Doom;Avernus;Ch|2026-12-06:L1-L9|→drawer_prep_world_5acabdc2d18e8f1d934a443f,drawer_prep_world_331ef3b6a7e81c8383a7db60,drawer_prep_world_55da8731a3e35b6439251078
+      "just another big blue dragon."|Iymrith;Zariel;Doom;Avernus;Ch|2
+
+  ────────────────────────────────────────────────────────
+  [4] prep / prep
+      Source: 20260616_neverwinter_arrival.md
+      Theme:  similarity=0.541  generated_by=unknown
+
+      chapter 46: the jewel of the north has opinions about you|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      what i understood from the docs|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      the win condition|Neverw
+
+  ────────────────────────────────────────────────────────
+  [5] prep / prep
+      Source: 20260623_neverwinter_locations_cheatsheet.md
+      Theme:  similarity=0.527  generated_by=unknown
+
+      location index by district|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee
+      bluelake district (quieter, nocturnal, nasher-watched)|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee
+      river / tower district|Location;Neverwinter;Vu
+
+  ────────────────────────────────────────────────────────
+

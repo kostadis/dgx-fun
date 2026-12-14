@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-09-00",
+      "accept": false,
+      "reason": "The answer invents 'volatile temperament' and 'political ambition' as Iymrith traits\u2014neither appears in the evidence, which describes her as manipulative, a creator/scientist, and a deceiver. It also fabricates a 'laboratory' and 'experiments' framing that misrepresents her fairy-dragon hybridization motivation as generic mad-science. The requirement that the answer be 75 words or fewer is also problematic given the complexity demanded, but the primary issue is the answer asserting invented character traits (volatile temperament, political ambition) not grounded in the evidence."
+    },
+    {
+      "id": "eval-stormgiants-09-01",
+      "accept": false,
+      "reason": "The answer asserts that Iymrith infiltrated as an alchemist advisor 'under the alias Adimond Kroskas'\u2014this specific alias and infiltration role do not appear in the provided evidence. It also claims Methrammar Aerasum\u00e9 is 'already haggard and wishing for a dragon scapegoat' and wants to 'protect Silverymoon's reputation'\u2014none of these details are in the evidence. The evidence only covers Bob Saget's status, location, and goals. The answer invents specific character motivations and backstory details for Iymrith, Methrammar, and Queen Serissa that are not supported by the cited source material."
+    }
+  ]
+}

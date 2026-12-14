@@ -1,0 +1,54 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-03-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Milo is identified as artist, author, and First Faction member with the listed works, and Vedorn is correctly stated as his tribal initiation name. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-todq-03-02",
+      "accept": true,
+      "reason": "Answer faithfully conveys Milo's dual stance on compensation and embellishment as stated in the evidence. The requirement to not portray him as purely altruistic without financial concern is directly supported by the source's emphasis on his persistent concern for payment."
+    },
+    {
+      "id": "train-todq-03-03",
+      "accept": true,
+      "reason": "Answer correctly identifies the job (investigating chrome guard corruption), Aleyd's concern about Spernik's treatment, and attributes the offer to the correct person. All elements match the evidence verbatim."
+    },
+    {
+      "id": "train-todq-03-05",
+      "accept": true,
+      "reason": "Answer accurately captures both sides of Milo's ethical tension (protecting prisoners vs. coercion/harsh treatment) and his alarm at the massacre possibility, all directly from the evidence. The requirement not to resolve the tension into a single stance is well-grounded."
+    },
+    {
+      "id": "train-todq-03-06",
+      "accept": true,
+      "reason": "Answer correctly identifies the statement as GM narration rather than in-game dialogue, appropriately preserves uncertainty about whether any NPC knows about the plan, and distinguishes GM-level information from character knowledge. This is a well-handled boundary question."
+    },
+    {
+      "id": "train-todq-03-07",
+      "accept": true,
+      "reason": "Answer correctly states that the source records Vindicator as an achieved rank (not aspirational), includes the description as champion/exemplar/mentor, and does not invent additional ranks. All grounded in the cited evidence."
+    },
+    {
+      "id": "train-todq-03-08",
+      "accept": true,
+      "reason": "The in-character response reflects Milo's established defense of embellishment as consistent with essence of events. The harbour detail is plausible in-scene invention for a hypothetical painting scene. No GM secrets or future plot events are revealed. First-person dialogue format is maintained."
+    },
+    {
+      "id": "train-todq-03-09",
+      "accept": true,
+      "reason": "The response conveys Milo's waning patience with bureaucratic obstruction and his tendency to favor collective action over procedural delays, grounded in the evidence. No specific unestablished events or NPCs are referenced. Format requirements are met."
+    },
+    {
+      "id": "train-todq-03-10",
+      "accept": true,
+      "reason": "The hypothesis is properly framed with 'Hypothetically,' grounds the scenario in Milo's established embellishment stance, and characterizes Aleyd as a practical figure concerned with corruption and justice (supported by Chapter 22 evidence). It does not present the confrontation as having already occurred."
+    },
+    {
+      "id": "train-todq-03-11",
+      "accept": true,
+      "reason": "The hypothesis is properly framed, references Milo's established tendencies toward persuasion and exploiting institutional rules, acknowledges his protective ethics and alarm at massacre outcomes, and does not assert the event actually occurred. The 'auditor' pretense is plausible in-scene invention consistent with his character traits."
+    }
+  ]
+}

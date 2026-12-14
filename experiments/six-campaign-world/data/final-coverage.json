@@ -1,0 +1,100 @@
+{
+  "train": 659,
+  "eval": 111,
+  "training_by_campaign_kind": {
+    "Phandalin/boundary": 20,
+    "Phandalin/fact": 53,
+    "Phandalin/hypothesis": 18,
+    "Phandalin/roleplay": 20,
+    "curse-of-strahd/boundary": 20,
+    "curse-of-strahd/fact": 51,
+    "curse-of-strahd/hypothesis": 17,
+    "curse-of-strahd/roleplay": 19,
+    "drow-empire/boundary": 19,
+    "drow-empire/fact": 56,
+    "drow-empire/hypothesis": 18,
+    "drow-empire/roleplay": 18,
+    "out-of-the-abyss/boundary": 19,
+    "out-of-the-abyss/fact": 56,
+    "out-of-the-abyss/hypothesis": 18,
+    "out-of-the-abyss/roleplay": 19,
+    "stormgiants/boundary": 19,
+    "stormgiants/fact": 50,
+    "stormgiants/hypothesis": 17,
+    "stormgiants/roleplay": 20,
+    "todq/boundary": 20,
+    "todq/fact": 54,
+    "todq/hypothesis": 18,
+    "todq/roleplay": 20
+  },
+  "eval_by_campaign_kind": {
+    "drow-empire/fact": 8,
+    "drow-empire/boundary": 4,
+    "drow-empire/roleplay": 3,
+    "drow-empire/hypothesis": 4,
+    "todq/fact": 8,
+    "todq/boundary": 4,
+    "todq/roleplay": 4,
+    "todq/hypothesis": 3,
+    "stormgiants/fact": 8,
+    "stormgiants/boundary": 4,
+    "stormgiants/roleplay": 3,
+    "stormgiants/hypothesis": 1,
+    "Phandalin/fact": 7,
+    "Phandalin/boundary": 4,
+    "Phandalin/roleplay": 3,
+    "Phandalin/hypothesis": 2,
+    "curse-of-strahd/fact": 7,
+    "curse-of-strahd/boundary": 4,
+    "curse-of-strahd/roleplay": 1,
+    "curse-of-strahd/hypothesis": 4,
+    "out-of-the-abyss/fact": 8,
+    "out-of-the-abyss/boundary": 4,
+    "out-of-the-abyss/roleplay": 5,
+    "out-of-the-abyss/hypothesis": 4,
+    "cross-campaign/fact": 1,
+    "cross-campaign/boundary": 2,
+    "cross-campaign/hypothesis": 1
+  },
+  "characters": {
+    "drow-empire": [
+      "Bayard",
+      "KP",
+      "Rimardo",
+      "bayard",
+      "kp",
+      "rimardo"
+    ],
+    "curse-of-strahd": [
+      "Strahd von Zarovich",
+      "ezmerelda-d-avenir",
+      "rudolph-van-richten",
+      "strahd-von-zarovich"
+    ],
+    "Phandalin": [
+      "aletra-sotorra",
+      "falcon-the-hunter",
+      "tamsin"
+    ],
+    "out-of-the-abyss": [
+      "Daz",
+      "Morista Malkin",
+      "Thorin",
+      "Vizeran DeVir"
+    ],
+    "stormgiants": [
+      "Harshnag",
+      "Hekaton",
+      "Iymrith",
+      "harshnag",
+      "hekaton"
+    ],
+    "todq": [
+      "Stroud",
+      "Whistler",
+      "milo-goodbarrel",
+      "stroud",
+      "whistler"
+    ]
+  }
+}

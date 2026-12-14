@@ -1,0 +1,62 @@
+{
+  "case": "cross-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0009",
+      "reason": "Correctly identifies the Drow Conspiracy connection and interplanar economics scholarship. However, 'descendant of Vedorn' is fabricated\u2014no source mentions this. The PC-origin link (Gary's character) is not explicitly stated; instead a made-up lineage is offered. Core partially correct but material fabrication.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0484",
+      "reason": "Misses the explicit PC-origin link (KP is Gary's player character created in Drow Conspiracy). Correctly identifies interplanar economics as the shared scholarly interest. The connection described is thematic overlap rather than the documented META link. Core connection missed.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0622",
+      "reason": "Completely wrong connection\u2014no mention of PC-origin or interplanar economics. Invents 'balance of power' and 'Drow's historical and strategic motivations' as the shared scholarly interest. Neither requirement met.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0683",
+      "reason": "Fabricates 'Talosian Protectors,' 'Talosian politics,' and 'KP's personal account of the betrayal'\u2014none appear in sources. Misses PC-origin link and interplanar economics entirely. Entirely invented content.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0798",
+      "reason": "Correctly identifies interplanar economics and gnomish libraries. However, incorrectly states the GM document 'does not explicitly connect KP to the earlier Drow Conspiracy campaign' when the source clearly states KP is Gary's PC created in Drow Conspiracy. Core connection explicitly denied despite being documented.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0813",
+      "reason": "Vague and incomplete. Does not identify the PC-origin link (Gary's character) or interplanar economics. Only vaguely states KP 'was involved in the Drow conspiracy.' Neither requirement substantively met.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0836",
+      "reason": "Fabricates 'ally in the Drow Conspiracy,' 'family's shadow,' 'unusual resilience and political calculation,' and 'family's agenda'\u2014none supported by sources. Misses PC-origin link and interplanar economics entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0879",
+      "reason": "Correctly identifies KP as a scholar of inter-planar economics and references gnomish libraries. However, fabricates 'primary economic mage,' 'Talosian' claims, 'Blink' connection to 'demonic power,' and 'KP's scholarship preserves the Drow's claim.' Misses the explicit PC-origin link (Gary's character). Material fabrications present.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

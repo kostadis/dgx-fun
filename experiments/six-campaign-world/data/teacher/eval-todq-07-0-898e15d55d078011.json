@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Whistler has just been turned into a werebear against his will. He is alone in an alley in the campaign world of todq, staring at his clawed hands and trying to justify pocketing a merchant's coin purse he spotted nearby. Speak as Whistler.",
+      "answer": "These claws could tear open a lockbox twice as fast as my blades ever did. Now, before you ask\u2014no, I wasn't thinking about stealing that purse over there. I was merely... noting its weight distribution for future reference. Milo would have something to say about all this, wouldn't he? Ugh.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must reflect Whistler's resentment toward his new werebear-induced conscience rather than acceptance of it.",
+        "The answer must show Whistler attempting to rationalize or justify theft as a lingering habit despite the lycanthropy change.",
+        "Milo must be referenced or implied as a moral guide, consistent with the source establishing that role."
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "In todq, Whistler is negotiating payment from the party for completing a dangerous mission. He has just learned that one of the targets they spared was actually carrying significant wealth. Speak as Whistler expressing his interest in this discovery.",
+      "answer": "Hold on\u2014back up. You're telling me she had coin? Actual, spendable coin on her person? Because if that changes what I'm willing to do next, then it certainly changes how we split what you already owe me. Don't look at me like that; a blade costs as much whether the target was rich or broke.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must convey Whistler's transactional attitude toward violence and profit, linking money to his willingness to act.",
+        "The answer must reflect that wealth discovery increases or changes Whistler's interest in a situation, consistent with the source.",
+        "Whistler must not express altruistic or morally motivated reasoning about the spared target."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+
+============================================================
+  Results for: "Neverember long-term ambition strategy northern protectorate rebuild Neverwinter New Neverwinter Leilon Phandalin mayor Wave Echo Cave legitimacy trade roads"
+  Wing: prep
+============================================================
+
+  [1] prep / party
+      Source: campaign_spine.md
+      Match:  cosine_sim=0.638  bm25=3.146
+
+      aign should not offer that as an available win. The city is the setting; it is not yet the opponent.
+      
+      **What is winnable now is the region** — the High Road, Leilon's reconstruction, the Phandalin corridor between them. Which happens to be exactly what Lord Neverember needs (see `notes/neverwinter/the_commission.md` Ruling 13: Margaster holds the port, so the overland road is his only alternative, and the road is not safe).
+      
+      **This also explains, rather than excuses, several things already true at the table:**
+
+  --------------------------------------------------------
+  [2] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.679  bm25=1.506
+
+      ler.)*
+      
+      This event is referred to simply as *the cataclysm*.
+      
+      ---
+      
+      ## New Neverwinter (1467–1489 DR)
+      
+      **1467 DR** — Dagult Neverember, Lord of Waterdeep, arrives in the ruined city with Mintarn mercenaries and proclaims himself *Lord Protector* of Neverwinter. He claims descent from the Alagondar royal line. His *New Neverwinter* movement begins the commercial and physical reconstruction of the city. The **Neverwinter Commission** is established as the administrative and commercial apparatus of reconstruction.
+      
+      **1474 DR** — The *Sons of Alagondar* form as a nationalist opposition to Neverember's rule. Two factions:
+      - **The Nashers** — violent, seeking to remove Neverember by force
+      - **The Graycloaks** — political and subversive, seeking to depose him through law and subterfuge
+
+  --------------------------------------------------------
+  [3] prep / party
+      Source: the_commission.md
+      Match:  cosine_sim=0.637  bm25=1.1
+
+      mercial apparatus of Neverember's *New Neverwinter* reconstruction. (`history_of_neverwinter.md:61`)
+      
+      **What it controls today (~1495 DR).** Salvage rights, the Harbor authority (a sub-body), commercial licensing, and hinterland expansion. Explicitly *not* a tax authority — a quasi-sovereign commercial entity whose interests may not perfectly align with Neverember's. (`history_of_neverwinter.md:245`)
+      
+      **The adventurer policy.** Parties are recruited to pacify territory the Commission cannot send an army into, offered tax-free plunder, with the understanding that Commission licensing and claims follow behind them. The Wintershield guards are the administrative arm that recruits and manages them. Said out loud to Vukradin:
+
+  --------------------------------------------------------
+  [4] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.65  bm25=0.247
+
+      finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+      
+      > **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+      
+      ---
+      
+      ## Current State (~1495 DR)
+      
+      - **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+      - **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: castle_never.md
+      Match:  cosine_sim=0.629  bm25=0.3
+
+      ove Neverember from Neverwinter and install a puppet they control in both Neverwinter and Waterdeep.
+      
+      ### The Dead Rats (Wererat Thieves' Guild)
+      Operating from the sewers around Bluelake. An offshoot of Luskan's thieves' guild. Leader: **Rsolk**, a one-eyed wererat. Goal: use Neverwinter as a hub for criminal activity across the Sword Coast.
+      
+      ---
+      
+      ## Neverember's Restoration
+      
+      Lord Dagult Neverember has made Castle Never's restoration a city priority — a symbolic pursuit of Neverwinter's rejuvenation, likely to take years or decades, funded by high taxation.
+      
+      The first functional area restored: the **dungeons ("The Holes")**. High-crime convicts are sent there; executions happen daily at noon, two days after sentencing.
+      
+      ---
+      
+      ## Adventure Hooks
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.616  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [2] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.603  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [3] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.597  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [4] prep / general
+      Source: floating_earthmotes.md
+      Theme:  similarity=0.587  generated_by=unknown
+
+      access|Neverwinter;Mask;Moonstone;Protector;Enclave|2026-08-31:L1-L9|→drawer_prep_general_ab3463cd33338377ff8f79bb,drawer_prep_general_88bbeb5bc8a01e3a86e66c34,drawer_prep_general_3bd81354a8447ae47c7e857b
+      proprietor: liset cheldar|Neverwinter;Mask;Moonstone;Protector;Enclave|2026-08-31:L1-L9|→drawer_prep_general_ab3463cd33338377ff8f79bb,drawer_prep_general_88bbeb5bc8a01e3a86e66c34,drawer_prep_general_3bd81354a8447ae47c7e857b
+      staff|Neverwinter;Mask;Moonstone;Protector;Enclave|2026-08-31:L1-L9|→dr
+
+  ────────────────────────────────────────────────────────
+  [5] prep / prep
+      Source: 20260623_neverwinter_locations_cheatsheet.md
+      Theme:  similarity=0.58  generated_by=unknown
+
+      location index by district|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee
+      bluelake district (quieter, nocturnal, nasher-watched)|Location;Neverwinter;Vukradin;Lord;Nasher|2026-08-31:L1-L9|→drawer_prep_prep_1d553ebb4ce721d28af1e1ac,drawer_prep_prep_43fa6757801ef1bf7c8a55e4,drawer_prep_prep_7aa0a912d1e617babac3d1ee
+      river / tower district|Location;Neverwinter;Vu
+
+  ────────────────────────────────────────────────────────
+

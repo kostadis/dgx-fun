@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-01-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0082",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Harshnag knows names and locations of all nine spirit mounds and drew a map used by the party. Matches reference core. Does not explicitly mention Oracle connection but that is a 'should' requirement, not critical for core correctness."
+    },
+    {
+      "sample_id": "answer-0275",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Identical to answer-0082. Correctly states knowledge of all nine spirit mounds (names and locations) and the map he drew. Core requirements met."
+    },
+    {
+      "sample_id": "answer-0394",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Mentions locations of nine spirit mounds and the map, but omits 'names' (only says 'locations'). Also does not connect to the Oracle role. Partially correct on the knowledge aspect."
+    },
+    {
+      "sample_id": "answer-0423",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states names and locations of all nine spirit mounds and the map drawn for the party. Core requirements satisfied."
+    },
+    {
+      "sample_id": "answer-0471",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Same as 0082/0275/0423. Correctly identifies knowledge of all nine spirit mounds and the map provided."
+    },
+    {
+      "sample_id": "answer-0629",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Vague and non-specific. Does not mention nine spirit mounds, names/locations, or the map. Essentially restates the question without providing any concrete information."
+    },
+    {
+      "sample_id": "answer-0741",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates details not in the source: claims mounds are 'sentient,' serve as 'places of worship,' are 'linked to ley lines of the North,' and hold a 'sacred place for the Giants.' None of these are supported by the evidence. Fails to mention the map or the specific knowledge of names and locations of all nine mounds. Presents invented lore as fact."
+    },
+    {
+      "sample_id": "answer-0848",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states knowledge of names and locations of all nine spirit mounds and that he provided the map the party later used. Core requirements met concisely."
+    }
+  ]
+}

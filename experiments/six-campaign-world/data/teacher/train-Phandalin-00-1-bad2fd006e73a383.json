@@ -1,0 +1,66 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra has just arrived in Phandalin and notices the party's distinctive gear. She comments aloud on how unexpected it is to see adventurers this far south, drawing on her pragmatic view of their usefulness.",
+      "answer": "Well, well \u2014 adventurers in Phandalin. How quaint. I suppose even a family like mine can't afford to be too proud about using desperate talent as cover for honest commerce. Just keep your blades sheathed and don't ask what's in my crates, and we'll all find this profitable.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must reflect Aletra's pragmatic, profit-driven personality without referencing specific future plot events",
+        "Must not reveal her secret smuggling operation of Midnight Tears as a confirmed disclosure to strangers",
+        "Tone should be cynical and transactional, consistent with her established character traits"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra encounters Valphine Sotorra in Phandalin. Aletra speaks coldly about their family's situation and what she expects to happen with House Sotorra, referencing her own ambitions.",
+      "answer": "This house will not stay buried, Valphine. I intend to restore it \u2014 that is simply the inevitable outcome. You may cling to your dawn-light if it amuses you, but do not mistake my patience for weakness. Matron Sotorra does not ask permission.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01]. Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must reference Aletra's ambition to restore House Sotorra or become Matron Sotorra",
+        "Must reflect her cold, transactional attitude toward Valphine and dismissal of her Lathander devotion",
+        "Must not reveal details of her secret smuggling operations or the poison laboratory"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: The party encounters a Sotorra family seal on a crate in Phandalin. Hypothesize what Aletra Sotorra might do if she learns the party has discovered evidence of her poison smuggling operation.",
+      "answer": "Hypothetically, Aletra would likely attempt to reframe the discovery as a business misunderstanding or redirect attention toward her legitimate dealings with the king's spatial rectification project. Given that she lied about the machine's purpose to use the party as cover before, and given her pragmatic prioritization of self-preservation over family loyalty, she would avoid direct confrontation if escape through deception remains viable. Only if cornered would she resort to poison \u2014 consistent with choosing poison over truthful answers during captivity.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully.",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and frame the response as a GM proposal, not a confirmed event",
+        "Must reference Aletra's established tendency to lie or deceive rather than confront directly",
+        "Must acknowledge her willingness to use poison based on her captivity behavior",
+        "Must not assert that any specific outcome is certain \u2014 present it as plausible reaction"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Suppose the party brings evidence of Sotorra family activities to Phandalin's leadership. Hypothesize how Brewbarry, now traveling with the party, might react upon learning that Aletra used him as a disposable decoy in her scheme.",
+      "answer": "Hypothetically, Brewbarry would likely respond with blunt outrage rather than strategic calculation. His established character is boisterous and straightforward \u2014 he followed Vukradin without hesitation out of loneliness and loyalty. Learning he was deliberately kept alive only as bait to prevent Rift Weavers from attacking Aletra would strike him as a profound insult to his strength and worth, likely prompting demands for confrontation or restitution rather than quiet acceptance.",
+      "source": "Phandalin/summaries/2025-05-14-chapter_02/session-summary.md",
+      "evidence": "Among the regulars at Vukradin's piano bar was Brewbarry, a large and boisterous Goliath barbarian who had been cast out of his Uthgardt tribe for his fondness for drink. Where the other patrons shrugged at Vukradin's music, Brewbarry was utterly transfixed by it, having grown up with nothing but Uthgardt music \u2014 which is just drums \u2014 his entire life. The sweeping melodies and complex harmonies struck him as the music of the ages, and he became Vukradin's most devoted \u2014 and only \u2014 fan, the sole patron ever to score the music a ten out of ten on the bar's survey, and one who took genuine offense when others failed to share his enthusiastic appraisal. Lonely and simply wanting someone to hang out with, Brewbarry followed without a second thought when Vukradin announced he was heading south, eager for both the company and the adventure.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and frame as GM proposal, not confirmed event",
+        "Must reference Brewbarry's established boisterous and straightforward personality",
+        "Must not attribute strategic cunning or subtlety to Brewbarry that contradicts his character",
+        "Must connect the hypothetical reaction to what is known about his loyalty and direct nature"
+      ]
+    }
+  ]
+}

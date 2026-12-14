@@ -1,0 +1,168 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "According to Urwin's account in Chapter 13 of this Curse of Strahd campaign, what did Strahd von Zarovich do inside the church before the heroes arrived?",
+      "answer": "Per Urwin, Strahd entered the church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. Urwin named him \"The Devil himself\" in this account.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Named as \"The Devil himself.\" Per Urwin, he entered the Church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. [ch 013 / entry]",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Identifies that Strahd killed Lucian and Ismark inside the church",
+        "States he was about to take Ireena when heroes arrived",
+        "Attributes this account to Urwin rather than presenting it as direct observation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did Strahd von Zarovich say he wanted from the heroes during his meeting with them in Chapter 18 of this campaign?",
+      "answer": "Strahd told the heroes, \"I want to corrupt your souls.\" During the encounter he sized up each hero, offered Slerdax employment, taunted Marron about the absent Cleric, offered Gaxim help against the hags, and threatened to burn down Vallaki.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count, \"the devil.\" Arrives late after an illusion greets the party, and scolds Rahadin for it. Sizes up each hero: offers Slerdax employment, taunts Marron about the absent Cleric, offers Gaxim help against the hags. Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter. Wants entertainment: \"I want to corrupt your souls.\" [ch 018 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 18",
+      "requirements": [
+        "Includes Strahd's stated desire to corrupt the heroes' souls",
+        "Mentions at least two specific actions or offers he made toward individual heroes during the meeting"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 26 of this Curse of Strahd campaign, what happened when Gaxim resisted Strahd's charm on the blocked road?",
+      "answer": "When Gaxim resisted Strahd's charm, Ezmerelda broke his hold and his spawn was banished. For the first time there was doubt in Strahd's head, yet he felt alive. He left as a bat, thinking about how to defeat these heroes.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 26",
+      "requirements": [
+        "States that Gaxim resisted Strahd's charm and Ezmerelda broke his hold",
+        "Mentions that Strahd experienced doubt for the first time",
+        "Notes that Strahd left as a bat"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of this Curse of Strahd campaign, what was the premise of the job offered at the King's Coin tavern in Fax?",
+      "answer": "A \"secret society of the knife, the butter, and the brioche\" sought information about a missing magic-user gnome. Drog Halftooh proposed the plan: \"go there, kill a wolf, and say that you think you saw a portal.\" The payment was 50GP.",
+      "source": "curse-of-strahd/summaries/001-a-curious-job/session-summary.md",
+      "evidence": "The \"secret society of the knife, the butter, and the brioche\" is looking for information about a magic user who has gone missing, and is \"spreading coins to anyone who will pursue any of their harebrained leads.\" The society believes some \"inter-planar wolves\" may be responsible for the disappearance of the gnome. The plan: \"go there, kill a wolf, and say that you think you saw a portal.\" The half-orc tells the bouncer, \"this job is even simple enough for you, Gaxim,\" and tells the magic-user, \"bring me some blood, and I will arrange for everything else.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1",
+      "requirements": [
+        "Identifies the society by name or a close reference",
+        "States the goal involves finding information about a missing magic-user gnome",
+        "Mentions the plan involving wolves and a fabricated portal"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 24 of this Curse of Strahd campaign, what was Strahd von Zarovich's reasoning for honoring his promise of safe passage to the heroes before he attacked Ezmerelda?",
+      "answer": "Strahd's reasoning was shown directly: it was a trap he had run on heroes for centuries, but he was held back by his promise of safe passage because \"he was a man of honor.\" When that promise broke, he attacked Ezmerelda and ended the chapter frustrated at the doorway, howling in rage.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage. [ch 024 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 24",
+      "requirements": [
+        "Explains that Strahd honored his promise because he considered himself a man of honor",
+        "Notes this was a trap he had run on heroes for centuries",
+        "States he attacked Ezmerelda when the promise broke"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player playing Gaxim asks: \"Does Strahd von Zarovich know that I resisted his charm on the road in Chapter 26?\" Based on the campaign record, what can be said about what Strahd knew or felt during that encounter?",
+      "answer": "The record establishes that Gaxim resisted Strahd's charm and that Ezmerelda broke his hold. It also states that for the first time there was doubt in Strahd's head, yet he felt alive. Since these are narrated from Strahd's perspective in the chapter summary, Strahd experienced the resistance directly. However, whether Strahd fully understood its significance or how he will act on it going forward is not established.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 26",
+      "requirements": [
+        "Confirms Strahd directly experienced Gaxim's resistance to his charm",
+        "Notes that Strahd felt doubt for the first time",
+        "Distinguishes between what is established (Strahd felt doubt) and what remains uncertain (his future plans or full understanding)"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player playing Marron asks: \"Does Strahd von Zarovich actually want to corrupt my soul, or was that just something he said in Chapter 18?\" What does the campaign record establish about Strahd's stated motivations versus his recorded actions?",
+      "answer": "The record states that Strahd explicitly said \"I want to corrupt your souls\" in Chapter 18, and separately records that he uses invitations, threats, proxies, and selective promises to manipulate the heroes. These are noted as recorded campaign actions, not merely stated intentions. However, whether soul corruption is his ultimate goal or a manipulation tactic remains open \u2014 the record documents both his words and his behavior without confirming one as his true motivation.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans. [ch 018 / entry; ch 024 / entry; ch 035 / entry]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 18",
+      "requirements": [
+        "Distinguishes between Strahd's stated words about corrupting souls and his recorded manipulative actions",
+        "Notes that the record treats these as campaign actions rather than mere statements",
+        "Does not assert that soul corruption is definitively his ultimate goal versus a tactic"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Strahd von Zarovich. A new scenario: the heroes have just escaped from Barovia through a portal but are trapped outside the demiplane's border, unable to leave. You address them from the mists. Speak as Strahd.",
+      "answer": "You run, little moths, and find that every door I open leads back to me. The land itself is my cage for you, and there is no shame in returning to what you already call home.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans. [ch 018 / entry; ch 024 / entry; ch 035 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Spoken entirely in first person as Strahd von Zarovich with no stage directions or third-person actions",
+        "Does not reveal specific future plot events or GM secrets the character would not know",
+        "Tone reflects Strahd's established manipulative and condescending characterization"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Strahd von Zarovich. New scenario: during a dinner invitation, the heroes present evidence that Strahd once loved Tatyana but killed his brother Sergei to win her. Respond in character as Strahd.",
+      "answer": "You speak of things best left in the dust of old stones. Love and sacrifice are words that mean little to those who have never carried the weight of a kingdom on their shoulders.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter. Wants entertainment: \"I want to corrupt your souls.\" [ch 018 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Spoken entirely in first person as Strahd with no stage directions or third-person actions",
+        "Does not quote dialogue already present in the source material",
+        "Reflects awareness of the Tatyana and Sergei history without necessarily confirming every detail"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: if the heroes had successfully convinced Ezmerelda to betray Strahd during Chapter 24 instead of being attacked, what might have changed about Strahd's behavior at dinner?",
+      "answer": "Hypothetically, Strahd might have revealed more information about his vulnerabilities or the nature of the Dark Powers' curse, since he was already \"curiously delighted\" to talk about his Castle and had shown willingness to share his history. An ally among the heroes could have accelerated his frustration, possibly causing him to leave earlier or act more recklessly \u2014 perhaps attacking sooner rather than waiting until Ezmerelda's betrayal triggered the violence at the doorway.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage. [ch 024 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 24",
+      "requirements": [
+        "Answer begins with \"Hypothetically,\"",
+        "Grounds the speculation in Strahd's established behavior from Chapter 24 (his delight at discussing his Castle, his frustration)",
+        "Does not assert the hypothetical outcome as what actually happened"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: if Gaxim had failed to resist Strahd's charm in Chapter 26 and been dominated, what might have happened differently with Wukong's encounter?",
+      "answer": "Hypothetically, Strahd might have extended his offer of \"a place for you in my kingdom\" to Wukong more aggressively or used the dominated Gaxim as proof that resistance is futile. Since Strahd already saluted Wukong and made the offer before Gaxim's resistance, a dominated Gaxim could have reinforced the offer's credibility, potentially making Wukong more inclined to accept rather than refuse.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 26",
+      "requirements": [
+        "Answer begins with \"Hypothetically,\"",
+        "References Strahd's established offer to Wukong and his reaction to Gaxim's resistance",
+        "Does not present the hypothetical outcome as a recorded event"
+      ]
+    }
+  ]
+}

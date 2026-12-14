@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith, still disguised as Adimond Kroskas in the Storm Giant court, has just been asked by a visiting giant lord to fund a military campaign against rival lords. Respond in character only.",
+      "answer": "A military campaign? How dreadfully inefficient \u2014 blood and banners cost far more than they yield. I much prefer my hybridization work; the returns are scientific, not territorial. If you wish me invested in your venture, convince me it advances the cause of dragon-kind above all else.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response reflects Iymrith's self-image as a creator/scientist rather than a military or political leader.",
+        "Response indicates reluctance to spend personal wealth, consistent with her refusal to use her hoard.",
+        "Response references hybridization experiments or dragon-related goals as her primary interest.",
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person narration."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might happen if the party arrives at Yartar and encounters Adimond Kroskas openly recruiting merchants for a mysterious expedition? Propose one plausible consequence grounded in the source material.",
+      "answer": "Hypothetically, Iymrith's recruitment of Yartar merchants could accelerate her funding scheme by tapping into the town's documented rise in shadowy business dealings, giving her legitimate-seeming cover to finance hybridization experiments without touching her hoard. The party might find merchant volunteers already deeply committed before they can warn anyone, since Iymrith deceives those she cultivates relationships with and would exploit Yartar's crime-tolerant atmosphere to operate freely.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "Thistle remarked that Uncle Joon had visited the place, and described it as standing \"At the intersection of the River Surbrin, the Dessarin River, and the Evermoor Way,\" a \"fortified crossroads way point for caravans and merchants,\" renowned for river barge construction. Orsik interrupted \u2014 \"I knew it! We can take a river.\" \u2014 and Thistle glared, waited for Orsik to realise he had rudely interrupted, realised that would not happen, and continued: more merchants were choosing to stay and set up at the Fishyard, and, according to his Uncle's tales, \"there has also been a steady rise in crime and shadowy business dealings.\" Orsik smiled: \"my kind of town.\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 28 - To Yartar",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'.",
+        "Consequence references or connects to Yartar's established character as a trade crossroads with rising crime and shadowy dealings.",
+        "Consequence is consistent with Iymrith's documented methods of deceiving entities to fund her projects without spending her own hoard.",
+        "Answer does not present the proposed consequence as a confirmed or already-occurred event."
+      ]
+    }
+  ]
+}

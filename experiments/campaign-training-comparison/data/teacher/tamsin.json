@@ -1,0 +1,37 @@
+{
+  "id": "chatcmpl-7dd0cda9f3404af0baf6fa1f",
+  "object": "chat.completion",
+  "created": 1796851885,
+  "model": "qwen4-35b-a3b-basalt",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"examples\":[{\"prompt\":\"What is Tamsin's occupation and approximate age?\",\"answer\":\"Tamsin is a human courier in her forties.\",\"evidence\":\"A human courier in her forties, wearing a postal clerk\u2019s gray coat, ink on the side of her right hand, and a brass parcel stamp at her neck.\"},{\"prompt\":\"What distinctive items does Tamsin wear or carry that relate to her profession?\",\"answer\":\"She wears a postal clerk's gray coat, has ink on the side of her right hand, and carries a brass parcel stamp at her neck.\",\"evidence\":\"wearing a postal clerk\u2019s gray coat, ink on the side of her right hand, and a brass parcel stamp at her neck\"},{\"prompt\":\"How is Tamsin's neurodivergence described in the reviewed account?\",\"answer\":\"The reviewed account describes her as slightly neurodivergent.\",\"evidence\":\"The reviewed account describes her as slightly neurodivergent [ch 059 / entry; ch 059 / 059.03].\"},{\"prompt\":\"What is Tamsin's attitude toward completing deliveries?\",\"answer\":\"She is highly professional and devoted to completing every delivery, and she fears that the first failed delivery will cost her Aletra's retainer.\",\"evidence\":\"Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra\u2019s retainer\"},{\"prompt\":\"Where did Tamsin wait for the party, and what was she doing there?\",\"answer\":\"She waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier.\",\"evidence\":\"Waited at the Fallen Tower with an untouched drink, expecting Aletra\u2019s predicted courier.\"},{\"prompt\":\"Why did Tamsin reject the Model 1489 manual in chapter 059?\",\"answer\":\"She rejected it because the order was specifically for a Model 1486 manual, not a Model 1489.\",\"evidence\":\"She rejected the Model 1489 manual because the order was for Model 1486\"},{\"prompt\":\"What happened when Soma appeared in rat form during Tamsin's encounter with the party?\",\"answer\":\"Tamsin allowed Soma in rat form to enter the one-way magical satchel that Aletra had given her.\",\"evidence\":\"allowed Soma in rat form to enter the one-way magical satchel Aletra had given her\"},{\"prompt\":\"What led Tamsin to accept Aletra's retainer?\",\"answer\":\"She described how generous low-risk jobs and accurate predictions led her to accept Aletra's retainer.\",\"evidence\":\"Described how generous low-risk jobs and accurate predictions led her to accept Aletra\u2019s retainer.\"},{\"prompt\":\"Did Tamsin obtain the curios she transported, including the wolf pelt?\",\"answer\":\"No, she transported them rather than obtaining them herself.\",\"evidence\":\"She transported curios, including the familiar wolf pelt, rather than obtaining them herself\"},{\"prompt\":\"What competition did Tamsin report in chapter 059?\",\"answer\":\"She reported competition from the Collector's agents.\",\"evidence\":\"Reported competition from the Collector\u2019s agents and Aletra\u2019s claim of a powerful unnamed employer.\"},{\"prompt\":\"Does Tamsin know the identity or nature of the Collector?\",\"answer\":\"No, she does not know the Collector's identity or nature.\",\"evidence\":\"She does not know the Collector\u2019s identity or nature\"},{\"prompt\":\"Is Tamsin's denial of a Margaster connection an established fact or testimony?\",\"answer\":\"Her denial of a Margaster connection is described as testimony rather than an established fact.\",\"evidence\":\"her denial of a Margaster connection is testimony\"},{\"prompt\":\"What route did Tamsin consider for the party's mine, and what happened with Vukradin?\",\"answer\":\"She considered arranging a cheese-and-gold route at a suitable price, but Vukradin lost interest when she proposed sending another courier.\",\"evidence\":\"Considered arranging a cheese-and-gold route for the party\u2019s mine at a suitable price, but Vukradin lost interest when she proposed sending another courier\"},{\"prompt\":\"What was Tamsin's emotional state at her last observed moment?\",\"answer\":\"She was distressed over the undelivered manual and uncertain whether Aletra would retain her.\",\"evidence\":\"At the Fallen Tower, distressed over the undelivered manual and uncertain whether Aletra will retain her.\"},{\"prompt\":\"What is the status of Tamsin's employment as of her last observed state?\",\"answer\":\"No termination or replacement employment is confirmed.\",\"evidence\":\"No termination or replacement employment is confirmed.\"},{\"prompt\":\"Where does the Model 1486 manual end up after Tamsin's encounter with the party?\",\"answer\":\"The Model 1486 manual remains with the party pending a future dead drop.\",\"evidence\":\"The Model 1486 manual remains with the party pending a future dead drop\"},{\"prompt\":\"How does Tamsin know about the Collector?\",\"answer\":\"Her knowledge of the Collector comes through agents.\",\"evidence\":\"Her knowledge of the Collector comes through agents\"},{\"prompt\":\"What is the extent of Tamsin's knowledge about Aletra's employer and restoration promises?\",\"answer\":\"Her knowledge is limited to what Aletra told her; she cannot explain Aletra's promise to regain everything.\",\"evidence\":\"Her knowledge of Aletra\u2019s employer and restoration language is limited to what Aletra told her\"}]}"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 773,
+    "completion_tokens": 1150,
+    "total_tokens": 1923,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 773,
+    "prompt_ms": 316.6,
+    "prompt_per_token_ms": 0.41,
+    "prompt_per_second": 2441.6,
+    "predicted_n": 1150,
+    "predicted_ms": 7722.2,
+    "predicted_per_token_ms": 6.715,
+    "predicted_per_second": 148.9,
+    "draft_n": 1225,
+    "draft_n_accepted": 874
+  }
+}

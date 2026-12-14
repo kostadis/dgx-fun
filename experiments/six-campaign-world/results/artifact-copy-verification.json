@@ -1,0 +1,8 @@
+{
+  "files_verified": 1376,
+  "total_bytes": 85718447,
+  "sha256_manifest": "219ebf6d429f512e20e3627db646e1f8c13cd9070a17f4d519bb8d56129317e6",
+  "source": "/tmp/dgx-campaign-training/experiments/six-campaign-world",
+  "destination": "/home/kostadis/src/dgx-fun/experiments/six-campaign-world",
+  "scope": "All files except __pycache__ and this receipt; matching file sets and individual SHA256 hashes verified."
+}

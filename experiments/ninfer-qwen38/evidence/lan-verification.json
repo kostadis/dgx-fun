@@ -1,0 +1,62 @@
+{
+  "time_pacific": "2026-12-02T00:18:42.683894-08:00",
+  "base": "http://192.168.1.147:8001",
+  "health": {
+    "status": "ok"
+  },
+  "models": {
+    "data": [
+      {
+        "created": 1796199522,
+        "id": "qwen3.8-flash-next-ninfer",
+        "max_model_len": 262144,
+        "object": "model",
+        "owned_by": "ninfer"
+      }
+    ],
+    "object": "list"
+  },
+  "arithmetic": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "323",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1796199522,
+    "id": "chatcmpl-7b174cbd86850cd5",
+    "model": "qwen3.8-flash-next-ninfer",
+    "object": "chat.completion",
+    "timings": {
+      "cache_n": 0,
+      "draft_n": 3,
+      "draft_n_accepted": 3,
+      "predicted_ms": 56.446651,
+      "predicted_n": 4,
+      "predicted_per_second": 53.14752862840348,
+      "predicted_per_token_ms": 18.815550333333334,
+      "prompt_ms": 142.116776,
+      "prompt_n": 27,
+      "prompt_per_second": 189.98460815069436,
+      "prompt_per_token_ms": 5.263584296296296
+    },
+    "usage": {
+      "completion_tokens": 4,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 31
+    }
+  },
+  "passed": true
+}

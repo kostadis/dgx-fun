@@ -1,0 +1,88 @@
+{
+  "request": {
+    "model": "qwen4-basalt-trial",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use get_weather for Paris."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather for a city.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "city"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": {
+      "type": "function",
+      "function": {
+        "name": "get_weather"
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-3e354196578c4dcd87f1ccbe",
+    "object": "chat.completion",
+    "created": 1796629156,
+    "model": "qwen4-basalt-trial",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_e135730f9eb84c11924c417f",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\": \"Paris\"}"
+              }
+            }
+          ]
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 185,
+      "completion_tokens": 18,
+      "total_tokens": 203,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 185,
+      "prompt_ms": 217.5,
+      "prompt_per_token_ms": 1.176,
+      "prompt_per_second": 850.6,
+      "predicted_n": 18,
+      "predicted_ms": 129.1,
+      "predicted_per_token_ms": 7.172,
+      "predicted_per_second": 139.4,
+      "draft_n": 19,
+      "draft_n_accepted": 14
+    }
+  },
+  "seconds": 0.36908510501962155
+}

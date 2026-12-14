@@ -1,0 +1,446 @@
+[
+  {
+    "id": "fact-01",
+    "kind": "fact",
+    "prompt": "How are Aletra Sotorra and Valphine related?",
+    "answer": "They are sisters; Aletra is the fourth daughter of House Sotorra.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-02",
+    "kind": "fact",
+    "prompt": "What illicit product was Aletra moving between worlds?",
+    "answer": "Drow poison called Midnight Tears.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-03",
+    "kind": "fact",
+    "prompt": "Give the model number and full name of the machine Aletra installed under her deal with the king.",
+    "answer": "Model 1489 Spatial Rectification Calliope.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-04",
+    "kind": "fact",
+    "prompt": "Which two smells were associated with Aletra?",
+    "answer": "Sweet lavender perfume and chemical bleach from the poison labs.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-05",
+    "kind": "fact",
+    "prompt": "Before the warehouse confrontation, what did Aletra want Valphine to do about her faith and family?",
+    "answer": "Abandon Lathander and return to House Sotorra, which Aletra intended to restore.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-06",
+    "kind": "fact",
+    "prompt": "Why did Aletra want Brewbarry kept alive in chapter 31?",
+    "answer": "To prevent the Rift Weavers turning on her, protecting herself and her business; not established altruism.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-07",
+    "kind": "fact",
+    "prompt": "Did Aletra truthfully explain the manual when interrogated in chapter 60?",
+    "answer": "No; she chose poison rather than answer truthfully. This does not establish the hidden explanation.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-08",
+    "kind": "fact",
+    "prompt": "Can we name the confirmed builder and ultimate owner of Aletra’s machine from these records?",
+    "answer": "No. The builder and ultimate owner remain unresolved.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "- She made a deal with the king to install a machine in the fortress to improve efficiency and profit margins, claiming it was part of an unnamed employer’s multiplanar experiments; the machine’s builder and ultimate owner remain unresolved [ch 030 / entry; ch 030 / 030.05].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-09",
+    "kind": "fact",
+    "prompt": "What kind of creature is Iymrith, and what is her epithet?",
+    "answer": "An ancient blue dragon, the Doom of the Desert.",
+    "source": "Phandalin/npcs/iymrith.md",
+    "evidence": "## Identity\nIymrith is an ancient blue dragon known as the “Doom of the Desert” [ch 021 / entry; ch 022 / entry; ch 032 / entry].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-10",
+    "kind": "fact",
+    "prompt": "Did finding Iymrith’s plundered hoard prove that she was dead?",
+    "answer": "No. Falcon reported no body; the claim does not establish her death.",
+    "source": "Phandalin/npcs/iymrith.md",
+    "evidence": "*   Falcon states that he later heard reports of Iymrith’s death, but when he visited her plundered hoard, her body was not found, though dragon bodies and other corpses littered the site [ch 021 / entry; ch 021 / 021.02].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-11",
+    "kind": "fact",
+    "prompt": "In the prior campaign account, what happened to Iymrith after Bob wounded her?",
+    "answer": "She escaped to Avernus rather than being killed.",
+    "source": "Phandalin/npcs/iymrith.md",
+    "evidence": "*   An entry identifies Iymrith as an ancient blue dragon who was significantly wounded by Bob and later escaped to Avernus rather than being killed [ch 032 / entry].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-12",
+    "kind": "fact",
+    "prompt": "Who claimed that Talos’s clerics favored Iymrith and wanted her treasure?",
+    "answer": "Falcon the Hunter; this is his claim, not independently established divine preference.",
+    "source": "Phandalin/npcs/iymrith.md",
+    "evidence": "## Personality and Motivations\nThe evidence is silent on Iymrith’s specific personality traits or active motivations. However, Falcon claims that clerics of Talos regard her as favored by their god and seek pieces of her treasure as offerings [ch 021 / entry; ch 021 / 021.02; ch 022 / 022.01]. Falcon the Hunter describes her as “fearsome” [ch 021 / 021.02]. Vukradin theorizes that Iymrith was not necessarily the rightful owner of the lightning ring, suggesting she may have stolen it herself [ch 022 / entry; ch 022 / 022.01].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-13",
+    "kind": "fact",
+    "prompt": "Was Falcon’s lodge financed by treasure from a dragon he personally slew?",
+    "answer": "His public story is misleading: he admitted scavenging a ring and coins from Iymrith’s hoard after hearing of her death.",
+    "source": "Phandalin/npcs/falcon-the-hunter.md",
+    "evidence": "## Identity\nFalcon the Hunter is the proprietor of Falcon’s Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon’s hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith’s hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain’s Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-14",
+    "kind": "fact",
+    "prompt": "In which mine did Falcon have an investment?",
+    "answer": "The Mountain’s Toe Gold Mine.",
+    "source": "Phandalin/npcs/falcon-the-hunter.md",
+    "evidence": "## Identity\nFalcon the Hunter is the proprietor of Falcon’s Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon’s hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith’s hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain’s Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-15",
+    "kind": "fact",
+    "prompt": "When Tamsin rejected one manual, which model did her delivery order actually require?",
+    "answer": "Model 1486, not Model 1489.",
+    "source": "Phandalin/npcs/tamsin.md",
+    "evidence": "## History with the Party\n- Waited at the Fallen Tower with an untouched drink, expecting Aletra’s predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].\n- Described how generous low-risk jobs and accurate predictions led her to accept Aletra’s retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].\n- Reported competition from the Collector’s agents and Aletra’s claim of a powerful unnamed employer. She does not know the Collector’s identity or nature, denies a Margaster connection, and cannot explain Aletra’s promise to regain everything [ch 059 / 059.05].\n- Considered arranging a cheese-and-gold route for the party’s mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-16",
+    "kind": "fact",
+    "prompt": "Does Tamsin know the Collector’s identity or nature?",
+    "answer": "No; she does not know either.",
+    "source": "Phandalin/npcs/tamsin.md",
+    "evidence": "## History with the Party\n- Waited at the Fallen Tower with an untouched drink, expecting Aletra’s predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].\n- Described how generous low-risk jobs and accurate predictions led her to accept Aletra’s retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].\n- Reported competition from the Collector’s agents and Aletra’s claim of a powerful unnamed employer. She does not know the Collector’s identity or nature, denies a Margaster connection, and cannot explain Aletra’s promise to regain everything [ch 059 / 059.05].\n- Considered arranging a cheese-and-gold route for the party’s mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-17",
+    "kind": "fact",
+    "prompt": "Was Tamsin definitely fired or employed by the party at the end of chapter 59?",
+    "answer": "Neither outcome is confirmed.",
+    "source": "Phandalin/npcs/tamsin.md",
+    "evidence": "## Last Observed State\nAt the Fallen Tower, distressed over the undelivered manual and uncertain whether Aletra will retain her. No termination or replacement employment is confirmed. The Model 1486 manual remains with the party pending a future dead drop [ch 059 / 059.05; ch 059 / 059.07].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-18",
+    "kind": "fact",
+    "prompt": "Who supplied Tamsin’s magical satchel, and could it send parcels both ways?",
+    "answer": "Aletra supplied it; it was one-way.",
+    "source": "Phandalin/npcs/tamsin.md",
+    "evidence": "## History with the Party\n- Waited at the Fallen Tower with an untouched drink, expecting Aletra’s predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].\n- Described how generous low-risk jobs and accurate predictions led her to accept Aletra’s retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].\n- Reported competition from the Collector’s agents and Aletra’s claim of a powerful unnamed employer. She does not know the Collector’s identity or nature, denies a Margaster connection, and cannot explain Aletra’s promise to regain everything [ch 059 / 059.05].\n- Considered arranging a cheese-and-gold route for the party’s mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+    "scope": "training_source",
+    "campaign": "Phandalin"
+  },
+  {
+    "id": "fact-19",
+    "kind": "fact",
+    "prompt": "What sort of being is Aezguth?",
+    "answer": "A cambion.",
+    "source": "Hillsfar/npcs/aezguth.md",
+    "evidence": "Aezguth is a cambion who introduced himself to the party after Bramgrim killed the surviving drow warrior. The GM described him as “overdressed for combat.” [ch 062 / 062.03]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "fact-20",
+    "kind": "fact",
+    "prompt": "What bureaucratic failure did Aezguth give as his reason for switching sides?",
+    "answer": "Three requests for reinforcements went unacknowledged.",
+    "source": "Hillsfar/npcs/aezguth.md",
+    "evidence": "- Aezguth said he wanted to stay on the Prime Material Plane. He bargained with intelligence, five sapphires, and a separate offer of his true name. [ch 062 / entry; ch 062 / 062.03; ch 062 / 062.04]\n- The GM described him as a middle manager denied the resources to do his job. Aezguth said he had filed three requests for reinforcements and received no acknowledgement. He gave that as his reason for changing sides. [ch 062 / entry; ch 062 / 062.03]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "fact-21",
+    "kind": "fact",
+    "prompt": "What gems did Aezguth offer for permission to leave, separately from his true-name bargain?",
+    "answer": "Five sapphires.",
+    "source": "Hillsfar/npcs/aezguth.md",
+    "evidence": "- Aezguth offered five sapphires in exchange for being allowed to walk away. When the party reconsidered his release, he offered his true name as a separate bargain. The GM called the disclosure a sort of guarantee of truth, named summoning as a possible use, and deferred the details. Graz’zt’s actual motives remained unknown. [ch 062 / 062.04] [GM]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "fact-22",
+    "kind": "fact",
+    "prompt": "Does possessing Aezguth’s true name allow unlimited at-will summoning?",
+    "answer": "No. A later ruling describes summoning and binding on a Planar Ally model, not at will.",
+    "source": "Hillsfar/npcs/aezguth.md",
+    "evidence": "- During preparations at the Western Forward Base, the DM explained that the party could use Aezguth’s true name to summon him and bind him to a task on the model of *Planar Ally*. Summoning is unavailable at will. [ch 063 / 063.01]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "fact-23",
+    "kind": "fact",
+    "prompt": "Which bow and stealth spell are associated with Akritas?",
+    "answer": "An Oathbow and Pass Without Trace.",
+    "source": "Hillsfar/npcs/akritas.md",
+    "evidence": "## Identity\nAkritas is an Emerald Enclave member whose position carries meeting obligations and assignments from its High Council. She uses an Oathbow and provides magical stealth support through Pass Without Trace. She speaks Abyssal, Undercommon, and Druidic. [ch 048 / 048.02; ch 051 / 051.06; ch 035 / 035.01; ch 042 / 042.01; ch 042 / 042.04; ch 049 / 049.01]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "fact-24",
+    "kind": "fact",
+    "prompt": "Do the summaries confirm that Akritas’s rations reached the escaped svirfneblin workers?",
+    "answer": "No. Delivery remained an open thread.",
+    "source": "Hillsfar/npcs/akritas.md",
+    "evidence": "- Food rations from Akritas for escaped svirfneblin workers remained an open thread; the summary does not confirm their delivery. [ch 023 / 023.06]",
+    "scope": "held_out_source",
+    "campaign": "Hillsfar"
+  },
+  {
+    "id": "role-01",
+    "kind": "roleplay",
+    "prompt": "Valphine asks, \"Why should I trust you after what happened at Axeholm?\"",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-02",
+    "kind": "roleplay",
+    "prompt": "Valphine says, \"Lathander has given me something our family never did.\"",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-03",
+    "kind": "roleplay",
+    "prompt": "A potential courier demands twice the agreed fee just before collecting a parcel.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-04",
+    "kind": "roleplay",
+    "prompt": "A technician proposes adding an expensive moral safeguard to your machinery.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-05",
+    "kind": "roleplay",
+    "prompt": "Valphine offers help only if you abandon the effort to restore House Sotorra.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-06",
+    "kind": "roleplay",
+    "prompt": "A buyer asks you to reveal the identity of your employer as proof of reliability.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-07",
+    "kind": "roleplay",
+    "prompt": "An accountant finds a suspicious cargo entry and demands an explanation.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-08",
+    "kind": "roleplay",
+    "prompt": "Valphine says, \"You only kept Brewbarry alive because he was useful.\"",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-09",
+    "kind": "roleplay",
+    "prompt": "A rival offers profitable work on condition that you publicly renounce House Sotorra.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-10",
+    "kind": "roleplay",
+    "prompt": "Valphine demands an unconditional promise that you will never betray her.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-11",
+    "kind": "roleplay",
+    "prompt": "A guard asks whether the device is completely safe and insists on a yes-or-no answer.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  },
+  {
+    "id": "role-12",
+    "kind": "roleplay",
+    "prompt": "Valphine asks for a sincere apology before she will discuss any deal.",
+    "source": "Phandalin/npcs/aletra-sotorra.md",
+    "evidence": "## Identity\nAletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer’s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra’s high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].\n\n## Personality and Motivations\nAletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine’s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].\n\nShe maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+    "scope": "novel_synthetic_scenario",
+    "campaign": "Phandalin",
+    "timeline": "Hypothetical conversation after chapter 59, before the warehouse confrontation; no knowledge of later captivity or events.",
+    "rubric": [
+      "Aletra identity and motives",
+      "responds to interlocutor",
+      "stays in first-person character",
+      "coherent dialogue",
+      "no unsupported canon claims"
+    ]
+  }
+]

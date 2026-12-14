@@ -1,0 +1,44 @@
+[
+  {
+    "question": "neverember",
+    "seconds": 37.503347277000046,
+    "usage": {
+      "input_tokens": 164745,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 562,
+      "reasoning_output_tokens": 111
+    },
+    "searches": 2,
+    "reads": 2,
+    "steps": 5
+  },
+  {
+    "question": "soma",
+    "seconds": 18.430704067999955,
+    "usage": {
+      "input_tokens": 79190,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 349,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 1,
+    "reads": 1,
+    "steps": 3
+  },
+  {
+    "question": "kp",
+    "seconds": 16.292340738000007,
+    "usage": {
+      "input_tokens": 76791,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 282,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 1,
+    "reads": 1,
+    "steps": 3
+  }
+]

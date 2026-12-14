@@ -1,0 +1,173 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Stormgiants campaign, who are King Hekaton's children and what is known about his wife Queen Neri?",
+      "answer": "King Hekaton is the husband of Queen Neri, who is missing. He is the father of three children: Mirran, Nym, and Serissa.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is the husband of the missing Queen Neri and the father of Mirran, Nym, and Serissa [ch 069 / 069.07; ch 066 / 066.01]. Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 69 and Chapter 66",
+      "requirements": [
+        "Names all three children: Mirran, Nym, and Serissa",
+        "States that Queen Neri is missing (not confirmed dead)",
+        "Identifies Hekaton as Neri's husband"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What stronghold does King Hekaton rule from in the Stormgiants campaign, and what happened to him before he returned there?",
+      "answer": "King Hekaton rules from the Maelstrom. Before returning, he was captured by the Kraken Society and subsequently rescued.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 82",
+      "requirements": [
+        "Identifies the Maelstrom as Hekaton's stronghold",
+        "Mentions capture by the Kraken Society",
+        "Mentions his subsequent rescue"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Before the shattering of the Ordning, how did King Hekaton maintain his court in the Stormgiants campaign?",
+      "answer": "Hekaton presided over a court that included representatives of every race of giant. He used his strength to bully weaker giants into submission in order to hold that court together.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Before the shattering of the Ordning, he presided over a court that included representatives of every race of giant, using his strength to bully weaker giants into submission to hold that court together [ch 069 / 069.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 69 (referencing pre-Ordning history)",
+      "requirements": [
+        "States the court included representatives of every race of giant",
+        "Mentions bullying or coercion of weaker giants",
+        "References the time before the shattering of the Ordning"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 46 of Stormgiants, what creature attacked the party in the great chamber with the fire pit inside the Temple of Annam?",
+      "answer": "A remorhaz erupted from the ground \u2014 a huge blue monstrosity with hundreds of legs, winglike fans on its head, thousands of sharp teeth, and emanating warmth. The party defeated it after Harshnag charged it and Vardis delivered the finishing blow.",
+      "source": "stormgiants/summaries/046-find-the-relic-save-the-world/session-summary.md",
+      "evidence": "Then a centipede-like creature erupts out of the ground: a huge blue monstrosity with what appear to be hundreds of legs, winglike fans on its head, a mouth with thousands of sharp teeth, and a warmth emanating from its body. Harshnag bellows, \"A remorhaz! I will take the Ax of Thrym while the rest of you hold off the creature. Then we will run away!\" Orsik refuses \u2014 \"No, we will fight!\" \u2014 and just as he says it, the creature swallows Thuul whole.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 46",
+      "requirements": [
+        "Identifies the creature as a remorhaz",
+        "Mentions at least one physical detail (legs, fans, teeth, warmth, blue color)",
+        "Does not claim Harshnag's suggested retreat strategy was followed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What motivated King Hekaton to go on a rage-filled quest in the Stormgiants campaign, and how did his daughter Serissa respond?",
+      "answer": "Hekaton's motivation was the shattering of the Ordning and the death of his wife Neri. His daughter Serissa condemned his rage-filled quest for revenge as abandoning her.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 69 and Chapter 85",
+      "requirements": [
+        "Links the quest to the Ordning's shattering and/or Neri's death",
+        "States that Serissa condemned it as abandonment",
+        "Mentions he abandoned his post"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does King Hekaton know the exact fate of Queen Neri? What can be established from the campaign record about what Hekaton himself knows regarding Neri's whereabouts?",
+      "answer": "The campaign record states that Queen Neri is 'missing' but does not confirm her death or specify her location. The record also notes Hekaton was deeply affected by 'the death of his wife, Neri,' which creates ambiguity about whether her fate is definitively known to him. The source does not establish what Hekaton personally knows about her whereabouts beyond these mixed references.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is the husband of the missing Queen Neri and the father of Mirran, Nym, and Serissa [ch 069 / 069.07; ch 066 / 066.01]. Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 69 and Chapter 66 (identity section)",
+      "requirements": [
+        "Acknowledges the record says Neri is 'missing' without confirming death or location",
+        "Does not assert Hekaton knows her specific fate as established fact",
+        "Notes the uncertainty between 'missing' status and other references"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From the perspective of someone who has only read Chapter 46's session summary, what do they know about King Hekaton? Is he mentioned in that chapter's events?",
+      "answer": "Chapter 46's session summary does not mention King Hekaton at all. The chapter covers the party's exploration of the Temple of Annam \u2014 finding levers, opening portcullises, discovering a great fire chamber, and fighting a remorhaz. Someone with only this source would know nothing about Hekaton from Chapter 46.",
+      "source": "stormgiants/summaries/046-find-the-relic-save-the-world/session-summary.md",
+      "evidence": "After securing the Shard of the Ise rune, the 3HPP head back into the Temple of Annam. Thistle opens by apologising to the group for not really being present while they explored the warrens and the rooms; they turn to him, confused, and he explains, \"I was spending time in my dreams with my dearest.\" Harshnag groans, and Thistle chooses to ignore it. Now \"fully here\", Thistle declares that they must be far more systematic in their exploration, and points out two secret doors on the west wall, one to the North and another to the south.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 46",
+      "requirements": [
+        "States that Hekaton is not mentioned in Chapter 46's summary",
+        "Does not fabricate any Hekaton appearance or reference in that chapter",
+        "Correctly identifies the chapter's actual content as temple exploration and combat"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new scene: The party has arrived at the Maelstrom seeking Hekaton's help against a growing threat. Hekaton listens to their plea but seems reluctant to commit Storm Giant forces. Respond in character as Hekaton, expressing your view on why you might hesitate.",
+      "answer": "The realms are in danger, yes \u2014 but I did not rebuild my court from the wreckage of the Ordning to throw what remains at every crisis that comes knocking. Speak plainly: why should I believe your cause is worth the strength of my giants?",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person dialogue with no stage directions or third-person narration",
+        "Reflects Hekaton's prioritization of strategic goals over individual pleas",
+        "Does not reference events or secrets the character would not know (e.g., future chapter events)",
+        "Maintains a regal, authoritative tone consistent with Hekaton's self-view"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Serissa confronts her father Hekaton about leaving her alone when he pursued his rage-filled quest. Respond in character as Hekaton, acknowledging her accusation but revealing only what he would be willing to admit.",
+      "answer": "You think I did not feel it \u2014 every hour I was gone? The grief in me was a storm with no outlet, and I chose the wrong path to face it. I will not pretend that choice was anything but failure.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person dialogue with no stage directions or third-person narration",
+        "Acknowledges Serissa's accusation of abandonment without fully deflecting it",
+        "Reflects Hekaton's known struggle with guilt and pride",
+        "Does not reveal future plot events or information Hekaton would not possess"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party fails to convince King Hekaton to join the Lords' Alliance, what might be a plausible consequence for Storm Giant involvement in the campaign, grounded in his established motivations?",
+      "answer": "Hypothetically, if Hekaton refuses alliance with the Lords' Alliance, he would likely withdraw further into reasserting control over other giant races rather than committing to a human-led coalition. His stated drive is restoring the Ordning and Storm Giant dominance \u2014 an external alliance that subordinates those goals to another faction's agenda would conflict with his self-view as ultimate authority. The party might find the Storm Giants absent from critical confrontations, forcing them to seek alternate allies or leverage Hekaton's pride by framing cooperation as a giant-led initiative.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "Grounds the consequence in Hekaton's established motivations (Ordning restoration, dominance, authority)",
+        "Does not assert the consequence as a confirmed future event",
+        "Offers a plausible strategic outcome rather than an arbitrary one"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Hekaton learns that Queen Neri might still be alive during the campaign, how might his decision-making change based on what is established about his personality and motivations?",
+      "answer": "Hypothetically, news of Neri possibly being alive would exploit the tension between Hekaton's strategic priorities and his emotional wounds. The record shows he prioritizes realms over personal matters \u2014 but also that he is 'deeply affected' by Neri's fate and struggles with guilt. A living Neri could redirect his rage from revenge toward reunion, potentially making him more willing to cooperate if framed as securing a future where he is not alone. Conversely, if he suspects the news is manipulation, his pride and tendency to avoid 'losing face' might make him reject it outright to appear unshaken.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "References Hekaton's established emotional conflict (guilt, grief over Neri) and pride",
+        "Considers both a cooperative and defensive possible reaction grounded in source traits",
+        "Does not assert this as what actually happens in the campaign"
+      ]
+    }
+  ]
+}

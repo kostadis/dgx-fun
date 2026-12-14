@@ -1,0 +1,18 @@
+{
+  "campaign": "out-of-the-abyss",
+  "path": "/home/kostadis/out-of-the-abyss/out-of-the-abyss",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "out-of-the-abyss",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/out-of-the-abyss/out-of-the-abyss",
+    "--results",
+    "5"
+  ],
+  "exit_code": 0,
+  "seconds": 1.5723073999979533
+}

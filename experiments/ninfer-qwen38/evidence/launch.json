@@ -1,0 +1,13 @@
+{
+  "command": [
+    "docker",
+    "exec",
+    "ninfer-qwen38",
+    "/trial/ninfer/build/dgx-spark-cuda134/apps/ninfer-serve",
+    "--config",
+    "/trial/trial.toml"
+  ],
+  "docker_exec_pid": 98748,
+  "started": 1796199439.8574836,
+  "floor_gib": 8
+}

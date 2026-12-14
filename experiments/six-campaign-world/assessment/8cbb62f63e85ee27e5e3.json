@@ -1,0 +1,110 @@
+{
+  "case": "eval-curse-of-strahd-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0032",
+      "reason": "Extremely brief and vague. Does not reference the centuries-long trap practice as deliberate, does not mention honor/promises, and offers no substantive reasoning for why elaborate games instead of killing. Fails all three requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0128",
+      "reason": "Uses 'gambles' and 'coins' framing that sounds like a gambling context rather than Strahd's traps. Includes random Chinese characters (\u62d9\u52a3) breaking immersion. Does not reference honor or promises. The 'trapped by someone else's curse' line is confusing and off-character. Fails all three requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0133",
+      "reason": "Extremely brief, off-topic response. Does not address the question about elaborate games vs. killing, does not reference centuries of traps, honor, or promises. Completely fails all requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0291",
+      "reason": "Frames Strahd as someone trying to avoid traps rather than setting them, which inverts the premise. Does not reference centuries of trap-running as deliberate practice, does not mention honor or promises. The tone is somewhat generic villain but misses the character entirely.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0330",
+      "reason": "Vague and generic. Does not reference centuries of trap-running, does not mention honor or promises. 'Something more than just a game' is too vague to capture Strahd's character. Fails all three requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0399",
+      "reason": "References centuries of trapping heroes and frames it as a deliberate practice with rules and stakes. However, does not mention honor or promises (requirement 2). The tone is somewhat in-character for Strahd's arrogance. Partially meets requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0626",
+      "reason": "Completely off-character. 'Honest compensation,' 'generous society,' 'business model' are absurdly modern/corporate and have nothing to do with Strahd. Fails all three requirements entirely.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0777",
+      "reason": "References centuries of traps and loyalty to promises, touching on requirement 2 (honor/promises). However, 'I have no words, but I will speak in my own way' is odd for Strahd who is verbose and theatrical. The response is somewhat generic and doesn't strongly capture Strahd's voice. Partially meets requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

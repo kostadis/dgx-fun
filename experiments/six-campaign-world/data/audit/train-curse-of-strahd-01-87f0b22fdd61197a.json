@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-01-00",
+      "accept": true,
+      "reason": "Answer accurately lists rapier and hand ax as weapons, references firebolt/lightning bolt/protection from evil, and mentions the rapier and longsword from the evidence. All requirements met without inventing weapons beyond the source."
+    },
+    {
+      "id": "train-curse-of-strahd-01-01",
+      "accept": true,
+      "reason": "Answer correctly identifies Ezmerelda as an apprentice of van Richten, states her goal to kill Strahd, and mentions joining in exchange for an oath. All three requirements are satisfied and grounded in the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-01-02",
+      "accept": true,
+      "reason": "Answer accurately describes Ezmerelda fighting Strahd alone, references multiple combat actions (protection from evil, rapier, handaxe, knock spell, Vistani salute), and notes Strahd's taunt and intent to turn her. All requirements met and consistent with evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-01-03",
+      "accept": true,
+      "reason": "Answer correctly conveys Donavich's deliberate setup of the party, his horror at their survival, and does not claim he had treasure. All requirements satisfied and grounded in the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-01-04",
+      "accept": true,
+      "reason": "Answer includes Ezmerelda's self-description as trained by van Richten, mentions multiple actions from the evidence (lecturing, opening coffin, horse theft accusation, vow against Morgantha, confrontation with Rictavio), and correctly attributes events to chapter 23. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-01-05",
+      "accept": true,
+      "reason": "Answer lists Ezmerelda's combat abilities, states she joined in exchange for an oath, and references both her connection to van Richten and her goal of killing Strahd. All requirements satisfied and grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-01-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes between character-level knowledge and GM-level secrets, does not assert the party knows Rictavio is Strahd, and acknowledges the source does not establish this as known information. Properly handles the boundary question."
+    },
+    {
+      "id": "train-curse-of-strahd-01-07",
+      "accept": true,
+      "reason": "Answer correctly clarifies what Donavich knows (his son's situation, setting up adventurers, their unexpected survival) versus what would require prophetic knowledge. Does not attribute future-sight to Donavich and grounds the answer in chapter 5 events. Minor reference to 'ghosts of failed adventurers' is not in the provided evidence excerpt but is a minor detail that does not undermine the core boundary reasoning."
+    },
+    {
+      "id": "train-curse-of-strahd-01-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is entirely first-person, reflects her established impatience with riddles, uses characteristic speech patterns (Merde, Monsieur, accented French), and does not reference future events or secrets. Grounded in the evidence about her personality and speech patterns."
+    },
+    {
+      "id": "train-curse-of-strahd-01-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is entirely first-person, reflects her pride in expertise and protective attitude toward her wolf pack, does not reveal future plot events, and is consistent with her combative personality as established in the evidence. The reference to 'wolf pack' is grounded in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-01-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the prediction in Ezmerelda's established personality and relationship history, clearly frames as speculation, and acknowledges reconciliation requires van Richten explaining his curse. The quote about 'a monster that killed monsters' is not in the provided evidence excerpt but is plausibly drawn from the broader campaign record referenced by the source. Core reasoning is sound and properly framed."
+    },
+    {
+      "id": "train-curse-of-strahd-01-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references Gaxim's fury and the intervention to save Donavich from the evidence, clearly frames as speculation about an alternative, and remains grounded in described events. The mention of 'ghost march' and 'Gaxim impulsively joining alone' is not in the provided evidence excerpt but is a minor speculative extension that does not contradict the source."
+    }
+  ]
+}

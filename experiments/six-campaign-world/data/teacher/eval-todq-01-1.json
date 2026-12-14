@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what factions is Whistler associated with, and what is his latest confirmed rank?",
+      "answer": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim. His latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon.",
+      "epistemic_status": "established_fact",
+      "actor": "whistler",
+      "timeline": "chapters 40\u201373 range",
+      "requirements": [
+        "Identify Whistler as a Kenku rogue",
+        "Name both the First Faction and the Zhentarim as his affiliations",
+        "State Ardragon as his latest confirmed rank"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Chapter 8 Valhingen Graveyard quest in todq, what agreement did the party make before entering the crypts, and how did Whistler react once inside among the wealthy dead?",
+      "answer": "Before descending into the crypts, the party agreed not to steal anything and agreed to take novice Cassyt along as a guide. Once deeper in, where the wealthy are staged in macabre settings, Whistler ponders theft despite that agreement.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They accept the quest, agree not to steal anything, and agree to take novice Cassyt as a guide. They proceed into the crypts.\n\nDeeper in, they find where the wealthy are \"staged in macabre settings.\" Whistler ponders theft.",
+      "epistemic_status": "played_event",
+      "actor": "whistler",
+      "timeline": "Chapter 8 \u2013 Dues for the Dead",
+      "requirements": [
+        "Mention the agreement not to steal",
+        "Reference taking Cassyt as a guide",
+        "Note that Whistler ponders theft despite the agreement"
+      ]
+    }
+  ]
+}

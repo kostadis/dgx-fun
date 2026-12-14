@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-01-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: it identifies the wedding feast as the event, correctly describes Daz carving the blast around Zalthir and Thorin while striking Ilvara and the icon, and references the private self-description without misattributing it to a different event. All requirements are satisfied and no facts are invented or contradicted."
+    },
+    {
+      "id": "eval-out-of-the-abyss-01-01",
+      "accept": true,
+      "reason": "The answer faithfully matches the evidence: it identifies Shape Water as the spell, mentions the submerged stone teeth hazard, and references Daz's bow/lookout role. The DC 12 group Dexterity check detail is present in the evidence. No facts are invented, contradicted, or misattributed."
+    }
+  ]
+}

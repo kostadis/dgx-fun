@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-00-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Grim killed Igan, the Jade Idol was the cause of conflict (Grim wanted it, Igan opposed it), and the guards contradicted Grim's lie before he confessed. All three requirements are satisfied and grounded in the source."
+    },
+    {
+      "id": "eval-todq-00-01",
+      "accept": true,
+      "reason": "The answer precisely matches the evidence: lists magical invention, restorative medicine, Draconic, and impersonation as practical abilities, and identifies auditor as the recurring cover identity. Both requirements are met and fully grounded in the character record."
+    }
+  ]
+}

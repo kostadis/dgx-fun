@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-07-00",
+      "accept": true,
+      "reason": "Answer accurately quotes Daz's line and behavioral description from the evidence. The analytical conclusion about deception as 'native language' is a reasonable inference from the described pattern of adapting without pausing. All three requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-01",
+      "accept": true,
+      "reason": "The first two requirements (Enclave staying whole, bridge between factions) are directly supported by the evidence. The third requirement about Menzoberranzan as a 'sideshow' compared to the Fetid Wedding is not present in the provided evidence excerpt, but the answer's framing is consistent with Morista's established priorities and does not contradict the source. The answer does not invent specific facts beyond what the evidence implies."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-02",
+      "accept": true,
+      "reason": "Answer accurately reproduces the evidence: carved around Zalthir and Thorin, targeted Ilvara and the icon, and the private Ember Vanguard conclusion. The added observation about irony is a minor interpretive gloss consistent with the character's self-awareness but not explicitly in the evidence; it does not contradict anything."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-03",
+      "accept": true,
+      "reason": "The evidence directly supports finding Sladis as Morista's top priority and the connection to corrupted faction information. The detail about Sladis going down and not returning is not in the provided evidence excerpt but is a reasonable contextual detail consistent with the scenario; it does not contradict the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-04",
+      "accept": true,
+      "reason": "Answer accurately quotes Daz's blunt statement and the immediate move-on behavior from the evidence. The analytical connection to detachment cracking under pressure is directly supported by the evidence's framing ('Under sufficient pressure the genteel reframing drops')."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-05",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Morista pitched at Ch. 75, every faction pitched, party accepted every offer, departure on 4 Alturiak 1492 DR. The description of the pitch content (facts both sides can use, people spared, Sladis looked for) is a reasonable summary consistent with Morista's established strategy."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-06",
+      "accept": true,
+      "reason": "The answer correctly distinguishes what Daz knows (a patron exists, Menzoberranzan rates) from what he doesn't (identity, motive). The reference to 'the new tension under everything' is directly from the evidence. The mention of an 'inverse list' is not in the provided evidence excerpt but is a plausible character detail consistent with Daz's auditing/game-framing traits; it does not contradict the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-07",
+      "accept": true,
+      "reason": "The answer correctly distinguishes Morista's actual knowledge from her public disclosure strategy. The 'never take a side in public' rule is not in the provided evidence excerpt but is consistent with her established bridge-building role. The answer correctly concludes she would not freely share corrupted faction details, which follows from her strategic positioning."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-08",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in Daz's established traits: game-framing, identifying players and stakes, treating information as currency. The response is entirely first-person dialogue, reflects the character's strategic mindset, and does not quote exact lines from the source. Plausible in-scene invention."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-09",
+      "accept": true,
+      "reason": "Synthetic dialogue grounded in Morista's bridge-building stance. The first sentence closely mirrors the source overlay quote ('I don't need you to agree with each other. I need you to stay in the same room.') but the extension about the blighted grove is new plausible invention. The response does not reveal secret knowledge and stays in character."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical. Grounds the reaction in Daz's established game-framing and auditing traits from the evidence. Does not assert a specific identity for the patron. The reasoning about feeling both validated and unsettled is a plausible character-consistent inference."
+    },
+    {
+      "id": "train-out-of-the-abyss-07-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical. Correctly addresses the tension between Morista's top priority (finding Sladis) and her constraint of not taking sides publicly. The conclusion about a quiet rescue approach follows logically from the established strategic constraints. Does not assert any open decision as ruled upon."
+    }
+  ]
+}

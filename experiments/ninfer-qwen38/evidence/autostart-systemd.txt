@@ -1,0 +1,20 @@
+Restart=always
+RestartUSec=30s
+MainPID=439684
+NRestarts=1
+ActiveState=active
+SubState=running
+FragmentPath=/etc/systemd/system/ninfer-default.service
+UnitFileState=enabled
+/qwen38-flash exited no
+/ninfer-qwen38 running no
+Dec 02 15:25:13 gx10-46ea systemd[1]: Starting ninfer-default.service - NInfer Qwen3.8 on Spark 1 with host memory guard...
+Dec 02 15:25:14 gx10-46ea docker[438444]: ninfer-qwen38
+Dec 02 15:25:14 gx10-46ea systemd[1]: Started ninfer-default.service - NInfer Qwen3.8 on Spark 1 with host memory guard.
+Dec 02 15:26:52 gx10-46ea docker[439509]: Flag --time has been deprecated, use --timeout instead
+Dec 02 15:26:57 gx10-46ea docker[439509]: ninfer-qwen38
+Dec 02 15:26:57 gx10-46ea systemd[1]: ninfer-default.service: Deactivated successfully.
+Dec 02 15:27:27 gx10-46ea systemd[1]: ninfer-default.service: Scheduled restart job, restart counter is at 1.
+Dec 02 15:27:27 gx10-46ea systemd[1]: Starting ninfer-default.service - NInfer Qwen3.8 on Spark 1 with host memory guard...
+Dec 02 15:27:27 gx10-46ea docker[439574]: ninfer-qwen38
+Dec 02 15:27:27 gx10-46ea systemd[1]: Started ninfer-default.service - NInfer Qwen3.8 on Spark 1 with host memory guard.

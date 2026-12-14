@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-03-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Urwin delivers the warning about Strahd coming, quotes the key line about getting there before dark, and the detail about pleading with Gaxim to bury Izek is consistent with the evidence scene (Gaxim nods about Izek being dead, Urwin has more important news). Requirements are grounded in evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-03-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces Father Lucian's dialogue and Merrin's reaction exactly as stated in the evidence. All three requirements are directly supported."
+    },
+    {
+      "id": "train-curse-of-strahd-03-02",
+      "accept": true,
+      "reason": "Answer accurately summarizes Strahd's dinner interactions from the evidence: arriving late, scolding Rahadin, offering Slerdax employment, taunting Marron, offering Gaxim help, telling of Knazaporium/Tatyana/Sergei/Ireena, and being constrained by his vow. All requirements are grounded."
+    },
+    {
+      "id": "train-curse-of-strahd-03-03",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: spider eating in bat form, delight at discussing the Castle, failure to charm Gaxim, being appalled by the corner ruse, the honor constraint, the broken promise triggering the attack on Ezmerelda, and ending in rage. All requirements are supported."
+    },
+    {
+      "id": "train-curse-of-strahd-03-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: blocking the road as punishment of Lord Urwin for Ireena's escape, offering Wukong a place in his kingdom, Gaxim resisting charm causing doubt, Ezmerelda breaking the hold, and Strahd leaving as a bat. All requirements are grounded."
+    },
+    {
+      "id": "train-curse-of-strahd-03-05",
+      "accept": true,
+      "reason": "Answer correctly frames this as Urwin's report (matching the 'reported_belief' epistemic status), mentions Lucian and Ismark as killed per the report, and references Ireena as the target. The evidence explicitly states 'Per Urwin, he entered the Church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived.'"
+    },
+    {
+      "id": "train-curse-of-strahd-03-06",
+      "accept": true,
+      "reason": "The boundary question is well-posed and the answer correctly distinguishes Strahd's self-known code of honor (shown directly in evidence) from assumptions about his knowledge of heroes' plans. It correctly notes the constraint is his own vow and that the attack on Ezmerelda follows the broken promise. All requirements are met."
+    },
+    {
+      "id": "train-curse-of-strahd-03-07",
+      "accept": true,
+      "reason": "The answer correctly distinguishes what the party directly witnessed (bat swarms, Father Lucian's confirmation) from what remains unconfirmed (whether Strahd himself is present). It does not assert Strahd's presence or absence as fact, and acknowledges Father Lucian's testimony as the source. Matches the 'unknown_or_mixed' epistemic status."
+    },
+    {
+      "id": "train-curse-of-strahd-03-08",
+      "accept": true,
+      "reason": "Synthetic roleplay response is entirely in first-person spoken dialogue, reflects Strahd's established manipulative personality and interest in corruption (per evidence), does not quote source dialogue verbatim, and does not reveal future events or unestablished secrets. Appropriate in-scene invention."
+    },
+    {
+      "id": "train-curse-of-strahd-03-09",
+      "accept": true,
+      "reason": "Synthetic roleplay response is entirely in first-person spoken dialogue, reflects Strahd's established desire to corrupt rather than destroy (consistent with evidence about seeking to corrupt heroes), does not imitate source dialogue, and contains no stage directions or name labels."
+    },
+    {
+      "id": "train-curse-of-strahd-03-10",
+      "accept": false,
+      "reason": "The answer claims 'Marron was at death's door with no spells' as a supporting detail, but this is not present in the provided evidence. The evidence only contains Urwin's warning about waiting another hundred years and the prophecy reference. The answer invents a specific party status detail not grounded in the excerpt."
+    },
+    {
+      "id": "train-curse-of-strahd-03-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' correctly references that Ezmerelda (not Gaxim alone) broke Strahd's hold per the evidence, frames consequences as plausible possibilities, and grounds speculation in the established encounter details. No invented facts beyond reasonable hypothetical reasoning from the evidence."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "time_pacific": "2026-12-02T07:30:00.567163-08:00",
+  "default_endpoint": "http://192.168.1.147:8001/v1",
+  "discovered_model": "qwen3.8-flash-next-ninfer",
+  "health": {
+    "status": "ok"
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "12",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1796225400,
+    "id": "chatcmpl-cc392b99634115a9",
+    "model": "qwen3.8-flash-next-ninfer",
+    "object": "chat.completion",
+    "timings": {
+      "cache_n": 0,
+      "draft_n": 3,
+      "draft_n_accepted": 3,
+      "predicted_ms": 60.111195,
+      "predicted_n": 3,
+      "predicted_per_second": 33.27167260607612,
+      "predicted_per_token_ms": 30.0555975,
+      "prompt_ms": 144.14105999999998,
+      "prompt_n": 29,
+      "prompt_per_second": 201.19180475015241,
+      "prompt_per_token_ms": 4.970381379310345
+    },
+    "usage": {
+      "completion_tokens": 3,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 29,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 32
+    }
+  },
+  "clef_unchanged": true,
+  "passed": true
+}

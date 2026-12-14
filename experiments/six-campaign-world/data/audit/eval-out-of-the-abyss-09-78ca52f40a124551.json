@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-09-00",
+      "accept": true,
+      "reason": "The answer is properly labeled 'Hypothetically,' treats the scenario as a GM proposal rather than historical fact, and grounds Vizeran's hypothesized reaction in his documented ideological framework (nihilistic architect, systems thinking, synchronized collapse). The reasoning that exposure of his network is itself evidence of systemic self-consumption is a plausible inference from the evidence that he views the system as irredeemable and frames necessity as mathematics. The answer does not assert House T'sarran actually discovers the connection, does not invent new motivations, and does not require knowledge beyond what the character viewpoint possesses. The specific tactical reasoning about T'sarran not watching the western road is ordinary in-scene invention consistent with the character's documented strategic mindset."
+    },
+    {
+      "id": "eval-out-of-the-abyss-09-01",
+      "accept": true,
+      "reason": "The answer is properly labeled 'Hypothetically,' acknowledges that Gravenhollow visions are outside Vizeran's control per the strategy document, and does not claim he can prevent or alter what the library shows. The hypothesized reaction (accelerating timeline, discrediting the vision through ground events) is consistent with his documented operational security constraints (avoiding beacons, not using divination recklessly) and his strategic mindset. The answer treats the scenario as a GM proposal, does not invent historical claims, and grounds its reasoning in the evidence about Gravenhollow being outside his control. The specific tactical suggestions are plausible in-scene invention rather than unsupported assertions."
+    }
+  ]
+}

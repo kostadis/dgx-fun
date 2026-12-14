@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-06-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0030",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Directly defends embellishment as serving deeper truth, uses artistic metaphor ('honest brushstroke on a canvas') consistent with Milo's values. Pure dialogue, no fabricated events or characters. Distinct, character-specific voice."
+    },
+    {
+      "sample_id": "answer-0119",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Opens with 'essence matters more' which aligns, but then contradicts itself by conceding 'facts are facts' and referencing 'scales' and 'I will not make that mistake again'\u2014incoherent in context and seemingly leaking unrelated plot details. Fails to clearly defend embellishment as the prompt requires."
+    },
+    {
+      "sample_id": "answer-0257",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Mentions essence and truth but is vague and doesn't firmly defend embellishment. 'Do share what you find' is oddly passive for a character defending his artistic choices. Generic phrasing weakens character fidelity."
+    },
+    {
+      "sample_id": "answer-0367",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Breaks character with 'I'm not sure about the specifics'\u2014a hypothetical roleplay character should not express uncertainty about the scenario. Fails to defend embellishment or engage with the rival's dismissal. Generic, non-committal response."
+    },
+    {
+      "sample_id": "answer-0493",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Vaguely references 'spirit of events' but then concedes ground ('Let me ensure my contributions are as meaningful as they can be'), failing to defend embellishment. Generic, non-committal tone lacks Milo's assertive artistic voice."
+    },
+    {
+      "sample_id": "answer-0585",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Complete non-answer. Breaks character entirely by claiming ignorance of the scenario. Does not engage with the prompt in any meaningful way."
+    },
+    {
+      "sample_id": "answer-0716",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Directly contradicts Milo's established character: he defends embellishment, so saying 'I do not support embellishment' is the opposite of his known views. Fails on nearly every dimension."
+    },
+    {
+      "sample_id": "answer-0780",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Opens with defending embellishment but then undermines it by accepting 'fact-checking is part of the process,' which concedes to the rival's demand. Shifts to 'what the world needs to hear' rather than essence of events. Mixed fidelity to Milo's specific defense."
+    }
+  ]
+}

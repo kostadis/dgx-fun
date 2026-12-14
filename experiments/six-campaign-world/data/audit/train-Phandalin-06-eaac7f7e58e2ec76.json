@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-06-00",
+      "accept": true,
+      "reason": "Answer lists all three items (platinum coin, malachite gem, Midnight Tears vials) and associates them with Aletra's Axeholm quarters, exactly matching the evidence."
+    },
+    {
+      "id": "train-Phandalin-06-02",
+      "accept": true,
+      "reason": "Correctly identifies Midnight Tears as the smuggled drow poison and distinguishes it from the publicly stated business deal with a king. Both elements are directly supported by the evidence."
+    },
+    {
+      "id": "train-Phandalin-06-03",
+      "accept": true,
+      "reason": "Accurately reflects the evidence: Brewbarry kept alive only as a decoy against Rift Weavers, revealing Aletra's self-serving motivations. No invented facts or contradictions."
+    },
+    {
+      "id": "train-Phandalin-06-04",
+      "accept": true,
+      "reason": "Physical features (sharp cheekbones, cold violet eyes) and the scent (lavender perfume + chemical bleach) are directly stated in the evidence. The perfume-masking detail is also supported."
+    },
+    {
+      "id": "train-Phandalin-06-05",
+      "accept": true,
+      "reason": "Lists all three items matching the evidence and correctly associates them with Axeholm quarters. The added interpretive note about smuggling involvement is a reasonable inference from the evidence (Midnight Tears vials found in her quarters)."
+    },
+    {
+      "id": "train-Phandalin-06-06",
+      "accept": true,
+      "reason": "Correctly distinguishes the GM ruling (KP cast Clone, dead-man's switch destroyed body) from OVERLAY mechanics (cuttable planning notes). Does not present clone details as played events. All claims trace to the evidence."
+    },
+    {
+      "id": "train-Phandalin-06-07",
+      "accept": true,
+      "reason": "Accurately states established behavior (chose poison over truthful answers) and explicitly notes that her refusal does not confirm explanations for the machinery or patron, matching the evidence's epistemic boundary."
+    },
+    {
+      "id": "train-Phandalin-06-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is consistent with Aletra's established pragmatic, profit-driven, cynical personality. Does not reveal GM secrets (clone contingency, KP). No invented historical claims. In-scene invention is plausible and grounded in documented character traits."
+    },
+    {
+      "id": "train-Phandalin-06-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects Aletra's pragmatic personality, avoids revealing smuggling/Midnight Tears, and stays in first person. The mention of House Sotorra is grounded in evidence. No invented historical claims or inappropriate knowledge."
+    },
+    {
+      "id": "train-Phandalin-06-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' connects the consequence to KP treating Aletra as infrastructure/business-continuity measure (directly from evidence), and does not assert this as a played event. Plausible hypothetical grounded in source material."
+    },
+    {
+      "id": "train-Phandalin-06-11",
+      "accept": false,
+      "reason": "The answer claims Aletra 'dismissed Valphine's concerns,' but the evidence only states she instructed Valphine to keep Brewbarry alive as a decoy\u2014it does not say she dismissed Valphine's concerns. This is an invented historical claim not grounded in the excerpt. Additionally, the answer exceeds 75 words, violating the stated requirement."
+    }
+  ]
+}

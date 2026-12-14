@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-07-00",
+      "accept": true,
+      "reason": "The answer correctly reflects the evidence: Tamsin rejected the Model 1489 manual because the order was for Model 1486, and the manual remains undelivered pending the courier drop. The concern about her retainer is a plausible in-scene invention consistent with her professional courier role and the evidence's framing of her careful handling of the delivery. Format requirement (first-person dialogue only) is reasonable for roleplay. No invented historical claims or unsupported secret knowledge."
+    },
+    {
+      "id": "eval-Phandalin-07-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Tamsin has observed competition from the Collector's agents, knows Aletra has a powerful unnamed employer she cannot explain, and does not know the Collector's identity or nature. The response appropriately conveys her limited knowledge without claiming certainty. The mention of Aletra's promise to 'regain everything' is grounded in the evidence. Format requirement is reasonable for roleplay. No invented facts or unsupported secret knowledge."
+    }
+  ]
+}

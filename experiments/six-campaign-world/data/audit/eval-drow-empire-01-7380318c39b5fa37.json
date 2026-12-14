@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-01-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Rimardo is identified as a cleric of Istus, his magic specializations (healing, protective, battlefield control) are correctly stated, and his framing of independent contracting with treasure as an explicit condition matches the source. All three requirements are grounded in the evidence."
+    },
+    {
+      "id": "eval-drow-empire-01-01",
+      "accept": true,
+      "reason": "The answer correctly identifies that both Branigan and Carc recommend the road, quotes their matching advice from the evidence, and appropriately notes Alexia Boulderdown's contradictory river recommendation as a contrast (which the requirements ask the answerer not to conflate). All claims are directly supported by the evidence text."
+    }
+  ]
+}

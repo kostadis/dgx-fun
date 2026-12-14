@@ -1,0 +1,11 @@
+{
+  "action": "finish",
+  "question": "",
+  "query": "",
+  "evidence_ids": [
+    3
+  ],
+  "answer": "Based on the Phandalin prep notes, KP's motivation is partly supported. The retrieved text is only a fragment of his biography (\"KP Biography - CounterForce and Multiversal Optimization\"). It says he is a self-aggrandizing but genuinely brilliant magic-user. It says his academic imagination is enormous. It says he is clever enough to make his mistakes structural. It says the multiverse becomes, in his mind, \"a vast disorderly library whose shelves need to be corrected.\" In other words, he is driven by a wish to optimize and correct the multiverse [3]. A separate prep note mentions \"KP-thinned planar nexus points\", which suggests his planar meddling has consequences [3]. The sub-agent's claim that he wants to be an \"interplanar-vampire-killer, trained by the great van Richten\", and its claim that he is frustrated with \"the current system\", are not confirmed by any retrieved source. Treat them as unverified. The search also did not retrieve the full biography, so this answer is incomplete.",
+  "campaign": "Phandalin",
+  "wing": "prep"
+}

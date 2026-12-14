@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-03-00",
+      "accept": true,
+      "reason": "Answer accurately lists both aliases (Adimond Kroskas, Doom of the Desert) and the infiltration detail, all directly supported by evidence. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-stormgiants-03-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: combining fairy innocence with dragon power, claiming Queen Titania's approval. Requirements match the evidence precisely."
+    },
+    {
+      "id": "train-stormgiants-03-02",
+      "accept": true,
+      "reason": "Answer accurately states Iymrith refuses to use her own hoard and lists the entities she cultivates relationships with, all directly from evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-03-03",
+      "accept": true,
+      "reason": "Answer accurately reproduces Orsik's proposed route (Yartar, Surbrin River, Zymorven Hall, Silverymoon, Harpers) and his reasoning, all directly quoted in evidence. Requirements are reasonable."
+    },
+    {
+      "id": "train-stormgiants-03-04",
+      "accept": true,
+      "reason": "Answer correctly identifies the letter of marque, the fire giant kill, the bravery tribute, and Citadel Felbarr with King Morinn/Queen Tithmel, all directly from evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-03-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Iymrith's claim from verified fact, notes the word 'claims' signals unverified assertion, and does not assert Titania's actual position. Requirements are well-calibrated to the epistemic boundary."
+    },
+    {
+      "id": "train-stormgiants-03-07",
+      "accept": true,
+      "reason": "Answer correctly acknowledges the disguise is established but notes no evidence of court members discovering the truth. Properly avoids asserting NPC knowledge without source support. Requirements are sound."
+    },
+    {
+      "id": "train-stormgiants-03-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible in-character invention. Iymrith deflects suspicion without revealing her true form or Cult leadership, consistent with her manipulative alchemist persona. First-person voice, no stage directions. Grounded in established character traits."
+    },
+    {
+      "id": "train-stormgiants-03-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects Iymrith's self-image as scientist/creator, her reluctance to spend personal wealth, and her focus on hybridization experiments. All grounded in evidence. First-person dialogue with no stage directions. Plausible in-scene invention."
+    },
+    {
+      "id": "train-stormgiants-03-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references Iymrith's established political manipulation and history of deceiving entities, and does not present the scenario as having occurred in play. Grounded in evidence about her political ambition and manipulation of Serissa."
+    },
+    {
+      "id": "train-stormgiants-03-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' connects to Yartar's established character (trade crossroads, rising crime and shadowy dealings from evidence), references Iymrith's documented funding methods, and does not present the consequence as confirmed. All requirements met."
+    }
+  ]
+}

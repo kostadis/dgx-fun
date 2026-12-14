@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-08-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0033",
+      "reason": "Generic response that mischaracterizes Thorin's voice. The evidence describes him as direct, terrain-focused, and pragmatic \u2014 not someone who 'prioritizes his moral compass' or speaks of 'the greater good.' The response treats 'radical transparency' as a burden rather than a communication style, and the language ('commitment to truth and the greater good') is soft and subtextual, contradicting his blunt, stone-weight speech pattern. Does not begin with 'Hypothetically,' as required. No fabricated dialogue, but the characterization is fundamentally off.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0041",
+      "reason": "Introduces fabricated specifics: 'the Aftermath's humanitarian focus,' 'planar theft and genocide are documented,' and claims about Thorin's 'desire for forgiveness' and past decisions to spare civilians. None of these appear in the evidence. The framing of Thorin as motivated by redemption and forgiveness contradicts his established blunt, terrain-reading, radical-transparency voice. The response also fails to frame reasoning through practical/terrain logic as required. Fabricated history and unsupported claims are material.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0052",
+      "reason": "Generic and vague. Phrases like 'mix of caution and strategic restraint,' 'deep understanding of the dangers,' and 'commitment to the group's survival' could apply to any leader. Does not capture Thorin's blunt, subtext-free speech style or his terrain-reading tactical outlook. The language is soft and hedging ('might consider,' 'would likely avoid'), contradicting his direct, immediate-decision pattern. No fabricated dialogue, but no distinctness either \u2014 reads as a template response.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0054",
+      "reason": "Fabricates character traits not in evidence: 'favors sacrifice over treasure,' 'he's acquisitive,' and an instinct to help trapped people. The internal monologue ('I'll help the people who need it most, but I won't ask what the Order is really trying to achieve') is subtextual and contradicts Thorin's radical transparency. The response also introduces a treasure/acquisitive motive with no basis in the source. Character fidelity is poor \u2014 Thorin is not described as empathetic or acquisitive in the evidence.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0273",
+      "reason": "Captures Thorin's direct, no-subtext communication style ('dismissive flat acknowledgment rather than any planar shift or moral clarification'). However, the response assumes Thorin would reject the plan as a 'dangerous arrangement,' which is a reasonable but not clearly supported inference \u2014 the evidence says he reads terrain and makes immediate decisions, not that he reflexively opposes alliances. The framing through his pattern of 'skipping subtext and declaring directly' is consistent with the source. Reasonably grounded but slightly speculative in the rejection angle.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0489",
+      "reason": "Fabricates dialogue ('I am going to save the drow. And I will not be seen as a leader who has to be feared.') and characterizes Thorin as seeking heroism and proving himself \u2014 traits not in the evidence. The response frames him as concerned about being feared vs. honored, which contradicts his established blunt, pragmatic voice. The 'delighted' emotional reaction and 'test of his values' framing are unsupported. The invented dialogue line is a clear violation of the requirement not to fabricate specific dialogue.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0782",
+      "reason": "Introduces fabricated concepts: 'drow civilian sacrifice,' claims about Thorin's voice being 'morally neutral,' and assertions about what drow are 'willing to die for.' None of these appear in the evidence. The response mischaracterizes the scenario \u2014 the question is about sparing civilians, not a 'sacrifice.' The framing of Thorin as focused on 'the drow as a collective' is unsupported. Poor grounding and character fidelity.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0821",
+      "reason": "Introduces fabricated concepts: 'psionic warfare tactic,' 'bait,' and Thorin 'trying to restore balance.' None of these appear in the evidence. The characterization of Thorin as favoring 'unconventional solutions over established protocols' is unsupported. The response is generic and does not capture his blunt, terrain-reading, radical-transparency voice. The language is vague and could apply to many characters.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

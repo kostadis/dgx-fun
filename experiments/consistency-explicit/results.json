@@ -1,0 +1,615 @@
+{
+  "labels": {
+    "true": 15,
+    "false_positive": 64
+  },
+  "totals": {
+    "baseline": {
+      "findings": 80,
+      "known_true_detected": 11,
+      "repeated_rejected_topics": 32
+    },
+    "original_tfidf": {
+      "findings": 51,
+      "known_true_detected": 8,
+      "repeated_rejected_topics": 19
+    },
+    "original_mem0": {
+      "findings": 59,
+      "known_true_detected": 9,
+      "repeated_rejected_topics": 22
+    },
+    "original_all_rulings": {
+      "findings": 54,
+      "known_true_detected": 5,
+      "repeated_rejected_topics": 24
+    },
+    "original_adaptive": {
+      "findings": 47,
+      "known_true_detected": 10,
+      "repeated_rejected_topics": 17
+    },
+    "explicit_tfidf": {
+      "findings": 56,
+      "known_true_detected": 8,
+      "repeated_rejected_topics": 17
+    },
+    "explicit_mem0": {
+      "findings": 62,
+      "known_true_detected": 7,
+      "repeated_rejected_topics": 25
+    },
+    "explicit_all_rulings": {
+      "findings": 60,
+      "known_true_detected": 9,
+      "repeated_rejected_topics": 22
+    },
+    "explicit_adaptive": {
+      "findings": 53,
+      "known_true_detected": 9,
+      "repeated_rejected_topics": 22
+    }
+  },
+  "sessions": [
+    {
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "label_count": {
+        "true": 0,
+        "false_positive": 5
+      },
+      "explicit_records": 19,
+      "arms": {
+        "baseline": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_tfidf": {
+          "findings": 0,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_mem0": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "original_all_rulings": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "original_adaptive": {
+          "findings": 0,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_tfidf": {
+          "findings": 1,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_mem0": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_all_rulings": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_adaptive": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "label_count": {
+        "true": 0,
+        "false_positive": 6
+      },
+      "explicit_records": 31,
+      "arms": {
+        "baseline": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_tfidf": {
+          "findings": 1,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_mem0": {
+          "findings": 1,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_all_rulings": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "original_adaptive": {
+          "findings": 1,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_tfidf": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_mem0": {
+          "findings": 0,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_all_rulings": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_adaptive": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "label_count": {
+        "true": 2,
+        "false_positive": 5
+      },
+      "explicit_records": 27,
+      "arms": {
+        "baseline": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "original_tfidf": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_mem0": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "original_all_rulings": {
+          "findings": 6,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_adaptive": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_tfidf": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_mem0": {
+          "findings": 6,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_all_rulings": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_adaptive": {
+          "findings": 4,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "label_count": {
+        "true": 3,
+        "false_positive": 8
+      },
+      "explicit_records": 34,
+      "arms": {
+        "baseline": {
+          "findings": 7,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 3
+        },
+        "original_tfidf": {
+          "findings": 5,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 2
+        },
+        "original_mem0": {
+          "findings": 6,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 1
+        },
+        "original_all_rulings": {
+          "findings": 6,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 2
+        },
+        "original_adaptive": {
+          "findings": 6,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_tfidf": {
+          "findings": 7,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_mem0": {
+          "findings": 6,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_all_rulings": {
+          "findings": 7,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_adaptive": {
+          "findings": 6,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 1
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "label_count": {
+        "true": 0,
+        "false_positive": 6
+      },
+      "explicit_records": 39,
+      "arms": {
+        "baseline": {
+          "findings": 8,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_tfidf": {
+          "findings": 6,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "original_mem0": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_all_rulings": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "original_adaptive": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_tfidf": {
+          "findings": 6,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_mem0": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_all_rulings": {
+          "findings": 7,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_adaptive": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 3
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2026-09-28-chapter_70-candle",
+      "label_count": {
+        "true": 4,
+        "false_positive": 13
+      },
+      "explicit_records": 24,
+      "arms": {
+        "baseline": {
+          "findings": 15,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 4
+        },
+        "original_tfidf": {
+          "findings": 7,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 2
+        },
+        "original_mem0": {
+          "findings": 9,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "original_all_rulings": {
+          "findings": 8,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "original_adaptive": {
+          "findings": 7,
+          "known_true_detected": 3,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_tfidf": {
+          "findings": 8,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_mem0": {
+          "findings": 10,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 5
+        },
+        "explicit_all_rulings": {
+          "findings": 8,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_adaptive": {
+          "findings": 7,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 3
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2026-10-12-chapter_72",
+      "label_count": {
+        "true": 3,
+        "false_positive": 9
+      },
+      "explicit_records": 2,
+      "arms": {
+        "baseline": {
+          "findings": 14,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "original_tfidf": {
+          "findings": 12,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "original_mem0": {
+          "findings": 12,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "original_all_rulings": {
+          "findings": 14,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 5
+        },
+        "original_adaptive": {
+          "findings": 13,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_tfidf": {
+          "findings": 14,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 5
+        },
+        "explicit_mem0": {
+          "findings": 14,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_all_rulings": {
+          "findings": 13,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 4
+        },
+        "explicit_adaptive": {
+          "findings": 11,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 5
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2026-10-19-chapter_73",
+      "label_count": {
+        "true": 0,
+        "false_positive": 1
+      },
+      "explicit_records": 61,
+      "arms": {
+        "baseline": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_tfidf": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_mem0": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_all_rulings": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "original_adaptive": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_tfidf": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_mem0": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_all_rulings": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        },
+        "explicit_adaptive": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 0
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "2026-10-26-chapter_74",
+      "label_count": {
+        "true": 2,
+        "false_positive": 4
+      },
+      "explicit_records": 154,
+      "arms": {
+        "baseline": {
+          "findings": 8,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 3
+        },
+        "original_tfidf": {
+          "findings": 6,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "original_mem0": {
+          "findings": 8,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "original_all_rulings": {
+          "findings": 5,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "original_adaptive": {
+          "findings": 5,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_tfidf": {
+          "findings": 2,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_mem0": {
+          "findings": 6,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 2
+        },
+        "explicit_all_rulings": {
+          "findings": 6,
+          "known_true_detected": 2,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_adaptive": {
+          "findings": 7,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 2
+        }
+      },
+      "score_reviewed": true
+    },
+    {
+      "session": "chapter_76",
+      "label_count": {
+        "true": 1,
+        "false_positive": 7
+      },
+      "explicit_records": 146,
+      "arms": {
+        "baseline": {
+          "findings": 10,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "original_tfidf": {
+          "findings": 4,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 1
+        },
+        "original_mem0": {
+          "findings": 5,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 2
+        },
+        "original_all_rulings": {
+          "findings": 3,
+          "known_true_detected": 0,
+          "repeated_rejected_topics": 2
+        },
+        "original_adaptive": {
+          "findings": 3,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_tfidf": {
+          "findings": 6,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_mem0": {
+          "findings": 8,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 3
+        },
+        "explicit_all_rulings": {
+          "findings": 5,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 1
+        },
+        "explicit_adaptive": {
+          "findings": 5,
+          "known_true_detected": 1,
+          "repeated_rejected_topics": 2
+        }
+      },
+      "score_reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0000",
+      "reason": "Correctly identifies the Duskryn shadow-protection contract, the expiry event (Nym and Kaelira escorting Daz to exit), and Vizeran's deliberate ending to avoid a beacon. However, states Chapter 79 instead of Chapter 73 for the expiry, which is a factual error on a required detail.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0094",
+      "reason": "Completely wrong. The operation was a Duskryn shadow-protection contract, not recruiting Daz as a Drow spy for the Order of the Gauntlet. No required elements are present.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0135",
+      "reason": "Correctly identifies the Duskryn shadow-protection contract placed blind through cutouts, states it expired when Nym and Kaelira escorted Daz to the exit in Chapter 73, and notes Vizeran ended it on purpose to avoid becoming a beacon. All three requirements met accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0366",
+      "reason": "Completely wrong. Describes 'Collector's agents posing as Daz's friends' instead of the Duskryn shadow-protection contract. Also gives Chapter 79 instead of 73. No required elements are correct.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0511",
+      "reason": "Correctly identifies the Duskryn shadow-protection contract, states it expired when Nym and Kaelira escorted Daz to the exit in Chapter 73, and notes Vizeran ended it on purpose to avoid becoming a beacon. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0536",
+      "reason": "Correctly identifies the Duskryn shadow-protection contract, states it expired when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage), and notes Vizeran ended it on purpose before two mercs on one nobody became a beacon. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0680",
+      "reason": "Correctly identifies the Duskryn shadow-protection contract placed blind through cutouts and states it expired when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). However, omits the third requirement: that Vizeran ended it deliberately to avoid becoming a beacon.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0766",
+      "reason": "Completely wrong. Describes a 'covert mission to secure Daz's remaining resources' resulting in capture and retreat, which matches none of the required elements about the Duskryn shadow-protection contract, its expiry, or Vizeran's deliberate termination.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

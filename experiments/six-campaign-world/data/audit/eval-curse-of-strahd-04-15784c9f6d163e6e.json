@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-04-00",
+      "accept": true,
+      "reason": "The answer correctly distinguishes what Ezmerelda experienced firsthand (the fight, Strahd's taunts, her combat actions) from GM-level knowledge of Strahd's internal intent to turn her into a vampire. The evidence supports the combat details (protection from evil, rapier/handaxe, 24 HP, laughter at failed bite, knock spell, Vistani salute). The answer appropriately preserves uncertainty about whether Strahd's specific intent was communicated during the encounter or is only GM knowledge. The requirements are well-grounded in the evidence and the epistemic boundary the prompt asks about."
+    },
+    {
+      "id": "eval-curse-of-strahd-04-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Alenka (referred to as 'she' in the evidence) stated that Strahd's one true love was Tatyana, not Ireena directly. The party themselves made the connection that Ireena might be the reincarnated Tatyana. The answer correctly separates what Alenka said from the heroes' inference, which is exactly what the requirements ask for. All details are grounded in the provided evidence excerpt."
+    }
+  ]
+}

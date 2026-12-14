@@ -1,0 +1,150 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Aletra Sotorra's stated aim before the warehouse confrontation, and how does she view her sister Valphine?",
+      "answer": "Before the warehouse confrontation, Aletra Sotorra's stated aim was explicitly the restoration of House Sotorra. She invited Valphine to abandon Lathander and return to the family. Aletra expects to become Matron Sotorra and treats the Model 1486 manual as urgently important.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family. She expects to become Matron Sotorra and treats the Model 1486 manual as urgently important [ch 059 / 059.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 059",
+      "requirements": [
+        "States that Aletra's aim was restoration of House Sotorra",
+        "Mentions Valphine being invited to abandon Lathander or return to the family",
+        "References Aletra's expectation of becoming Matron Sotorra"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Aletra Sotorra's true motive for her operations in Phandalin, beyond the publicly stated business deal with a king?",
+      "answer": "Aletra Sotorra's true motive is a private sideline business smuggling drow poison called \"Midnight Tears\" around the multiverse. While she publicly secured a deal to install a Model 1489 Spatial Rectification Calliope for efficiency and profit, her real interest is this illicit poison trade.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra's high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 030-032",
+      "requirements": [
+        "Identifies Midnight Tears as the smuggled drow poison",
+        "Distinguishes her true motive from her publicly stated business operations"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Aletra Sotorra treat Brewbarry according to what she reveals in Phandalin, and what does this show about her character?",
+      "answer": "Aletra instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her. She compared him to a disposable decoy in a family trap, revealing that her concern was solely for her own safety and business continuity rather than any altruism toward Brewbarry.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 031",
+      "requirements": [
+        "States Brewbarry was kept alive only as a decoy against Rift Weavers",
+        "Notes this reveals Aletra's self-serving motivations rather than genuine concern"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What physical characteristics and distinguishing features define Aletra Sotorra in the Phandalin campaign?",
+      "answer": "Aletra Sotorra is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs. She uses expensive perfume specifically to mask the distinctive chemical scent of the laboratory in her quarters.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 030",
+      "requirements": [
+        "Mentions at least two physical features (cheekbones, eyes)",
+        "References the scent combining lavender perfume and chemical bleach"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What valuables were found in Aletra Sotorra's Axeholm quarters during the Phandalin campaign?",
+      "answer": "A platinum coin, a malachite gem, and Midnight Tears vials were found in Aletra Sotorra's Axeholm quarters. These items reflect her tendency to keep valuables close and confirm her involvement in smuggling drow poison known as Midnight Tears.",
+      "source": "Phandalin/notes/npcs/aletra-sotorra-clone-plan.md",
+      "evidence": "She keeps valuables close: a platinum coin, a malachite gem, and Midnight Tears vials were found in her Axeholm quarters (ch 032).",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 032",
+      "requirements": [
+        "Lists at least two of the three items: platinum coin, malachite gem, Midnight Tears vials",
+        "Associates these items with Aletra's Axeholm quarters"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Aletra Sotorra actually has a clone backup in the Phandalin campaign. What can the GM confirm from established play versus what remains a GM-only planning detail?",
+      "answer": "From established play, it is confirmed that KP cast Clone on Aletra (GM ruling 2026-10-21) and that her death at the Neverwinter machine room destroyed her body via dead-man's switch. However, all specific mechanics\u2014vessel location, maturation timing, stash details\u2014are marked [OVERLAY] and are cuttable planning notes, not played history. The party has not yet encountered evidence of the clone in play.",
+      "source": "Phandalin/notes/npcs/aletra-sotorra-clone-plan.md",
+      "evidence": "`[GM ruling 2026-10-21]`: Aletra's answer to a party determined to kill her is the *Clone* spell. KP cast it, because he did not want to have to train a replacement.\n> **All mechanics and specifics below are `[OVERLAY]`** \u2014 cuttable, not played history.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "GM ruling 2026-10-21",
+      "requirements": [
+        "Distinguishes between GM rulings (confirmed decisions) and OVERLAY mechanics (planning notes)",
+        "Does not present clone details as events that occurred in play",
+        "Acknowledges the dead-man's switch ruling as established"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If Aletra Sotorra were interrogated during her captivity in Phandalin, what can we say for certain about what she revealed or refused to reveal?",
+      "answer": "What is established: during captivity Aletra remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. What is NOT established: this does not confirm an explanation for the machinery's purpose or her patron's identity. Her refusal establishes only her decision in that interrogation, not a confirmed reason behind it.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 060",
+      "requirements": [
+        "States she chose poison over truthful answers about the manual",
+        "Explicitly notes that her refusal does not confirm explanations for machinery or patron",
+        "Distinguishes established behavior from unconfirmed motivations"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A party member confronts Aletra Sotorra in Phandalin, accusing her of caring nothing for anyone but herself. Respond as Aletra in character.",
+      "answer": "Caring is a luxury for people who can afford the overhead. I keep what works, replace what breaks, and discard what costs more than it returns. You're still breathing because killing you would draw attention I don't need right now\u2014don't mistake that for sentiment.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue reflects Aletra's pragmatic, profit-driven personality without moral sentimentality",
+        "No stage directions, name labels, or third-person actions",
+        "Does not reveal GM secrets about the clone contingency or KP's identity"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra is cornered in Phandalin and her sister Valphine offers her a chance to abandon her schemes and return to House Sotorra together. Respond as Aletra.",
+      "answer": "Family? You still smell of that temple incense, Valphine. I built something real\u2014efficiency, leverage, a seat at the table that doesn't require praying for permission. If you want back in, drop the robes and tell me which god you're planning to negotiate with when the contracts come due.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Before the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family.",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Reflects Aletra's cold, transactional view of family relationships",
+        "Shows mockery or dismissal of Valphine's devotion to Lathander",
+        "No stage directions, name labels, or third-person actions in the response"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party in Phandalin traces a suspicious purchase of a 1,000 gp diamond and a sealed vessel through local merchants, what might they reasonably conclude or investigate next?",
+      "answer": "Hypothetically, the party could connect these purchases to the Clone spell's material components\u2014a 1,000 gp diamond consumed at casting and a sealable vessel worth at least 2,000 gp. This would suggest someone cast Clone on behalf of Aletra Sotorra, implying she may have escaped death or planned for it. The party might then investigate who commissioned the purchases, looking for KP's involvement as the caster, and trace where the vessel was stored to locate Aletra's backup body.",
+      "source": "Phandalin/notes/npcs/aletra-sotorra-clone-plan.md",
+      "evidence": "The money trail. A 1,000 gp diamond purchase or a 2,000 gp vessel commissioned from a craftsman can show up in a ledger. Components: a cubic inch of her flesh, a **1,000 gp diamond** (consumed), and a sealable **vessel worth at least 2,000 gp**, large enough to hold a Medium creature.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "Connects the purchases to Clone spell components (diamond and vessel)",
+        "Proposes a plausible investigative direction without asserting it as established play history"
+      ]
+    }
+  ]
+}

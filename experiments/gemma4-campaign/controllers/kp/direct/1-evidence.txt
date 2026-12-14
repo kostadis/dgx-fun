@@ -1,0 +1,122 @@
+
+============================================================
+  Results for: ""KP" motivation goals wants why Phandalin"
+  Wing: prep
+============================================================
+
+  [1] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.552  bm25=1.809
+
+      c sabotage.
+      
+      How to Play KP  
+      KP should be charming, irritating, brilliant, and genuinely dangerous.
+      
+      He should rarely sound like a villain. He should sound like a scholar explaining why everyone would be calmer if they understood the actual math. He should be able to say monstrous things in the tone of administrative necessity. He should prefer diagrams, ledgers, metaphors of flow, and language of optimization. He should be capable of wounded pride when denied information. He should be fascinated by player improvisation, then immediately tempted to categorize it.
+      
+      KP should never say, I want to destroy free will. He should say something closer to: unmodeled agency produces unacceptable variance.
+
+  --------------------------------------------------------
+  [2] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.573  bm25=1.7
+
+      my of the campaign's deepest D\&D theology: the only thing with true power is the agency of mortals.
+      
+      KP's Relationship to Fate  
+      KP's relationship to fate is structural. He does not worship fate the way Rimardo serves Istus. He studies it as a system. If fate exists, KP wants to know its rules, its exceptions, its failure modes, and its exploitable infrastructure. If prophecy works, he wants to know how often, under what conditions, with what inputs, and what level of variance.
+      
+      In the current campaign frame, KP's work becomes multiversal optimization. He is not simply predicting fate. He is trying to make fate useful. That means making it stable, modelable, measurable, and administratively manageable.
+
+  --------------------------------------------------------
+  [3] prep / npcs
+      Source: linene-graywind-motivation.md
+      Match:  cosine_sim=0.576  bm25=1.644
+
+      manufacturer and retailer**, using the only source of capital and momentum in Phandalin — the party.
+      
+      > **Confidence:** this is *inference*, not established canon. It is well-supported by her canonical behavior and contradicted by nothing, but she has never stated it. Treat it as a strong working read that the table can confirm or overturn.
+      
+      ---
+      
+      ## The three ch46 moves are one plan `[CANON behavior, inferred motive]`
+
+  --------------------------------------------------------
+  [4] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.608  bm25=1.308
+
+      ntrip solving a problem grand theory missed, a player choosing something no god or villain expected.
+      
+      KP's great failure is that he treats such moments as anomalies to be absorbed into a better model. The campaign's answer is that those moments are the source of power.
+      
+      KP in the Current Arc  
+      For the Neverwinter / ruinstone campaign, KP should be understood as a distant but active pressure.
+      
+      He is trying to optimize fate into a controllable multiversal system. The ruinstone matters because it represents the pursuit of fate as an object, tool, or controllable force. KP's interest is not merely to possess it. Possession is crude. KP wants to understand what it does, integrate it into his model, and use it as part of a larger system of multiversal prediction and correction.
+
+  --------------------------------------------------------
+  [5] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Match:  cosine_sim=0.591  bm25=0.499
+
+      ts that some knowledge should not enter KP's system.
+      
+      That is the wound that later becomes ideology.
+      
+      KP's Moral Shape  
+      KP is not a cackling villain. He is more interesting than that.
+      
+      He can help. He can save lives. He can recognize useful ideas. He can be funny. He can be brave enough when the situation requires it. He can admire honesty, profit, cleverness, and efficiency. He is capable of friendship, though his friendships may often be filtered through usefulness, irritation, and intellectual vanity.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / general
+      Source: 20261023_correction_1489_guide.md
+      Theme:  similarity=0.514  generated_by=unknown
+
+      correction: you still have the axeholm manual|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "Why does this thing have a moral compass?"|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "use only if KP isn't watching."|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+
+  ────────────────────────────────────────────────────────
+  [2] prep / prep
+      Source: scene-05p-the-short-ride-east.md
+      Theme:  similarity=0.462  generated_by=unknown
+
+      who's in it|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1f,drawer_prep_prep_4b238cd656235d91b98a8d5b,drawer_prep_prep_bddcf6ec10849853cea0152f
+      beats, in order|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1f,drawer_prep_prep_4b238cd656235d91b98a8d5b,drawer_prep_prep_bddcf6ec10849853cea0152f
+      lines for likely questions|Velleen;Phandalin;Lines;Silla;Is|2026-11-05:L1-L7|→drawer_prep_prep_b753319c0e14f843d7d2cb1
+
+  ────────────────────────────────────────────────────────
+  [3] prep / world
+      Source: KP Biography - CounterForce and Multiversal Optimization.md
+      Theme:  similarity=0.461  generated_by=unknown
+
+      prep/world/KP Biography - CounterForce and Multiver|He;Drow;Conspiracy;Knazreponnium;Ketternoppapux|2026-11-14:L1-L8|→drawer_prep_world_897197b6be46d8378106a6b6,drawer_prep_world_d7751b7c401fa820b8189870,drawer_prep_world_883a6423a5d5772360090088
+
+  ────────────────────────────────────────────────────────
+  [4] prep / party
+      Source: The Town That Always Knew - A Claudien Adventure in Phandalin.md
+      Theme:  similarity=0.445  generated_by=unknown
+
+      the town that always knew|Bob;Claudien;Phandalin;Vukradin;Adventure|2026-11-02:L1-L9|→drawer_prep_party_898b765b730487ef6958cb7c,drawer_prep_party_92b3a82030d843feb948c3ff,drawer_prep_party_5e8173749a481e894f1e57e8
+      a claudien adventure in phandalin|Bob;Claudien;Phandalin;Vukradin;Adventure|2026-11-02:L1-L9|→drawer_prep_party_898b765b730487ef6958cb7c,drawer_prep_party_92b3a82030d843feb948c3ff,drawer_prep_party_5e8173749a481e894f1e57e8
+      adventure at a glance|Bob;Claudien;Phandalin;Vukradin;Adventur
+
+  ────────────────────────────────────────────────────────
+  [5] prep / world
+      Source: kp_identity_attribution.md
+      Theme:  similarity=0.436  generated_by=unknown
+
+      the problem|Ketternopappux;Kostadinious;Sage;Kazneporium;Barovia|2026-11-14:L1-L3|→drawer_prep_world_9ad79b4c1e6377a0e5e06cdc,drawer_prep_world_7984579d82bc1f8630920627,drawer_prep_world_66bf0eafe4cc44228477d9ee
+      ground truth|Ketternopappux;Kostadinious;Sage;Kazneporium;Barovia|2026-11-14:L1-L3|→drawer_prep_world_9ad79b4c1e6377a0e5e06cdc,drawer_prep_world_7984579d82bc1f8630920627,drawer_prep_world_66bf0eafe4cc44228477d9ee
+      why the hallucination happens|Ketternopappux;Kostadinious;Sage;Kazneporium;
+
+  ────────────────────────────────────────────────────────
+

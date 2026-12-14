@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0008",
+      "reason": "Correctly states Falcon never slew a dragon and scavenged from Iymrith's hoard, and references his 'fake' admission. However, the opening sentence ('cannot honestly deny that he killed a dragon') is confusingly worded and could be misread. The final sentence about 'knowledge of the plunder' is vague and slightly unsupported. Core facts are right but presentation is muddled.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0191",
+      "reason": "Correctly identifies that Falcon fabricated a story and cannot verify his wealth origin. However, it fails to name Iymrith or clearly identify the dragon, and does not mention scavenging as the actual source of wealth. Too vague to meet the requirement of referencing Iymrith by name or clearly identifying the dragon.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0303",
+      "reason": "Completely wrong. Claims Falcon admits to 'stolen dragon hides' and being 'slightly indebted to a slain dragon' \u2014 none of which appears in the evidence. Does not mention scavenging Iymrith's hoard. Presents fabricated details as fact.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0332",
+      "reason": "Correctly quotes Falcon's self-description as 'a bit of a fake' and 'a bit of a scavenger,' and accurately states he scavenged from Iymrith's hoard after hearing of her death rather than slaying her. However, the opening sentence ('cannot honestly deny that his lodge was financed by slain dragons') is confusing and somewhat contradicts the correct content that follows. The fabricated quotes about 'deliberately financed' and 'generosity toward guests' are unsupported. Core answer is right but marred by contradictions and fabricated details.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0523",
+      "reason": "Correctly identifies Falcon as a 'scavenger' and not a dragon-slayer, and mentions the Mountain's Toe Gold Mine investment. However, it does not name Iymrith or clearly identify the dragon he did not kill. The typo 'sleaker' is minor. Fails the requirement to reference Iymrith by name or clearly identify the dragon.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0623",
+      "reason": "Completely wrong. Claims Falcon admits to 'slaying a dragon' and being 'slightly deceived by Iymrith's promises' \u2014 the opposite of what the evidence states. Does not mention scavenging. Presents fabricated claims as fact.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0711",
+      "reason": "Completely wrong. Claims Falcon cannot answer because he is a member of the Order of the Gauntlet and Lords' Alliance \u2014 neither of which is supported by the evidence, and neither logically prevents him from answering. Does not address scavenging, Iymrith, or the dragon-slaying question at all.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0870",
+      "reason": "Vague and misleading. Claims Falcon 'did not originate the wealth' and that it was 'obtained through his hunting activities' \u2014 the evidence says he scavenged from Iymrith's hoard, not that he earned it through hunting. Does not name Iymrith or mention scavenging from a dragon hoard. Fails multiple requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

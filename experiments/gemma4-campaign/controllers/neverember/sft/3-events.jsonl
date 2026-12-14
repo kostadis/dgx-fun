@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c4-e5cf-7bf0-83d5-ff600661ec47"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"the_commission.md Neverember decided to establish the law of Neverwinter in the North Leilon Phandalin High Road adventurers why regional plans\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":29704,"cached_input_tokens":21888,"cache_write_input_tokens":0,"output_tokens":84,"reasoning_output_tokens":29}}

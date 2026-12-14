@@ -1,0 +1,140 @@
+
+============================================================
+  Results for: "Neverwinter expansionism Lord Neverember strategic objectives motives Leilon Phandalin High Road Wave Echo Cave Commission regional sovereignty legitimacy"
+  Wing: prep
+============================================================
+
+  [1] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.606  bm25=2.814
+
+      s actionable.
+      
+      ---
+      
+      ## The Commission Era and Hinterland Expansion [Campaign Canon]
+      
+      *~1492–1495 DR*
+      
+      **With the three wars concluded**, Neverember turns his attention to the hinterlands — Neverwinter Wood, Phandalin, Leilon, the surrounding territories. The Commission, no longer primarily a reconstruction apparatus, pivots to **territorial expansion and commercial enclosure**:
+      - Salvage rights and commercial licensing now extend into the hinterlands
+      - The adventurer policy is formalized: parties are recruited to pacify territories the Commission cannot send armies into, offered tax-free plunder, with the understanding that Commission licensing and claims will follow
+      - The Wintershield guards serve as the Commission's administrative arm for recruiting and managing adventurers
+
+  --------------------------------------------------------
+  [2] prep / prep
+      Source: 20260901_the_ninth_crate.md
+      Match:  cosine_sim=0.627  bm25=1.922
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20260901_the_ninth_crate_v2.md
+      Match:  cosine_sim=0.627  bm25=1.922
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [4] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.64  bm25=1.832
+
+      finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+      
+      > **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+      
+      ---
+      
+      ## Current State (~1495 DR)
+      
+      - **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+      - **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+
+  --------------------------------------------------------
+  [5] prep / party
+      Source: the_commission.md
+      Match:  cosine_sim=0.607  bm25=1.501
+
+      mercial apparatus of Neverember's *New Neverwinter* reconstruction. (`history_of_neverwinter.md:61`)
+      
+      **What it controls today (~1495 DR).** Salvage rights, the Harbor authority (a sub-body), commercial licensing, and hinterland expansion. Explicitly *not* a tax authority — a quasi-sovereign commercial entity whose interests may not perfectly align with Neverember's. (`history_of_neverwinter.md:245`)
+      
+      **The adventurer policy.** Parties are recruited to pacify territory the Commission cannot send an army into, offered tax-free plunder, with the understanding that Commission licensing and claims follow behind them. The Wintershield guards are the administrative arm that recruits and manages them. Said out loud to Vukradin:
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.575  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [2] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.537  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [3] prep / party
+      Source: leilon-garrison.md
+      Theme:  similarity=0.515  generated_by=unknown
+
+      built 2026|Veteran;Yorrum;Leilon;Neverwinter;Weapon|2026-11-22:L1-L5|→drawer_prep_party_9e0a1e766a71fb5564f224ed,drawer_prep_party_4dade8c1d53585304ffe8aa0,drawer_prep_party_4c25184f9c004dbd9c68d8d3
+      leilon garrison, the fishery reinforcements (full mode)|Veteran;Yorrum;Leilon;Neverwinter;Weapon|2026-11-22:L1-L5|→drawer_prep_party_9e0a1e766a71fb5564f224ed,drawer_prep_party_4dade8c1d53585304ffe8aa0,drawer_prep_party_4c25184f9c004dbd9c68d8d3
+      how to play them (read this first)|Veteran;Yorrum;Leilon;
+
+  ────────────────────────────────────────────────────────
+  [4] prep / world
+      Source: Lord Verres - Neverwinter scandal.md
+      Theme:  similarity=0.514  generated_by=unknown
+
+      lord halueth verres — neverwinter court scandal|Verres;Neverwinter;Lord;Sending;Vukradin|2026-05-19:L1-L9|→drawer_prep_world_be8267df71c9d891ece6c3e0,drawer_prep_world_bad129582ceb1fedf3885480,drawer_prep_world_3ab6e2aaa64a87bc34a9cc5a
+      established facts|Verres;Neverwinter;Lord;Sending;Vukradin|2026-05-19:L1-L9|→drawer_prep_world_be8267df71c9d891ece6c3e0,drawer_prep_world_bad129582ceb1fedf3885480,drawer_prep_world_3ab6e2aaa64a87bc34a9cc5a
+      open questions (for table consensus or future drift)|Verre
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: protectors_enclave.md
+      Theme:  similarity=0.513  generated_by=unknown
+
+      built from stone|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      protector's enclave — reference|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      overview|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9
+
+  ────────────────────────────────────────────────────────
+

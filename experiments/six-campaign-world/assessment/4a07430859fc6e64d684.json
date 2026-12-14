@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0007",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states the party agreed not to steal and took Cassyt as guide, but fails to mention Whistler pondering theft (key requirement). Adds unsupported claims about 'reported beliefs' and 'GM secrets' that are fabricated categories not in evidence."
+    },
+    {
+      "sample_id": "answer-0137",
+      "correctness": 2,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states the agreement not to steal, taking Cassyt as guide, and Whistler pondering theft among the wealthy dead in macabre settings. However, adds unsupported detail that Whistler 'was ultimately reluctant,' which is not in the evidence."
+    },
+    {
+      "sample_id": "answer-0229",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Completely wrong. Does not mention the agreement not to steal. Fabricates details about Zalthir, 'infaht,' Whistler being impressed by dead's capabilities, Gertruda, and a vampire bite \u2014 none supported by evidence."
+    },
+    {
+      "sample_id": "answer-0463",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Mentions taking Cassyt as guide but omits the key agreement not to steal. Fabricates details about 'excellent crime,' Ezmerelda suggesting a cheese-and-gold coin spot, and Whistler nodding \u2014 none in evidence. Misses Whistler pondering theft as his reaction."
+    },
+    {
+      "sample_id": "answer-0481",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Completely wrong. Does not mention the agreement not to steal or Whistler pondering theft. Fabricates an agreement about following the deceased's lead, GM secret plans, and lasting memories \u2014 none supported by evidence."
+    },
+    {
+      "sample_id": "answer-0636",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Does not mention the agreement not to steal or Whistler's reaction. Only vaguely references the mission under Lord Neverember, which is not in the evidence. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0709",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Completely wrong. Fabricates a murder mystery, missing pendant, Whistler raining on the wealthy dead, and Ezmerelda retreating. Does not mention the agreement not to steal or Whistler pondering theft."
+    },
+    {
+      "sample_id": "answer-0851",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the party agreed not to steal and took Cassyt as guide, but does not mention Whistler pondering theft or the macabre settings context \u2014 missing two of three requirements."
+    }
+  ]
+}

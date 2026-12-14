@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-01-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0201",
+      "reason": "Completely wrong event. The source says the shaped fireball was first used at the wedding feast, not a battle against deep gnomes at the Underdark entrance. No correct core elements present.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0414",
+      "reason": "Correctly identifies the wedding feast, carving around Zalthir and Thorin, and dropping on Ilvara and the icon. The private reflection is slightly paraphrased (says he 'realized the line was too clean and needed sharpening' rather than the exact self-description), but the core facts are accurate and the private declaration is correctly associated with this event.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0418",
+      "reason": "Correctly identifies the wedding feast as the event. Does not mention carving around allies or striking specific enemies, but the core answer (wedding feast) is correct. The 'in the Underdark' qualifier is not in the source but is not necessarily contradictory. Short but correct core.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0446",
+      "reason": "Wrong allies (Ezmerelda and Ireena instead of Zalthir and Thorin), wrong enemies (no mention of Ilvara and the icon), and wrong event (no mention of wedding feast). Fabricated details about Ezmerelda and Ireena are unsupported.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0513",
+      "reason": "Correctly mentions carving around Zalthir and Thorin and striking enemies, but does not identify the wedding feast as the event. Adds fabricated details about a 'Duskryn shadow demon' and '76 points of damage' not in the source. Missing the key event identification.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0668",
+      "reason": "Wrong event. The source says the shaped fireball was first used at the wedding feast, not during an 'Abyssal Convergence' event. This event name does not appear in the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0688",
+      "reason": "Correctly identifies the wedding feast, carving around Zalthir and Thorin, and dropping on Ilvara and the icon. However, it says Daz 'named it' the feared mage of the Ember Vanguard 'during this display,' whereas the source says it was a private reflection afterwards, not a public naming. Minor misattribution of the private declaration's timing/manner.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0803",
+      "reason": "Correctly identifies the wedding feast and mentions carving around allies and striking enemies simultaneously. Does not name the specific allies or enemies, but the core answer is correct and appropriately concise.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

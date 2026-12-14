@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-04-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0098",
+      "reason": "Contradicts the evidence: Ezmerelda was present and experienced the fight firsthand, yet the answer says she 'does not know' about the taunt. Also garbles the sentence ('she never intended to turn her into a vampire' \u2014 wrong subject). Fails to distinguish witnessed events from GM-level intent knowledge.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0124",
+      "reason": "Correctly acknowledges she heard the taunt and that she was present. However, it asserts she 'knew he intended to turn her into a vampire' as fact, which violates the requirement to distinguish witnessed events from GM-level knowledge of Strahd's internal intent. The hedge at the end partially mitigates but the core assertion oversteps.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0185",
+      "reason": "Correctly places her in the scene and acknowledges she experienced the taunt. However, 'it was written on his face' is an unsupported embellishment, and calling it 'a joke meant to provoke her' is not established. The hedging about internalization is reasonable but the fabricated details are material.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0228",
+      "reason": "Asserts she 'does know' both the taunt and Strahd's intent to turn her into a vampire, with no distinction between what she witnessed and GM-level knowledge of his internal motivations. The evidence only shows she experienced the fight and his bite failing \u2014 not that she confirmed his full plan. Overstates certainty about intent.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0244",
+      "reason": "Says she 'does not know' about the taunt, contradicting the evidence that she was present and experienced it firsthand. The mention of laughing when 'her bite failed' is garbled (it was Strahd's bite on her). Fundamentally wrong about her awareness.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0299",
+      "reason": "Fabricates that she was 15 at the time and witnessed a 'subsequent transformation' \u2014 neither is in the evidence. Says she 'does not know' about the taunt despite being present. Multiple invented details and incorrect conclusion.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0495",
+      "reason": "Fabricates that she was 'turned into a vampire' and describes 'shock' and 'silence after the taunt' \u2014 none of which appear in the evidence. The evidence shows she laughed when his bite failed, not that she was turned. Completely misrepresents the scene.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0593",
+      "reason": "Fabricates that Strahd 'warmed toward her' and that she 'felt alive after his bite' \u2014 none of this is in the evidence. Also confuses table-level knowledge ('at the table') with in-world knowledge. Asserts she knew his intent as fact without proper distinction. Multiple invented details.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

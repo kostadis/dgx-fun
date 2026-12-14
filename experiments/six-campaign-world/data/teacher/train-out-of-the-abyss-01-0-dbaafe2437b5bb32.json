@@ -1,0 +1,187 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 009 of Out of the Abyss, when Demogorgon erupted from the Darklake near Sloobludop, which party members failed their Charisma saving throws against his presence and were struck by madness?",
+      "answer": "Daz, Eldeth, Topsy, Turvy, and Shuushar all lost their grip on sanity after failing the DC 13 Charisma saving throw. Daz collapsed into hysterics \u2014 screaming, laughing, or weeping \u2014 and had to be carried toward escape. Thorin also rolled poorly but used his Second Wind to augment the roll and held on.",
+      "source": "out-of-the-abyss/summaries/2025-02-10-chapter_009/session-summary.md",
+      "evidence": "Every party member had to resist the Prince of Demons' presence with a DC 13 Charisma saving throw. Several were struck by sudden, overwhelming madness: Daz, Eldeth, Topsy, Turvy, and Shuushar all lost their grip on sanity. Daz collapsed into hysterics, incapacitated and screaming, laughing, or weeping. Their companions had to carry them toward any hope of escape. Thorin also rolled poorly, but he used his Second Wind to augment the roll and held on.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 009",
+      "requirements": [
+        "Must name all five characters who lost sanity: Daz, Eldeth, Topsy, Turvy, and Shuushar",
+        "Must mention the DC 13 Charisma saving throw or equivalent reference to the save",
+        "Must not claim Thorin failed \u2014 he held on using Second Wind"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Darklake voyage in Chapter 009, how did Daz use his magic to help the party navigate a hazard, and what was the result of the group check?",
+      "answer": "Daz spotted a field of submerged stone teeth that would have shredded the hull. He used Shape Water to smooth the current, allowing the group to thread through with a DC 12 group Dexterity check. Thorin and Gyrgum both succeeded on the check, and the party felt 'pretty smug' about it.",
+      "source": "out-of-the-abyss/summaries/2025-02-10-chapter_009/session-summary.md",
+      "evidence": "Daz stayed vigilant in the bow, ready with Shape Water, and his keen eye spotted a field of submerged stone teeth that would have shredded the hull to splinters. With Shape Water smoothing the current, the group threaded through them with a DC 12 group Dexterity check. Thorin and Gyrgum both succeeded, and the party felt \"pretty smug.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 009",
+      "requirements": [
+        "Must identify Shape Water as the spell used by Daz",
+        "Must mention the submerged stone teeth hazard",
+        "Must reference the DC 12 group Dexterity check and that Thorin and Gyrgum succeeded"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Daz's voice notes, what two things does he store or track in his mind \u2014 one about his party members and one about entities related to himself?",
+      "answer": "Daz stores tactical information about the party like a quartermaster stores supplies \u2014 for example, noting that Zalthir can teleport directly onto a target. He also keeps a running list of entities with motive to see him dead, dating back to Velkynvelve. Recently, an inverse list has gained its first entry: entities paying Menzoberranzan rates to keep him alive, which he cannot name.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He stores tactical information about the party the way a quartermaster stores supplies \u2014 *Zalthir can teleport directly onto a target. File that. Teleportation as a weapon.* When something goes well, he doesn't celebrate; he notes the placement.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 1\u201354 (voice notes summary)",
+      "requirements": [
+        "Must mention storing tactical information about party members with the quartermaster analogy or equivalent",
+        "Must reference the Zalthir teleportation example or an equivalent specific stored fact",
+        "Must not invent additional examples beyond what the source provides"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Daz's voice notes, how does he handle situations where his deception doesn't land cleanly \u2014 for instance when Asha misread the newly arrived drow as enemies?",
+      "answer": "Daz doesn't pause or explain. He simply extends or rebuilds the fiction. When Asha misread the drow as enemies, Daz extended the lie by claiming they were friends of Lolth sent to help. When a divine-possession illusion failed at the wedding, he pivoted mid-sentence into describing himself as a 'deluded mage with followers and a useful familiar,' found that frame also worked, and walked out with a working alliance.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "When Asha misread the newly arrived drow as enemies, he didn't pause \u2014 he just extended the fiction: \"No, these are friends of Lolth, and they're here to help.\" No announcement, no explanation. He adapted and rolled the dice. When the divine-possession illusion failed in front of Asha at the wedding, he didn't stall and he didn't apologize \u2014 he pivoted mid-sentence into \"deluded mage with followers and a useful familiar,\" found that frame *also* worked, and walked out of the conversation with a working alliance.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 1\u201354 (voice notes summary)",
+      "requirements": [
+        "Must describe Daz's approach as extending or rebuilding the fiction rather than pausing or apologizing",
+        "Must reference at least one specific example from the source (Asha misreading drow, or the wedding illusion failure)",
+        "Must not fabricate additional deception examples not in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the escape from Sloobludop in Chapter 009, who carried the incapacitated Daz to safety, and what role did Sarith play regarding Eldeth?",
+      "answer": "Jimjar hoisted the incapacitated Daz over his shoulder and ran toward the boat. Sarith urged the group not to abandon Eldeth, pointing out that she was the only one keeping them hidden.",
+      "source": "out-of-the-abyss/summaries/2025-02-10-chapter_009/session-summary.md",
+      "evidence": "Jimjar hoisted the incapacitated Daz over his shoulder and ran. Thorin, with his dwarven strength of 17, took the small, light twins Topsy and Turvy, and others scooped up the rest of the fallen. Sarith urged the group not to abandon Eldeth, pointing out that she was the only one keeping them hidden.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 009",
+      "requirements": [
+        "Must identify Jimjar as the one who carried Daz",
+        "Must mention Sarith's role in arguing not to abandon Eldeth",
+        "Must reference Eldeth's value as someone keeping them hidden"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Daz's voice notes, what does he call torture, and how does he describe a frightened creature who thought they were in control?",
+      "answer": "Daz calls torture 'providing motivation.' He describes a frightened creature as having 'that look of someone who thought they had all the cards.'",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He calls torture \"providing motivation.\" He describes a frightened creature as having \"that look of someone who thought they had all the cards.\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 1\u201354 (voice notes summary)",
+      "requirements": [
+        "Must include Daz's euphemism for torture ('providing motivation' or close paraphrase)",
+        "Must include his description of the frightened creature ('that look of someone who thought they had all the cards' or close paraphrase)"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If you were playing Daz during Chapter 009, as the party fled Sloobludop by boat, what would Daz know about why Demogorgon appeared in the Underdark? Base your answer only on what the session summary establishes the party discussed.",
+      "answer": "The party connected that whatever caused Demogorgon's appearance was no accident and far beyond ordinary spellcaster work \u2014 'not something a fifth-level magic user does by reading a scroll.' They reasoned it had to be an avatar rather than the whole being. However, they did not identify who or what specifically caused it; that remains unknown to them.",
+      "source": "out-of-the-abyss/summaries/2025-02-10-chapter_009/session-summary.md",
+      "evidence": "The party connected the dots they had been ignoring for weeks: the rumors of demons loose in the Underdark, the demons at Velkynvelve, the demonic encounters since, and now a demon lord walking the Underdark. Whatever had caused this was no accident. It was far beyond the work of any ordinary spellcaster: \"not something a fifth-level magic user does by reading a scroll.\" Whoever did it had brought through an avatar rather than the whole being.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 009",
+      "requirements": [
+        "Must distinguish between what the party deduced (avatar, not full being; beyond ordinary magic) and what they do NOT know (the specific cause or entity responsible)",
+        "Must not assert a definitive answer about who caused Demogorgon's appearance",
+        "Must acknowledge the party's reasoning process as incomplete"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "Daz's voice notes mention that someone in Menzoberranzan is paying to keep him alive. If you were roleplaying Daz during Chapters 1\u201354, what would he actually know about who this entity is and why they're helping him?",
+      "answer": "The source explicitly states that Daz has no idea why someone is paying Menzoberranzan rates to keep him alive, and that he cannot name the entity. The only entry on his inverse list \u2014 entities with motive to see him alive \u2014 appeared recently, and its identity remains unreconciled. He does not know who or why.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "Someone in Menzoberranzan is paying handsomely to keep him alive. He has no idea why. That gap is the new tension under everything.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Chapters 1\u201354 (voice notes summary)",
+      "requirements": [
+        "Must clearly state that Daz does NOT know who the entity is or why they are helping him",
+        "Must not invent a specific name, faction, or motive for the mysterious benefactor",
+        "Must acknowledge this as an unresolved gap in Daz's knowledge"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Daz and the party have just escaped Sloobludop on a cramped boat. Topsy asks Daz whether they should turn back. Respond only as Daz, drawing on his voice notes characterization \u2014 auditable thinking, genteel reframing, bookkeeping vocabulary.",
+      "answer": "Turn back into that? I've already tallied the column of things that want us dead, and Demogorgon heads the list with a rather emphatic handwriting. We go forward, we resupply, and we count our blessings that the lake still has fish worth eating.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "Daz narrates from inside his own head as though writing a journal entry \u2014 clear, measured, slightly amused at the chaos around him. He frames every situation as a game being played, identifies the players, the stakes, and who doesn't realize they've already lost.",
+      "epistemic_status": "hypothetical",
+      "actor": "Daz",
+      "timeline": "Hypothetical scene using stated knowledge boundary (Chapter 009 escape)",
+      "requirements": [
+        "Must be entirely in Daz's first-person voice with no stage directions or third-person narration",
+        "Must reflect his auditing/bookkeeping mindset (tallying, counting, listing) per the voice notes",
+        "Must not reference future events beyond what is established by Chapter 009",
+        "Must maintain his measured, slightly amused tone rather than panic"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: A party member asks Daz why he keeps helping them despite finding them exhausting. Respond only as Daz in dialogue, using characterization from his voice notes \u2014 particularly his ethical convictions and reframing habits.",
+      "answer": "Exhausting is a judgment, and I don't care for judgments without supporting evidence. Free people are the basis of any society, and you are all inconveniently free. Besides, desperation makes people useful \u2014 though I'll admit that's not the whole reason.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He has genuine ethical convictions that surprise him. *\"Free people are the basis of any society,\"* he concluded privately, with no one to hear. He helps an infected enemy because desperation makes people useful \u2014 and then realizes he was also going to help anyway.",
+      "epistemic_status": "hypothetical",
+      "actor": "Daz",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person Daz dialogue with no stage directions or narration tags",
+        "Must reflect his ethical conviction about free people and society per the voice notes",
+        "Must show the tension between his pragmatic reframing ('useful') and the genuine impulse to help anyway",
+        "Must not quote the source verbatim as if it were spoken dialogue in a scene"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, propose a hypothetical new consequence: what might happen if Daz's mysterious anonymous benefactor in Menzoberranzan decided to make direct contact with him during the Darklake voyage? Ground your proposal in established character traits from his voice notes.",
+      "answer": "Hypothetically, the benefactor could send a coded message via a familiar or magical letter arriving mid-voyage. Daz's auditing instinct would immediately categorize it \u2014 motive unknown, method elegant, payment implied. Given that he frames situations as games and identifies who doesn't realize they've already lost, he would likely attempt to decode the sender's agenda before sharing anything with the party, treating the contact as new currency in his running list rather than an opportunity for group discussion.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He frames every situation as a game being played, identifies the players, the stakes, and who doesn't realize they've already lost. Menzoberranzan trained him to treat information as currency and subterfuge as craft, and that education never left him even when the society did.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary (Chapter 009 Darklake voyage)",
+      "requirements": [
+        "Must begin with 'Hypothetically,' to clearly label this as a GM proposal, not a played event",
+        "Must ground the proposed consequence in Daz's established traits: auditing, information-as-currency, game framing",
+        "Must not assert that such contact has already occurred or will definitely occur",
+        "Must acknowledge that the benefactor's identity is unknown per the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, propose a hypothetical new complication: what might happen if one of the demonic manta-ray creatures from the Darklake attack in Chapter 009 survived and later resurfaced near Gracklstugh? Ground your proposal in established facts about Demogorgon's servants.",
+      "answer": "Hypothetically, the surviving creature could carry residual madness-inducing influence from Demogorgon's presence, making encounters with it dangerous even without the full Prince nearby. Given that the party already connected the demonic appearances to a deliberate force beyond ordinary spellcasters, finding one of these servants near Gracklstugh would reinforce their theory that the threat is spreading \u2014 and might prompt Daz to add another entry to his list of entities with motive to see them dead.",
+      "source": "out-of-the-abyss/summaries/2025-02-10-chapter_009/session-summary.md",
+      "evidence": "Before they could even cry out, three demonic manta-ray-like creatures surged up from the depths. They were the same things that had torn up the fleeing kuo-toa, servants of Demogorgon, and their barbed tails slashed through the dark water toward the flailing adventurers.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary (post-Chapter 009)",
+      "requirements": [
+        "Must begin with 'Hypothetically,' to clearly label this as a GM proposal, not a played event",
+        "Must reference the established fact that these creatures are servants of Demogorgon and identical to those that attacked kuo-toa",
+        "Must not assert that such a resurfacing has already occurred in the campaign",
+        "Must connect plausibly to established party knowledge or Daz's characterization"
+      ]
+    }
+  ]
+}

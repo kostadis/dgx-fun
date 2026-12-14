@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Aletra Sotorra learned that the party had publicly exposed her Midnight Tears smuggling operation in Phandalin, what new consequence might follow for her business and relationship with House Sotorra? Propose a plausible reaction or outcome as GM.",
+      "answer": "Hypothetically, Aletra would likely treat exposure as a logistics problem rather than a moral reckoning. Given that she is pragmatic, profit-driven, and views people\u2014including her own sister\u2014as disposable assets, she would probably accelerate her bid to become Matron Sotorra, using the crisis to justify cutting ties with anyone compromised. She might quietly relocate her poison lab operations or seek new patrons, showing no remorse but sharp concern for restoring House Sotorra's standing through whatever means remain available.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine\u2019s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine\u2019s \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "The answer must begin with 'Hypothetically,' and remain a GM-level proposal, not a historical quotation.",
+        "The proposed consequence must be consistent with Aletra's established pragmatism, profit-driven motivation, and willingness to treat people as disposable assets.",
+        "The answer must reference or logically connect to at least one source-grounded trait: her disdain for moral safeguards, her transactional family relationships, or her ambition to become Matron Sotorra and restore House Sotorra."
+      ]
+    }
+  ]
+}

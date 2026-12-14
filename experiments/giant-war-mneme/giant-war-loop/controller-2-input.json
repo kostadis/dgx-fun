@@ -1,0 +1,28 @@
+{
+  "question": "What is the cause of the war of the giants and its effects?",
+  "mode": "First action MUST ask_subagent with no evidence. Then search a campaign before finishing. You may ask the sub-agent again with retrieved evidence. Remaining search calls: 3; remaining sub-agent calls: 1.",
+  "history": [
+    {
+      "role": "controller",
+      "action": {
+        "action": "ask_subagent",
+        "question": "What is the cause of the war of the giants and its effects?",
+        "query": "",
+        "evidence_ids": [],
+        "answer": "",
+        "campaign": "",
+        "wing": ""
+      }
+    },
+    {
+      "tool": "ask_subagent",
+      "result": {
+        "answer": "The war of the giants was caused by the desire of the giants to rule the world. It has since broken out, with its effects including the death of many heroes, the ruin of great cities, and the inability of the heroes to win back their realms.",
+        "finish_reason": "stop",
+        "input_tokens": 78,
+        "output_tokens": 53
+      }
+    }
+  ],
+  "remaining_actions": 6
+}

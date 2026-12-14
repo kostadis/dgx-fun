@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-03-00",
+      "accept": true,
+      "reason": "The answer, requirements, and evidence are fully aligned. The evidence explicitly names both aliases (Adimond Kroskas, the Doom of the Desert), states the alchemist/advisor role under Queen Serissa, and identifies the human male disguise. Requirements accurately reflect what the evidence supports without inventing facts or demanding knowledge beyond the source."
+    },
+    {
+      "id": "eval-stormgiants-03-01",
+      "accept": true,
+      "reason": "The answer faithfully reflects the evidence: Uthgardt raiders (black-haired, blue-eyed), the ambush ending poorly for them, and the details about their elk totem, hatred of magic users, and lack of valuables are all directly stated in the evidence. Requirements are reasonable and grounded in the source material."
+    }
+  ]
+}

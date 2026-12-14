@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "The party has told Hekaton that Iymrith is the blue dragon who tried to steal his kingdom. Hypothetically, if Iymrith learned that Hekaton now knows her identity and had shared it with the party, how might she react? Consider her established personality, motivations, and methods as a GM proposing a plausible new scenario.",
+      "answer": "Hypothetically, Iymrith would likely treat Hekaton's betrayal as an unacceptable loss of control rather than a personal insult. Given that she views herself as a manipulative creator who cultivates relationships to fund her experiments without spending her own hoard, she would probably sever ties with Hekaton swiftly and coldly, redirecting her resources toward eliminating the party or relocating her laboratory. Her volatile temperament might produce a dramatic outburst, but her political ambition would push her to calculate which ally\u2014perhaps Szass Tam or a giant lord\u2014could be deceived next to replace Hekaton's funding.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be labeled as a GM proposal, not a historical event.",
+        "The reaction must reflect Iymrith's established traits: manipulative, views herself as creator, refuses to spend her own hoard, cultivates deceptive relationships for funding.",
+        "Must not assert that any specific new alliance or action is a canonical outcome; it must remain speculative.",
+        "Answer must be 75 words or fewer."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Bob Saget wants to humiliate Iymrith by exposing her fraud, and the party plans to polymorph him into a dragon for Iymrith's reveal. Hypothetically, if Bob Saget's plan succeeds and he is transformed in front of an audience that includes both storm giants and cult members, what ripple effects might unfold in the Storm Giant court? Propose plausible consequences as a GM, grounded in established character motivations.",
+      "answer": "Hypothetically, the public exposure could destabilize Queen Serissa's court by revealing that Iymrith infiltrated as an alchemist advisor under the alias Adimond Kroskas. Storm giants who trusted her counsel might turn on each other in suspicion, while cult members could fracture over whether to abandon a failed leader or double down on loyalty. Methrammar Aerasum\u00e9, already haggard and wishing for a dragon scapegoat, might seize on the chaos to simplify the narrative publicly\u2014potentially blaming Iymrith's fraud for broader crises\u2014to protect Silverymoon's reputation.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Bob Saget\nStatus and location: In ch 085\u2013086 he was summoned to Ascore by Planar Ally. He then opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08]\nGoals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon.",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be framed as a GM proposal, not a recorded event.",
+        "Must reference Bob Saget's established goal of humiliating Iymrith by exposing her fraud.",
+        "Consequences must connect to at least one other established character motivation (e.g., Methrammar's desire for a scapegoat or Serissa's court dynamics) without asserting those consequences as canonical outcomes.",
+        "Answer must be 75 words or fewer."
+      ]
+    }
+  ]
+}

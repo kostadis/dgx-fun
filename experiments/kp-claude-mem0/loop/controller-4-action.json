@@ -1,0 +1,10 @@
+{
+  "action": "finish",
+  "question": "",
+  "query": "",
+  "evidence_ids": [
+    65,
+    137
+  ],
+  "answer": "The retrieved evidence doesn't establish KP's motivation. The sub-agent's claim that KP wants to be an \"interplanar-vampire-killer, trained by the great van Richten\" has no support in the records, so I'm discarding it. What the records do show:\n- KP appears as the \"Coordinating Force\" in a GM prep note. That note describes KP using the Kraken Society's psionic noise as a \"localized friction point to test the party's psychological resilience\" [65]. This is a GM planning idea, not played history. The record also marks it NOT FOUND in the chapters, so it was not confirmed in play.\n- A Neverember scene prep note lists KP among the \"bigger things\" that NPC must never name, because he doesn't know them [137]. That note says nothing about KP's motives.\nUncertainty: the records give no explicit GM ruling on KP's goals. The most the evidence supports is a tentative reading of KP as a testing or pressuring force, and that reading is unconfirmed."
+}

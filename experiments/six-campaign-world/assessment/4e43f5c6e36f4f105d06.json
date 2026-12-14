@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0025",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Names all three children correctly. However, the description of his pre-shattering role is vague ('at the helm of the giant-king, ruling with supreme authority') and misses the key details about presiding over a court of giant representatives and using strength/bullying to hold it together. 'At the helm of the giant-king' is also a confused phrase and somewhat fabricated framing."
+    },
+    {
+      "sample_id": "answer-0170",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Names all three children (Mirran, Nym, Serissa) and accurately describes his pre-shattering role: held court with representatives of every race of giant, used strength to bully weaker giants into submission. Matches all requirements."
+    },
+    {
+      "sample_id": "answer-0300",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Names all three children and accurately describes his pre-shattering role including presiding over a court of giant representatives and using strength to bully weaker giants into submission to hold the court together. Fully matches all requirements."
+    },
+    {
+      "sample_id": "answer-0492",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Completely fails to name the children, instead nonsensically says 'Hekaton's children are Hekaton and his son, Hekaton.' The description of his role is vague and misses all key details about the court and bullying."
+    },
+    {
+      "sample_id": "answer-0634",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Names all three children correctly but completely omits any description of Hekaton's pre-shattering role (presiding over a court, using strength to bully). Only answers half the question."
+    },
+    {
+      "sample_id": "answer-0659",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Names the wrong children ('Queen Serissa and King Mirtul' \u2014 Mirtul is fabricated, and Serissa is a daughter not queen). Also fails to describe the pre-shattering role of presiding over a court and bullying. Multiple factual errors."
+    },
+    {
+      "sample_id": "answer-0667",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Fails to name any of the three children. Fabricates 'Queen Titania' as Hekaton's wife (source says Queen Neri). Also fabricates 'Vukradar' as a title. Misses the pre-shattering role entirely."
+    },
+    {
+      "sample_id": "answer-0864",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Does not name any of the three children (Mirran, Nym, Serissa). Correctly identifies Queen Neri as his wife and mentions presiding over a court of giant representatives, but omits the bullying/strength detail and fails the children requirement entirely."
+    }
+  ]
+}

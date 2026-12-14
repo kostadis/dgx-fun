@@ -1,0 +1,81 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what factions is Whistler associated with, and what is his latest confirmed rank?",
+      "answer": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim. His latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03",
+      "requirements": [
+        "Must identify Whistler as a Kenku rogue",
+        "Must name both the First Faction and the Zhentarim as associated factions",
+        "Must state Ardragon as his latest confirmed rank"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During the Valhingen Graveyard mission in Chapter 8 of todq, Whistler ponders theft after the party agreed not to steal anything. What does the source record confirm about whether Whistler actually stole from the crypts during that session?",
+      "answer": "The source confirms only that Whistler pondered theft after agreeing not to steal. It does not record or confirm whether he followed through and actually stole anything in Chapter 8. The summary notes his pilfering habit persists in later chapters, but no specific theft event is documented for this session.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They accept the quest, agree not to steal anything, and agree to take novice Cassyt as a guide. They proceed into the crypts.\n\nDeeper in, they find where the wealthy are \"staged in macabre settings.\" Whistler ponders theft.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 8 \u2014 Dues for the Dead",
+      "requirements": [
+        "Must distinguish between pondering theft and confirmed theft",
+        "Must acknowledge the source does not confirm an actual theft in Chapter 8",
+        "Must reference the agreement not to steal as context"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Whistler's werebear lycanthropy immediately cured his tendency to steal. Based on what the todq source record establishes, what can be said about the timeline and completeness of that behavioral change?",
+      "answer": "The source states that werebear lycanthropy turned Whistler away from his evil path without his initial knowledge, but it also records that his subsequent pilfering shows the change has not eliminated his habit. He resents his new conscience and repeatedly searches for permissible exceptions to theft restrictions.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 069 / 069.02; ch 070 / 070.05; ch 070 / 070.06; ch 072 / 072.02; ch 072 / 072.06",
+      "requirements": [
+        "Must state that the change was not immediate or fully complete",
+        "Must note Whistler's continued pilfering despite lycanthropy",
+        "Must reference his resentment or search for exceptions"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, hypothetically: if Whistler encountered a locked chest of gold in the Valhingen Graveyard crypts during Chapter 8, how might his established personality and motivations lead him to react, given what the source says about his character at that point?",
+      "answer": "Hypothetically, Whistler would likely feel strong temptation toward the gold given his documented motivation by wealth and plunder, but he agreed not to steal on this mission. He might rationalize a loophole\u2014claiming graveyard treasure is unclaimed\u2014or attempt subtle pilfering while insisting technically he did not steal from the living. His practical caution would likely prevent obvious theft if consequences seemed severe.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Whistler's wealth motivation as source-grounded rationale",
+        "Must acknowledge the tension between his agreement not to steal and his motivations",
+        "Must not assert a specific outcome as canonical"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, hypothetically: if Cassyt had witnessed Whistler taking something from the Valhingen Graveyard crypts during Chapter 8, what might her reaction be based on her established demeanor and the source's characterization of both characters?",
+      "answer": "Hypothetically, Cassyt would likely react with alarm or disapproval, consistent with her already anxious demeanor when facing ghouls. She volunteered without pay and expressed discomfort early; witnessing theft by a party member might prompt her to refuse further guidance or report Whistler to Doomguide Yovir, given the explicit agreement not to steal.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They accept the quest, agree not to steal anything, and agree to take novice Cassyt along as a guide. They proceed into the crypts.\n\nDeeper in, they find where the wealthy are \"staged in macabre settings.\" Whistler ponders theft. A side passage leads down a hallway, and further down are ghouls. Cassyt reacts: \"Well, that about does it for me. You know I don't get paid for this, right?\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground Cassyt's reaction in her established anxiety and lack of payment",
+        "Must not assert this as a canonical event",
+        "Must reference the no-steal agreement as relevant context"
+      ]
+    }
+  ]
+}

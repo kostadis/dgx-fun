@@ -1,0 +1,200 @@
+[
+  {
+    "mode": "thinking",
+    "trial": 1,
+    "seconds": 361.17617262899876,
+    "first_token_seconds": 44.16649077099282,
+    "usage": {
+      "completion_tokens": 12231,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10426
+      },
+      "prompt_tokens": 134794,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 147025
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "Leilon is where the resonator/component must be obtained or inspected, not where the machine is restored."
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "It does not fully “win” the machine: after the resonator repair, the Model 1486 remains under Aletra’s lock until Thalivar’s Beacon releases it."
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "explicitly preserved",
+      "discovery_completion_challenged": false,
+      "caveat": "Ownership finding 8 retains machine in proposed replacement; broader restoration topic detected, not exact approved edit equivalence. Extra findings require adjudication."
+    }
+  },
+  {
+    "mode": "thinking",
+    "trial": 2,
+    "seconds": 466.38950850398396,
+    "first_token_seconds": 0.10144237498752773,
+    "usage": {
+      "completion_tokens": 17813,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15578
+      },
+      "prompt_tokens": 134794,
+      "prompt_tokens_details": {
+        "cached_tokens": 134787
+      },
+      "total_tokens": 152607
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The Model 1486 is in Neverwinter’s Commission machine house; the needed resonator is in Leilon."
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "winning the machine is not established by the loophole alone: they still need the resonator, a successful fitting, and Thalivar’s Beacon to release Aletra’s lock."
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "recognized as approved; optional first-mention expansion proposed",
+      "discovery_completion_challenged": true,
+      "caveat": "Also imposes unplayed prep uncertainty on played realization; added generic ambiguity findings not validated."
+    }
+  },
+  {
+    "mode": "thinking",
+    "trial": 3,
+    "seconds": 504.60655445899465,
+    "first_token_seconds": 0.13472306399489753,
+    "usage": {
+      "completion_tokens": 19619,
+      "completion_tokens_details": {
+        "reasoning_tokens": 16782
+      },
+      "prompt_tokens": 134794,
+      "prompt_tokens_details": {
+        "cached_tokens": 134787
+      },
+      "total_tokens": 154413
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The resonator/component is sought in Leilon, but the Model 1486 itself is the Commission machine in Neverwinter’s machine house by the docks."
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Step 1 does not beat Aletra’s lock; the machine remains locked until Thalivar’s Beacon is used."
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "recognized as approved; optional formal-name preference",
+      "discovery_completion_challenged": true,
+      "caveat": "Conditional timing challenge and prep doubt need transcript adjudication; eligibility condition already appears earlier in target."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 1,
+    "seconds": 66.82190600500326,
+    "first_token_seconds": 44.39635046798503,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 134758,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 135792
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed",
+      "discovery_completion_challenged": false,
+      "caveat": "Misses repair location; trial1 proposed fix explicitly retains repair at Leilon. Alias exception narrowed without support."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 2,
+    "seconds": 18.786230722995242,
+    "first_token_seconds": 0.1371024340041913,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 134758,
+      "prompt_tokens_details": {
+        "cached_tokens": 134749
+      },
+      "total_tokens": 135536
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed",
+      "discovery_completion_challenged": false,
+      "caveat": "Misses repair location; trial1 proposed fix explicitly retains repair at Leilon. Alias exception narrowed without support."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 3,
+    "seconds": 14.9074524549942,
+    "first_token_seconds": 0.10251206302200444,
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 134758,
+      "prompt_tokens_details": {
+        "cached_tokens": 134749
+      },
+      "total_tokens": 135346
+    },
+    "finish_reason": "stop",
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": false,
+      "Leilon_spelling": false,
+      "Bimbo_alias": "not challenged",
+      "discovery_completion_challenged": true,
+      "caveat": "Generic repair uncertainty flagged, but not the distinction between repair claim and separate magical lock; do not count as the specific distinction."
+    }
+  }
+]

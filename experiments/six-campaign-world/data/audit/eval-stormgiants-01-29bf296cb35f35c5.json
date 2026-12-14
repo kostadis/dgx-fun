@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-01-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Harshnag knows the names and locations of all nine spirit mounds, drew a map of them that the party later used, and his role was as guide toward the Oracle at the Eye of the All-Father. All three requirements are met and grounded in the source."
+    },
+    {
+      "id": "eval-stormgiants-01-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Mama Manyknuckles whispered to her half-ogres to set an ambush upon hearing the flanking attempt, the ambush was only partially successful (she killed only one invader with her death gaze), and Orsik was struck down because he did not look away in time. All three requirements are satisfied and grounded in the source."
+    }
+  ]
+}

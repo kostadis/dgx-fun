@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-07-00",
+      "accept": true,
+      "reason": "The response correctly shows irritation at the 'Frosty' nickname, consistent with evidence that Harshnag privately resents it. The reference to 'Force Grey' is plausible public identity. The concession about appreciating warm soup is reasonable in-scene invention for a hypothetical moment. The answer is first-person spoken dialogue with no stage directions, meeting the format requirement. No invented historical claims or unsupported secret knowledge."
+    },
+    {
+      "id": "eval-stormgiants-07-01",
+      "accept": false,
+      "reason": "The answer states 'both disdained by those who follow the true Ordning,' implying a shared giant-wide perspective on cloud/fire giants. Evidence only supports Harshnag's personal disdain for cloud and fire giants, not a collective giant viewpoint. More critically, the answer's framing ('no better than,' 'trust nothing their pride promises you') edges toward a biological/deterministic judgment about fire giants as a kind, which contradicts the evidence that Harshnag explicitly rejects the idea that biology determines morality. The requirement also asks for 'disdain for fire giants specifically' but the answer generalizes about all giants' relationship with dragons and pride, blurring the boundary the evidence draws."
+    }
+  ]
+}

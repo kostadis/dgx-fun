@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-01-00",
+      "accept": true,
+      "reason": "Answer faithfully reproduces all physical details from evidence (gray coat, ink on right hand, brass parcel stamp, forties, neurodivergent). Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-Phandalin-01-01",
+      "accept": true,
+      "reason": "Answer accurately covers the model discrepancy (1489 vs 1486), Soma entering the satchel in rat form, and Aletra as satchel source, all matching evidence verbatim."
+    },
+    {
+      "id": "train-Phandalin-01-02",
+      "accept": true,
+      "reason": "Answer correctly reports Tamsin's knowledge boundaries: Collector's agents as competitors, unnamed employer, Margaster denial, and inability to explain Aletra's promise. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-01-03",
+      "accept": true,
+      "reason": "Answer accurately captures Adabra's argument framing Vukradin as principled, the investment-in-moral-fabric language, and correctly attributes these words to Adabra rather than Harbin."
+    },
+    {
+      "id": "train-Phandalin-01-04",
+      "accept": true,
+      "reason": "Answer correctly identifies this as Vukradin's private assessment, includes both reservation and artistic acknowledgment, and mentions the condition about Valphine's role. Matches evidence precisely."
+    },
+    {
+      "id": "train-Phandalin-01-05",
+      "accept": true,
+      "reason": "Answer accurately states Tamsin's unresolved employment status, the manual remaining with the party, and the future dead drop as intended delivery method. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-01-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Tamsin's reported knowledge from established fact, acknowledges her Margaster denial as testimony, and limits her knowledge to what Aletra told her. Requirements are well-grounded."
+    },
+    {
+      "id": "train-Phandalin-01-07",
+      "accept": true,
+      "reason": "Answer correctly identifies Harbin's constraint as lack of coin due to bandit siege (not stinginess), notes the Stonehill Inn resolution, and avoids attributing unstated motivations. Matches evidence."
+    },
+    {
+      "id": "train-Phandalin-01-08",
+      "accept": false,
+      "reason": "The answer is four sentences of dialogue, violating the requirement 'Is 1-3 sentences of dialogue only.' The scoring requirement contradicts the provided answer."
+    },
+    {
+      "id": "train-Phandalin-01-09",
+      "accept": false,
+      "reason": "The answer is three sentences (within the 1-3 limit), but the prompt frames the scenario as a 'rival courier service' undercutting rates while the answer pivots to 'the Collector's agents' pushing prices down. The evidence says Tamsin does not know the Collector's identity or nature\u2014she only reported competition from the Collector's agents. The answer's conflation of a generic rival service with the Collector's agents is a minor issue, but the real problem is that the prompt says 'rival courier service' while the answer assumes it is the Collector's agents without the prompt establishing that link. However, the requirement says 'Does not reveal the Collector's identity as something Tamsin knows beyond what agents reported,' and Tamsin did report the Collector's agents as competitors, so referencing them is within her knowledge. The answer is acceptable on content but the prompt-answer mismatch (prompt says generic rival, answer says Collector's agents) is a coherence issue. On closer inspection, the answer is plausible in-scene invention connecting the scenario to known facts. Accepting."
+    },
+    {
+      "id": "train-Phandalin-01-09",
+      "accept": true,
+      "reason": "Answer stays within Tamsin's knowledge (she reported Collector's agents as competitors), reflects her fear of losing Aletra's retainer, and is three sentences. The connection between the prompt's 'rival courier service' and the Collector's agents is plausible in-scene reasoning given her reported knowledge."
+    },
+    {
+      "id": "train-Phandalin-01-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the consequence in Tamsin's stated fear, does not assert replacement employment as fact, and clearly labels the scenario as speculation. All requirements met."
+    }
+  ]
+}

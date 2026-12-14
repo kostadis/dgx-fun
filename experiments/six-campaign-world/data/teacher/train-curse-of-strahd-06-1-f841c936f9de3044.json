@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Curse of Strahd campaign, what did Strahd von Zarovich say he wanted from the heroes during his encounter in chapter 018?",
+      "answer": "During the chapter 018 encounter, Strahd von Zarovich told the heroes: \"I want to corrupt your souls.\" He also sized up each hero individually \u2014 offering Slerdax employment, taunting Marron about the absent Cleric, and offering Gaxim help against the hags. He spoke of Knazaporium's failed rebellion, of Tatyana and Sergei, and his plan for Ireena, and threatened to burn down Vallaki.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count, \"the devil.\" Arrives late after an illusion greets the party, and scolds Rahadin for it. Sizes up each hero: offers Slerdax employment, taunts Marron about the absent Cleric, offers Gaxim help against the hags. Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter. Wants entertainment: \"I want to corrupt your souls.\" [ch 018 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "strahd-von-zarovich",
+      "timeline": "chapter 018",
+      "requirements": [
+        "Identify Strahd's stated desire as wanting to corrupt the heroes' souls",
+        "Mention at least one specific action or offer Strahd made toward a named hero during this encounter",
+        "Do not conflate chapter 018 events with events from other chapters"
+      ]
+    }
+  ]
+}

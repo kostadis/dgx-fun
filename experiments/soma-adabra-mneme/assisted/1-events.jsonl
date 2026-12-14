@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a25e52-023a-79a2-955d-514f2a043dd4"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"Soma Adabra turned against betrayal motive Queen Cult of the Dragon\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":22922,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":37,"reasoning_output_tokens":0}}

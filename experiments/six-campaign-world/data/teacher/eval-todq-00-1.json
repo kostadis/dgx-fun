@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what roles does Milo Goodbarrel hold beyond being an artist and author, and what is his tribal initiation name?",
+      "answer": "Milo Goodbarrel is a member of the First Faction. His tribal initiation name is Vedorn. He also holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]",
+      "epistemic_status": "established_fact",
+      "actor": "milo-goodbarrel",
+      "timeline": "Chapters 5 through 73",
+      "requirements": [
+        "Answer must identify Milo Goodbarrel's membership in the First Faction.",
+        "Answer must state his tribal initiation name as Vedorn.",
+        "Answer must mention the Order of the Gauntlet rank of Vindicator."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of the todq campaign at Sokol Keep, what was the cause of Igan Sokol's death according to Sergeant Grim's confession, and how did the other guards react when Grim initially lied about it?",
+      "answer": "Grim killed Igan because Igan detected the Jade Idol on the altar was magical and evil and wanted to let it go, while Grim wanted to take it. When Grim blamed the skeletons for Igan's death, the other guards immediately called him out, saying he was lying and that Grim had killed Igan.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "Grim tries to blame the skeletons for the death of Igan, but the heroes see through his lies, and the other guards say \"He's lying, he killed Igan\". Grim breaks down and admits it: Igan had detected that the Jade Idol on the altar was \"magical and evil\"; Grim wanted to take it and Igan wanted to let it go. Grim killed Igan, the skeletons and ghouls attacked, the guards lost a man and hid in the adjoining room.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 \u2014 Secrets of Sokol Keep",
+      "requirements": [
+        "Answer must state that Grim killed Igan over the Jade Idol, which Igan had identified as magical and evil.",
+        "Answer must mention that Grim initially lied by blaming the skeletons.",
+        "Answer must note that the other guards contradicted Grim's lie."
+      ]
+    }
+  ]
+}

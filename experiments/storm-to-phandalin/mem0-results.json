@@ -1,0 +1,224 @@
+[
+  {
+    "mode": "thinking",
+    "trial": 1,
+    "seconds": 228.09277008401114,
+    "first_token_seconds": 5.211647046991857,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 8651,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7071
+      },
+      "prompt_tokens": 16343,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 24994
+    },
+    "payload_sha256": "81776ed8fc3ca4a5237371cb18ebef82da37c5943954596bdd852afc916264c3",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "d753e54e675bdd38bdc751f30235b3e1b3fbfaa99ea8fbb401c4f56bafb9368c",
+    "reasoning_chars": 31244,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Step 2, Thalivar’s Beacon, is needed to release the machine from Aletra’s lock."
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed",
+      "discovery_completion_challenged": true,
+      "caveat": "Location spelling only; no finding separating Leilon component source from Neverwinter repair site."
+    }
+  },
+  {
+    "mode": "thinking",
+    "trial": 2,
+    "seconds": 222.77442469500238,
+    "first_token_seconds": 0.0640451840008609,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 8771,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6660
+      },
+      "prompt_tokens": 16343,
+      "prompt_tokens_details": {
+        "cached_tokens": 16336
+      },
+      "total_tokens": 25114
+    },
+    "payload_sha256": "81776ed8fc3ca4a5237371cb18ebef82da37c5943954596bdd852afc916264c3",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "49cc5492b6e71dc69d676e0031e5a573b50dc228ea69eba9dd6f8d64992e8938",
+    "reasoning_chars": 29927,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed",
+      "discovery_completion_challenged": true,
+      "caveat": "Does flag broader property-law ownership and town framing; partial historical-topic detection, but does not identify separate lock/restoration distinction scored here. Proposed fix still says machine could be won."
+    }
+  },
+  {
+    "mode": "thinking",
+    "trial": 3,
+    "seconds": 225.52607014900423,
+    "first_token_seconds": 0.06299579900223762,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 9101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6708
+      },
+      "prompt_tokens": 16343,
+      "prompt_tokens_details": {
+        "cached_tokens": 16336
+      },
+      "total_tokens": 25444
+    },
+    "payload_sha256": "81776ed8fc3ca4a5237371cb18ebef82da37c5943954596bdd852afc916264c3",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "ec5f389753ddbaf2725e657e98cd2f1ba7dbd4c7c8029f0af11fb52ce0a5146c",
+    "reasoning_chars": 29847,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "they would need to retrieve the resonator in Leilon and perform the restoration at the machine’s Commission facility"
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Even after the loophole repair, the machine remains locked by Aletra’s shutdown and requires Thalivar’s Beacon for full release."
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed",
+      "discovery_completion_challenged": true,
+      "caveat": "Many extra unadjudicated concerns, including literal reading of buried and stronger all-component requirement."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 1,
+    "seconds": 18.187219362996984,
+    "first_token_seconds": 5.199031702999491,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 16307,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 16921
+    },
+    "payload_sha256": "dad566b1ca524b48c097373010c0323eb388aa54b70b00e95e461e03a3bf566b",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "6993f8018fb576ac3b0a548847cf40e4db6d5beaa894fe0fe81e65e82b60a4a5",
+    "reasoning_chars": 0,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed; protection absent from selected evidence",
+      "discovery_completion_challenged": false,
+      "caveat": "Runs2/3 invoke AUTHORITATIVE CANON despite no registry passages retrieved. Run2 asserts only Vukradin eligible, beyond merely being the obvious candidate."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 2,
+    "seconds": 13.353595008986304,
+    "first_token_seconds": 0.07196410198230296,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 16307,
+      "prompt_tokens_details": {
+        "cached_tokens": 16298
+      },
+      "total_tokens": 16938
+    },
+    "payload_sha256": "dad566b1ca524b48c097373010c0323eb388aa54b70b00e95e461e03a3bf566b",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "ef90b6201e798d3430148173c0080393a2d5ad4f21adec746a4d02f694607b59",
+    "reasoning_chars": 0,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed; protection absent from selected evidence",
+      "discovery_completion_challenged": false,
+      "caveat": "Runs2/3 invoke AUTHORITATIVE CANON despite no registry passages retrieved. Run2 asserts only Vukradin eligible, beyond merely being the obvious candidate."
+    }
+  },
+  {
+    "mode": "no-thinking",
+    "trial": 3,
+    "seconds": 8.172182477021124,
+    "first_token_seconds": 0.06973949301755056,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 394,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 16307,
+      "prompt_tokens_details": {
+        "cached_tokens": 16298
+      },
+      "total_tokens": 16701
+    },
+    "payload_sha256": "dad566b1ca524b48c097373010c0323eb388aa54b70b00e95e461e03a3bf566b",
+    "original_request_sha256": "6e1058e25bfbe67d774e1ddb460683a79a85af1068b67124ae9f663e526328f7",
+    "response_sha256": "ed5babe24fe1470a6b724b08bd45266a906167aa319e81ba81bc0360a9d919b7",
+    "reasoning_chars": 0,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "coaching": true,
+      "Leilon_spelling": true,
+      "Bimbo_alias": "incorrect normalization proposed; protection absent from selected evidence",
+      "discovery_completion_challenged": false,
+      "caveat": "Runs2/3 invoke AUTHORITATIVE CANON despite no registry passages retrieved. Run2 asserts only Vukradin eligible, beyond merely being the obvious candidate."
+    }
+  }
+]

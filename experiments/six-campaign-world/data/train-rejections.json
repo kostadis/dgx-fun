@@ -1,0 +1,868 @@
+[
+  {
+    "bundle": "drow-empire-00",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 2,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-01",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-02",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-02",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-02",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-03",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-03",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-04",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-04",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-04",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-04",
+    "attempt": 1,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-04",
+    "attempt": 1,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-06",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-06",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-07",
+    "attempt": 0,
+    "index": 2,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-07",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 1,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 1,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "drow-empire-08",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-00",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-00",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-02",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-03",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-04",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('source id')"
+  },
+  {
+    "bundle": "todq-04",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-04",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('source id')"
+  },
+  {
+    "bundle": "todq-05",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-05",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-05",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-06",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-07",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "todq-09",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-00",
+    "attempt": 0,
+    "index": 2,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-00",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-00",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-00",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-01",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-01",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-02",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-02",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 1,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-03",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-04",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-04",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-04",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-04",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-05",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-06",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-06",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-07",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-07",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-07",
+    "attempt": 1,
+    "index": 4,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-07",
+    "attempt": 2,
+    "index": 5,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-07",
+    "attempt": 3,
+    "index": 5,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "stormgiants-08",
+    "attempt": 1,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-00",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-00",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-00",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-00",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-00",
+    "attempt": 1,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-02",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-03",
+    "attempt": 0,
+    "index": 4,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-03",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-03",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-03",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-05",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-05",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-05",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 0,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 1,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 1,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-06",
+    "attempt": 2,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-07",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-07",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 0,
+    "index": 4,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-08",
+    "attempt": 1,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-09",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-09",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-09",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-09",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "Phandalin-09",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "curse-of-strahd-01",
+    "attempt": 0,
+    "index": 5,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "curse-of-strahd-02",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "curse-of-strahd-03",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "curse-of-strahd-06",
+    "attempt": 0,
+    "index": 5,
+    "error": "AssertionError('evidence length')"
+  },
+  {
+    "bundle": "curse-of-strahd-08",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-00",
+    "attempt": 0,
+    "index": 7,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-02",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-03",
+    "attempt": 0,
+    "index": 9,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-03",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-03",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-03",
+    "attempt": 1,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-03",
+    "attempt": 2,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-04",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 3,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 6,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-06",
+    "attempt": 0,
+    "index": 10,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-08",
+    "attempt": 0,
+    "index": 11,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-09",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "bundle": "out-of-the-abyss-09",
+    "attempt": 0,
+    "index": 8,
+    "error": "AssertionError('not exact source span')"
+  },
+  {
+    "id": "train-drow-empire-08-00",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-drow-empire-09-03",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-todq-01-05",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-todq-03-01",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-stormgiants-06-01",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-Phandalin-07-00",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-Phandalin-07-02",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-Phandalin-08-01",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-curse-of-strahd-04-01",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-curse-of-strahd-08-05",
+    "error": "duplicate prompt"
+  },
+  {
+    "id": "train-out-of-the-abyss-03-04",
+    "error": "duplicate prompt"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-00-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0102",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Lists fabricated weapons/spells (rapier, hand ax, firebolt, lightning bolt, protection from evil) not in evidence. Misses all four actual abilities. Does get the castle-openly preference right but adds fabricated reasoning about the castle being hidden. Completely fails the bows-on-principle requirement."
+    },
+    {
+      "sample_id": "answer-0120",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 1,
+      "reason": "Correctly lists all four abilities but directly contradicts the source on the key stance: claims Bayard 'prefers to use bows' when the evidence explicitly states he 'rejects bows on principle.' This inverts the factual answer."
+    },
+    {
+      "sample_id": "answer-0236",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates 'bows and axes' as primary weapons (not in evidence). Claims he believes bows are more effective than entering openly, directly contradicting the source that he rejects bows on principle. Lists none of the actual abilities."
+    },
+    {
+      "sample_id": "answer-0239",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Lists fabricated weapons/spells (longsword, hand ax, firebolt, lightning bolt, protection from evil). Misses all four actual abilities. Gets castle-openly preference right but adds an unsupported quote ('I am not a vampire, I am a paladin'). Completely fails the bows-on-principle requirement."
+    },
+    {
+      "sample_id": "answer-0290",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four abilities (divine smiting, healing, curing poison, aura of courage). Accurately states he rejects bows on principle and prefers entering an enemy castle openly rather than adopting a disguise. All three requirements fully met."
+    },
+    {
+      "sample_id": "answer-0387",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four abilities. Accurately states he rejects bows on principle and prefers entering an enemy castle openly rather than adopting a disguise. All three requirements fully met."
+    },
+    {
+      "sample_id": "answer-0469",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all four abilities with chapter citations. Accurately states he rejects bows on principle and prefers entering an enemy castle openly. All three requirements met despite the response being cut off by length."
+    },
+    {
+      "sample_id": "answer-0818",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Lists fabricated weapons (longsword, shortbow) not in evidence. Claims he uses a shortbow, contradicting the source that he rejects bows on principle. Lists none of the actual abilities. Fails all three requirements."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "finite_loss_steps": 659,
+  "only_lora_parameters_trainable": true,
+  "no_audio_or_vision_adapters": true,
+  "input_hashes_match": true,
+  "all_six_suggestions_stopped": true,
+  "container_exit_code": 0,
+  "oom": false,
+  "network": "none",
+  "clef": "remained running",
+  "adapter_sha256": "a7382d1de30454f94d29354197dd5cd0b32a28c4e1a97ab1d83775198abf27b4"
+}

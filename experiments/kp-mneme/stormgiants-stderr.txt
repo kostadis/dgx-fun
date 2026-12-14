@@ -1,0 +1,1 @@
+FAIL search: no authority at /home/kostadis/storm-giant/stormgiants/.mneme/mempalace.yaml

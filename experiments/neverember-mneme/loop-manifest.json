@@ -1,0 +1,20 @@
+{
+  "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+  "retriever": "mneme mp search",
+  "campaigns": {
+    "Phandalin": "/home/kostadis/phandalin/Phandalin",
+    "drow-empire": "/home/kostadis/drow-empire/drow-empire",
+    "out-of-the-abyss": "/home/kostadis/out-of-the-abyss/out-of-the-abyss"
+  },
+  "unavailable": [
+    "todq",
+    "stormgiants",
+    "curse-of-strahd"
+  ],
+  "controller": "sonnet alias, medium effort",
+  "subagent": "six-campaign SFT Qwen3-0.6B",
+  "max_searches": 3,
+  "results": 5,
+  "max_subagent_calls": 2,
+  "max_actions": 7
+}

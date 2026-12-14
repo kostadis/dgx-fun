@@ -1,0 +1,110 @@
+{
+  "case": "eval-curse-of-strahd-09-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0006",
+      "reason": "Begins with 'Hypothetically,' references Strahd and scrying-through-dining, frames as plausible GM scenario, under 75 words. However, 'scents them' is a fabricated detail not in the evidence (evidence says 'knows everything,' not scenting). Core idea is sound but the fabricated detail is material.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0055",
+      "reason": "Does not begin with 'Hypothetically,'. Introduces 'Cult of the Dragon' and 'psychic illness' \u2014 neither exists in Curse of Strahd canon or the evidence. Fabricates lore wholesale. Does not connect to the established scrying-through-dining mechanism as stated. Fails multiple requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0072",
+      "reason": "Does not begin with 'Hypothetically,'. Does not reference Strahd von Zarovich by name. Mentions 'Strahd's scrying' but fails the name requirement. Introduces 'cult' without source basis. Under 75 words. Core idea of a compromised agent at a feast is loosely relevant but misses key requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0092",
+      "reason": "Begins with 'Hypothetically,' but does not reference Strahd von Zarovich by name (only 'Strahd's dinner table' and 'Strahd's scrying' \u2014 actually does mention Strahd). Under 75 words. However, the answer is vague and doesn't clearly connect to the scrying-through-dining mechanism as a consequence for the party's feast. It confuses KP (the player) with a game element. The consequence proposed is weak and somewhat off-target.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0281",
+      "reason": "Does not begin with 'Hypothetically,' (uses 'Hypothetical Scenario:'). Confuses KP (the player/GM) with a character under Strahd's influence. Reverses the scrying direction \u2014 agents scrying on the party rather than Strahd scrying through dining. Incoherent and cut off. Fails multiple requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0334",
+      "reason": "Begins with 'Hypothetically,' references Strahd and scrying-through-dining, frames as plausible GM scenario. However, 'scents them' is fabricated (not in evidence), and the quote 'As if he knew exactly what they were going to do' is not in the provided evidence \u2014 this is invented sourcing. Over 75 words (approximately 80+). Multiple requirement failures.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0604",
+      "reason": "Begins with 'Hypothetically,' but does not reference Strahd von Zarovich by name in connection to the scrying-through-dining mechanism. Instead pivots to 'Strahd's agents' picking up food and 'Strahd's disease' \u2014 conflating the dining-scrying mechanic with disease transmission. The consequence proposed is off-target and doesn't address the prompt's scenario of the party hosting a feast with potentially compromised agents. Over 75 words.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0660",
+      "reason": "Does not begin with 'Hypothetically,'. Introduces 'Shadow Council' which is not a Curse of Strahd element. Presents a completed narrative event (agent found dead) rather than a plausible GM scenario. Cut off mid-sentence. Does not connect to the scrying-through-dining mechanism. Fails nearly all requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    }
+  ]
+}

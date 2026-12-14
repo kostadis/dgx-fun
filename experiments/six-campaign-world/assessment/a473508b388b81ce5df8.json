@@ -1,0 +1,62 @@
+{
+  "case": "cross-03",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0173",
+      "reason": "Conflates the two dossiers into a single undifferentiated account. Attributes Stormgiants content (hybridization experiments, Queen Titania's approval, Red Wizards, giant lords) without distinguishing it from Phandalin. Misattributes 'fearsome' to a hoard-protection context. Never directly answers the question about whether Phandalin alone establishes the research agenda. Fails to distinguish evidential scope.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0329",
+      "reason": "Reverses the sources: attributes hybridization agenda to Phandalin (which is silent on motives) and political ambition/volatility to Stormgiants (which also contains the hybridization agenda). Incorrectly states Phandalin 'does establish her research agenda' when the source explicitly says evidence is silent on specific motivations. Core answer to the question is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0337",
+      "reason": "Reverses the sources: claims Phandalin establishes her as a dragon-fairy researcher (it is silent on motives) and Stormgiants reveals a 'more ambiguous research agenda' (Stormgiants is the detailed source). The final answer that Phandalin 'does not fully establish' the agenda is partially right but for entirely wrong reasons, and the comparison is inverted.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0358",
+      "reason": "Fabricates that Phandalin describes Iymrith as a 'dragon-fairy hybrid' and 'black-market power,' and that Stormgiants describes her as a 'fairy-Storm Giant hybrid.' Neither source says this. Also incorrectly states neither dossier establishes the research agenda, when Stormgiants explicitly does. Nearly everything is fabricated.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0576",
+      "reason": "Fabricates that Phandalin describes Iymrith as a 'drow scientist and artist' working for 'a noble cause'\u2014none of this appears in the Phandalin source, which is silent on her motivations. The hybridization detail is from Stormgiants, not Phandalin. The final conclusion that Phandalin doesn't document her research agenda is correct, but the reasoning is built on fabricated attributions.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0805",
+      "reason": "Fabricates that Phandalin describes Iymrith as a 'druid-queen' seeking to combine magic with political/military goals. The Phandalin source says nothing of the sort\u2014it is silent on her motivations. The conclusion that Phandalin doesn't establish a dragon-fairy research agenda is correct, but the description of what Phandalin does establish is entirely invented.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0854",
+      "reason": "Attributes Stormgiants content (hybridization experiments, 'creator rather than slave keeper or villain') to the Phandalin dossier, which is silent on these topics. Fabricates 'druid-queen' identity. The final conclusion that Phandalin doesn't establish a single research agenda is correct, but the reasoning misattributes all substantive content to the wrong source.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0883",
+      "reason": "Attributes Stormgiants content (hybridization experiments, funding through other parties) to the Phandalin dossier. Fabricates 'Kron Hills resistance' which appears in neither source. The Stormgiants description is also inaccurate. Fails to distinguish the evidential scopes of the two dossiers and does not correctly answer whether Phandalin alone establishes the research agenda.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

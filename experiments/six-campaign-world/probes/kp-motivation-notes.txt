@@ -1,0 +1,134 @@
+Source: Phandalin/docs/KP.md — GM notes; includes motives, risks and possible futures, not all completed events.
+
+## Short version
+
+Knazreponnium Ketternoppapux, usually called KP, is a gnomish wizard, scholar, theorist of interplanar economics, and accidental architect of multiversal instability. He began as a librarian in the Kron Hills, became entangled with Bayard, Rimardo, and Corrin during the Drow Conspiracy, and emerged from that adventure convinced that the planes were not merely mystical realms but economic systems waiting to be mapped, regulated, and optimized.
+
+KP is brilliant, comic, vain, useful, dangerous, and often wrong in ways that only a very intelligent person can be wrong. He is not primarily motivated by cruelty. His danger comes from abstraction. He sees worlds as systems, portals as infrastructure, artifacts as regulatory problems, gods as stakeholders, and people as local variables. In his mind, he is not conquering the multiverse. He is improving it.
+
+This makes him the opposite pole from the **CounterForce** (see `CounterForce.md`). KP represents fate as optimization: the belief that sufficient knowledge, sufficient modeling, and sufficient infrastructure can make the multiverse predictable. Rimardo and Corrin, as comedy and mortal choice, represent the thing KP cannot properly model: agency, pity, timing, improvisation, and the absurd refusal of living beings to remain variables.
+
+---
+
+## THE ELEVATED SPINE — the Codex, the Cage, the Darklord path (canon 2026-05-31)
+
+### The Optimization Codex (the thing he is building)
+
+KP's life's work is not a spell or a device. It is a **book**: the **Optimization Codex** — the encoded method for making the entire multiverse legible, predictable, and managed. The librarian who began by making a shelf searchable ends by writing the volume that closes the catalogue on everyone inside it. The Codex is his theory made portable and executable. It is also — unread by him — the **source code of a prison.**
+
+**Elevated spine (canon 2026-05-31):** the section immediately below supersedes any earlier reading of KP as a mere "optimizer." It introduces the **Optimization Codex** (the thing he is building), distinguishes it from the **Planar Energy Conduit** (a component the Codex demands), and establishes the Ravenloft cage, the Darklord path, and the **Dark-Lords-versus-gods-of-fate** axis (see `CounterForce.md`). The older sections remain accurate as backstory.
+
+### The Conduit is a requirement, not the prize
+
+The **Planar Energy Conduit** (in Iymrith's hoard, Ascore) is *not* the Codex. It is a **component the Codex demands** — worked through, the method outputs the Conduit as a necessary piece of infrastructure. The Conduit is the errand; the Codex is the work. The Codex stays with KP. (See the Iymrith Hook below and `Aletra.md`: Aletra is dispatched for the *Conduit* but covets the *Codex*.)
+
+### The Codex is Ravenloft cage-magic, carried out of Barovia
+
+A perfectly optimized reality — fully predictable, escape-proof, with no unmodeled slack — *is* a **Domain of Dread.** Optimization and imprisonment are the same architecture seen from two moral angles; KP cannot tell them apart, because to him "fully predictable" reads as *finished*, not *locked*. This is not coincidence. KP went into **Barovia** chasing trade routes through the Mists, was caged by Strahd, and came out carrying the contagion. (The book he left with Exethanter on "trade between the planes of dread and the Abyss" reads now as the **Codex's ancestor.**) The **Dark Powers of Ravenloft** are the "dark powers" his free choice opened a path for. They do not corrupt him. They simply let him finish the book. When the Codex "tells him what it needs," that is the Mists tightening — he thinks he is the author; he is increasingly the clerk.
+
+### The Darklord path (worst-case attractor — NOT fate)
+
+Completing the Codex does not make KP a god. It makes him a **Darklord** — and a Domain is a cage *fitted to its lord's sin.* KP's sin is the hunger to optimize, to close every open thing; his fitted torment is to become the eternal administrator of a dead, finished system he can never leave or change. **Jailer of everyone, prisoner of the Powers — the cage closes on its architect first.**
+
+> **META (GM/table, out-of-fiction):** KP is **Gary's** PC. The Darklord ending is the *cliff*, not the script. **The exit is Gary's to find** — and that is the entire point: a free choice built the cage, and a free choice is the only thing that unbuilds it. Never narrate KP's fall as sealed. Never let an NPC (or R&C) pronounce him doomed. The GM stages the danger; Gary owns the man.
+
+### The Dark Lords are the enemy of the gods of fate
+
+There are *many* gods of fate across the multiverse (Istus on Oerth, Savras on Toril, others). That plurality is impossible if fate means *destiny* — a single fixed weave admits one weaver. So **fate is not destiny, and the gods of fate are not as all-powerful as they believe**; each governs a partial, provincial weave. The **Dark Lords** want what the gods of fate cannot be: the single, total, closed system — the perfected Domain, fate sealed into one escape-proof cage. They are therefore the **enemy of the gods of fate**, and KP — building exactly that closed system — is objectively their instrument and an enemy of open fate, even Savras's enemy, though he believes he is a neutral optimizer.
+
+### The CounterForce is the reason there is no single god of fate
+
+The CounterForce — Rimardo and Corrin — is not merely a character or a joke. It is the *cosmological counterweight* to KP's Optimization Codex. It is the manifestation of Istus's surprised laughter, leaking from Oerth into the Forgotten Realms because KP's work has cracked the barriers between worlds. Savras catches this echo because it is the only thing that can resist KP's totalizing logic: **absurdity that reveals the limits of control**.
+
+KP treats prophecy as infrastructure. The CounterForce treats prophecy as a comedy routine where the punchline is the truth.
+
+KP wants information control. The CounterForce broadcasts the mechanism — and the reveal is more astonishing, not less.
+
+KP seeks to optimize fate into a controllable system. The CounterForce proves that fate is funnier, stranger, and less totalizing than any system can contain.
+
+The CounterForce is not an enemy of fate. It is the proof that fate is not a single, closed system — and that is why KP cannot optimize it. He is not fighting a god. He is fighting the *principle* that makes gods of fate possible: the irreducible, anarchic refusal of mortals to be variables.
+
+Rimardo and Corrin are not NPCs. They are the *pattern* that breaks the model. They are the laugh that cracks the cage.
+
+They are the reason KP's Codex can never be finished — because the moment he thinks he has closed the system, the CounterForce shows up to perform the joke that proves he never understood the audience.
+
+---
+
+## Origins: Librarian, Scholar, System Builder
+
+KP's earliest known life is almost comically modest. He was a librarian in the Kron Hills, a gnome surrounded by books, systems of classification, and the daily problem of how to make knowledge searchable. This matters. KP's later cosmic ambitions are not a departure from his origins; they are their monstrous expansion.
+
+He begins as someone who organizes information. Over time, that instinct scales upward. A library becomes a planar archive. Patron privacy becomes information control. Cataloging becomes modeling. Trade routes become knowledge routes. Portals become circulation systems. Eventually, the multiverse itself becomes, in KP's mind, a vast disorderly library whose shelves need to be corrected.
+
+The existing satirical sketch of KP presents him as self-aggrandizing, and that is accurate, but the comedy should not obscure his real ability. KP is genuinely brilliant. He is a formidable magic-user, capable of direct violence when necessary, and his academic imagination is enormous. The problem is not that KP is a fool. The problem is that he is clever enough to make his mistakes structural.
+
+## KP's Core Belief
+
+KP believes that the multiverse is mismanaged.
+
+He believes there are routes where there should be roads, markets where there should be ledgers, hazards where there should be regulations, artifacts where there should be custodial frameworks, and divine conflicts where there should be policy.
+
+He is offended by waste, opacity, unmanaged risk, and inaccessible knowledge. He is especially offended by information being withheld from him by people he regards as less analytically capable. The dagger incident with Bayard is therefore foundational. Bayard does not merely deny KP a fact. Bayard asserts that some knowledge should not enter KP's system.
+
+That is the wound that later becomes ideology.
+
+---
+
+## KP's Moral Shape
+
+KP is not a cackling villain. He is more interesting than that.
+
+He can help. He can save lives. He can recognize useful ideas. He can be funny. He can be brave enough when the situation requires it. He can admire honesty, profit, cleverness, and efficiency. He is capable of friendship, though his friendships may often be filtered through usefulness, irritation, and intellectual vanity.
+
+His danger is that he does not naturally treat mortal agency as sacred. He treats it as noise unless it can be modeled. He does not hate freedom; he underestimates it. He does not wish to crush every soul beneath tyranny; he wishes to solve the multiverse so thoroughly that fewer souls will need to make messy choices.
+
+That makes him an enemy of the campaign's deepest D&D theology: **the only thing with true power is the agency of mortals**.
+
+---
+
+## KP's Relationship to Fate
+
+KP's relationship to fate is structural. He does not worship fate the way Rimardo serves Istus. He studies it as a system. If fate exists, KP wants to know its rules, its exceptions, its failure modes, and its exploitable infrastructure. If prophecy works, he wants to know how often, under what conditions, with what inputs, and what level of variance.
+
+In the current campaign frame, KP's work becomes **multiversal optimization**. He is not simply predicting fate. He is trying to make fate useful. That means making it stable, modelable, measurable, and administratively manageable.
+
+This is why he **threatens Savras**. Savras's domain includes divination, prophecy, and fate-shaped sight. KP is not attacking Savras with an army. He is encroaching on Savras's divine territory by making prophecy into infrastructure. A god of divination can tolerate mystery, interpretation, and omen. KP wants to convert those things into a system.
+
+Savras's response is the CounterForce — see `CounterForce.md`.
+
+---
+
+## Central Tragedy
+
+KP's tragedy is that he may be **right about many details and wrong about the whole**.
+
+Interplanar trade is real. Portals matter. Artifacts need custodianship. Magical storage devices can produce catastrophic effects. Gods and monsters can behave like actors in a system of incentives. Unregulated planar movement can harm innocent people. KP sees all of this clearly.
+
+But he draws the wrong final conclusion. He believes that because the system can be improved, it should be optimized. Because fate can be studied, it should be made useful. Because mortal agency creates variance, it should be incorporated into the model.
+
+The campaign's answer is sharper: **mortal agency is not a variable inside the model. It is the reason the model can be broken.**
+
+---
+
+## Amendment 2026-11-14: The Evolved KP, and Valphine as Gary's Lever
+
+*GM ruling 2026-11-14, by agreement with Gary.*
+
+**KP changed while Gary wasn't looking.** The KP in this file is the **evolved** KP: the Codex, the institutional voice, the Darklord path. He is not the eager gnome Gary played in the Drow Conspiracy. The drift happened offstage. **What happened to KP is Gary's to decide.** No NPC, narration or prep explains the change. Clues can exist, but nothing at the table settles it. (The record KP, with sources, is in `voice/kp_voice.md`, which is **GM-only and not for Gary**.)
+
+**Gary has two levers on KP:**
+
+1. **In game, as Valphine, he can change KP's mind.**
+2. **Out of game, he can tell the GM to change something.** That overrides this file.
+
+### Why the Valphine lever passes the Evil Overlord test
+
+A villain whose mind can be changed has to be persuadable for a reason rooted in who he is, never by carelessness (CLAUDE.md, "Exceptions are character, not convenience"). Valphine qualifies on three counts already in canon:
+
+- **The Codex sees "when, not who"** (`gm_doctrine.md` §8, 2026-10-22). It does not see mortal choices. What Valphine chooses to say to KP is exactly what his instrument cannot pre-compute.
+- **KP is "fascinated by player improvisation, then immediately tempted to categorize it"** ("How to Play KP", above). A mortal who surprises him gets his attention before she gets his model. That window is the lever. He would call listening *correct*: it's data.
+- **His source on Valphine is compromised.** What KP knows of her comes mostly through **Aletra**, who is her sister, afraid of him, partly off-books (*"use only if KP isn't watching"*), and blind to the Codex's limits about people (§8). KP's picture of Valphine is Aletra's picture, so it is distorted by a sibling's grudge.
+
+**What KP has priced in** (D-rules, no meta-gaming): only what his sources give him, chiefly Aletra's account of her sister, plus anything Valphine has done in public. Those counters are already covered. What gets through is what Aletra's account would never predict Valphine saying or choosing.
+
+**What the lever is not:** not a weakness he leaves unguarded, not a single speech that flips him, and not a reveal of why he changed. Persuasion moves him along the Darklord path or away from it, one choice at a time. Whether that adds up to the exit is Gary's to find (see "The Darklord path" above).

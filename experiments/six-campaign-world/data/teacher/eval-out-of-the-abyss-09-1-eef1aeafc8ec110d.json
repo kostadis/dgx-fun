@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In the Out of the Abyss campaign, suppose House T'sarran traces Vizeran DeVir's cutout chain in Menzoberranzan and discovers it was behind the Duskryn shadow-protection contract for Daz. What is a plausible new consequence or reaction from Vizeran's perspective, grounded in his known reasoning about beacons and operational security?",
+      "answer": "Hypothetically, if House T'sarran traced the cutout chain back to Vizeran DeVir, he would treat it as confirmation that his blind placement was too visible \u2014 not because the contract failed, but because repeating any pattern for the same target creates a beacon regardless of how different-shaped the next job appears. He would likely accelerate the window rather than abandon it, reasoning that every day of delay increases the chance Daz is killed before the anchor fires.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "The Duskryn contract is spent and must not be renewed: the same principal hiring again for the same target is the pattern T'sarran is fishing for. So he places a *different-shaped* contract through a *different* cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job (report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops; no protection, no contact, no name). An observer who never acts is not a beacon. The aim is only to learn whether the boy is alive and moving toward the city, and how fast.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79 (party in Mantol-Derith, bound for Gravenhollow)",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' to signal it is a synthetic GM proposal, not a historical event.",
+        "The hypothesized consequence must connect to Vizeran's stated concern about beacons and pattern-repetition in hiring (the T'sarran fishing logic).",
+        "The answer must not assert that House T'sarran has actually traced the cutouts or that this scenario has already occurred in play.",
+        "The reasoning should reflect Vizeran's urgency about the anchor window rather than introducing unrelated motivations."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "In Out of the Abyss, suppose the party arrives in Gravenhollow and the library of stone shows them a true vision of Vizeran DeVir deliberately welding Menzoberranzan shut with his own life force. What is a plausible new consequence for Vizeran's position in Menzoberranzan, given what his strategy document says about Gravenhollow being outside his control?",
+      "answer": "Hypothetically, if the library of stone reveals Vizeran DeVir's plan to weld the city shut, he would treat the exposure as an uncontrolled variable that compresses his timeline further. Since his strategy doc acknowledges Gravenhollow visions are outside his control, he would likely prioritize accelerating the anchor window or finding a way to discredit whatever the party believes after they return \u2014 not by scrying them (which risks beacons), but by ensuring events on the ground overtake their vision before it can catalyze counteraction.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "*Gravenhollow.* The party is heading for a library of stone that shows true visions. Anything it shows them about the Blink, or about him, is outside his control. What it shows of him is decided at Gravenhollow prep [GM 2026-12-07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79 (party in Mantol-Derith, bound for Gravenhollow)",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' to mark it as a synthetic GM proposal.",
+        "The consequence must acknowledge that Gravenhollow visions are outside Vizeran's control, per the strategy document.",
+        "The answer must not claim Vizeran can prevent or alter what the library shows \u2014 only that he reacts after the fact.",
+        "The hypothesized reaction should be consistent with his operational security constraints (avoiding beacons, not using divination recklessly)."
+      ]
+    }
+  ]
+}

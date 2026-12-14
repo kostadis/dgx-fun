@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-04-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0179",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Partially correct: acknowledges the signal-based plan and that Rimardo couldn't predict the outcome. However, 'once their eyes open' is a fabricated detail not in the evidence, and the answer doesn't clearly distinguish between what Rimardo planned to know vs. the unintended tactical outcome of splitting defenders."
+    },
+    {
+      "sample_id": "answer-0345",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Incorrect: claims Rimardo 'could have predicted the premature charge would split the defenders,' which contradicts the evidence that the split was a surprise result. Also fabricates that Rimardo knew the specific signal (lightning bolt and hole) before it happened \u2014 the signal hadn't occurred yet at 9:05 when Rimardo begged them to wait. Presents speculation as fact."
+    },
+    {
+      "sample_id": "answer-0389",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: describes 'signal fireball,' 'flumph's behavior,' 'enemies approaching,' and 'waiting is now merely a bluff' \u2014 none of which appear in the evidence. Misidentifies the scenario entirely. Presents fabricated details as fact."
+    },
+    {
+      "sample_id": "answer-0582",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates extensively: 'one quarter under fire and another quarter trapped,' 'KP casting shadows,' 'prayer that their charge will hit the right target,' 'grim resignation' \u2014 none present in evidence. Claims Rimardo 'knows his charge will split the defenders' which contradicts the evidence that the split was an unintended surprise outcome."
+    },
+    {
+      "sample_id": "answer-0625",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Vague and incorrect: claims Rimardo 'could have predicted the split' (contradicts evidence), mentions 'final stages of preparation' by defenders (not in evidence), and provides no meaningful detail about the actual plan or Rimardo's specific knowledge. Presents speculation as fact."
+    },
+    {
+      "sample_id": "answer-0664",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong: mentions 'Drow Empire intends to attack' and 'charge it with a powerful storm' \u2014 neither in evidence. Claims Rimardo 'could have predicted the party's charge would split the defenders' contradicting the evidence. Fabricates details and presents them as fact."
+    },
+    {
+      "sample_id": "answer-0727",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates extensively: 'kill KP,' 'KP drops his head on the table and falls,' 'castle would be reduced to rubble that night' \u2014 none in evidence. Claims the plan was 'to split the defenders' which misrepresents the actual plan (KP and Corrin enter first, signal, then charge). Presents invented details as fact."
+    },
+    {
+      "sample_id": "answer-0778",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Partially correct: acknowledges Rimardo's knowledge is limited and that he cannot predict the signal outcome. However, incorrectly states Rimardo 'does not know the full plan' \u2014 evidence shows he knew the agreed plan (KP/Corrin enter, signal, then charge). Also incorrectly attributes knowledge of KP/Corrin's specific movements to Rimardo. The core point about limited prediction is right but the plan knowledge is understated."
+    }
+  ]
+}

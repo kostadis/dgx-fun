@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-01-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0040",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types (healing, protective, battlefield control), and independent contracting with treasure as explicit condition. Matches evidence precisely."
+    },
+    {
+      "sample_id": "answer-0212",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types, and treasure as explicit condition. Omits the phrase 'independent contracting' but conveys the core arrangement accurately."
+    },
+    {
+      "sample_id": "answer-0352",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Wrong deity (Bahamut instead of Istus), wrong magic types (divine inspiration, elemental healing, spellcasting instead of healing/protective/battlefield control), and wrong compensation framing (income/rewards/freedom instead of independent contracting with treasure as explicit condition). Presents all fabrications as fact."
+    },
+    {
+      "sample_id": "answer-0567",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Wrong deity (Othama instead of Istus), fabricated magic types (sword, blade, soul), and vague compensation framing. Presents all fabrications as established fact."
+    },
+    {
+      "sample_id": "answer-0569",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types, and independent contracting with treasure as explicit condition. Matches evidence precisely."
+    },
+    {
+      "sample_id": "answer-0699",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types, and independent contracting with treasure as explicit condition. Matches evidence precisely."
+    },
+    {
+      "sample_id": "answer-0760",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types, and independent contracting with treasure as explicit condition. Matches evidence precisely."
+    },
+    {
+      "sample_id": "answer-0840",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Istus, all three magic types, and independent contracting with treasure as explicit condition. Matches evidence precisely."
+    }
+  ]
+}

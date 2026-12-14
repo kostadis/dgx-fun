@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-05-00",
+      "accept": true,
+      "reason": "The answer correctly distinguishes Ezmerelda's in-scene knowledge (trained by van Richten) from GM-secret knowledge (Rictavio alias), acknowledges her irritation as established in the evidence, and appropriately notes that her personal feelings about van Richten's reasons for abandoning her are not detailed in the chapter's record. All three requirements are met. The evidence supports every claim made."
+    },
+    {
+      "id": "eval-curse-of-strahd-05-01",
+      "accept": true,
+      "reason": "The answer accurately grounds the party's knowledge in what they directly observed (Vistani clothes, wagon, coffin), correctly includes Wukong's recall about Vallaki origin and Rictavio's revenge motive, avoids asserting the party knows the coffin's specific contents beyond what the source states, and distinguishes between what the sword read and Gaxim's indifference. All four requirements are satisfied and the evidence supports each claim."
+    }
+  ]
+}

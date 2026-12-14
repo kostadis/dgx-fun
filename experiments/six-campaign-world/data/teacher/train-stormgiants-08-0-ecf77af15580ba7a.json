@@ -1,0 +1,173 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, who are King Hekaton's children and what is known about his wife Queen Neri?",
+      "answer": "King Hekaton is the husband of Queen Neri, who is missing. He is the father of three children: Mirran, Nym, and Serissa. His deep grief over Neri's death drove him to go on a rage-filled quest for revenge rather than maintaining his post at the Maelstrom.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is the husband of the missing Queen Neri and the father of Mirran, Nym, and Serissa [ch 069 / 069.07; ch 066 / 066.01]. Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 069 and ch 066 (identity); ch 082 (return to Maelstrom)",
+      "requirements": [
+        "Names all three children: Mirran, Nym, and Serissa",
+        "States that Queen Neri is missing or dead",
+        "Identifies Hekaton as King of the Storm Giants"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was King Hekaton's role in giant society before the shattering of the Ordning, according to the Storm Giants campaign records?",
+      "answer": "Before the shattering of the Ordning, Hekaton presided over a court that included representatives of every race of giant. He used his immense strength to bully weaker giants into submission in order to hold that multi-racial court together.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Before the shattering of the Ordning, he presided over a court that included representatives of every race of giant, using his strength to bully weaker giants into submission to hold that court together [ch 069 / 069.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 069 (identity section)",
+      "requirements": [
+        "References the Ordning or its shattering as temporal context",
+        "Mentions Hekaton presided over a court with representatives of multiple giant races",
+        "Notes he used strength or bullying to maintain control"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is King Hekaton's primary motivation in the Storm Giants campaign, and how does he balance personal matters against political concerns?",
+      "answer": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races. He prioritizes political and strategic goals over personal emotions, stating that while affairs of the heart are paramount, the realms are in danger, using this reasoning to dismiss Thistle's personal quests.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 082 and ch 085",
+      "requirements": [
+        "Identifies restoring the Ordning or Storm Giant dominance as his core motivation",
+        "Mentions he prioritizes political goals over personal emotions",
+        "References his dismissal of Thistle's quests or similar example"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Storm Giants campaign planning document, what are Bob Saget's goals and what did he do in chapters 085\u2013086?",
+      "answer": "Bob Saget wants to stay the sole focus of the main event and to humiliate Iymrith by exposing her fraud. In chapters 085\u2013086, he was summoned to Ascore by Planar Ally, opened a magical door at the Royal Theater in Silverymoon freeing 200 guests, and summoned extra demons.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "In ch 085\u2013086 he was summoned to Ascore by Planar Ally. He then opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. The party plans to polymorph him into a dragon for Iymrith's reveal. Goals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 085\u2013086",
+      "requirements": [
+        "Mentions both goals: staying the focus of the main event and humiliating Iymrith",
+        "References his summoning to Ascore or actions at the Royal Theater in Silverymoon",
+        "Notes the freeing of guests or summoning of demons"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What are Iymrith's goals according to the Storm Giants campaign planning document, and what is her relationship with the party?",
+      "answer": "Iymrith wants to complete hybridization experiments combining fairy innocence with dragon power, funding them through other parties rather than her own hoard. She is adversarial toward the party and holds Laela captive. The party told Hekaton she is the blue dragon who tried to steal his kingdom.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Goals: She wants to complete hybridization experiments combining fairy innocence with dragon power. She funds them through other parties rather than her own hoard. Relationships: She is adversarial toward the party and holds Laela captive. The party told Hekaton she is the blue dragon who tried to steal his kingdom.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 067, ch 084, ch 082",
+      "requirements": [
+        "Identifies hybridization experiments combining fairy innocence and dragon power as her goal",
+        "States she is adversarial toward the party or holds Laela captive",
+        "Mentions she funds experiments through other parties rather than her own hoard"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does King Hekaton know that Bob Saget wants to humiliate Iymrith by exposing her fraud, based on what the Storm Giants campaign records establish?",
+      "answer": "The records do not establish that Hekaton knows about Bob Saget's specific goal of humiliating Iymrith. The planning document lists Bob Saget's goals separately from Hekaton's dossier. What is established is that the party told Hekaton that Iymrith is the blue dragon who tried to steal his kingdom, but no source connects Hekaton to knowledge of Bob Saget's personal motivations.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Goals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08] Relationships: Orsik calls him an old friend, and Unla Key needles him. Lord Aerasum\u00e9 blames his play for the 200 missing notables and the ruined theater.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "ch 085\u2013086 (Bob Saget goals); ch 084 (party tells Hekaton about Iymrith)",
+      "requirements": [
+        "Explicitly states that no source establishes Hekaton's knowledge of Bob Saget's goals",
+        "Distinguishes between what the party told Hekaton and Bob Saget's private motivations",
+        "Does not assert or deny Hekaton knows this information"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From Methrammar Aerasum\u00e9's perspective in the Storm Giants campaign, does he know about the party's plan to polymorph Bob Saget into a dragon for Iymrith's reveal?",
+      "answer": "The records do not establish whether Methrammar knows about the party's plan to polymorph Bob Saget. What is established is that Methrammar agreed to attend the rescue ritual, would look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret. He privately promised Thistle the fairies would become a goodly race if the party deals with Iymrith. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret. He privately promised Thistle the fairies would become a \"goodly race\" if the party deals with Iymrith. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "ch 086",
+      "requirements": [
+        "States that no source confirms Methrammar's knowledge of the polymorph plan",
+        "Summarizes what Methrammar does know or has agreed to based on sources",
+        "Does not assert he definitely knows or definitely does not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Hekaton in the Storm Giants campaign. A young storm giant ambassador arrives at the Maelstrom requesting that Hekaton recognize their independence from Storm Giant rule. Respond as Hekaton in character.",
+      "answer": "You come to me with words of independence while the Ordning lies shattered and our kind scattered like chaff before the wind? I have already held this court together through strength alone, and I will not see it dissolve further because the weak mistake mercy for permission.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Before the shattering of the Ordning, he presided over a court that included representatives of every race of giant, using his strength to bully weaker giants into submission to hold that court together [ch 069 / 069.07]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Reflects Hekaton's established desire to maintain dominance and the Ordning",
+        "Does not reference future events or secrets Hekaton would not know",
+        "Is 1-3 sentences of character dialogue only"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Hekaton in the Storm Giants campaign. During a war council, a lesser giant chieftain questions whether Hekaton's rage-filled quest for revenge after Neri's death was wise. Respond as Hekaton.",
+      "answer": "You think I did not weigh the cost? The realms burned while I grieved, and I will not apologize for every choice a king makes in an age that has torn the very order of the world apart. Speak of my decisions only when you have a realm to offer in their place.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Touches on his guilt or pride without fully conceding the chieftain's point",
+        "References Neri's death or the Ordning shattering as context for his choices",
+        "Is 1-3 sentences of character dialogue only"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might happen if Hekaton learns that Iymrith's hybridization experiments specifically target fairy innocence combined with dragon power? Propose a plausible new reaction or consequence grounded in his established character.",
+      "answer": "Hypothetically, learning that Iymrith combines fairy innocence with dragon power would likely intensify Hekaton's existing rage and drive to reassert dominance, since the experiments represent both a desecration of giant-kind and a direct threat to the Ordning's cosmic order. He might redirect his strategic focus from political alliance-building toward a personal strike against Iymrith's lair, potentially bypassing the Lords' Alliance process he has been carefully navigating, because such an abomination would strike at the divine hierarchy he believes the All-Father established.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the proposed reaction in Hekaton's established rage, guilt, or divine mandate beliefs",
+        "Connects to Iymrith's experiments as a threat relevant to his motivations",
+        "Does not assert this outcome as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, propose a plausible new consequence if Methrammar Aerasum\u00e9 discovers that the party has been acting on behalf of King Hekaton without informing Silverymoon. Ground your proposal in established character motivations.",
+      "answer": "Hypothetically, Methrammar would likely react with heightened political anxiety given his established desire to protect his reputation and control the narrative. Since his relationship with the party has already soured into political liability yet he still relies on them, he might demand greater transparency or attempt to insert Silverymoon's authority into any Hekaton-related negotiations, fearing that unsanctioned giant-politics entanglements could undermine his standing as Alustriel Silverhand's son and Silverymoon's representative.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret. Goals: He wants to protect his reputation and control the narrative. He also wants the crisis simplified, and wishes he had a dragon scapegoat. Relationships: He is Alustriel Silverhand's son. His relationship with the party has soured into political liability, yet he relies on them to resolve the crisis.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the consequence in Methrammar's established goals of protecting reputation and controlling narrative",
+        "References his reliance on the party despite their soured relationship",
+        "Does not assert this outcome as a confirmed future event"
+      ]
+    }
+  ]
+}

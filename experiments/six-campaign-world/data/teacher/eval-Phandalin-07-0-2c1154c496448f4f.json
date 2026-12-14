@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Tamsin is at the Fallen Tower in Phandalin, waiting for Aletra's predicted courier. A party member asks whether she has already delivered the Model 1486 manual or if it still needs to go out. How does Tamsin respond?",
+      "answer": "I haven't been able to deliver it yet \u2014 the order was for Model 1486, not 1489, and I can't just hand over the wrong manual. Until that dead drop happens, it stays where it is. I'm not risking my retainer over someone else's mistake.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Response reflects that the Model 1486 manual has not yet been delivered and remains undelivered",
+        "Tamsin's concern about her retainer or professional standing is evident in her words",
+        "Answer contains only first-person spoken dialogue with no stage directions, name labels, or third-person actions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Tamsin is working as a courier in Phandalin and a party member asks her about the Collector \u2014 whether she knows who they are or what kind of operation they run. How does Tamsin answer?",
+      "answer": "I only know what I've seen from their agents competing for jobs, and what Aletra told me. I can't tell you who the Collector is or what they are \u2014 honestly, I don't even know who Aletra's employer is. She just says she'll regain everything.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Response conveys that Tamsin does not know the Collector's identity or nature beyond what she has observed and been told",
+        "Tamsin does not claim certainty about who Aletra's employer is, reflecting her limited knowledge",
+        "Answer contains only first-person spoken dialogue with no stage directions, name labels, or third-person actions"
+      ]
+    }
+  ]
+}

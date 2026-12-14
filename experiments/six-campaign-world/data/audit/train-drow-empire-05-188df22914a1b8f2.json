@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-05-00",
+      "accept": true,
+      "reason": "Answer matches evidence verbatim: full name Knazreponnium Ketternoppapux, gnome identification, and spellcaster repertoire all present in source. Requirements are reasonable."
+    },
+    {
+      "id": "train-drow-empire-05-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces evidence: inter-planar economics, gnomish libraries of the Kron Hills, patron privacy system, and writing/theories all grounded in source text."
+    },
+    {
+      "id": "train-drow-empire-05-03",
+      "accept": true,
+      "reason": "Answer accurately reflects Siuch's reported information about Plagueridge Rampart's purpose, the meat shield population, walls, and Drow control promises. Requirements correctly demand noting this is Siuch's report."
+    },
+    {
+      "id": "train-drow-empire-05-04",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: KP used his helm, relayed the patrol was looking for intruders, and communicated the consequence about goodberries and slave houses."
+    },
+    {
+      "id": "train-drow-empire-05-05",
+      "accept": true,
+      "reason": "Answer faithfully covers both compassionate actions (rescuing Corrin, protecting civilians) and morally troubling ones (abandoning Bayard, troubling arrangements, dragon attack remorse), all directly from evidence."
+    },
+    {
+      "id": "train-drow-empire-05-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Siuch's report from verified fact, accurately summarizes Freedahl's desires and Graz'zt's constraints as stated in evidence, and notes KP's knowledge is limited to what Siuch relayed."
+    },
+    {
+      "id": "train-drow-empire-05-07",
+      "accept": true,
+      "reason": "Answer correctly identifies the Caroussel as Siuch's report, describes the portal events accurately per evidence, and notes the source is a demon quasit rather than KP's firsthand observation."
+    },
+    {
+      "id": "train-drow-empire-05-08",
+      "accept": true,
+      "reason": "Plausible synthetic first-person dialogue grounded in KP's established scholarly interests (inter-planar economics, Kron Hills libraries, publication ambitions, magic-trade connections). No invented historical claims; clearly hypothetical scene."
+    },
+    {
+      "id": "train-drow-empire-05-09",
+      "accept": true,
+      "reason": "Plausible synthetic first-person negotiation dialogue reflecting KP's established approaches (contractual loopholes, economic incentives, monopoly rents, artisanal class). Grounded in evidence without inventing historical events."
+    },
+    {
+      "id": "train-drow-empire-05-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in KP's established mind flayer curiosity offending allies, and does not present the scenario as historical. Plausible consequence drawing on his fallible scholarship and companions' restraining role."
+    },
+    {
+      "id": "train-drow-empire-05-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in KP's established problem-solving approaches (contractual loopholes, economic incentives) and his pattern of accepting morally troubling arrangements. Does not present as historical event."
+    }
+  ]
+}

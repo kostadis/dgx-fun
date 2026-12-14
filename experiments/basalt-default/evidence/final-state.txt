@@ -1,0 +1,6 @@
+/basalt-default running unless-stopped
+/qwen4-default exited no
+               total        used        free      shared  buff/cache   available
+Mem:           121Gi        58Gi        11Gi       1.7Gi        55Gi        63Gi
+Swap:           15Gi       127Mi        15Gi
+{"object": "list", "data": [{"id": "qwen4-35b-a3b-basalt", "object": "model", "created": 1796757812, "owned_by": "basalt", "status": {"value": "loaded"}, "asleep": false, "meta": {"n_ctx": 1048576}, "architecture": {"input_modalities": ["text", "image", "video"], "output_modalities": ["text"]}}], "models": [{"id": "qwen4-35b-a3b-basalt", "object": "model", "created": 1796757812, "owned_by": "basalt", "status": {"value": "loaded"}, "asleep": false, "meta": {"n_ctx": 1048576}, "architecture": {"input_modalities": ["text", "image", "video"], "output_modalities": ["text"]}}]}

@@ -1,0 +1,33 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Hekaton is presiding over a council at the Maelstrom and one of his advisors asks whether Hekaton truly believes the party's involvement in giant politics is a genuine sign from the All-Father, or whether he is simply using that belief to push his own agenda. Based on what is recorded about Hekaton's beliefs and motivations, what can be stated with certainty about his conviction, and where does the record leave ambiguity?",
+      "answer": "The record establishes that Hekaton believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help for an alliance with the Lords' Alliance. However, the record also documents that he relies on divination when trapped by pride and acts to avoid losing face, so whether his stated conviction is purely sincere or strategically motivated cannot be determined from available sources.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04].",
+      "epistemic_status": "established_fact",
+      "actor": "hekaton",
+      "timeline": "Chapter 83 onward, after Hekaton's return to the Maelstrom",
+      "requirements": [
+        "Acknowledge that the record states Hekaton believes his actions are guided by the All-Father and sees the party as a sign.",
+        "Note that the record also shows he acts to avoid losing face and uses divination when pride traps him, creating ambiguity about pure sincerity versus strategic use of belief."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign: Hekaton has just returned to the Maelstrom after his rescue from the Kraken Society and is attempting to reassert authority. Hypothetically, if a lesser giant lord openly challenged Hekaton's right to rule during this reassertion phase, what might Hekaton's reaction be, grounded in his established personality and motivations?",
+      "answer": "Hypothetically, Hekaton would likely respond with an immediate assertion of supreme authority, insisting on his status as King and demanding compliance rather than entertaining debate. Given that he previously used strength to bully weaker giants into submission to hold his court together, he might escalate to a display of physical dominance or invoke the Ordning's hierarchy to shame the challenger. However, his documented tendency to avoid losing face while also struggling with guilt could produce a moment of internal conflict \u2014 perhaps he restrains himself from outright violence if he calculates that crushing a subordinate would further fracture giant unity, which contradicts his goal of restoring the Ordning.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Before the shattering of the Ordning, he presided over a court that included representatives of every race of giant, using his strength to bully weaker giants into submission to hold that court together [ch 069 / 069.07]. He is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "Hypothetical scene using stated knowledge boundary \u2014 post-rescue reassertion of authority at the Maelstrom",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' to clearly mark it as a synthetic GM proposal.",
+        "Reaction must reference Hekaton's established pattern of bullying weaker giants or asserting supreme authority, not invent new personality traits.",
+        "Must connect the hypothetical reaction to his documented motivation of restoring the Ordning or reasserting Storm Giant dominance."
+      ]
+    }
+  ]
+}

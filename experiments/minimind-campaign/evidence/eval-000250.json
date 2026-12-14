@@ -1,0 +1,34 @@
+{
+  "step": 250,
+  "loss": {
+    "train": 4.978662550449371,
+    "validation": 5.351689159870148
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the party's body, and the party had been a long-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was not not be not to be a deal to be a long.\n- The party asks whether to be a long-fad-foot-fumal.\n- The party asks whether to be a long-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I am, and we will be a good.\"\n- The party asks the party to the party to the party to the party to be a long-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow of the party's body, the party is a long-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to be the party to be the party to be the party to be the party.\n- The party's party is not to be the party to be the party to be the party to be the party to be the party to be.\n- The party's party to be the party to be the party to be the party to be.\n- The party's party to be the party to be"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar, the party's \"a of the Drow.\"\n\n### The GM\n\nA magical-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-foot-"
+    }
+  ],
+  "elapsed_seconds": 37.108566978015006
+}

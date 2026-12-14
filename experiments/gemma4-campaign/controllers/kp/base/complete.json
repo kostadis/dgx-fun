@@ -1,0 +1,13 @@
+{
+  "seconds": 27.446935327999995,
+  "usage": {
+    "input_tokens": 148214,
+    "cached_input_tokens": 21888,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 410,
+    "reasoning_output_tokens": 0
+  },
+  "searches": 3,
+  "reads": 1,
+  "steps": 5
+}

@@ -1,0 +1,7 @@
+# Sol medium with model-directed Mem0
+
+Repeat the Qwen adaptive-retrieval experiment using gpt-6.1-sol at medium reasoning for both planning and review. Three independent trials; same historical 152-record index, target paragraph, planner instructions, production review system prompt, top4 matches per query, at most three queries per round and three search rounds. No correction labels, analyst hints, prior outputs, or new evidence are supplied. Final review remains a fresh call using selected exact evidence in source order.
+
+Use the existing Codex CLI backend. It accepts system/user rather than a chat-message array, so follow-up planning history is passed as role-tagged JSON in the user message. The first planner request and final review use their original user text directly. Preserve both logical messages and actual transported user text. This transport change and backend-native generation controls confound a pure model-only comparison. The wrapper does not expose finish reason or token usage, so report successful nonempty returns without claiming a server stop or token measurement.
+
+Compare the same specific location and surviving-lock distinctions, Bimbo exception, coaching, spelling, additional review concerns, evidence coverage and total latency. Broader ownership/town concerns remain separate from explicit lock detection. Preserve failures without outcome-based retries. Archive results and query logs; no campaign, production-memory or service changes. Luna is not part of this Sol run.

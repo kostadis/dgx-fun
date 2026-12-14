@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0022",
+      "reason": "Completely wrong. Daz used Shape Water, not Dawnbringer's restorative power. No mention of stone teeth, bow position, or the actual spell. Fabricated details about poisonous gas and breaking resistance.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0198",
+      "reason": "Correctly identifies Shape Water, smooth current, and submerged stone teeth. Adds 'Thorin and Gyrgum used their familiar powers to ward off evil' which is not supported by evidence (they succeeded on a Dexterity check, not warding off evil). Missing explicit mention of Daz's bow/lookout role but implies active navigation. The fabricated detail about 'warding off evil' is unsupported.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0225",
+      "reason": "Completely wrong. Daz used Shape Water, not detect magic. No mention of stone teeth, bow position, or the actual hazard. Fabricated entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0243",
+      "reason": "Correctly identifies Shape Water, smooth current, and submerged stone teeth. However, 'Thorin and Gyrgum channeled divine power to keep the party together' is unsupported - evidence says they succeeded on a DC 12 group Dexterity check, not channeled divine power. Missing explicit mention of Daz's bow/lookout role. The fabricated detail about divine power is unsupported.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0458",
+      "reason": "Completely wrong. Daz used Shape Water, not a 'Four Dragons' Eye' spell. No mention of stone teeth, bow position, or the actual hazard. Entirely fabricated details about blinding enemies and dragon-slaying aura.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0535",
+      "reason": "Correctly identifies Shape Water, smooth current, and submerged stone teeth. Does not explicitly mention Daz's bow/lookout role, but captures the core contribution accurately. No fabricated details.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0613",
+      "reason": "Completely wrong. Daz used Shape Water, not a 'Dark Lake spell.' No mention of stone teeth, bow position, or the actual hazard. Entirely fabricated.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0853",
+      "reason": "Correctly identifies Shape Water and smooth current. Mentions the DC 12 group Dexterity check. However, does not mention the submerged stone teeth hazard specifically, and does not mention Daz's bow/lookout role. The DC 12 check was the group's check, not Daz's individual action, but the phrasing is slightly misleading. Core spell and action are correct but missing key requirements.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

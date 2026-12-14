@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0117",
+      "reason": "Generic philosophical musings about stars, silence, and resources. Does not address fear of plan failing, scheduled death, or any specific element of Vizeran's strategy. Reads like a generic NPC response with no connection to the source material.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0142",
+      "reason": "References 'the boy' explicitly, violating the requirement not to reveal specific details about the boy's identity. Also frames the response around not walking into darkness until the boy is dead, which mischaracterizes the fear (it's about the boy dying uselessly, not about waiting for his death). The 'scales of fate' language is generic. Partially captures the idea of not stopping, but the explicit mention of 'the boy' is a requirement violation.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 1,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0341",
+      "reason": "States 'I do not know what that something is' which contradicts the premise that Vizeran fears something specific more than death. Merely restates the prompt without adding any character-specific content. No mention of scheduled death, plan failing, or any relevant detail.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0409",
+      "reason": "Generic musings about stars, geometry, and sleep. Does not address fear of plan failing, scheduled death, or any element of Vizeran's strategy. Reads like a generic character response unrelated to the source material.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0568",
+      "reason": "Vague metaphorical response about being a candle in a storm. Does not address fear of plan failing, scheduled death, or any specific element. 'Ash on one end and empty room on the other' is disconnected from the source. Generic and non-responsive to the prompt's specific question.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0598",
+      "reason": "A single generic sentence with no roleplay content whatsoever. Does not address any requirement. Not a roleplay response at all.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0758",
+      "reason": "A bare 'I do not know' with context=true. The prompt establishes that Vizeran fears something specific more than death. Claiming ignorance contradicts the premise and provides no roleplay content.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0843",
+      "reason": "Generic statement about fearing weight of past and burden of choices. Does not address fear of plan failing, scheduled death, or any specific element of Vizeran's strategy. Completely generic and non-responsive to the prompt's specific question about what keeps him awake.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

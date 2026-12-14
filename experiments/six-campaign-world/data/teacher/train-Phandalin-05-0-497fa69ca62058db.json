@@ -1,0 +1,183 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what does Falcon the Hunter actually claim about his dragon-slaying reputation at his lodge in Neverwinter Wood?",
+      "answer": "Falcon the Hunter boasts that his lodge was financed by a quarter-share of a slain dragon's hoard. However, he admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her himself.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20-21",
+      "requirements": [
+        "Must mention that Falcon scavenged rather than slew the dragon",
+        "Must identify the dragon as Iymrith or reference hearing of her death",
+        "Must not state that Falcon actually killed a dragon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Falcon the Hunter's primary motivation for maintaining his lodge business in Neverwinter Wood, according to his character record?",
+      "answer": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who \"want to believe\" his dragon-slaying legend. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 21-25",
+      "requirements": [
+        "Must identify reputation preservation as the primary motivation",
+        "Must reference guests wanting to believe his legend or the business model aspect",
+        "Must not attribute motivations beyond those stated in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Falcon the Hunter's temperament change after the destruction of his lodge, and what event triggered this shift?",
+      "answer": "After his lodge was destroyed and his girlfriend killed when the party failed to clear the Woodland Manse, Falcon adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council. This despair was later broken by Valphine's counsel.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 41",
+      "requirements": [
+        "Must identify the Woodland Manse failure as the trigger event",
+        "Must mention the nihilistic stance or despair",
+        "Must reference either Valphine's counsel or his eventual recommitment to action"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the battle at the mine during Chapter 33, what did Zeleen Varnaster claim about Don-Jon Raskin's death, and how did her behavior suggest otherwise?",
+      "answer": "Zeenle Varnaster claimed Don-Jon died in \"an unfortunate incident with a carrion crawler.\" However, she called him \"a very annoying person,\" quickly shifted to concerns about profit shares, and when Valphine directly asked if she killed him, Zeleen's evasiveness suggested \"kill is such a strong word\" and that Don-Jon had been allowed or lured into fatal danger.",
+      "source": "Phandalin/summaries/2026-02-04-chapter_33-a-cheesy-compromise-in-the-mine/session-summary.md",
+      "evidence": "Zeenle Varnaster, the female wererat leader of the Whiskered Gang, reemerged after the fighting was over and enthusiastically praised the party's convenient timing. Zeleen claimed that the miners had been under siege and that Don-Jon Raskin had died in \"an unfortunate incident with a carrion crawler.\" Although ostensibly mourning him, Zeleen called Don-Jon \"a very annoying person\" and quickly shifted to concerns about employment, profit shares, and renegotiation. The scar offered as evidence of recent fighting appeared old under Valphine's scrutiny. When Valphine calmly asked, \"Did you kill Don-Jon?\" Zeleen's evasiveness suggested that \"kill is such a strong word\" and that Don-Jon had at least been allowed or lured into fatal danger.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must state Zeleen's claimed cause of death (carrion crawler)",
+        "Must reference at least one behavioral inconsistency suggesting deception",
+        "Must not assert as confirmed fact that Zeleen directly killed Don-Jon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did the party discover about the true circumstances of Don-Jon Raskin's death when they investigated the barricaded portion of the mine?",
+      "answer": "Valphine noticed signs of battle at the barricaded area. The evidence showed Don-Jon had died during a fight\u2014a fall during combat\u2014not from a carrion crawler attack. The crawler dragged away and consumed his corpse afterward. Further examination uncovered dwarf footprints leading away from the scene, pointing toward the people involved in the fatal confrontation.",
+      "source": "Phandalin/summaries/2026-02-04-chapter_33-a-cheesy-compromise-in-the-mine/session-summary.md",
+      "evidence": "After a short rest, the party approached the barricaded portion of the mine where the carrion crawler had last been seen. Valphine noticed signs of battle and investigated. The evidence showed this was where Don-Jon had died, but not from a carrion crawler attack. He had fallen during a fight, and the crawler dragged away and consumed his corpse afterward. Further examination uncovered dwarf footprints leading away from the scene, pointing toward the people involved in the fatal confrontation.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must state Don-Jon died from a fight/fall, not a carrion crawler",
+        "Must mention the dwarf footprints as evidence",
+        "Must note that the crawler consumed his corpse after death"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Falcon the Hunter's character record in Phandalin, what business investment does he hold besides his hunting lodge?",
+      "answer": "Falcon the Hunter is an investor in the Mountain's Toe Gold Mine. He seeks to maintain a hospitality business based on his fabricated dragon-slaying reputation, and his financial investments support this broader commercial strategy.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 25",
+      "requirements": [
+        "Must identify the Mountain's Toe Gold Mine as his investment",
+        "Must not invent additional investments beyond what the source states"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Falcon the Hunter know that his dragon-slaying story is a lie, and would he admit it to guests at his lodge in Phandalin? What does the source establish about his awareness versus what he reveals publicly?",
+      "answer": "The source establishes that Falcon himself admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" so he knows the story is fabricated. However, his business model relies on guests who \"want to believe\" his legend, suggesting he does not openly admit the truth to patrons. The source does not establish whether he has ever confessed directly to a guest at the lodge.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20-21",
+      "requirements": [
+        "Must distinguish between Falcon's private knowledge and his public behavior",
+        "Must acknowledge the source does not confirm whether he admits it to guests directly",
+        "Must not assert that all guests know the truth or that he never reveals it"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: From the perspective of someone who only witnessed the Chapter 33 battle at the mine, would they know whether Zeleen Varnaster was responsible for Don-Jon Raskin's death? What information is available during that session?",
+      "answer": "During Chapter 33, a witness would hear Zeleen claim Don-Jon died from a carrion crawler and observe her evasiveness when Valphine asked directly. They would also see the scar appeared old under scrutiny. However, definitive proof of Zeleen's involvement only emerges later when the party investigates the barricaded area and finds dwarf footprints\u2014not wererat tracks\u2014pointing elsewhere. The source does not confirm Zeleen's direct responsibility as a settled fact during that session.",
+      "source": "Phandalin/summaries/2026-02-04-chapter_33-a-cheesy-compromise-in-the-mine/session-summary.md",
+      "evidence": "The scar offered as evidence of recent fighting appeared old under Valphine's scrutiny. When Valphine calmly asked, \"Did you kill Don-Jon?\" Zeleen's evasiveness suggested that \"kill is such a strong word\" and that Don-Jon had at least been allowed or lured into fatal danger.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must distinguish between what is observable during the session versus later discoveries",
+        "Must note that Zeleen's guilt is suggested but not confirmed as fact in-session",
+        "Must not present Zeleen's claimed carrion crawler story as verified truth"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new guest arrives at Falcon the Hunter's lodge in Neverwinter Wood and compliments his legendary dragon-slaying feat. Respond only as falcon-the-hunter, in character dialogue.",
+      "answer": "Ah, yes, Iymrith\u2014she came screaming out of the sky and I met her head-on with nothing but a longbow and a very steady hand. Three days she burned before she fell. Sit, drink, and tell me your story\u2014I suspect you've never stared down a great wyrm and lived to boast about it.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must reflect Falcon's tendency to maintain his fabricated legend with guests",
+        "Must not have Falcon admit the truth about scavenging rather than slaying"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Falcon the Hunter has just been given a group of orc stewards to manage at his lodge. Respond only as falcon-the-hunter, in character dialogue about managing them.",
+      "answer": "Right, listen up\u2014you lot may know how to swing an axe but you'll do it around here properly. First lesson: dress properly. A hunting lodge runs on presentation, not just muscle. You'll learn the routine, you'll keep your blades sheathed indoors, and if I catch one of you drinking on shift, you'll regret it.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He displays a ruthless streak in combat, shooting down fleeing enemies despite protests [ch 046 / 046.06], and pivots quickly to a demanding, hierarchical mindset when given new subordinates, instructing his new orc stewards to learn to \"dress properly\" [ch 046 / 046.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must reflect Falcon's demanding, hierarchical mindset toward subordinates",
+        "Must not reveal future plot events or secrets the character would not know"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, if the ogres at the Mountain's Toe Gold Mine in Chapter 33 had switched allegiance after the Borg the Hammer incident, what might have happened to Falcon the Hunter's investment there? Propose a possible consequence grounded in source facts.",
+      "answer": "Hypothetically, if the ogres shifted allegiance away from the Carver and toward a new patron, Falcon's investment in the Mountain's Toe Gold Mine could face increased security threats or loss of revenue. Given that Falcon is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, he might respond by hiring mercenaries or offering shares to outsiders willing to clear the threat\u2014much as he offered the party a share of the mine rather than immediate cash when facing the poisoning issue.",
+      "source": "Phandalin/summaries/2026-02-04-chapter_33-a-cheesy-compromise-in-the-mine/session-summary.md",
+      "evidence": "The ogres belonged to a tribe the party had previously encountered, but their allegiance had shifted. They had once served the Carver, yet after the disastrous Borg the Hammer incident weakened the Carver's position, the ogres apparently changed sides\u2014or, as the party speculated, accepted a larger meal from someone else.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the consequence in Falcon's established financial motivation or mine investment",
+        "Must not present the hypothetical outcome as a confirmed historical event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, if Falcon the Hunter's nihilistic despair after losing his lodge had continued without Valphine's intervention, what might have happened to his relationships with former allies in Phandalin? Propose a possible reaction grounded in source facts.",
+      "answer": "Hypothetically, if Falcon's nihilism had persisted unchecked, he might have withdrawn entirely from Neverwinter Wood or turned hostile toward anyone who sought his help. Given that he was already denouncing the party at a Druid Council and claiming \"intervention itself was the cause of his suffering,\" an unbroken despair could have pushed him to refuse all cooperation\u2014severing his financial ties to ventures like the Mountain's Toe Gold Mine and abandoning any guests who once believed his legends.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Falcon's established nihilistic stance or denunciation behavior as basis",
+        "Must not present the hypothetical outcome as something that actually occurred in the campaign"
+      ]
+    }
+  ]
+}

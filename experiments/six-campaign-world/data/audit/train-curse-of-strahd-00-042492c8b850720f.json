@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-00-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Strahd killed Lucian and Ismark, was about to take Ireena, and Urwin called him 'The Devil himself.' Properly attributes the account to Urwin. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-01",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: includes the 'corrupt your souls' quote, mentions offers to Slerdax, taunting of Marron, offer to Gaxim, and threat to burn Vallaki. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-00-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Gaxim resisted, Ezmerelda broke his hold, Strahd felt doubt for the first time yet felt alive, left as a bat. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-03",
+      "accept": false,
+      "reason": "The answer claims Drog Halftooh proposed the plan and that payment was 50GP. Neither the name 'Drog Halftooh' nor the 50GP figure appears in the evidence. The evidence only says 'the half-orc tells the bouncer' and 'tells the magic-user.' These are invented specifics not grounded in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-00-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Strahd's reasoning shown directly, trap run for centuries, held back by promise of safe passage, 'man of honor,' attacked Ezmerelda when promise broke, howled in rage. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-05",
+      "accept": true,
+      "reason": "Answer matches evidence: includes the 'corrupt your souls' quote, mentions Knazaporium's rebellion, Tatyana and Sergei, plan for Ireena, and threat to burn Vallaki. Does not attribute actions from other chapters. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-00-06",
+      "accept": true,
+      "reason": "Answer correctly confirms Strahd directly experienced the resistance (narrated from his POV), notes his doubt, and appropriately distinguishes established facts from uncertain future implications. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-07",
+      "accept": true,
+      "reason": "Answer properly distinguishes Strahd's stated words from his recorded manipulative actions, notes the record treats these as campaign actions, and appropriately leaves open whether soul corruption is ultimate goal or tactic. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-08",
+      "accept": true,
+      "reason": "Synthetic roleplay is grounded in Strahd's established manipulative and condescending characterization. No stage directions, no revealed GM secrets, no invented historical claims. The hypothetical scenario is plausible and the tone is consistent with evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-00-09",
+      "accept": true,
+      "reason": "Synthetic roleplay reflects Strahd's awareness of Tatyana/Sergei history (established in evidence) without quoting existing dialogue. Dismissive tone is consistent with his characterization. No invented historical claims or inappropriate motives."
+    },
+    {
+      "id": "train-curse-of-strahd-00-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled, grounded in Chapter 24 evidence (delight at discussing Castle, frustration, man of honor), and does not assert the hypothetical as what actually happened. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-00-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled, references Strahd's offer to Wukong and his reaction to Gaxim's resistance from the evidence, and does not present the hypothetical outcome as a recorded event. All requirements met."
+    }
+  ]
+}

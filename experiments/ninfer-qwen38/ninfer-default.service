@@ -1,0 +1,27 @@
+[Unit]
+Description=NInfer Qwen3.8 on Spark 1 with host memory guard
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=kostadis
+Group=kostadis
+WorkingDirectory=/home/kostadis/ninfer-trial
+Environment=PYTHONUNBUFFERED=1
+# Avoid repeatedly loading ~92 GiB of runtime resources under host pressure.
+# systemd turns $$ into a literal dollar sign for awk's second field.
+ExecStartPre=/usr/bin/awk '/MemAvailable:/ {if ($$2 < 104857600) {print "Waiting for 100 GiB available before loading NInfer"; exit 1}}' /proc/meminfo
+ExecStartPre=/usr/bin/docker start ninfer-qwen38
+ExecStart=/usr/bin/python3 /home/kostadis/ninfer-trial/run-server.py
+ExecStopPost=-/usr/bin/docker stop --time 5 ninfer-qwen38
+Restart=always
+RestartSec=30
+TimeoutStartSec=120
+TimeoutStopSec=30
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target

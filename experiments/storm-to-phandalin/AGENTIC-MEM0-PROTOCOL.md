@@ -1,0 +1,9 @@
+# Model-directed Mem0 evidence gathering
+
+Three independent Qwen thinking-enabled trials on Spark 1. Same historical 152-record Mem0 index, frozen paragraph and production review prompt. No expected corrections, reference answers, analyst query hints or previous outputs are given to Qwen.
+
+At each evidence-gathering step the model returns a search action (1–3 model-authored queries) or review action. Mem0 returns top4 semantic matches per query, threshold0. The model reads all returned excerpts and can search again, up to three search rounds. A review action ends gathering early; at the limit, the harness proceeds with available evidence. The model therefore controls queries and early stopping; the harness controls budget, top-k, deduplication and final source ordering. JSON actions are executed by the harness, not native API tool calling.
+
+For comparison, final review uses the original production system prompt and selected exact excerpts, in original source order, with the unchanged paragraph. It starts a fresh review call to avoid adding planning opinions as evidence. This is a planner/reviewer workflow using the same model, with adaptive evidence gathering; it does not execute edits or fetch arbitrary files. No transcript is newly introduced. Score the same specific repair-location and separate-lock distinctions, plus alias preservation, coaching, spelling and additional concerns. Preserve broad historical-topic concerns separately from exact mechanism detection.
+
+Thinking enabled in planning and review; registered output limit; no retries or cherry picking. Capture every model request/response, search and receipt. Compare retrieval coverage, final correctness, total workflow time and final-review time separately. This adds a planning prompt and more calls, so it is not a pure retrieval-algorithm ablation. One selected paragraph with three stochastic repeats cannot establish general reliability. No service or production memory changes.

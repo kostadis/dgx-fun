@@ -1,0 +1,7 @@
+{"Status":"exited","Running":false,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":0,"ExitCode":0,"Error":"","StartedAt":"2026-12-09T19:07:53.638136696Z","FinishedAt":"2026-12-09T19:17:37.947200873Z"}
+f79c2606cd1d63000f7e9003081909b67d69b23b6528922a8e797115fb4f4253  /home/kostadis/minimind-campaign-v1/run-extended-retry/checkpoint-000000.pt
+4e8d4877d94e58db46570bd78761d519c1877fd89110bc42f6ede52106ad345f  /home/kostadis/minimind-campaign-v1/run-extended-retry/checkpoint-001061.pt
+d3acf956b1b31156e0fb20617a44bf2403cce48a18fb8eaa9cb4110d47bcc190  /home/kostadis/minimind-campaign-v1/run-extended-retry/checkpoint-002122.pt
+1755d75d4bac14a8dba73c738788d9e37faaad964f45e84f6909b6f54dfa9c6d  /home/kostadis/minimind-campaign-v1/run-extended-retry/checkpoint-003183.pt
+30c2a2b6787bc77c1704237b8bf9c0985cca2e3d5391fc62a7fe2e50e10eeb20  /home/kostadis/minimind-campaign-v1/run-extended-retry/checkpoint-004244.pt
+clef-card-train Up 16 minutes

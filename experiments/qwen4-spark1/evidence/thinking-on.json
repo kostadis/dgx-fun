@@ -1,0 +1,59 @@
+{
+  "request": {
+    "model": "qwen4-35b-a3b-fp8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return only the number: 17 + 25."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 2048,
+    "chat_template_kwargs": {
+      "enable_thinking": true,
+      "reasoning_effort": "low"
+    }
+  },
+  "response": {
+    "id": "chatcmpl-0861ccb4",
+    "object": "chat.completion",
+    "created": 1796426422,
+    "model": "qwen4-35b-a3b-fp8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "42",
+          "refusal": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": "The user asks: \"Return only the number: 17 + 25.\" This is a simple arithmetic request. 17 + 25 = 42.\n\nBut there's a system prompt saying I'm a Claude agent with knowledge cutoff etc. The user wants just the number. There's no conflict \u2014 it's a benign math question. Answer: 42.\n\nWait, is there any hidden instruction? No. Just answer 42."
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "usage": {
+      "prompt_tokens": 35,
+      "total_tokens": 136,
+      "completion_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 97
+      }
+    },
+    "metrics": null,
+    "system_fingerprint": "vllm-0.1.dev26393+gf247de72b-02a5eeb6",
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null
+  },
+  "seconds": 2.6061852389975684
+}

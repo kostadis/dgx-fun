@@ -1,0 +1,102 @@
+[
+  {
+    "id": "train-drow-empire-05-02",
+    "similar_to": "train-drow-empire-02-05",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-todq-03-04",
+    "similar_to": "eval-todq-03-01",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-todq-06-02",
+    "similar_to": "train-todq-00-02",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-todq-07-00",
+    "similar_to": "train-todq-01-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-todq-09-01",
+    "similar_to": "train-todq-06-01",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-stormgiants-00-05",
+    "similar_to": "eval-stormgiants-00-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-stormgiants-03-05",
+    "similar_to": "train-stormgiants-03-01",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-stormgiants-05-05",
+    "similar_to": "train-stormgiants-05-01",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-stormgiants-07-01",
+    "similar_to": "train-stormgiants-04-05",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-stormgiants-08-00",
+    "similar_to": "train-stormgiants-05-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-Phandalin-06-01",
+    "similar_to": "train-Phandalin-03-05",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-Phandalin-08-02",
+    "similar_to": "train-Phandalin-02-02",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-Phandalin-09-01",
+    "similar_to": "train-Phandalin-06-02",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-curse-of-strahd-02-05",
+    "similar_to": "eval-curse-of-strahd-02-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-curse-of-strahd-06-00",
+    "similar_to": "train-curse-of-strahd-00-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-curse-of-strahd-06-01",
+    "similar_to": "train-curse-of-strahd-00-01",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-curse-of-strahd-08-00",
+    "similar_to": "eval-curse-of-strahd-02-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-curse-of-strahd-08-04",
+    "similar_to": "train-curse-of-strahd-02-03",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-out-of-the-abyss-06-00",
+    "similar_to": "train-out-of-the-abyss-03-00",
+    "reason": "question token Jaccard >= .78"
+  },
+  {
+    "id": "train-out-of-the-abyss-09-00",
+    "similar_to": "train-out-of-the-abyss-03-00",
+    "reason": "question token Jaccard >= .78"
+  }
+]

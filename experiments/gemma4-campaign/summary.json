@@ -1,0 +1,159 @@
+{
+  "rows": [
+    {
+      "question": "neverember",
+      "arm": "direct",
+      "tokens": 165307,
+      "input_tokens": 164745,
+      "output_tokens": 562,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 111,
+      "controller_seconds": 37.503347277000046,
+      "local_generation_seconds": 0,
+      "warm_total_seconds": 37.503347277000046,
+      "searches": 2,
+      "reads": 2
+    },
+    {
+      "question": "neverember",
+      "arm": "base",
+      "tokens": 160395,
+      "input_tokens": 159822,
+      "output_tokens": 573,
+      "cached_input_tokens": 13952,
+      "reasoning_output_tokens": 127,
+      "controller_seconds": 30.115839331000075,
+      "local_generation_seconds": 5.051750091006397,
+      "warm_total_seconds": 35.16758942200647,
+      "searches": 2,
+      "reads": 2
+    },
+    {
+      "question": "neverember",
+      "arm": "sft",
+      "tokens": 204508,
+      "input_tokens": 203970,
+      "output_tokens": 538,
+      "cached_input_tokens": 67200,
+      "reasoning_output_tokens": 41,
+      "controller_seconds": 33.893580419000045,
+      "local_generation_seconds": 3.416642740005045,
+      "warm_total_seconds": 37.31022315900509,
+      "searches": 3,
+      "reads": 2
+    },
+    {
+      "question": "soma",
+      "arm": "direct",
+      "tokens": 79539,
+      "input_tokens": 79190,
+      "output_tokens": 349,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "controller_seconds": 18.430704067999955,
+      "local_generation_seconds": 0,
+      "warm_total_seconds": 18.430704067999955,
+      "searches": 1,
+      "reads": 1
+    },
+    {
+      "question": "soma",
+      "arm": "base",
+      "tokens": 111544,
+      "input_tokens": 111161,
+      "output_tokens": 383,
+      "cached_input_tokens": 21888,
+      "reasoning_output_tokens": 15,
+      "controller_seconds": 21.67649807300006,
+      "local_generation_seconds": 1.276772084995173,
+      "warm_total_seconds": 22.953270157995235,
+      "searches": 1,
+      "reads": 2
+    },
+    {
+      "question": "soma",
+      "arm": "sft",
+      "tokens": 79543,
+      "input_tokens": 79250,
+      "output_tokens": 293,
+      "cached_input_tokens": 26240,
+      "reasoning_output_tokens": 0,
+      "controller_seconds": 16.560089738999977,
+      "local_generation_seconds": 2.764952056997572,
+      "warm_total_seconds": 19.32504179599755,
+      "searches": 1,
+      "reads": 1
+    },
+    {
+      "question": "kp",
+      "arm": "direct",
+      "tokens": 77073,
+      "input_tokens": 76791,
+      "output_tokens": 282,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "controller_seconds": 16.292340738000007,
+      "local_generation_seconds": 0,
+      "warm_total_seconds": 16.292340738000007,
+      "searches": 1,
+      "reads": 1
+    },
+    {
+      "question": "kp",
+      "arm": "base",
+      "tokens": 148624,
+      "input_tokens": 148214,
+      "output_tokens": 410,
+      "cached_input_tokens": 21888,
+      "reasoning_output_tokens": 0,
+      "controller_seconds": 27.446935327999995,
+      "local_generation_seconds": 0.4818900440004654,
+      "warm_total_seconds": 27.92882537200046,
+      "searches": 3,
+      "reads": 1
+    },
+    {
+      "question": "kp",
+      "arm": "sft",
+      "tokens": 77824,
+      "input_tokens": 77479,
+      "output_tokens": 345,
+      "cached_input_tokens": 21888,
+      "reasoning_output_tokens": 0,
+      "controller_seconds": 18.119404643000053,
+      "local_generation_seconds": 2.341786348988535,
+      "warm_total_seconds": 20.461190991988587,
+      "searches": 1,
+      "reads": 1
+    }
+  ],
+  "totals": {
+    "direct": {
+      "tokens": 321919,
+      "cached_input_tokens": 0,
+      "controller_seconds": 72.22639208300001,
+      "local_generation_seconds": 0,
+      "warm_total_seconds": 72.22639208300001,
+      "searches": 4,
+      "reads": 4
+    },
+    "base": {
+      "tokens": 420563,
+      "cached_input_tokens": 57728,
+      "controller_seconds": 79.23927273200013,
+      "local_generation_seconds": 6.810412220002036,
+      "warm_total_seconds": 86.04968495200217,
+      "searches": 6,
+      "reads": 5
+    },
+    "sft": {
+      "tokens": 361875,
+      "cached_input_tokens": 115328,
+      "controller_seconds": 68.57307480100008,
+      "local_generation_seconds": 8.523381145991152,
+      "warm_total_seconds": 77.09645594699123,
+      "searches": 5,
+      "reads": 4
+    }
+  }
+}

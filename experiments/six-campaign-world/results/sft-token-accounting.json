@@ -1,0 +1,9228 @@
+[
+  {
+    "id": "train-drow-empire-00-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 140,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-00-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 199,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 121,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 203,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 126,
+    "answer_tokens": 30
+  },
+  {
+    "id": "train-drow-empire-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 193,
+    "answer_tokens": 30
+  },
+  {
+    "id": "train-drow-empire-00-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-drow-empire-00-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 253,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-drow-empire-00-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-00-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 220,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-00-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-drow-empire-00-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-drow-empire-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 154,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 211,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-drow-empire-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-drow-empire-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 129,
+    "answer_tokens": 25
+  },
+  {
+    "id": "train-drow-empire-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 186,
+    "answer_tokens": 25
+  },
+  {
+    "id": "train-drow-empire-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-drow-empire-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 226,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-drow-empire-01-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-drow-empire-01-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 217,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-drow-empire-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-drow-empire-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-drow-empire-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 175,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-drow-empire-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-drow-empire-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 175,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-drow-empire-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-drow-empire-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-drow-empire-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 292,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-drow-empire-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 200,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-01-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 211,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-drow-empire-01-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 345,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-drow-empire-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 125,
+    "answer_tokens": 23
+  },
+  {
+    "id": "train-drow-empire-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 180,
+    "answer_tokens": 23
+  },
+  {
+    "id": "train-drow-empire-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 122,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-drow-empire-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 181,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-drow-empire-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 127,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-drow-empire-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 175,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-drow-empire-02-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-02-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 202,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-drow-empire-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-drow-empire-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-drow-empire-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-drow-empire-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-drow-empire-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-drow-empire-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-drow-empire-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-drow-empire-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-drow-empire-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-drow-empire-02-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 209,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-drow-empire-02-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-drow-empire-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 143,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-drow-empire-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 202,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-drow-empire-03-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 120,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-03-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 159,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 117,
+    "answer_tokens": 23
+  },
+  {
+    "id": "train-drow-empire-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 154,
+    "answer_tokens": 23
+  },
+  {
+    "id": "train-drow-empire-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-drow-empire-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 188,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-drow-empire-03-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-03-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 225,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-03-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-03-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 241,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 232,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-drow-empire-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 285,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-drow-empire-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 223,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-03-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-03-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 288,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 223,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-drow-empire-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 336,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-drow-empire-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 266,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-04-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-04-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-drow-empire-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 330,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-drow-empire-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 377,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-drow-empire-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 212,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-drow-empire-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 150,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 207,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 213,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-drow-empire-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 409,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-drow-empire-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 228,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-drow-empire-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-drow-empire-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 389,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-drow-empire-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 328,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-drow-empire-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 237,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-drow-empire-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 372,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-drow-empire-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-drow-empire-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 328,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-drow-empire-05-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-drow-empire-05-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 200,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-drow-empire-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 203,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-05-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-drow-empire-05-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-drow-empire-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 236,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-05-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-05-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 224,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 289,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-drow-empire-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 179,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-drow-empire-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-drow-empire-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-drow-empire-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-drow-empire-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 277,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-05-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-drow-empire-05-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-drow-empire-06-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-06-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-06-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-drow-empire-06-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-drow-empire-06-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 156,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-06-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 260,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-drow-empire-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 330,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-drow-empire-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 391,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-drow-empire-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 197,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 363,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-drow-empire-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 389,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-drow-empire-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 257,
+    "answer_tokens": 131
+  },
+  {
+    "id": "train-drow-empire-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 403,
+    "answer_tokens": 131
+  },
+  {
+    "id": "train-drow-empire-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-drow-empire-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 213,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-drow-empire-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 360,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-drow-empire-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 268,
+    "answer_tokens": 138
+  },
+  {
+    "id": "train-drow-empire-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 421,
+    "answer_tokens": 138
+  },
+  {
+    "id": "train-drow-empire-06-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 240,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-drow-empire-06-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 366,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-drow-empire-07-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-07-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 224,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-07-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 162,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-07-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-07-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-drow-empire-07-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 284,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-drow-empire-07-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-drow-empire-07-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 316,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-drow-empire-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-drow-empire-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 231,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-drow-empire-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-drow-empire-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 433,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-drow-empire-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-drow-empire-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 229,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-drow-empire-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 330,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-drow-empire-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 292,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-drow-empire-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 280,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-drow-empire-07-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 224,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-drow-empire-07-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 346,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-drow-empire-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 238,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-drow-empire-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 317,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-drow-empire-08-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-08-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 203,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-drow-empire-08-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-drow-empire-08-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 203,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-drow-empire-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-drow-empire-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 210,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-drow-empire-08-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 157,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-08-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 255,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-08-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 143,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-08-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 197,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-drow-empire-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-drow-empire-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-drow-empire-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 238,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-drow-empire-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 411,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-drow-empire-08-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-08-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 341,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-drow-empire-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-drow-empire-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-drow-empire-08-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 243,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-drow-empire-08-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-drow-empire-09-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-09-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 242,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-drow-empire-09-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 119,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-09-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 223,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-drow-empire-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-drow-empire-09-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-09-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-09-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 165,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-drow-empire-09-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-drow-empire-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-drow-empire-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-drow-empire-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 242,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-drow-empire-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-drow-empire-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-drow-empire-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-drow-empire-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 307,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-drow-empire-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 211,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-drow-empire-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 278,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-todq-00-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 131,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-todq-00-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-todq-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 127,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 129,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 228,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-00-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-00-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-00-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 138,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-00-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 216,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-00-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 139,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-00-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-00-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-todq-00-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-todq-00-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-todq-00-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 247,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-todq-00-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 208,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-todq-00-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 315,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-todq-00-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 200,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-todq-00-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-todq-00-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-todq-00-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-todq-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 131,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 210,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 129,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-todq-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-todq-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 146,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 303,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 224,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 165,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 250,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 186,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-todq-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 328,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-todq-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 218,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-todq-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-todq-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-todq-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 208,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-02-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 149,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-02-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-todq-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-todq-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-todq-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 320,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-todq-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-todq-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 413,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-todq-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-todq-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 308,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-todq-02-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-02-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 138,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-todq-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 241,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-todq-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 128,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 235,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 153,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-03-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 138,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-todq-03-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 196,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-todq-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-todq-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 222,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-todq-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 200,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-todq-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-todq-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 175,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-todq-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-todq-03-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-todq-03-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-todq-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 226,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-todq-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 473,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-todq-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 215,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-04-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 127,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-04-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 244,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 303,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-todq-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-todq-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-todq-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-todq-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-todq-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-todq-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 92
+  },
+  {
+    "id": "train-todq-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 92
+  },
+  {
+    "id": "train-todq-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-todq-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-todq-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 229,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-todq-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-todq-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 244,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-todq-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-todq-05-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 128,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-05-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 175,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 195,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-05-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 154,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-05-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 224,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-05-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-05-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 262,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-todq-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-todq-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-todq-05-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-todq-05-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 230,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-todq-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-todq-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 326,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-todq-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-todq-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-todq-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-todq-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-todq-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 260,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 338,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-05-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-todq-05-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 289,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-todq-06-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 104,
+    "answer_tokens": 14
+  },
+  {
+    "id": "train-todq-06-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 167,
+    "answer_tokens": 14
+  },
+  {
+    "id": "train-todq-06-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 133,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-06-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 188,
+    "answer_tokens": 34
+  },
+  {
+    "id": "train-todq-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 130,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 218,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-todq-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 143,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 130,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 225,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 228,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-todq-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-todq-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 272,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-todq-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 197,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 285,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-todq-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-todq-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-06-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 237,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-todq-06-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 373,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-todq-07-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-07-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-07-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-07-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 300,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-todq-07-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 153,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-07-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 129,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 208,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-todq-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 122,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-todq-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 201,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-todq-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-todq-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 235,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-todq-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 341,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-todq-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-todq-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 304,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-todq-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 344,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-07-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-todq-07-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 325,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-todq-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-todq-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 347,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-todq-08-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 115,
+    "answer_tokens": 21
+  },
+  {
+    "id": "train-todq-08-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 199,
+    "answer_tokens": 21
+  },
+  {
+    "id": "train-todq-08-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-08-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-todq-08-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 125,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-todq-08-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 209,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-todq-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 126,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-todq-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 227,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-todq-08-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-todq-08-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 272,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-todq-08-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 127,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-todq-08-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 425,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-todq-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-todq-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 289,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-todq-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 223,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-todq-08-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-08-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-todq-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-todq-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-todq-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 307,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-todq-08-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-todq-08-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 289,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-todq-09-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 116,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-todq-09-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 179,
+    "answer_tokens": 24
+  },
+  {
+    "id": "train-todq-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-todq-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-todq-09-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 38
+  },
+  {
+    "id": "train-todq-09-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 233,
+    "answer_tokens": 38
+  },
+  {
+    "id": "train-todq-09-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-09-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-todq-09-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-09-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 259,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-todq-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-todq-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-todq-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 218,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-todq-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 201,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-todq-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-todq-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 200,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-todq-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-todq-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 186,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-todq-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 244,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-todq-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-todq-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-stormgiants-00-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-00-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 303,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-stormgiants-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 217,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-stormgiants-00-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-00-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 382,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-00-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 153,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-00-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-00-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-stormgiants-00-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-stormgiants-00-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-00-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 375,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-00-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-00-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-00-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 248,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-stormgiants-00-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-stormgiants-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 273,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 145,
+    "answer_tokens": 32
+  },
+  {
+    "id": "train-stormgiants-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 260,
+    "answer_tokens": 32
+  },
+  {
+    "id": "train-stormgiants-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 150,
+    "answer_tokens": 38
+  },
+  {
+    "id": "train-stormgiants-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 244,
+    "answer_tokens": 38
+  },
+  {
+    "id": "train-stormgiants-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 162,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 202,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 142,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-stormgiants-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 205,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-stormgiants-01-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-stormgiants-01-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-stormgiants-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-stormgiants-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 293,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-stormgiants-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 243,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 316,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-stormgiants-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 278,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-stormgiants-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-stormgiants-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 384,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-stormgiants-01-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 253,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-stormgiants-01-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 400,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-stormgiants-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-stormgiants-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 259,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-stormgiants-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-stormgiants-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 213,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-stormgiants-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-stormgiants-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 254,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-stormgiants-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 149,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 217,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 142,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-02-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 143,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-02-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 229,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 309,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 232,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 363,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-stormgiants-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 344,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-stormgiants-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 199,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-stormgiants-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 315,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-stormgiants-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-stormgiants-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-stormgiants-03-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-stormgiants-03-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 214,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-stormgiants-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 149,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 243,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-stormgiants-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 286,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-stormgiants-03-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-stormgiants-03-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-stormgiants-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-stormgiants-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 365,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-stormgiants-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 363,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 201,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 411,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-03-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-stormgiants-03-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 330,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-stormgiants-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 217,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 389,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-stormgiants-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-stormgiants-04-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-04-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 228,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-stormgiants-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 228,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-stormgiants-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-stormgiants-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 331,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-stormgiants-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 156,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 271,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-stormgiants-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 277,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-stormgiants-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 335,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-stormgiants-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 262,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-stormgiants-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 255,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 246,
+    "answer_tokens": 114
+  },
+  {
+    "id": "train-stormgiants-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 360,
+    "answer_tokens": 114
+  },
+  {
+    "id": "train-stormgiants-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 208,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-stormgiants-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 290,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-stormgiants-05-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-stormgiants-05-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 259,
+    "answer_tokens": 35
+  },
+  {
+    "id": "train-stormgiants-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 121,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-stormgiants-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 193,
+    "answer_tokens": 27
+  },
+  {
+    "id": "train-stormgiants-05-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 140,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-05-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 208,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-stormgiants-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 139,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-stormgiants-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 207,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-stormgiants-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-stormgiants-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-stormgiants-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-stormgiants-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 295,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-stormgiants-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-stormgiants-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-stormgiants-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 286,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-05-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 232,
+    "answer_tokens": 112
+  },
+  {
+    "id": "train-stormgiants-05-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 393,
+    "answer_tokens": 112
+  },
+  {
+    "id": "train-stormgiants-06-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-06-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 299,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-06-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 156,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-06-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 250,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-stormgiants-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 345,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-stormgiants-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 154,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-stormgiants-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 322,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-stormgiants-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 137,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-stormgiants-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 257,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 162,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-stormgiants-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 331,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-stormgiants-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 321,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 360,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-stormgiants-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-stormgiants-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 367,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-stormgiants-06-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 220,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-06-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 352,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-stormgiants-07-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-07-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-stormgiants-07-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 33
+  },
+  {
+    "id": "train-stormgiants-07-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 208,
+    "answer_tokens": 33
+  },
+  {
+    "id": "train-stormgiants-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 161,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-stormgiants-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 295,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-stormgiants-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 250,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-stormgiants-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 335,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-stormgiants-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 320,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-stormgiants-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 201,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-stormgiants-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-stormgiants-07-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-stormgiants-07-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-stormgiants-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 199,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 385,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-stormgiants-08-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-stormgiants-08-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 219,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-stormgiants-08-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-stormgiants-08-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 324,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-stormgiants-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 179,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-stormgiants-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 332,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-stormgiants-08-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 161,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-08-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-08-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-stormgiants-08-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 333,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-stormgiants-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 197,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-stormgiants-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 325,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-stormgiants-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-stormgiants-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 359,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-stormgiants-08-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-08-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 345,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-stormgiants-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 217,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 378,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 238,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-stormgiants-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 372,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-stormgiants-09-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-09-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 298,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-stormgiants-09-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 149,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-stormgiants-09-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-stormgiants-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 245,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-09-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-09-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 302,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-stormgiants-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 165,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 243,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-stormgiants-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-stormgiants-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 260,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-stormgiants-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 373,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 357,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-stormgiants-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-stormgiants-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 273,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-stormgiants-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-stormgiants-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 325,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-Phandalin-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 320,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-00-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-00-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 235,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-00-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 92
+  },
+  {
+    "id": "train-Phandalin-00-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 400,
+    "answer_tokens": 92
+  },
+  {
+    "id": "train-Phandalin-00-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-00-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-00-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-Phandalin-00-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 355,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-Phandalin-00-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-00-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 335,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-00-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-00-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 372,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-00-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-Phandalin-00-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 445,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-Phandalin-00-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 219,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-Phandalin-00-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 429,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-Phandalin-00-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 233,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-Phandalin-00-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 454,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-Phandalin-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 154,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 237,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 144,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 220,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-Phandalin-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 312,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-Phandalin-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 146,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-Phandalin-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 220,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-Phandalin-01-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 157,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-Phandalin-01-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 247,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-Phandalin-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 175,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-Phandalin-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 254,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-Phandalin-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 288,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-01-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-Phandalin-01-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 252,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-Phandalin-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-Phandalin-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-Phandalin-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 147,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 236,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-Phandalin-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 153,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 227,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-02-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 143,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-Phandalin-02-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 203,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-Phandalin-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-Phandalin-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-Phandalin-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 233,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 197,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 355,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 178,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-Phandalin-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 338,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-Phandalin-02-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 251,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-Phandalin-02-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 362,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-Phandalin-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-03-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-03-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 249,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 278,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-03-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-03-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 257,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-03-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-03-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 379,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 266,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 197,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 327,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-Phandalin-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 274,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-Phandalin-03-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 243,
+    "answer_tokens": 117
+  },
+  {
+    "id": "train-Phandalin-03-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 329,
+    "answer_tokens": 117
+  },
+  {
+    "id": "train-Phandalin-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 246,
+    "answer_tokens": 122
+  },
+  {
+    "id": "train-Phandalin-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 411,
+    "answer_tokens": 122
+  },
+  {
+    "id": "train-Phandalin-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-Phandalin-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 219,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-Phandalin-04-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 136,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-Phandalin-04-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-Phandalin-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 224,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 157,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 134,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-Phandalin-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 196,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-Phandalin-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 233,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-Phandalin-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 234,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-Phandalin-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 280,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-Phandalin-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-Phandalin-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 285,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-Phandalin-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-Phandalin-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-Phandalin-05-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-Phandalin-05-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 327,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-Phandalin-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 146,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-Phandalin-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 257,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-Phandalin-05-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-05-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-05-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-Phandalin-05-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-Phandalin-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-Phandalin-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 188,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-Phandalin-05-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-Phandalin-05-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 321,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-Phandalin-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 100
+  },
+  {
+    "id": "train-Phandalin-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 100
+  },
+  {
+    "id": "train-Phandalin-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 213,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-Phandalin-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 357,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-Phandalin-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-Phandalin-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 376,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-Phandalin-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 232,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-Phandalin-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-Phandalin-05-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 230,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-Phandalin-05-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 361,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-Phandalin-06-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 132,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-Phandalin-06-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 184,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-Phandalin-06-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-06-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-Phandalin-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 165,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 255,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-Phandalin-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 149,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 293,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 153,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 205,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 95
+  },
+  {
+    "id": "train-Phandalin-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 295,
+    "answer_tokens": 95
+  },
+  {
+    "id": "train-Phandalin-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-Phandalin-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-Phandalin-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 354,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 427,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 199,
+    "answer_tokens": 80
+  },
+  {
+    "id": "train-Phandalin-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 269,
+    "answer_tokens": 80
+  },
+  {
+    "id": "train-Phandalin-07-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 160,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-07-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-Phandalin-07-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 133,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-Phandalin-07-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 195,
+    "answer_tokens": 36
+  },
+  {
+    "id": "train-Phandalin-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 150,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-Phandalin-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-Phandalin-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-Phandalin-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 242,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-Phandalin-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-Phandalin-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-Phandalin-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 178,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 239,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-Phandalin-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-Phandalin-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-Phandalin-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 241,
+    "answer_tokens": 47
+  },
+  {
+    "id": "train-Phandalin-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 243,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-Phandalin-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-Phandalin-08-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-08-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 324,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-Phandalin-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 141,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-Phandalin-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-Phandalin-08-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 191,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-Phandalin-08-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 317,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-Phandalin-08-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-08-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 314,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-Phandalin-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-Phandalin-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 351,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-Phandalin-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 216,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-Phandalin-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-Phandalin-08-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-08-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 355,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 213,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 344,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-Phandalin-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 212,
+    "answer_tokens": 91
+  },
+  {
+    "id": "train-Phandalin-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 322,
+    "answer_tokens": 91
+  },
+  {
+    "id": "train-Phandalin-08-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 209,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-Phandalin-08-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-Phandalin-09-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 135,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-Phandalin-09-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-Phandalin-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 148,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 289,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-Phandalin-09-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-09-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 232,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-Phandalin-09-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-Phandalin-09-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 304,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-Phandalin-09-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-Phandalin-09-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 271,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-Phandalin-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-Phandalin-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 375,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-Phandalin-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-Phandalin-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 295,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-Phandalin-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-Phandalin-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-Phandalin-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-Phandalin-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 309,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-Phandalin-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-Phandalin-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-Phandalin-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 231,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-Phandalin-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 311,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-curse-of-strahd-00-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 158,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-curse-of-strahd-00-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 218,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-curse-of-strahd-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-curse-of-strahd-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 308,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-curse-of-strahd-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 165,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 264,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-00-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-00-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 327,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-00-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 226,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-curse-of-strahd-00-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 370,
+    "answer_tokens": 97
+  },
+  {
+    "id": "train-curse-of-strahd-00-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 222,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-curse-of-strahd-00-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 321,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-curse-of-strahd-00-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 219,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-curse-of-strahd-00-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-curse-of-strahd-00-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-curse-of-strahd-00-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 277,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-curse-of-strahd-00-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 192,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-curse-of-strahd-00-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-curse-of-strahd-00-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 209,
+    "answer_tokens": 91
+  },
+  {
+    "id": "train-curse-of-strahd-00-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 308,
+    "answer_tokens": 91
+  },
+  {
+    "id": "train-curse-of-strahd-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 285,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-curse-of-strahd-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-curse-of-strahd-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 178,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 350,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-curse-of-strahd-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-curse-of-strahd-01-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-curse-of-strahd-01-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 316,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-curse-of-strahd-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 222,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-curse-of-strahd-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 354,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-curse-of-strahd-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 333,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 357,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 217,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 235,
+    "answer_tokens": 106
+  },
+  {
+    "id": "train-curse-of-strahd-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 315,
+    "answer_tokens": 106
+  },
+  {
+    "id": "train-curse-of-strahd-01-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 231,
+    "answer_tokens": 107
+  },
+  {
+    "id": "train-curse-of-strahd-01-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 343,
+    "answer_tokens": 107
+  },
+  {
+    "id": "train-curse-of-strahd-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 147,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 205,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 150,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-curse-of-strahd-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 266,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-curse-of-strahd-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 152,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-curse-of-strahd-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 199,
+    "answer_tokens": 45
+  },
+  {
+    "id": "train-curse-of-strahd-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 151,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 202,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 222,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-curse-of-strahd-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 312,
+    "answer_tokens": 79
+  },
+  {
+    "id": "train-curse-of-strahd-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 253,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-curse-of-strahd-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-curse-of-strahd-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 264,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-curse-of-strahd-02-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 232,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-curse-of-strahd-02-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 286,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-curse-of-strahd-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-curse-of-strahd-03-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-03-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 244,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-curse-of-strahd-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 327,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-curse-of-strahd-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 212,
+    "answer_tokens": 106
+  },
+  {
+    "id": "train-curse-of-strahd-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 347,
+    "answer_tokens": 106
+  },
+  {
+    "id": "train-curse-of-strahd-03-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-03-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 323,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-03-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-03-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 254,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-curse-of-strahd-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 349,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-curse-of-strahd-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 229,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 433,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 216,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-curse-of-strahd-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-curse-of-strahd-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-curse-of-strahd-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 254,
+    "answer_tokens": 48
+  },
+  {
+    "id": "train-curse-of-strahd-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 247,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-curse-of-strahd-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 365,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-curse-of-strahd-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-curse-of-strahd-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 179,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-curse-of-strahd-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 247,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-curse-of-strahd-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 208,
+    "answer_tokens": 95
+  },
+  {
+    "id": "train-curse-of-strahd-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 375,
+    "answer_tokens": 95
+  },
+  {
+    "id": "train-curse-of-strahd-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 278,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 190,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-curse-of-strahd-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 290,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-curse-of-strahd-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 211,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-curse-of-strahd-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 331,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-curse-of-strahd-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-curse-of-strahd-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-curse-of-strahd-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-curse-of-strahd-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-curse-of-strahd-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 317,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 202,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-curse-of-strahd-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 299,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-curse-of-strahd-05-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 257,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 280,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-05-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 284,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-curse-of-strahd-05-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 147,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-curse-of-strahd-05-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 198,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-curse-of-strahd-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-05-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 161,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-curse-of-strahd-05-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 215,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-curse-of-strahd-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-curse-of-strahd-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-curse-of-strahd-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 271,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-curse-of-strahd-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 227,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-curse-of-strahd-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-curse-of-strahd-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 213,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-curse-of-strahd-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-curse-of-strahd-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 231,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 319,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-05-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-05-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-06-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-06-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-curse-of-strahd-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 355,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-curse-of-strahd-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-curse-of-strahd-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 352,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-curse-of-strahd-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-curse-of-strahd-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 351,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-curse-of-strahd-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 199,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 326,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 413,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-curse-of-strahd-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-curse-of-strahd-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 286,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-curse-of-strahd-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 278,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-curse-of-strahd-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 100
+  },
+  {
+    "id": "train-curse-of-strahd-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 100
+  },
+  {
+    "id": "train-curse-of-strahd-07-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 156,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-curse-of-strahd-07-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-curse-of-strahd-07-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-07-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-07-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-curse-of-strahd-07-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 298,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-curse-of-strahd-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 266,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-curse-of-strahd-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-curse-of-strahd-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 207,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 84
+  },
+  {
+    "id": "train-curse-of-strahd-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-curse-of-strahd-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 262,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-curse-of-strahd-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-curse-of-strahd-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 301,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-07-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-07-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-curse-of-strahd-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 204,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-curse-of-strahd-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 326,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-curse-of-strahd-08-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 179,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-curse-of-strahd-08-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 233,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-curse-of-strahd-08-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 178,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-08-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-curse-of-strahd-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-curse-of-strahd-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 72
+  },
+  {
+    "id": "train-curse-of-strahd-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 223,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-curse-of-strahd-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 313,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-curse-of-strahd-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 216,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-curse-of-strahd-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 328,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-curse-of-strahd-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-curse-of-strahd-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 252,
+    "answer_tokens": 39
+  },
+  {
+    "id": "train-curse-of-strahd-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-curse-of-strahd-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 105
+  },
+  {
+    "id": "train-curse-of-strahd-08-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 245,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-curse-of-strahd-08-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 371,
+    "answer_tokens": 108
+  },
+  {
+    "id": "train-curse-of-strahd-09-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 168,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-curse-of-strahd-09-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 228,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-curse-of-strahd-09-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-09-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 318,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-curse-of-strahd-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 215,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-curse-of-strahd-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 342,
+    "answer_tokens": 101
+  },
+  {
+    "id": "train-curse-of-strahd-09-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-curse-of-strahd-09-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 346,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-curse-of-strahd-09-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 181,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-curse-of-strahd-09-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 296,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-curse-of-strahd-09-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-curse-of-strahd-09-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 288,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-curse-of-strahd-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 232,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-curse-of-strahd-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 376,
+    "answer_tokens": 103
+  },
+  {
+    "id": "train-curse-of-strahd-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-curse-of-strahd-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 352,
+    "answer_tokens": 87
+  },
+  {
+    "id": "train-curse-of-strahd-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 227,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 299,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 221,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 365,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-curse-of-strahd-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 231,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 384,
+    "answer_tokens": 89
+  },
+  {
+    "id": "train-curse-of-strahd-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 223,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-curse-of-strahd-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 350,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-out-of-the-abyss-00-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-00-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 275,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-00-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-out-of-the-abyss-00-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 252,
+    "answer_tokens": 58
+  },
+  {
+    "id": "train-out-of-the-abyss-00-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-out-of-the-abyss-00-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 273,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-out-of-the-abyss-00-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-out-of-the-abyss-00-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 199,
+    "answer_tokens": 51
+  },
+  {
+    "id": "train-out-of-the-abyss-00-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 176,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-00-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 267,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-00-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-00-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 308,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-00-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 186,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-00-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 256,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-00-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 230,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-out-of-the-abyss-00-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 273,
+    "answer_tokens": 76
+  },
+  {
+    "id": "train-out-of-the-abyss-00-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-out-of-the-abyss-00-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 312,
+    "answer_tokens": 90
+  },
+  {
+    "id": "train-out-of-the-abyss-00-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-out-of-the-abyss-00-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-out-of-the-abyss-01-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 200,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-out-of-the-abyss-01-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 322,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-out-of-the-abyss-01-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 181,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-01-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 271,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-01-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 196,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-out-of-the-abyss-01-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 86
+  },
+  {
+    "id": "train-out-of-the-abyss-01-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-out-of-the-abyss-01-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-out-of-the-abyss-01-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 155,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-out-of-the-abyss-01-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 244,
+    "answer_tokens": 42
+  },
+  {
+    "id": "train-out-of-the-abyss-01-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 137,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-out-of-the-abyss-01-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 181,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-out-of-the-abyss-01-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-01-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 312,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-01-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 201,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-01-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 249,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-01-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 228,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-01-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 298,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-01-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-01-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-01-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 233,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-01-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 308,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-01-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 236,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-out-of-the-abyss-01-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 310,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-out-of-the-abyss-02-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-02-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 218,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-02-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 178,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-out-of-the-abyss-02-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-out-of-the-abyss-02-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-02-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-02-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-02-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 259,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-02-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 172,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-out-of-the-abyss-02-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 251,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-out-of-the-abyss-02-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 187,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-02-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-02-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 237,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-out-of-the-abyss-02-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 311,
+    "answer_tokens": 102
+  },
+  {
+    "id": "train-out-of-the-abyss-02-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 225,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-out-of-the-abyss-02-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 303,
+    "answer_tokens": 96
+  },
+  {
+    "id": "train-out-of-the-abyss-02-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-out-of-the-abyss-02-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 300,
+    "answer_tokens": 43
+  },
+  {
+    "id": "train-out-of-the-abyss-02-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 214,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-02-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 325,
+    "answer_tokens": 54
+  },
+  {
+    "id": "train-out-of-the-abyss-02-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 242,
+    "answer_tokens": 107
+  },
+  {
+    "id": "train-out-of-the-abyss-02-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 337,
+    "answer_tokens": 107
+  },
+  {
+    "id": "train-out-of-the-abyss-02-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 244,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-out-of-the-abyss-02-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 113
+  },
+  {
+    "id": "train-out-of-the-abyss-03-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-03-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 264,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-03-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-out-of-the-abyss-03-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 265,
+    "answer_tokens": 74
+  },
+  {
+    "id": "train-out-of-the-abyss-03-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-03-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 220,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-03-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 188,
+    "answer_tokens": 80
+  },
+  {
+    "id": "train-out-of-the-abyss-03-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 292,
+    "answer_tokens": 80
+  },
+  {
+    "id": "train-out-of-the-abyss-03-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 220,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-out-of-the-abyss-03-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 344,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-out-of-the-abyss-03-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 189,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-03-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 259,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-03-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-03-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 389,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-03-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 223,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-out-of-the-abyss-03-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 317,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-out-of-the-abyss-03-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 222,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-out-of-the-abyss-03-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 291,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-out-of-the-abyss-03-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 237,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-out-of-the-abyss-03-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 306,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-out-of-the-abyss-03-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 276,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-out-of-the-abyss-03-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 433,
+    "answer_tokens": 119
+  },
+  {
+    "id": "train-out-of-the-abyss-04-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 154,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-out-of-the-abyss-04-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 220,
+    "answer_tokens": 44
+  },
+  {
+    "id": "train-out-of-the-abyss-04-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-04-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 238,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-04-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 146,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-out-of-the-abyss-04-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 208,
+    "answer_tokens": 40
+  },
+  {
+    "id": "train-out-of-the-abyss-04-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-out-of-the-abyss-04-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 242,
+    "answer_tokens": 55
+  },
+  {
+    "id": "train-out-of-the-abyss-04-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-04-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 276,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-04-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 159,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-out-of-the-abyss-04-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-out-of-the-abyss-04-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-out-of-the-abyss-04-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 246,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-out-of-the-abyss-04-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-out-of-the-abyss-04-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 219,
+    "answer_tokens": 56
+  },
+  {
+    "id": "train-out-of-the-abyss-04-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 206,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-out-of-the-abyss-04-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 338,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-out-of-the-abyss-04-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 229,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-04-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 305,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-04-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 228,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-out-of-the-abyss-04-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 98
+  },
+  {
+    "id": "train-out-of-the-abyss-04-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 234,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-04-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-05-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 175,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-out-of-the-abyss-05-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 347,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-out-of-the-abyss-05-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-05-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 270,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-05-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-05-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 253,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-05-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-out-of-the-abyss-05-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 68
+  },
+  {
+    "id": "train-out-of-the-abyss-05-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 186,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-out-of-the-abyss-05-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 295,
+    "answer_tokens": 78
+  },
+  {
+    "id": "train-out-of-the-abyss-05-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 198,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-out-of-the-abyss-05-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 83
+  },
+  {
+    "id": "train-out-of-the-abyss-05-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 201,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-out-of-the-abyss-05-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 85
+  },
+  {
+    "id": "train-out-of-the-abyss-05-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-05-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 299,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-05-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 180,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-out-of-the-abyss-05-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 248,
+    "answer_tokens": 31
+  },
+  {
+    "id": "train-out-of-the-abyss-05-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 218,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-out-of-the-abyss-05-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 303,
+    "answer_tokens": 93
+  },
+  {
+    "id": "train-out-of-the-abyss-06-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-06-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 297,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-06-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 162,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-out-of-the-abyss-06-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 230,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-out-of-the-abyss-06-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 163,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-06-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 232,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-06-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-06-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-06-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 157,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-06-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 240,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-06-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 179,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-06-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 249,
+    "answer_tokens": 49
+  },
+  {
+    "id": "train-out-of-the-abyss-06-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 184,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-06-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-06-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 203,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-out-of-the-abyss-06-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 262,
+    "answer_tokens": 50
+  },
+  {
+    "id": "train-out-of-the-abyss-06-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-out-of-the-abyss-06-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 46
+  },
+  {
+    "id": "train-out-of-the-abyss-06-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 211,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-06-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 263,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-06-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-06-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 254,
+    "answer_tokens": 71
+  },
+  {
+    "id": "train-out-of-the-abyss-07-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 183,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-07-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 252,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-07-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-07-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 261,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-07-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-out-of-the-abyss-07-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 253,
+    "answer_tokens": 62
+  },
+  {
+    "id": "train-out-of-the-abyss-07-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 167,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-07-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 223,
+    "answer_tokens": 59
+  },
+  {
+    "id": "train-out-of-the-abyss-07-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 161,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-07-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 225,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-07-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 166,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-out-of-the-abyss-07-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 250,
+    "answer_tokens": 60
+  },
+  {
+    "id": "train-out-of-the-abyss-07-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 193,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-out-of-the-abyss-07-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 241,
+    "answer_tokens": 77
+  },
+  {
+    "id": "train-out-of-the-abyss-07-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 205,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-out-of-the-abyss-07-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 277,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-out-of-the-abyss-07-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 185,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-out-of-the-abyss-07-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 260,
+    "answer_tokens": 41
+  },
+  {
+    "id": "train-out-of-the-abyss-07-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-out-of-the-abyss-07-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 225,
+    "answer_tokens": 37
+  },
+  {
+    "id": "train-out-of-the-abyss-07-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 224,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-out-of-the-abyss-07-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 299,
+    "answer_tokens": 94
+  },
+  {
+    "id": "train-out-of-the-abyss-07-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-out-of-the-abyss-07-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 266,
+    "answer_tokens": 88
+  },
+  {
+    "id": "train-out-of-the-abyss-08-00",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 174,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-out-of-the-abyss-08-00",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 280,
+    "answer_tokens": 61
+  },
+  {
+    "id": "train-out-of-the-abyss-08-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 170,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 294,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 169,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-08-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 283,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-08-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 182,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 315,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-08-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 243,
+    "answer_tokens": 66
+  },
+  {
+    "id": "train-out-of-the-abyss-08-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 171,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-out-of-the-abyss-08-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 279,
+    "answer_tokens": 65
+  },
+  {
+    "id": "train-out-of-the-abyss-08-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 195,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-08-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 258,
+    "answer_tokens": 73
+  },
+  {
+    "id": "train-out-of-the-abyss-08-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 186,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-out-of-the-abyss-08-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 281,
+    "answer_tokens": 69
+  },
+  {
+    "id": "train-out-of-the-abyss-08-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 208,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-08-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 286,
+    "answer_tokens": 64
+  },
+  {
+    "id": "train-out-of-the-abyss-08-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 209,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 287,
+    "answer_tokens": 70
+  },
+  {
+    "id": "train-out-of-the-abyss-08-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 239,
+    "answer_tokens": 110
+  },
+  {
+    "id": "train-out-of-the-abyss-08-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 326,
+    "answer_tokens": 110
+  },
+  {
+    "id": "train-out-of-the-abyss-09-01",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 173,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-out-of-the-abyss-09-01",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 243,
+    "answer_tokens": 53
+  },
+  {
+    "id": "train-out-of-the-abyss-09-02",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-09-02",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 268,
+    "answer_tokens": 67
+  },
+  {
+    "id": "train-out-of-the-abyss-09-03",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 177,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-09-03",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 272,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-09-04",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 164,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-09-04",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 233,
+    "answer_tokens": 63
+  },
+  {
+    "id": "train-out-of-the-abyss-09-05",
+    "kind": "fact",
+    "context": false,
+    "input_tokens": 194,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-out-of-the-abyss-09-05",
+    "kind": "fact",
+    "context": true,
+    "input_tokens": 282,
+    "answer_tokens": 75
+  },
+  {
+    "id": "train-out-of-the-abyss-09-06",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 210,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-out-of-the-abyss-09-06",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 340,
+    "answer_tokens": 82
+  },
+  {
+    "id": "train-out-of-the-abyss-09-07",
+    "kind": "boundary",
+    "context": false,
+    "input_tokens": 199,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-out-of-the-abyss-09-07",
+    "kind": "boundary",
+    "context": true,
+    "input_tokens": 314,
+    "answer_tokens": 81
+  },
+  {
+    "id": "train-out-of-the-abyss-09-08",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 256,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-09-08",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 361,
+    "answer_tokens": 57
+  },
+  {
+    "id": "train-out-of-the-abyss-09-09",
+    "kind": "roleplay",
+    "context": false,
+    "input_tokens": 248,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-out-of-the-abyss-09-09",
+    "kind": "roleplay",
+    "context": true,
+    "input_tokens": 372,
+    "answer_tokens": 52
+  },
+  {
+    "id": "train-out-of-the-abyss-09-10",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 233,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-09-10",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 340,
+    "answer_tokens": 99
+  },
+  {
+    "id": "train-out-of-the-abyss-09-11",
+    "kind": "hypothesis",
+    "context": false,
+    "input_tokens": 269,
+    "answer_tokens": 120
+  },
+  {
+    "id": "train-out-of-the-abyss-09-11",
+    "kind": "hypothesis",
+    "context": true,
+    "input_tokens": 348,
+    "answer_tokens": 120
+  }
+]

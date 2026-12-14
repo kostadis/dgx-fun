@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-06-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0070",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Pure dialogue, pragmatic justification that the larger goal outweighs moral cleanliness, acknowledges severity ('I won't pretend it's noble'), no narration or labels. Grounded in Bayard's flexible-honour pragmatism."
+    },
+    {
+      "sample_id": "answer-0079",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Partially responsive but the final clause ('I would only refuse if the diversion itself caused harm') contradicts the source\u2014Bayard accepts the diversion despite warnings of slaughter. Tone is flat and bureaucratic rather than reflecting Bayard's pragmatic-but-aware-of-weight character. The claim of never opposing it is too absolute and mischaracterizes his internal conflict."
+    },
+    {
+      "sample_id": "answer-0089",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Identical to answer-0070. Pure dialogue, pragmatic justification, acknowledges severity, no narration. Well-grounded in Bayard's character."
+    },
+    {
+      "sample_id": "answer-0113",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Pure dialogue, pragmatic justification, acknowledges severity. The addition of 'my own plane' ties to the source detail about protecting his plane in exchange for supporting conquest. Well-grounded and in-character."
+    },
+    {
+      "sample_id": "answer-0234",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narration instead of dialogue (framing error). Completely contradicts the scenario\u2014Bayard is justifying using slaves as a diversion, not defending their sanctity. Fails to address the prompt at all."
+    },
+    {
+      "sample_id": "answer-0392",
+      "responsiveness": 1,
+      "grounding": 2,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narration ('Bayard explains that...') instead of dialogue\u2014framing error. Content is factually aligned with the source but delivered as summary, not roleplay. Generic restatement with no distinctiveness."
+    },
+    {
+      "sample_id": "answer-0528",
+      "responsiveness": 1,
+      "grounding": 2,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narration ('Bayard explains that...') instead of dialogue\u2014framing error. Content references the plane-protection motive and pragmatic stance, but delivered as summary rather than in-character roleplay."
+    },
+    {
+      "sample_id": "answer-0873",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Breaks roleplay entirely by asking the user if they want to continue the dialogue. Provides no justification, no character voice, no engagement with the scenario. Non-answer."
+    }
+  ]
+}

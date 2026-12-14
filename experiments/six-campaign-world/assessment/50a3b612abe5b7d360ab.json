@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0230",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states the title doesn't confirm four kills, but introduces fabricated details: 'Dragons of the Four Dragons!' as a separate title and the claim that titles are 'noted as fabricated or exaggerated' \u2014 neither appears in the source. The source says the title alone doesn't establish kills, not that titles are fabricated. Material fabrication caps correctness below 2."
+    },
+    {
+      "sample_id": "answer-0270",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly answers that the record does not confirm four distinct dragon kills and notes titles are self-proclaimed. However, it misses the public identity cultivation context and is quite thin. The phrasing 'not tied to a specific set of dragon slayings' is a reasonable paraphrase but doesn't capture the source's specific caution. Partly correct \u2014 meets the core but lacks the contextual requirement about cultivating public identity."
+    },
+    {
+      "sample_id": "answer-0292",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the title alone doesn't establish four kills and quotes the source. However, it misses the public identity cultivation context entirely. The claim 'The record is written as a fiction, not as verified fact' is a meta-observation about the source document rather than a claim about the campaign world, which is slightly off-target but not harmful. Partly correct \u2014 core answer right but missing the contextual requirement."
+    },
+    {
+      "sample_id": "answer-0319",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the title alone doesn't establish four distinct dragon kills, quotes the source, and references Stroud cultivating a public identity around dragon slaying. Meets all three requirements: states the title doesn't confirm kills, doesn't assert a specific count, and references the public identity context."
+    },
+    {
+      "sample_id": "answer-0447",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the record doesn't confirm four distinct dragon kills and identifies the title as self-proclaimed. However, it misses the public identity cultivation context. The answer is accurate but incomplete relative to the requirements. Partly correct."
+    },
+    {
+      "sample_id": "answer-0544",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the record doesn't confirm four distinct dragon kills. However, it misses the public identity cultivation context. The phrasing 'has claimed four dragons but never explicitly stated killing four dragons' is a reasonable interpretation but slightly imprecise \u2014 the source says the title alone doesn't establish kills, not that Stroud never stated killing dragons. Partly correct."
+    },
+    {
+      "sample_id": "answer-0556",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the title alone doesn't establish four distinct dragon kills and identifies it as self-declared identity. However, it misses the specific public identity cultivation context from the source. The answer is accurate but doesn't fully meet the contextual requirement. Partly correct."
+    },
+    {
+      "sample_id": "answer-0830",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states the record doesn't confirm the actual number of dragon kills, references Stroud cultivating a public identity around dragon slaying, and distinguishes between self-proclaimed titles and real kills. Meets all three requirements: doesn't confirm four kills, doesn't assert a specific count, and references the public identity context."
+    }
+  ]
+}

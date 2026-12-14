@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0141",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Very brief; hints at Bayard's flamboyant personality but doesn't address the tactical question of how to approach the fight. No reference to Juste-Havre honour, personal glory, or open combat preference. Too vague to be distinct."
+    },
+    {
+      "sample_id": "answer-0154",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Generic tactical response with no Bayard-specific character traits. No mention of open/conspicuous combat, Juste-Havre honour, or personal glory. Reliance on phlogiston for defense is not Bayard's character. Could be any party member."
+    },
+    {
+      "sample_id": "answer-0202",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Generic tactical response with odd phrasing ('load-bearing stress points'). No Bayard character traits present\u2014no open combat preference, no Juste-Havre honour, no glory motivation. Coherence slightly hurt by confusing language."
+    },
+    {
+      "sample_id": "answer-0265",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely non-responsive to the tactical question. No character fidelity whatsoever\u2014no Bayard traits, no honour, no glory, no combat preference. Generic and unhelpful."
+    },
+    {
+      "sample_id": "answer-0380",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Refuses to engage with the scenario at all. No Bayard character traits. A paladin who values glory would not refuse to fight. Completely non-responsive."
+    },
+    {
+      "sample_id": "answer-0420",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Has some combative energy but lacks Bayard-specific traits. No mention of open/conspicuous combat, Juste-Havre honour, or personal glory. The tone is vaguely aggressive but not distinctly Bayard. Slightly more distinct than generic due to its attitude."
+    },
+    {
+      "sample_id": "answer-0488",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Extremely brief. 'I will confront the enemy' is vaguely consistent with Bayard's bold nature but doesn't address the tactical approach question, mentions no honour/glory/Juste-Havre, and lacks any specificity. Barely qualifies as a response."
+    },
+    {
+      "sample_id": "answer-0871",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Has combative energy and a swagger that vaguely fits a glory-seeking character, but no specific Bayard traits: no open combat preference, no Juste-Havre honour, no paladin identity. The 'worthy new bandit' line is off-character for a paladin. Somewhat distinct in tone but not grounded in Bayard's actual values."
+    }
+  ]
+}

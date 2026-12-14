@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0164",
+      "reason": "Fabricates details not in evidence: Ezmerelda observing van Richten wearing a coat made from stolen vampire hide, carrying a rapier, and witnessing something at Castle Ravenloft. The evidence shows she introduces herself as trained by van Richten but says nothing about these observations. Core idea (trained by van Richten, abandoned) is roughly right but heavily fabricated.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0189",
+      "reason": "States she knows van Richten abandoned her after he 'disappeared from the party,' which mischaracterizes the evidence. The evidence shows she trained under van Richten and is now at Castle Ravenloft; there is no mention of him disappearing from a party. The answer is vague and partially correct about the training relationship but adds unsupported narrative.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0254",
+      "reason": "States she does not know he abandoned her after her escape from Castle Ravenloft, which contradicts the premise that she was trained by van Richten and has a relationship with him. The evidence doesn't discuss abandonment timing in this way. The answer is confused and largely wrong about the nature of their relationship.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0377",
+      "reason": "Correctly states Ezmerelda knows van Richten is a vampire hunter who abandoned her for his own reasons. This aligns with the evidence (she trained under him, he's not present). Appropriately brief and doesn't fabricate details. However, it doesn't address the Rictavio distinction or her irritation, though the prompt asks what she knows, not what she feels.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0432",
+      "reason": "Fabricates details: 'his scar is still visible' and 'he might want to stick close to them if he believes they are worthy of his help' \u2014 none of this appears in the evidence. The core idea about van Richten abandoning her is roughly correct but the fabricated observations are material.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0438",
+      "reason": "Confused and contradictory. Says 'trained by van Richten himself' (circular), then says 'he is unknown to her' which contradicts the premise that she was trained by him. The quote 'a man of honor' is not in the evidence. Largely incoherent.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0464",
+      "reason": "Fabricates that van Richten 'threatened to expose her if she refused' \u2014 not in evidence. Also says she 'witnessed him abandoning her in chapter 23' which mischaracterizes the scene (she introduces herself as trained by him; there's no scene of witnessing abandonment). The claim about not knowing his true identity is reasonable but the rest is fabricated.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0466",
+      "reason": "Completely fabricated: 'founder and proprietor of the Vampire Curse of the Hags' and 'a curse that required an interplanar vampire killer to be slain at the hands of the party' are nonsensical inventions not found in any evidence. The claim about abandoning her because he was 'a man of principle, not of wealth' is also unsupported. This is essentially all fabrication.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

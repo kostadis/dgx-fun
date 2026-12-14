@@ -1,0 +1,110 @@
+{
+  "case": "cross-04",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0226",
+      "reason": "Invents fabricated organizations ('Elders of the Obsidian Flame', 'Skyward Keepers'), fabricated lore ('Vizhraen'), and attributes motivations (fear of magic fading, city as living entity) that contradict both characters' documented motives. Vizeran's core concern is coupled demonic/clerical systems and coordinated collapse, not preserving fading magic. Iymrith's core motivation is hybridization experiments and refusing to spend her own hoard, not viewing cities as living entities. Does not address the prompt's actual question about objections to a preservation proposal.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0238",
+      "reason": "Vizeran's objection is framed around 'practicality' and 'infrastructure' rather than his documented doctrine of coupled systems (demonic contagion + clerical tyranny) requiring coordinated collapse. The claim he 'sees himself as disposable' is unsupported. Iymrith is not addressed at all. The prompt asks for separate assessments of objections; only a vague, incorrect Vizeran assessment is given.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0252",
+      "reason": "Presents a collaborative proposal between Vizeran and Iymrith, which the prompt explicitly forbids ('Do not assert that they have ever met'). Invents a city called 'Aetheris' and a 'Mystic Nexus' facility. Vizeran's doctrine is partially referenced (collapse of both systems) but misapplied to a collaborative context. Iymrith's hybridization is mentioned but in a fabricated joint venture. The prompt asks for separate assessments of objections, not a joint project.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0514",
+      "reason": "Invents 'containment doctrine' and 'integration doctrine' which are not documented. Vizeran's actual doctrine concerns coupled systems (demonic + clerical) requiring coordinated collapse, not 'containment.' Iymrith's actual motivation is hybridization experiments and refusing to spend her hoard, not an 'integration doctrine.' The framing as a 'new possibility' is somewhat hypothetical but the fabricated doctrines are presented as character-defining. Does not address objections to a preservation proposal as asked.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0571",
+      "reason": "Vizeran's objection about 'independent research permits' and 'innocents' does not match his documented doctrine of coupled systems requiring coordinated collapse. Iymrith is partially correct in noting her scientific agenda and treating the city as a laboratory, but the claim she 'might be willing to invest' contradicts her documented refusal to spend her own hoard. 'Divine power' is not part of her documented motivations (hybridization experiments are). Framed hypothetically.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0587",
+      "reason": "Vizeran is described as valuing 'secrecy and profit'\u2014neither is part of his documented motivations (coupled systems, coordinated collapse, anti-recurrence). Iymrith is described as valuing 'visibility and prestige'\u2014her documented motivation is hybridization experiments and refusing to spend her own hoard. 'Privacy and commercial risk' for Vizeran is entirely fabricated. Neither character's actual motives are represented.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0752",
+      "reason": "Iymrith is called 'a demon'\u2014she is a dragon (specifically a storm giant/dragon hybrid context). Her documented motivation is hybridization experiments, not 'planned resurrection and magical restoration.' Vizeran's objection about 'privacy and property' does not match his documented doctrine of coupled systems. Both characters' motivations are fundamentally wrong.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0754",
+      "reason": "Invents motivations for both characters that are not documented. Vizeran is described as concerned with 'ideological struggle over what constitutes true history'\u2014his actual doctrine concerns coupled demonic/clerical systems. Iymrith is described as wanting to 'validate her own role'\u2014her actual motivation is hybridization experiments and refusing to spend her hoard. The 'historical concealment vs. historical evidence' framing is entirely fabricated. Does not address objections to a preservation proposal.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

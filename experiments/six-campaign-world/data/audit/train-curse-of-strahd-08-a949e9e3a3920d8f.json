@@ -1,0 +1,49 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-08-01",
+      "accept": true,
+      "reason": "Answer correctly references van Richten's lone-wolf stance ('I do not work with other men') and his advice to focus on Strahd rather than the hags, both of which are supported by the evidence ('Insists on working alone and prioritizes Strahd over other threats'). The chapter 37 tavern scene evidence confirms the hag-refusal and Strahd-prioritization. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-08-02",
+      "accept": true,
+      "reason": "All three key claims\u2014handing over the Sunsword at the carnival wagon, the Sunsword being reclaimable if the party fails, and the declaration 'The Baron will have his revenge for my son!'\u2014are directly stated in the evidence. The answer accurately reflects the source without invention."
+    },
+    {
+      "id": "train-curse-of-strahd-08-03",
+      "accept": true,
+      "reason": "The answer correctly attributes both quotes to Ezmerelda speaking to Rictavio, accurately reflects her defense of Gaxim against van Richten's behavior, and does not misattribute any statement. The evidence directly supports every element of the answer."
+    },
+    {
+      "id": "train-curse-of-strahd-08-06",
+      "accept": true,
+      "reason": "The answer correctly distinguishes GM knowledge from party knowledge, references the source's explicit caution ('it does not establish that the party knew the name'), and does not assert the party recognized Rictavio. The inference that van Richten himself knows both names is reasonable and hedged with 'presumably.'"
+    },
+    {
+      "id": "train-curse-of-strahd-08-07",
+      "accept": true,
+      "reason": "The answer correctly identifies van Richten's stated reasons (vampire hunter, not hag killer; focus on Strahd) and appropriately notes he does not reveal his deeper reasons for abandoning Ezmerelda. The claim about chapter 26 suspicion is not contradicted by the evidence and is framed as a source reference. Requirements are grounded in the excerpt."
+    },
+    {
+      "id": "train-curse-of-strahd-08-08",
+      "accept": false,
+      "reason": "The requirement explicitly forbids revealing 'his son Erasmus,' but the source evidence for this bundle directly quotes van Richten declaring 'The Baron will have his revenge for my son!'\u2014establishing that he does reference his son publicly. The requirement contradicts the evidence and imposes an unsupported restriction on the character's known dialogue."
+    },
+    {
+      "id": "train-curse-of-strahd-08-09",
+      "accept": true,
+      "reason": "The dialogue reflects van Richten's established lone-wolf stance and his reasoning about protecting others from danger, which is grounded in the evidence ('His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda'). The answer avoids fabricating specific shared-history events and stays within the character's plausible knowledge."
+    },
+    {
+      "id": "train-curse-of-strahd-08-10",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical, grounded in van Richten's established pattern of refusal across chapters 14\u201337, and does not assert a definitive outcome. The reasoning about his consistent lone-wolf behavior and the late emergence of his nuanced explanation is supported by the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-08-11",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical, references the established threat the hags pose to children (supported by the evidence about families selling children and the orphanage dynamics), and does not assert a definitive outcome. The plausible consequence of continued harm to children is grounded in the source material."
+    }
+  ]
+}
