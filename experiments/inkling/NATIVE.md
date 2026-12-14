@@ -74,7 +74,8 @@ agent format workaround. Use a fresh output directory for every test. The
 The retained Docker container is `inkling2mini`, checkpoint revision
 `b85c3cfa615fc413cc9af3379f491b963f3b586a`, image
 `sha256:f95362fc89f98d28a429d7047caa9090ccab881e1c4ffd0385f643627211c6de`.
-Automatic fitting uses `--max-model-len auto --kv-cache-memory-bytes 13958643712
+As of 2026-11-25 the container runs `--max-num-seqs 8` (was 1; seqs=1 copy
+retained stopped as `inkling2mini-seqs1-20261125`). Automatic fitting uses `--max-model-len auto --kv-cache-memory-bytes 13958643712
 --kv-cache-dtype fp8`. The explicit KV budget also disables the default extensible
 allocator in this image. The memory guard **`inkling-native-context-memory`**
 stops only Inkling if host available memory drops below 12 GiB. Context receipts

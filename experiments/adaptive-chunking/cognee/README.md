@@ -145,6 +145,32 @@ and source errors in both answers. The native request controls use `bad_words`
 and the experiment uses `cache_salt` to isolate prefix caches; neither changes
 the reader runner's defaults. DSpark was restored afterward and Clef stayed up.
 
+The [selected 411K FP8 native replay](../../inkling/fp8-cognee/RESULTS.md)
+then completed all 48 identical factual requests except for cache salts at
+**6.03/8.41 s p50/p95**, **300.32 s summed query time** and **44/47 complete
+and fully grounded**. Its six-search agent took **180.03 s**, recovered the
+actual mine-profit/Nundro return hook and Chapter 5 opening, and retained a
+belief-attribution error. It reused the same index, embeddings and policy;
+the native server and Clef remained running throughout. Cache precision,
+allocation and context size all differ from the historical native BF16 setup.
+
+The [182K BF16 follow-up](../../inkling/bf16-cognee/RESULTS.md) then measured
+**6.10/8.71 s**, **301.10 s** summed queries and **44/47 complete, 43/47
+grounded**. All 48 texts/contexts and the 170.57 s agent's full trace matched
+the prior 64K BF16 off run except for cache salts. A separate 181,116-token
+BF16 extraction passed. The selected FP8 service was restored and Clef stayed
+unchanged. The two larger fixed-cache configurations have similar factual
+timing in these single runs.
+
+The [stock-index Inkling comparison](../../inkling/stock-cognee/RESULTS.md)
+then held the selected 411K FP8 serving configuration and test controls fixed.
+Stock measured **10.87/14.72 s**, **514.61 s** over 48 questions and **46/47
+complete, 44/47 fully grounded**, versus adaptive's 6.03/8.41 s, 300.32 s and
+44/47 in both measures. Stock supplied 4.12× as many input tokens. Its
+six-search agent took **263.71 s**, recovered the exact handoff earlier and
+avoided the adaptive agent's mistaken belief attribution, with minor wording
+caveats. No ingestion or service restart was performed.
+
 ## Factual questions with a different reader model
 
 `questions.py` replays the original 48 frozen factual questions against an
