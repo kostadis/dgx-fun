@@ -1,0 +1,190 @@
+{
+  "assembled_utc": "2026-12-03",
+  "sources": [
+    {
+      "path": "clef/eval/README.md",
+      "bytes": 26579,
+      "sha256": "9485929cdeae9edf414394552c14b7da9b372828817f4027ad5de0219a232ddb"
+    },
+    {
+      "path": "clef-spelling-review-experiment.md",
+      "bytes": 7240,
+      "sha256": "30b282b41f915bd82217f092a408f77e2cadb3c31d47b4a43209faa9139d3f3b"
+    },
+    {
+      "path": "clef/eval/gemini-v1-scores.json",
+      "bytes": 12874,
+      "sha256": "b62db48e93430754e2f7a2c379a52ae71285ac48ba34cbe087735ad2a5834b39"
+    },
+    {
+      "path": "clef/eval/gemini-v1-run.json",
+      "bytes": 3541,
+      "sha256": "85780d0100c43e4dadef3be40e18230d202bfcbebc18f19fa1f53274e4e6863d"
+    },
+    {
+      "path": "clef/eval/gemini-retrieval-v1-scores.json",
+      "bytes": 6054,
+      "sha256": "67909939883010dd754b38cc44b940f0930e63ad590a47a52d626ea19523945c"
+    },
+    {
+      "path": "clef/eval/gemini-card-input-ablation-v1.json",
+      "bytes": 5015,
+      "sha256": "44f784c7068e64f8a24aace2d53185f2672d2da024372d3142b606267c4f87d5"
+    },
+    {
+      "path": "clef/eval/clef-card-filter-v1-comparison.json",
+      "bytes": 7373,
+      "sha256": "ef87fcf7803a03f6f9b232ce586dbd0d2b8032856cf0c4583d8c512879d7f59f"
+    },
+    {
+      "path": "clef/eval/clef-readout-training-v1.json",
+      "bytes": 7919,
+      "sha256": "b09dc017b5a815f6b3c46d3757a9b5ebbb9fdba331bcc1f0543f99272bbbd27e"
+    },
+    {
+      "path": "experiments/clef-mem0/README.md",
+      "bytes": 1384,
+      "sha256": "da4bdb234f357caa68ca9f0cf3d0bcb7a2f2aebbbd1d4f49e39fdf89bd37a041"
+    },
+    {
+      "path": "experiments/consistency-mem0/README.md",
+      "bytes": 1209,
+      "sha256": "c2c3aa3ea507bf3406444829c8e659c2b1407591c781aebdd6492019ce196192"
+    },
+    {
+      "path": "experiments/consistency-mem0/FULL-REPLAY.md",
+      "bytes": 3911,
+      "sha256": "8a5206fe4fca09368a94cc6788136dd2917786fecd30aed580dc03418b871cc7"
+    },
+    {
+      "path": "experiments/consistency-mem0/ten-session-counts.json",
+      "bytes": 1656,
+      "sha256": "2665e3b520faf40e5d61bfedb011292fb3226e7290d189ab1c0f037333bdaa8d"
+    },
+    {
+      "path": "experiments/consistency-mem0/MORE-OPTIONS.md",
+      "bytes": 2113,
+      "sha256": "9463d8528b9f4c468fb7b568938e85086adf16f67c47b629341811bc490aa122"
+    },
+    {
+      "path": "experiments/consistency-agentic/README.md",
+      "bytes": 3563,
+      "sha256": "102cfc134f3453fc7261a3fc672c893dbc2e7cf51c398b6f2abae1c2439cb3e1"
+    },
+    {
+      "path": "experiments/consistency-agentic/THREE-MORE.md",
+      "bytes": 3568,
+      "sha256": "e83d4026f40cacc1e3d3e183641bb173040a92f49509bae060fc2a036f8ad31b"
+    },
+    {
+      "path": "experiments/consistency-agentic/EXPLICIT-RULE-DIAGNOSTIC.md",
+      "bytes": 1483,
+      "sha256": "2d0a340bb6f7a25230d54b1a75872aa34cbab9d39d921f1867567e3e9c749ccb"
+    },
+    {
+      "path": "experiments/consistency-explicit/RESULTS.md",
+      "bytes": 7103,
+      "sha256": "e1257921886f1b564b18cfb407cf400722484515ccfe34983d5c1512183af07f"
+    },
+    {
+      "path": "experiments/consistency-precedence/RESULTS.md",
+      "bytes": 8934,
+      "sha256": "9b1e78cbba28932ee18d6a7147ed69407b1113c89328e0861eacc32fc1b453ad"
+    },
+    {
+      "path": "experiments/consistency-two-pass/RESULTS.md",
+      "bytes": 9597,
+      "sha256": "0b55a59a527baa8dffc6f4fe6441c0bb1fa408388b7c88296f25ec0a8a77a6bc"
+    },
+    {
+      "path": "experiments/consistency-sectional/RESULTS.md",
+      "bytes": 7320,
+      "sha256": "d0932238cc82c33f14e89d80eaf4df4376bb629d776a7df6d85b77123fbceaa6"
+    },
+    {
+      "path": "experiments/hall-of-stone/RESULTS.md",
+      "bytes": 4415,
+      "sha256": "9e88aa83aa2e5649643845d7b97075efb953a1b75edccf1647426dadb844e307"
+    },
+    {
+      "path": "experiments/consistency-wording/RESULTS.md",
+      "bytes": 6377,
+      "sha256": "7bfa8d52f194d2f6ed74326fd4f690f975e2d975309e2edfd02b2f659a6ca288"
+    },
+    {
+      "path": "experiments/claim-checklist/RESULTS.md",
+      "bytes": 1501,
+      "sha256": "9f79e56fa0a760a6f773d4e2c0a4af1fc0948b9f011dcb931d494cd4b43cf191"
+    },
+    {
+      "path": "experiments/prescribed-checks/RESULTS.md",
+      "bytes": 1996,
+      "sha256": "216b497159b1640cefdb439db6c9c025ef8aba8bcf714877bd99c200d3da9f0a"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/RESULTS.md",
+      "bytes": 9570,
+      "sha256": "fcee500a30841049e0f91189967e91c7b0ffbc9d0603d6870e7001faaa991da7"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/HIGH-REASONING-RESULTS.md",
+      "bytes": 8136,
+      "sha256": "9f772346711b480f93a3afb21843894905b7e7f83408ab75007c72caa6910bb4"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/PRODUCTION-PARAGRAPH-RESULTS.md",
+      "bytes": 5570,
+      "sha256": "2557c84a8f6b6d9c69eaaa78cca8737a6c45ce16cd9a81629129e9602e824fb2"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/SPARK-PARAGRAPH-RESULTS.md",
+      "bytes": 7714,
+      "sha256": "196a20d8d50a9e20b849991ab005d43427f8ebfc80bd40f7beb436ffab41bc5b"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/MEM0-PARAGRAPH-RESULTS.md",
+      "bytes": 8354,
+      "sha256": "0472c1eb96c76b4a44b0a5d526888783250c2d3ff5864f497332ea2dbe68bffe"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/AGENTIC-MEM0-RESULTS.md",
+      "bytes": 8294,
+      "sha256": "bb73999c8e0d52655993e5cbe65b883986c65de297a1f7052f9312cce9c10282"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/SOL-MEM0-RESULTS.md",
+      "bytes": 5596,
+      "sha256": "6c3f56b2fe9c28d279b593a7291e93c9fc542f5256fb943e6631598598a81342"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/LUNA-MEM0-RESULTS.md",
+      "bytes": 4465,
+      "sha256": "686c701642730b7d01e2f738f180d52810421413fabce33ed08244d0fda774c8"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/SOL-FULL-RESULTS.md",
+      "bytes": 10122,
+      "sha256": "b7b1fc00e0543ca0a1ed864cdd150b937f2f43d6893e4f8235fed872bb2c276d"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/sol-full-scoring.json",
+      "bytes": 5433,
+      "sha256": "205110362554a4cabd70b09fff570fe1d886028e320161c4f5f84f3532c86205"
+    },
+    {
+      "path": "experiments/storm-to-phandalin/sol-full-token-estimate.json",
+      "bytes": 1218,
+      "sha256": "5f51eaefe06886fcf6d0ed224ffe8b66a3387b79d1a01b5a59315a8f08ef2094"
+    },
+    {
+      "path": "docs/papers/campaign-review-memory/evidence/clef-mem0-report.json",
+      "bytes": 3097,
+      "sha256": "58fd0d91720ac5c07dd7760c1cf4a08ccb1472bcca371c7a61425a338ba43d51"
+    }
+  ],
+  "recovered_source": {
+    "original_path": "/tmp/clef-mem0-trial/report.json",
+    "preserved_as": "evidence/clef-mem0-report.json",
+    "note": "Earlier decision-eval archive contained protocol but not aggregate results."
+  }
+}

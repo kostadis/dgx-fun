@@ -1,0 +1,128 @@
+{
+  "protocol": {
+    "mem0_version": "2.2.1",
+    "config": {
+      "vector_store": {
+        "provider": "qdrant",
+        "config": {
+          "collection_name": "clef_decisions",
+          "path": "/tmp/clef-mem0-trial/qdrant",
+          "embedding_model_dims": 1024
+        }
+      },
+      "embedder": {
+        "provider": "ollama",
+        "config": {
+          "model": "qwen3-embedding:0.6b",
+          "ollama_base_url": "http://192.168.56.1:11434",
+          "embedding_dims": 1024
+        }
+      },
+      "llm": {
+        "provider": "ollama",
+        "config": {
+          "model": "unused-infer-false",
+          "ollama_base_url": "http://192.168.56.1:11434"
+        }
+      },
+      "history_db_path": "/tmp/clef-mem0-trial/history.db"
+    },
+    "train_sha": "23d1699a0884024bf46e47895c2a0d651a97b9d22a0a93b7903db27425aa173e",
+    "test_sha": "29d69ea14746dabddf5d8e483c657b5bc942ed6c345d12cb4d452387ac867763",
+    "top_k": 3,
+    "arms": [
+      "baseline",
+      "tfidf",
+      "mem0"
+    ],
+    "question": {
+      "type": "noul",
+      "instructions": "A tool proposed this correction to a D&D session transcript. Will the dungeon master approve it exactly as written, with no change and no need to discuss it?"
+    }
+  },
+  "metrics": {
+    "baseline": {
+      "rows": 306,
+      "concrete_proposals": 255,
+      "concrete_nonapprovals": 4,
+      "concrete_auc": 0.5278884462151394,
+      "concrete_log_loss": 0.32443335827371733,
+      "groups": {
+        "over90": {
+          "cards": 149,
+          "nonapprovals": 2
+        },
+        "80to90": {
+          "cards": 33,
+          "nonapprovals": 1
+        },
+        "regular": {
+          "cards": 124,
+          "nonapprovals": 35
+        }
+      }
+    },
+    "tfidf": {
+      "rows": 306,
+      "concrete_proposals": 255,
+      "concrete_nonapprovals": 4,
+      "concrete_auc": 0.5901394422310757,
+      "concrete_log_loss": 0.23439303608544546,
+      "groups": {
+        "over90": {
+          "cards": 169,
+          "nonapprovals": 2
+        },
+        "80to90": {
+          "cards": 34,
+          "nonapprovals": 1
+        },
+        "regular": {
+          "cards": 103,
+          "nonapprovals": 35
+        }
+      }
+    },
+    "mem0": {
+      "rows": 306,
+      "concrete_proposals": 255,
+      "concrete_nonapprovals": 4,
+      "concrete_auc": 0.4352589641434263,
+      "concrete_log_loss": 0.22528541266647747,
+      "groups": {
+        "over90": {
+          "cards": 162,
+          "nonapprovals": 2
+        },
+        "80to90": {
+          "cards": 50,
+          "nonapprovals": 1
+        },
+        "regular": {
+          "cards": 94,
+          "nonapprovals": 35
+        }
+      }
+    }
+  },
+  "matched_coverage": {
+    "baseline": {
+      "cards": 182,
+      "nonapprovals": 3,
+      "boundary_score": 0.8019,
+      "ties_at_boundary": 1
+    },
+    "tfidf": {
+      "cards": 182,
+      "nonapprovals": 3,
+      "boundary_score": 0.8736,
+      "ties_at_boundary": 1
+    },
+    "mem0": {
+      "cards": 182,
+      "nonapprovals": 3,
+      "boundary_score": 0.8666,
+      "ties_at_boundary": 1
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "host": "spark2",
+  "image": "texlive/texlive:latest",
+  "image_id": "sha256:c77e49313e66471f825b8ddd8e8371690a6e1a52f6db37b557b0a1ad4124e509",
+  "image_digest": "sha256:16c556aeb4095b47245fcd05db47061529e5df8fc8c04d97fb0f049055244526",
+  "compiler": "LuaLaTeX via latexmk",
+  "temporary_build_directory": "/tmp/campaign-paper-nHIDVBqt",
+  "pages": 14,
+  "network": "disabled",
+  "artifact_sha256": {
+    "docs/papers/campaign-review-memory/paper.md": "9453b961e04724ec430662acec55a6c30a2e53458b245ba97c65e3e87b585396",
+    "docs/papers/campaign-review-memory/paper.tex": "6fbb3ce0f723fb47b6aad8b70322b5ef0d26ddae0c5eb38b3245288bdcbef153",
+    "docs/papers/campaign-review-memory/build_latex.py": "4718efd253ac7d5c61a71447e1be5b4ae57481c368e09edce43526e730ab4902",
+    "output/pdf/campaign-review-memory-paper.pdf": "074135a72904c5c4717d70a29f353c38b56d9e65ca46de00ababdb2a539aed78",
+    "docs/papers/campaign-review-memory/evidence/paper.log": "5ecd8201fdddb3bc7bc8e37deaf504d2a716e6aefcffd6644d7af11756b119ed"
+  }
+}
