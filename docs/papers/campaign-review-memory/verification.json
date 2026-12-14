@@ -1,0 +1,13 @@
+{
+  "source_files_hashed": 36,
+  "tables_present_in_pdf": 14,
+  "evidence_index_entries": 24,
+  "decision_memory_counts_checked": true,
+  "pdf_pages": 14,
+  "pdf_visual_review": "All 14 rendered LaTeX pages inspected; no clipping or overlap.",
+  "word_count_whitespace": 7101,
+  "limitations": "Source and rendering checks do not independently validate historical adjudications.",
+  "pdf_renderer": "LuaLaTeX on Spark 2",
+  "latex_overfull_boxes": 0,
+  "latex_missing_characters": 0
+}
