@@ -1,0 +1,285 @@
+{
+  "cases_sha256": "093bb09eee079f2fa84c6718f752794b256fdbfcc87b76d7e8ad4788901782c8",
+  "embedding_digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "arms": {
+    "direct": {
+      "chunk_counts": {
+        "fixed_600": 447,
+        "recursive_600": 1852,
+        "recursive_1100": 1812
+      },
+      "identical_alphanumeric_fragments": 34,
+      "retrieval": {
+        "fixed_600": {
+          "1200": {
+            "complete": 26,
+            "complete_on_shared": 20,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 1098.8
+          },
+          "2400": {
+            "complete": 31,
+            "complete_on_shared": 23,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 2265.4
+          }
+        },
+        "recursive_600": {
+          "1200": {
+            "complete": 29,
+            "complete_on_shared": 24,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 1144.8
+          },
+          "2400": {
+            "complete": 36,
+            "complete_on_shared": 27,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 2337.1
+          }
+        },
+        "recursive_1100": {
+          "1200": {
+            "complete": 29,
+            "complete_on_shared": 24,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 1142.5
+          },
+          "2400": {
+            "complete": 36,
+            "complete_on_shared": 27,
+            "gained_vs_direct": [],
+            "lost_vs_direct": [],
+            "mean_tokens": 2338.4
+          }
+        }
+      }
+    },
+    "lit": {
+      "chunk_counts": {
+        "fixed_600": 407,
+        "recursive_600": 1235,
+        "recursive_1100": 1177
+      },
+      "identical_alphanumeric_fragments": 35,
+      "retrieval": {
+        "fixed_600": {
+          "1200": {
+            "complete": 25,
+            "complete_on_shared": 17,
+            "gained_vs_direct": [
+              "q05",
+              "q16",
+              "q17",
+              "q18"
+            ],
+            "lost_vs_direct": [
+              "q08",
+              "q12",
+              "q36",
+              "q38",
+              "q40"
+            ],
+            "mean_tokens": 1118.6
+          },
+          "2400": {
+            "complete": 29,
+            "complete_on_shared": 21,
+            "gained_vs_direct": [
+              "q06",
+              "q17",
+              "q18"
+            ],
+            "lost_vs_direct": [
+              "q13",
+              "q29",
+              "q36",
+              "q38",
+              "q40"
+            ],
+            "mean_tokens": 2280.5
+          }
+        },
+        "recursive_600": {
+          "1200": {
+            "complete": 35,
+            "complete_on_shared": 27,
+            "gained_vs_direct": [
+              "q08",
+              "q12",
+              "q13",
+              "q23",
+              "q29",
+              "q34"
+            ],
+            "lost_vs_direct": [],
+            "mean_tokens": 1142.9
+          },
+          "2400": {
+            "complete": 36,
+            "complete_on_shared": 27,
+            "gained_vs_direct": [
+              "q02",
+              "q13",
+              "q29"
+            ],
+            "lost_vs_direct": [
+              "q01",
+              "q17",
+              "q40"
+            ],
+            "mean_tokens": 2334.7
+          }
+        },
+        "recursive_1100": {
+          "1200": {
+            "complete": 34,
+            "complete_on_shared": 26,
+            "gained_vs_direct": [
+              "q08",
+              "q12",
+              "q23",
+              "q29",
+              "q34"
+            ],
+            "lost_vs_direct": [],
+            "mean_tokens": 1144.5
+          },
+          "2400": {
+            "complete": 35,
+            "complete_on_shared": 26,
+            "gained_vs_direct": [
+              "q02",
+              "q29"
+            ],
+            "lost_vs_direct": [
+              "q01",
+              "q17",
+              "q40"
+            ],
+            "mean_tokens": 2335.2
+          }
+        }
+      }
+    },
+    "image": {
+      "chunk_counts": {
+        "fixed_600": 405,
+        "recursive_600": 1241,
+        "recursive_1100": 1183
+      },
+      "identical_alphanumeric_fragments": 35,
+      "retrieval": {
+        "fixed_600": {
+          "1200": {
+            "complete": 23,
+            "complete_on_shared": 16,
+            "gained_vs_direct": [
+              "q16",
+              "q17",
+              "q18"
+            ],
+            "lost_vs_direct": [
+              "q08",
+              "q12",
+              "q19",
+              "q36",
+              "q38",
+              "q40"
+            ],
+            "mean_tokens": 1115.8
+          },
+          "2400": {
+            "complete": 29,
+            "complete_on_shared": 21,
+            "gained_vs_direct": [
+              "q06",
+              "q17",
+              "q18"
+            ],
+            "lost_vs_direct": [
+              "q13",
+              "q29",
+              "q36",
+              "q38",
+              "q40"
+            ],
+            "mean_tokens": 2269.2
+          }
+        },
+        "recursive_600": {
+          "1200": {
+            "complete": 30,
+            "complete_on_shared": 24,
+            "gained_vs_direct": [
+              "q12",
+              "q29",
+              "q34",
+              "q40"
+            ],
+            "lost_vs_direct": [
+              "q07",
+              "q11",
+              "q24"
+            ],
+            "mean_tokens": 1147.0
+          },
+          "2400": {
+            "complete": 35,
+            "complete_on_shared": 25,
+            "gained_vs_direct": [
+              "q02",
+              "q29"
+            ],
+            "lost_vs_direct": [
+              "q08",
+              "q11",
+              "q17"
+            ],
+            "mean_tokens": 2341.6
+          }
+        },
+        "recursive_1100": {
+          "1200": {
+            "complete": 29,
+            "complete_on_shared": 23,
+            "gained_vs_direct": [
+              "q12",
+              "q29",
+              "q34",
+              "q40"
+            ],
+            "lost_vs_direct": [
+              "q07",
+              "q11",
+              "q24",
+              "q33"
+            ],
+            "mean_tokens": 1146.2
+          },
+          "2400": {
+            "complete": 36,
+            "complete_on_shared": 26,
+            "gained_vs_direct": [
+              "q02",
+              "q13",
+              "q29"
+            ],
+            "lost_vs_direct": [
+              "q08",
+              "q11",
+              "q17"
+            ],
+            "mean_tokens": 2334.7
+          }
+        }
+      }
+    }
+  },
+  "shared_alphanumeric_questions": 29
+}

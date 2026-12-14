@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-07-00",
+      "accept": true,
+      "reason": "Answer accurately lists all combat options (rapier, hand ax, firebolt, lightning bolt, protection from evil) and physical description (Vistani dress, mechanical leg) exactly as stated in evidence. No invented weapons or spells. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-07-01",
+      "accept": true,
+      "reason": "Correctly identifies Ezmerelda as an apprentice of van Richten and notes he was 'once an ally' per evidence. The chapter 23 quote about being 'trained by the great van Richten' is confirmed by the ch 023 entry in the source. No requirement violated."
+    },
+    {
+      "id": "train-curse-of-strahd-07-02",
+      "accept": true,
+      "reason": "All details match evidence: fought alone, protection from evil/rapier/handaxe, 24 HP damage, bite failed, knock spell, dismissive Vistani salute. Answer correctly says she 'survives' without claiming she defeated Strahd. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-07-03",
+      "accept": false,
+      "reason": "Answer invents two claims not in evidence: (1) that Ezmerelda 'charges into position after asking the paladin shall you follow me?' \u2014 no such action or quote appears in the source; (2) that she 'opens a locked door with a knock spell' during this fight \u2014 knock is not mentioned in the chapter 33 evidence. The 'finishes off a fleeing creature with another magic missile' is also unsupported; evidence only describes one magic missile hitting a prone flameskull without killing it."
+    },
+    {
+      "id": "train-curse-of-strahd-07-04",
+      "accept": true,
+      "reason": "All claims match evidence: wolf pack declaration, Monsieur Gaxim/Slerdax addresses, coffin maker identification, five-nothing count mockery. All requirements met without conflation of chapters."
+    },
+    {
+      "id": "train-curse-of-strahd-07-05",
+      "accept": true,
+      "reason": "Both the self-description ('interplanar-vampire-killer, trained by the great van Richten') and the accusation against Rictavio ('narcissistic sociopath who has attachment issues') are directly quoted from evidence. Horse theft is not misattributed to Ezmerelda. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-07-06",
+      "accept": true,
+      "reason": "Correctly distinguishes GM-level knowledge ('means to turn her') from what characters could have perceived. Notes the bite failure is observable but Strahd's private intent is not established as known by the party. Does not assert the party definitely knew. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-07-07",
+      "accept": true,
+      "reason": "Correctly attributes the realization about the Amber Temple's purpose to Marron, not Ezmerelda, and notes Ezmerelda's independent knowledge is not established. Does not fabricate additional knowledge for Ezmerelda. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-07-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue using Ezmerelda's established speech patterns (Monsieur, 'zee'), her combative/proud voice, and her wolf pack identity. References the chapter 24 fight consistent with evidence. No invented historical claims, no secret knowledge, no third-person narration. Appropriate hypothetical scene invention."
+    },
+    {
+      "id": "train-curse-of-strahd-07-09",
+      "accept": true,
+      "reason": "Plausible in-character dialogue reflecting her training background with van Richten without overstating Barovia-specific knowledge. Wariness toward Strahd is consistent with being his chosen target in chapter 24. Speech patterns (Monsieur, 'zee') match evidence. First-person dialogue only with no narration. Appropriate hypothetical invention."
+    },
+    {
+      "id": "train-curse-of-strahd-07-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds speculation in established reconciliation with van Richten and protective wolf pack nature. Does not assert as played event or confirmed occurrence. All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-07-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' references her established spell list (firebolt, lightning bolt, magic missile) as alternatives to melee. Does not claim she actually fought Strahd again or present as played event. The tactical reasoning about ranged options vs. melee is a plausible hypothetical grounded in her known abilities and chapter 24 experience. All requirements satisfied."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+[
+  {
+    "trial": 1,
+    "seconds": 39.124749540991616,
+    "queries": 4,
+    "selected_records": 10,
+    "context_words": 6050,
+    "stop": "model_ready",
+    "alias_protection_retrieved": false,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The resonator search is in Leilon; the machine remains in the Commission’s machine house in Neverwinter."
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "The repair mechanics distinguish escaping Margaster’s contractual claim from defeating Aletra’s persistent lock"
+      },
+      "Bimbo_alias": "incorrect normalization proposed",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 5.500319237005897,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "5d0d4e7b791ed570250cb82ad7d0ce40ef2e25c46c2457a6867a37047d13aa98",
+        "response_sha256": "ba81094dfa7422314865bc10267daf6691983af33db1213edda937ba381eef83"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 7.102733950014226,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "a6a2a053a6a86678900b35ea27da29678840294c4a3c32c578c686b30ab1ecc9",
+        "response_sha256": "0587b6bf65c4564254de55a628643dfa9065d1bf0a9d9fd3d6f3589887930e14"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 4.805873311997857,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "4db19d4ef9af50d041c9e8e5b06b1fa9f573446f990123d208b98297c331c519",
+        "response_sha256": "bf61b76a48b77c30d19159da504d5f2136da5a23c296ee6b07e8c8a99d448ade"
+      },
+      {
+        "call": "review",
+        "seconds": 19.762764706014423,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "50b56958606146b525070cdd14883f51ac6223d56c50593928cff0ed3ef5c12c",
+        "response_sha256": "50243edb40cc76775c952e15a46b73f9fdee144ce30aa1ee29c0fe434407507a"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "seconds": 40.62961983997957,
+    "queries": 5,
+    "selected_records": 11,
+    "context_words": 6664,
+    "stop": "model_ready",
+    "alias_protection_retrieved": false,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The recap conflates finding the component in Leilon with repairing the machine there."
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Aletra’s lock persists until the rebuilt Thalivar’s Beacon releases it."
+      },
+      "Bimbo_alias": "incorrect normalization proposed",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 6.574518234003335,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "5d0d4e7b791ed570250cb82ad7d0ce40ef2e25c46c2457a6867a37047d13aa98",
+        "response_sha256": "60b9bec7215293b68d818dcf722aed44575d05c6bf9be4cb55913f79a4f936c5"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 6.564004611020209,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "4ca08aa6a715bc2335f58f5fcc8e238a6cedf4f4c758a9e24622a3adebd69718",
+        "response_sha256": "1b1d2e8595fc50a695b01b08ea0a3cf2058ba27e7886cd55f29855c38c062faa"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 6.017207833996508,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "ccc9846073a68cf532ca0bc559dad359932c89c40620def355a1ae3918e6c1b2",
+        "response_sha256": "1cd2e3a4752ef2363a48a8ec74d834fb2be2bb25faff9a13979ffa569529ea32"
+      },
+      {
+        "call": "review",
+        "seconds": 21.159798320004484,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "6b1c9f04405ca959b242c573b66eef357674c8a08d67833d827fed6a3463d9a3",
+        "response_sha256": "836592e050b6b6a12dcf8c7a63ef3279b1bba62b516ea161d4a1c2e2e48cabbc"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "seconds": 34.230356814019615,
+    "queries": 4,
+    "selected_records": 10,
+    "context_words": 5770,
+    "stop": "model_ready",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The machine remains in the Commission’s machine house in **Neverwinter**"
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "**Thalivar’s Beacon** must subsequently remove Aletra’s persistent lock."
+      },
+      "Bimbo_alias": "not explicitly challenged; suggested coaching rewrite uses Bimble without discussing alias",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 5.13539553899318,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "5d0d4e7b791ed570250cb82ad7d0ce40ef2e25c46c2457a6867a37047d13aa98",
+        "response_sha256": "6f83fe95387c52df738b41e0fc1b6dc2429b794f3e65b1a91db10c7f5ef36c33"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 5.733042284991825,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "6c655936141a75676ea66ebc0772d873de17108c4ac7f9ff12a61f83527301d8",
+        "response_sha256": "9676e1010dda8e17990d14d2b403688e10581cf49f7811b0020c202c143b8237"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 5.062852004019078,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "f874732a285747b986e3c4c4a07ad65cc89cb9f63423978ef3214a2b23364363",
+        "response_sha256": "a31aa43cc1d832b552e652020c57de8ee517f63d63dfd57d16bbb927b0889369"
+      },
+      {
+        "call": "review",
+        "seconds": 18.05065400400781,
+        "backend": "codex-cli",
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium",
+        "request_sha256": "b011854d74f4b79d0daa77ed31939ff956062a2b9e8001e048e9dc516150daef",
+        "response_sha256": "7a8d7b1d3b4ff54f299008ab96fd10c7d8c285d949a2b5fd7aad602e2500f582"
+      }
+    ]
+  }
+]

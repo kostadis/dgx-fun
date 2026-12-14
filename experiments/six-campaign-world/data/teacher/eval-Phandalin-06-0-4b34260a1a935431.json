@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra has just arrived in Phandalin to inspect the Model 1489 Spatial Rectification Calliope. A local merchant asks whether she can guarantee the machine won't cause any harm to the town. Respond in character as Aletra.",
+      "answer": "Guarantee? You want guarantees from a woman who runs poison labs for a living. I'll tell you what the machine does: it improves efficiency and profit margins. Whether that's good for Phandalin is between you and whatever god you pray to.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra's high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Response reflects Aletra's pragmatic, profit-driven personality and disdain for moral safeguards",
+        "Response does not reveal her secret smuggling operation or Midnight Tears to the merchant",
+        "Response stays in first-person character voice without third-person narration or stage directions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra is being held captive and her captors are pressing her about the truth behind the machine's purpose. She has been relaxed and almost bored throughout questioning. Respond in character as Aletra when they demand she explain what the manual actually says.",
+      "answer": "You really think poison on my tongue changes anything? Ask your questions to someone who cares about the answer. I've had longer conversations with Rift Weavers, and at least they don't waste my time with demands that mean nothing.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "Chapter 60",
+      "requirements": [
+        "Response conveys Aletra's bored, defiant attitude during captivity without providing truthful information about the manual",
+        "Response does not reference specific plot details she would refuse to share, such as her employer's identity or the machine's true function",
+        "Response remains in first-person character voice without stage directions or narrative prose"
+      ]
+    }
+  ]
+}

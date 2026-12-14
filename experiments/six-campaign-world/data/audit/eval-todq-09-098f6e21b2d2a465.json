@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-09-00",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical and grounded in evidence: Milo's concern for payment/expenses is directly supported, his tendency to favor persuasion and exploit institutional rules is directly supported, and the requirement not to assert outright refusal of money aligns with the evidence that he treats compensation as compatible with doing good. The creative details (embedding contradictions, demanding usage clauses) are plausible in-scene inventions consistent with his established traits, not invented historical claims."
+    },
+    {
+      "id": "eval-todq-09-01",
+      "accept": false,
+      "reason": "The answer claims Milo has a 'commitment to documenting the party's adventures' as a driving ethical motivation for declining the offer. The evidence states his work 'includes accounts of the party's adventures' as a factual description of his output, but does not establish this as an active ethical commitment or motivation that would cause him to decline a teaching position. The answer also references 'ongoing ethical engagements' and 'causes he considers morally urgent' without these being supported by the provided evidence, which focuses on his identity as artist/author, his Vindicator rank, and his practical abilities. The prompt itself frames the question around 'ethics, motivations, and history of protecting prisoners and considering redemption,' but the evidence does not mention protecting prisoners or redemption\u2014these are unsupported premises baked into the prompt."
+    }
+  ]
+}

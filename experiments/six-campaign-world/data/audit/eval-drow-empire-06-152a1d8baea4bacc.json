@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-06-00",
+      "accept": true,
+      "reason": "The answer faithfully reflects Bayard's documented preference for open, conspicuous combat (rejecting stealth, preferring frontal assault) and his motivation through Juste-Havre honour and personal glory. The dialogue is plausible in-scene invention consistent with the evidence. Requirements are grounded in the excerpt. No stage directions or name labels present."
+    },
+    {
+      "id": "eval-drow-empire-06-01",
+      "accept": true,
+      "reason": "The answer accurately reflects Bayard's documented pragmatism and flexible honour \u2014 prioritizing the larger mission over immediate rescue, accepting severe compromises, and acknowledging the weight of such decisions. The tone matches the evidence that he describes this flexibility as pragmatism. The dialogue acknowledges severity rather than dismissing it lightly. Requirements are grounded in the excerpt. No stage directions or name labels present."
+    }
+  ]
+}

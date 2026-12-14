@@ -1,0 +1,32 @@
+{
+  "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml": {
+    "sha256": "203c095bc5c0e1818b0c6fa2071ca17701f93fe595c025cda0d28402719c5fb0"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md": {
+    "sha256": "d260103b59987e5aa21971763feaac2d71c08dcfea9c0c69db2b573f9780a3b4"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml": {
+    "sha256": "5f56cc973d2f337f96bb601143b10a4262f9b5245af88eb815523cfd7a94b1c7"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md": {
+    "sha256": "15b05fd1537ff1b3cf2d6aeeb675b1b17ac1b4986711b7dfe3c5bf4c9f94688b"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml": {
+    "sha256": "fa0058bc524e3baa218a6bd114df32f9729643c3b6cf6fb92581435122bbc375"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md": {
+    "sha256": "ff29ff57db6dc03cfdf2b0c8ea9b1a4686384eb49314b3a404d7d2303baac89c"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml": {
+    "sha256": "5c8441e21b80a6b362d58dab0bcf73503ae106a7867a9e365692394e0d714416"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md": {
+    "sha256": "8c17c974869974b2438bc96f1b450b935ce59cf892ecc657e67ac005c833e0fb"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml": {
+    "sha256": "69fd4e38571c45c2c19e7f847455f53d6bbd1205de5429889e46c214b0b01253"
+  },
+  "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md": {
+    "sha256": "9285c6db522bac1d9951525adbe210aa612d57cd111be8db0d0f875e2104851a"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0026",
+      "reason": "Does not address the core question: what the stag said about other visitors who promised to help. Instead describes the forest changing and the stag's antlers. Misses both key requirements (others who could speak with animals promised to help; never returned with a solution).",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0097",
+      "reason": "Fabricates that visitors were 'trapped by their own corruption' and adds speculation about the stag's motives. The evidence says nothing about visitors being trapped or corrupted. Misses the core point that animal-speaking visitors promised to help but never returned.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0122",
+      "reason": "Fabricates a connection to the Cult of the Dragon, which is entirely absent from the evidence. The stag said nothing about any cult. Completely wrong answer.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0145",
+      "reason": "Fabricates that visitors were cursed and needed a magical elixir. The evidence mentions no curse or elixir. Misses the core point about animal-speaking visitors promising to help but never returning.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0213",
+      "reason": "Correctly captures that other visitors sought help but none returned with a solution. Misses the detail that these visitors could speak with animals, but the core answer (visitors promised to help, never returned) is conveyed. Short answer need not repeat all reference details.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0400",
+      "reason": "Partially correct in mentioning other visitors came seeking help, but adds an unsupported claim about not mistaking things for dragon activity, which is not in the evidence. Also misses the key details about animal-speaking visitors promising to help and never returning.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0729",
+      "reason": "Fabricates that visitors sought help from wizards and died unnatural deaths, and adds bizarre details about antlers turning green. None of this is in the evidence. Completely wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0884",
+      "reason": "Does not address the question about other visitors who promised to help. Instead fabricates elaborate details about twisted antlers, spreading corruption, and cryptic quotes not found in the evidence. Misses both core requirements entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

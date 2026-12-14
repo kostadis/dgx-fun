@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Aletra Sotorra has just learned that the party destroyed her poison shipment of Midnight Tears at the warehouse. As GM, propose a plausible new reaction or consequence for Aletra in Phandalin, grounded in what the source establishes about her motivations and methods.",
+      "answer": "Hypothetically, Aletra would not retaliate violently but would instead redirect her operations toward finding a new employer or king willing to fund another installation, treating the lost cargo as a sunk business cost. Her pragmatic, profit-driven nature means she calculates risk rather than acting on spite, though she would likely seek to sabotage anyone who helped the party \u2014 not out of personal vendetta, but to protect her smuggling routes and future deals.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine's \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Aletra's pragmatic, profit-driven motivation rather than emotional retaliation",
+        "Consequence is consistent with her established business continuity focus and disdain for moral safeguards",
+        "No fabricated events or dialogue presented as canonical history"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Suppose Prutha, the converted Eastern Heart orc, decides to visit Aletra Sotorra in Phandalin seeking information about surviving Eastern Heart bands scattered after Cryovain took the Icespire Hold. As GM, propose a plausible outcome of that encounter based on what each character's source establishes.",
+      "answer": "Hypothetically, Aletra would have no genuine intelligence about Eastern Heart orc bands \u2014 her operations concern poison smuggling and multiplanar machinery, not orc tribal politics. She might dismiss Prutha or exploit him if she saw profit in his situation, but she would not offer map intel. The encounter would likely end with Prutha realizing Aletra is useless to his goal, reinforcing that his path lies with Valphine's church rather than House Sotorra's criminal enterprises.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra's high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges Aletra's domain is poison smuggling and machinery, not orc tribal affairs",
+        "No fabricated intelligence about Eastern Heart bands attributed to Aletra as established fact",
+        "Outcome remains consistent with both characters' source-established motivations and knowledge domains"
+      ]
+    }
+  ]
+}

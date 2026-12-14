@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0013",
+      "reason": "Correctly states Daz has not told the party and identifies the shift as internal/private. Core answer matches the source's explicit statement. No fabricated details.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0084",
+      "reason": "Correctly identifies the discovery shift as Daz's private internal monologue not shared with the party. Accurately reflects the source. No fabricated details.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0166",
+      "reason": "The source explicitly says 'He hasn't said this aloud to the party.' This answer treats it as unconfirmed rather than stating the clear negative. Misses the core point.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0233",
+      "reason": "Correctly states Daz has not told his party companions and that the event remains internal. Matches the source's explicit statement.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0397",
+      "reason": "Does not address the core question. The source explicitly says Daz hasn't said it aloud, but this answer merely describes Daz as curious and says nothing about sharing. Fails to answer whether the party knows.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0637",
+      "reason": "The source explicitly states Daz hasn't said it aloud. This answer treats it as unconfirmed rather than delivering the clear negative the source provides. Misses the core point.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0725",
+      "reason": "Fabricates a quote ('providing more opportunities for the party to learn and grow') not in the source. Also fails to state the explicit negative \u2014 the source clearly says he hasn't said it aloud, but this answer says it's 'not established.'",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0743",
+      "reason": "Correctly conveys that the discovery framing is not shared aloud with the party. The phrasing is somewhat hedged ('does not appear to be established fact said aloud') but the core conclusion aligns with the source.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

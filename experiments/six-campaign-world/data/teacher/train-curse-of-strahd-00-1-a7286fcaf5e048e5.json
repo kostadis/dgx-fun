@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Strahd von Zarovich tell the heroes about his motivations during the dinner encounter in chapter 018? Specifically, what does he say he wants from them, and what threats or topics does he bring up?",
+      "answer": "During the chapter 018 dinner, Strahd von Zarovich sizes up each hero individually: he offers Slerdax employment, taunts Marron about the absent Cleric, and offers Gaxim help against the hags. He speaks of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena. He threatens to burn down Vallaki and explicitly states, \"I want to corrupt your souls.\"",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count, \"the devil.\" Arrives late after an illusion greets the party, and scolds Rahadin for it. Sizes up each hero: offers Slerdax employment, taunts Marron about the absent Cleric, offers Gaxim help against the hags. Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter. Wants entertainment: \"I want to corrupt your souls.\" [ch 018 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "strahd-von-zarovich",
+      "timeline": "chapter 018",
+      "requirements": [
+        "Answer must identify Strahd's stated desire to corrupt the heroes' souls, referencing his explicit quote or paraphrase about wanting entertainment through corruption.",
+        "Answer must mention at least two of the following topics Strahd raises: Knazaporium's failed rebellion, Tatyana and Sergei, his plan for Ireena, or his threat to burn down Vallaki.",
+        "Answer must not attribute actions from other chapters (such as chapter 019 or 024) to this dinner encounter."
+      ]
+    }
+  ]
+}

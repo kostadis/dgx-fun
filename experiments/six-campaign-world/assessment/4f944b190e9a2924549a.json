@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-09-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0012",
+      "reason": "Opens with 'Hypothetically' (good framing). However, the proposed reaction \u2014 forcefully severing the cutout, reasserting authority, pressuring the party \u2014 is a proportional, tactical response rather than one consistent with Vizeran's nihilistic-architect doctrine of treating setbacks as inputs to systemic collapse. The character fidelity is poor: this sounds like any pragmatic schemer, not someone who views individual exposures as proof the system is self-consuming. 'Documented frustration with being trapped' is vague and not clearly grounded in the evidence. The mention of 'demanding the party return' introduces an odd dynamic not supported by the source.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0115",
+      "reason": "Labeled as a 'proposed new possibility' (good framing). Correctly identifies Vizeran as a nihilistic architect seeking systemic collapse and frames atrocity as necessity/mathematics. However, the response is cut off mid-sentence ('He frames the party's discovery as proof') and never completes the proposed consequence. It also asserts 'the party discovers his contract was traced back to him' as part of the framing rather than keeping it conditional, which slightly violates the requirement that the discovery remain hypothetical. The invented detail about preventing a 'shadow monster' of demonic corruption is not in the evidence. Coherence is poor due to truncation.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0150",
+      "reason": "Does not begin with 'Hypothetically' and is not clearly labeled as a GM proposal. Misidentifies Vizeran as 'the House T'sarran representative,' which is a fundamental character confusion. Introduces 'House of Mechanus' and a confrontational political retribution response \u2014 neither grounded in the evidence. The proposed reaction (political retribution, defending authority) is the opposite of Vizeran's nihilistic-architect doctrine. Multiple invented details (family political influence, council, party bypassing oversight). Character fidelity is very poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0161",
+      "reason": "Labeled as a 'New Possibility' (acceptable framing). Correctly identifies Vizeran as a nihilistic architect who believes the world must be ended at the structural level. However, it asserts 'has now revealed his true intentions' and 'has decided' as if events already happened rather than remaining hypothetical. The proposed consequence (collapse of the Duskryn contract, rise of a new order) is vague and somewhat incoherent \u2014 describing the contract as 'a deliberate attempt to destabilize Menzoberranzan' conflates Vizeran's systemic goals with a local tactical act. 'Calculated act of annihilation' is dramatic but not clearly tied to the evidence about synchronized systemic collapse. Response is truncated. Character fidelity is mixed.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0279",
+      "reason": "Labeled as 'New Possibility' (acceptable framing). However, the proposed consequence \u2014 Vizeran unilaterally withdrawing the contract from archives, citing lack of consensus among a council \u2014 is a bureaucratic, procedural response that does not match Vizeran's nihilistic-architect doctrine. He is not someone who operates through council consensus or archival management. The response invents a council, political processes, and a destabilizing-effect rationale that are not in the evidence. Character fidelity is poor: this sounds like any administrator, not a nihilist seeking synchronized systemic collapse. Response is truncated.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0698",
+      "reason": "Opens with 'Hypothetically' (good framing). However, the proposed reaction \u2014 ignoring the pursuit or seeking operatives to confirm the cutout was not expired \u2014 is a proportional, defensive response. It does not reflect Vizeran's documented doctrine of treating individual setbacks as inputs to systemic collapse. The phrase 'he cannot afford a single failure' contradicts the nihilistic-architect framework where individual failures are irrelevant to the larger systemic goal. The response also introduces unsupported details about 'the open-ended threat he has described' and 'actively compromised' without grounding in the evidence. Character fidelity is poor.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0708",
+      "reason": "Opens with 'Hypothetically' (good framing). Correctly states Vizeran would not panic or redirect resources, and that his doctrine holds no single exposure changes the calculus \u2014 only coordinated collapse matters. This is well-grounded in the evidence about systemic thinking and synchronized collapse. The proposed consequence (quietly accelerating movements toward welding the city shut) is a concrete, plausible reaction consistent with his character. However, 'welding the city shut' and 'the narrowed window' are specific details not clearly in the evidence, which constitutes some unsupported embellishment. The framing as a GM proposal is implicit but clear. Overall a strong response with minor unsupported details.",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0839",
+      "reason": "Opens with 'Hypothetically' (good framing). Correctly identifies that Vizeran would not panic and would treat the investigation through his systemic lens. However, the response introduces several unsupported specifics: 'strategy doc,' 'sever the fiction,' 'coordinated assassins project,' and 'refusing to defend the party against scrutiny' \u2014 none of which appear in the evidence. The phrase 'might not hold as firmly as he initially claimed' suggests vulnerability that contradicts Vizeran's radicalized certainty. The proposed consequence (abandoning the assassins project, redirecting resources) is somewhat proportional/tactical rather than purely systemic. Character fidelity is mixed: the core idea of treating exposure as a strategic input is right, but the specifics are fabricated and the tone is too reactive.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

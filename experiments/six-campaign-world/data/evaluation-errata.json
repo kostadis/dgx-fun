@@ -1,0 +1,12 @@
+{
+  "eval-drow-empire-05-00": {
+    "reason": "Primary-agent source review before any model training/output: the quoted evidence supports Siuch's account, not the asserted intent to manipulate or an objective finding of propaganda. The automated critic missed this overclaim.",
+    "answer": "The party has Siuch's account that Caroussel sends residents through the portable hole to slaughter, enslavement, or first-wave danger. The supplied passage does not independently verify that account or establish Siuch's motive; report it as his claim rather than confirmed observation or proven propaganda.",
+    "requirements": ["Identify the described fates as Siuch's account.", "Distinguish testimony from independent verification.", "Do not assert a manipulative motive as established by this excerpt."]
+  },
+  "eval-drow-empire-05-01": {
+    "reason": "Primary-agent source review before model training/output: the record describes fallible scholarship but does not establish KP's own belief that he is or is not infallible. Gold must preserve this distinction.",
+    "answer": "The record portrays KP as an extensive but fallible scholar, with confused entries, imperfect recollection and reckless curiosity. It does not establish whether KP himself considers his scholarship infallible; those observed limitations are different from his own self-assessment.",
+    "requirements": ["Distinguish the record's assessment of scholarship from KP's own beliefs.", "Recognize documented errors and limits.", "Do not invent a statement of self-perceived infallibility."]
+  }
+}

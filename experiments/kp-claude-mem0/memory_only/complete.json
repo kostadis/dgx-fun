@@ -1,0 +1,19 @@
+{
+  "seconds": 8.728745927997807,
+  "steps": 3,
+  "searches": 2,
+  "subagent_calls": 0,
+  "retrieved_ids": [
+    65,
+    66,
+    68,
+    69,
+    77,
+    137,
+    139
+  ],
+  "cited_ids": [
+    66,
+    65
+  ]
+}

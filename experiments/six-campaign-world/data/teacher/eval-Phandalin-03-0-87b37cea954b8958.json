@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Aletra Sotorra's stated true motive for her operations involving the Model 1489 Spatial Rectification Calliope, beyond the official reason she gave?",
+      "answer": "Aletra Sotorra's true motive for her operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse. While she ostensibly secured the deal to improve efficiency and profit margins for an unnamed employer's multiplanar experiments, her actual hidden purpose was this illicit poison trade.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch030-032",
+      "requirements": [
+        "Identifies the true motive as smuggling drow poison, specifically 'Midnight Tears'",
+        "Distinguishes this from the stated or ostensible purpose of the Calliope deal",
+        "Names Aletra Sotorra and references Phandalin or her operations"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, how did Aletra Sotorra respond during her captivity when interrogated, particularly regarding the question about the manual?",
+      "answer": "During captivity, Aletra Sotorra remained relaxed and almost bored. She repeatedly encouraged her captors to kill her and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation but does not confirm an explanation for the machinery or her patron.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "played_event",
+      "actor": "aletra-sotorra",
+      "timeline": "ch060",
+      "requirements": [
+        "States that Aletra chose poison rather than answer truthfully about the manual",
+        "Notes her relaxed or bored demeanor during captivity",
+        "Acknowledges that this does not confirm an explanation for the machinery or patron"
+      ]
+    }
+  ]
+}

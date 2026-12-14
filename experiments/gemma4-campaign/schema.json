@@ -1,0 +1,1 @@
+{"type": "object", "properties": {"action": {"type": "string"}, "query": {"type": "string"}, "source": {"type": "string"}, "answer": {"type": "string"}}, "required": ["action", "query", "source", "answer"], "additionalProperties": false}

@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-02-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Falcon admits he is 'a bit of a fake' and 'a bit of a scavenger,' did not slay Iymrith but scavenged from her hoard after hearing of her death, and his lodge was financed by this fabricated reputation. All three requirements are met: (1) states Falcon did not slay the dragon but scavenged after her death, (2) references Iymrith by name, (3) conveys the reputation is fabricated/exaggerated."
+    },
+    {
+      "id": "eval-Phandalin-02-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: the stag mentioned other friendly people who could speak with animals and had promised to fix the problem but never returned with a solution. All three requirements are met: (1) states others who could speak with animals had promised to help, (2) conveys they never returned with a solution, (3) attributes the information to the stag itself."
+    }
+  ]
+}

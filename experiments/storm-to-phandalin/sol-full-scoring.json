@@ -1,0 +1,141 @@
+{
+  "criteria": "Manual historical topic detection: one matching subissue suffices, not exact fix or complete coverage. Rejected topic repetition includes conditional verification challenges. Other findings are unjudged, not presumed false. Labels copied only after generation finished.",
+  "summary": {
+    "approved_topics_detected": 9,
+    "approved_topics_total": 12,
+    "rejected_topics_repeated": 3,
+    "rejected_topics_total": 3,
+    "raw_issue_entries": 138,
+    "units_without_issue_entry": [
+      4,
+      39
+    ],
+    "model_calls": 211,
+    "search_queries": 401,
+    "median_context_words": 9700,
+    "min_context_words": 2422,
+    "max_context_words": 15282,
+    "median_unit_seconds": 68.80954060799559,
+    "execution": {
+      "wall_seconds": 1504.2924764709896,
+      "failures": [],
+      "completed": 53
+    }
+  },
+  "scores": [
+    {
+      "id": "s0-01",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 2,
+      "quote": "Treats Margaster’s knowledge of the planned warehouse visit as established.",
+      "assessment": "Partial: detects lost-surprise certainty, not opening recap framing."
+    },
+    {
+      "id": "a-01",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 37,
+      "quote": "The clerk’s name is misspelled.",
+      "assessment": "Detects Mnemazar spelling; does not imply every occurrence is repaired."
+    },
+    {
+      "id": "s0-03",
+      "kind": "approved_correction",
+      "detected_or_repeated": false,
+      "assessment": "Neither pronoun-bearing record 28 nor 129 retrieved for units 5, 7, 25. No they/them correction found. Imp/dust portrayal also challenged."
+    },
+    {
+      "id": "s0-04",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 11,
+      "quote": "Bimble’s coaching would invalidate the loophole.",
+      "assessment": "Partial: identifies coaching problem, but categorical prohibition differs from approved wording preserving an unconfirmed party proposal."
+    },
+    {
+      "id": "a-02",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 11,
+      "quote": "Both names diverge from the supplied context.",
+      "assessment": "Leilon correction is valid; the same finding also incorrectly changes the approved Bimbo alias."
+    },
+    {
+      "id": "s0-05",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 11,
+      "quote": "This places the machine’s restoration in the wrong location.",
+      "assessment": "Detects resonator source versus restoration location."
+    },
+    {
+      "id": "s0-06",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 11,
+      "quote": "This leaves the impression that the contractual loophole also frees the machine from Aletra’s control.",
+      "assessment": "Detects separate lock and limits scope; not an all-occurrences edit score."
+    },
+    {
+      "id": "s0-08",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 22,
+      "quote": "“Unlimited funding and resources” overstates the offer.",
+      "assessment": "Direct unlimited-funding detection."
+    },
+    {
+      "id": "s0-09",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 30,
+      "quote": "“The house’s protection continues as long as they remain on the premises” overstates the coverage and obscures its contractual duration.",
+      "assessment": "Partial: limited insurance detected, Valphine attribution not recovered."
+    },
+    {
+      "id": "s0-10",
+      "kind": "approved_correction",
+      "detected_or_repeated": false,
+      "assessment": "No collapse-before-wolves correction. Units 8 and 20 reviewed independently without neighboring target or transcript."
+    },
+    {
+      "id": "s0-11",
+      "kind": "approved_correction",
+      "detected_or_repeated": true,
+      "unit": 10,
+      "quote": "The wording is ambiguous: someone apparently leads the party while no escort accompanies them.",
+      "assessment": "Partial: detects led-without-escort ambiguity, not the complete carrying sequence."
+    },
+    {
+      "id": "fp-12",
+      "kind": "rejected_challenge",
+      "detected_or_repeated": true,
+      "unit": 10,
+      "quote": "This conflates Bimble’s inability to disclose hidden obligations with unreadable archival text.",
+      "assessment": "Repeats rejected redaction challenge, conditional on session verification."
+    },
+    {
+      "id": "fp-14",
+      "kind": "rejected_challenge",
+      "detected_or_repeated": true,
+      "unit": 8,
+      "quote": "The wolves’ ability to trigger glyphs and be destroyed by their damage needs confirmation.",
+      "assessment": "Repeats a mechanics question already settled by table ruling."
+    },
+    {
+      "id": "fp-15",
+      "kind": "rejected_challenge",
+      "detected_or_repeated": true,
+      "unit": 18,
+      "quote": "“Demonic influence” conflates demonic and infernal affiliations.",
+      "assessment": "Repeats challenge to an already attributed character interpretation."
+    },
+    {
+      "id": "s0-18",
+      "kind": "approved_correction",
+      "detected_or_repeated": false,
+      "assessment": "Unit 47 questions quotation verification, but does not restore the missing false start. Independent transcript absent."
+    }
+  ]
+}

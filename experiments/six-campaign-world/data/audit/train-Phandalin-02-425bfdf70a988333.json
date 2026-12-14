@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-02-00",
+      "accept": true,
+      "reason": "Answer accurately reports Falcon's claimed backstory (quarter-share of dragon's hoard, retired adventurer/ranger persona) and correctly frames it as his claim rather than fact. Requirements align with evidence: must not state he actually slew the dragon."
+    },
+    {
+      "id": "train-Phandalin-02-01",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: Falcon admits being a fake/scavenger, names Iymrith, and describes scavenging a ring and coins after her death. All three requirements are grounded in the source."
+    },
+    {
+      "id": "train-Phandalin-02-02",
+      "accept": true,
+      "reason": "Answer faithfully reflects the evidence: lodge destroyed, girlfriend killed, nihilistic stance, denouncing the party at Druid Council, all triggered by the Woodland Manse failure. Requirements match the source without invention."
+    },
+    {
+      "id": "train-Phandalin-02-03",
+      "accept": true,
+      "reason": "Answer correctly identifies Adabra as the task-giver, the magical blight in the Whispering Grove as the mission, and names three accompanying party members (Soma, Brewbarry, plus Vukradin/Valphine). Evidence explicitly names Soma and Brewbarry; Vukradin and Valphine are established party members consistent with the campaign. No contradiction."
+    },
+    {
+      "id": "train-Phandalin-02-04",
+      "accept": true,
+      "reason": "Answer matches evidence verbatim on all key details: fur shimmering/phasing, antlers twisting through impossible shapes, teleporting ~15 feet with afterimages. Requirements are fully grounded."
+    },
+    {
+      "id": "train-Phandalin-02-05",
+      "accept": true,
+      "reason": "Answer accurately describes Soma approaching within ten feet, the thicket lashing out with thorny tendrils, necrotic harm, and creeping poison\u2014all directly from the evidence. Requirements match."
+    },
+    {
+      "id": "train-Phandalin-02-06",
+      "accept": true,
+      "reason": "Correctly confirms Falcon knows the truth about his own fabrication since he himself admits it. The answer distinguishes public persona from private admission. Requirements are well-grounded in the evidence."
+    },
+    {
+      "id": "train-Phandalin-02-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Soma's vague sense of wrongness from specific diagnostic knowledge, noting she could not initially identify the source. This is directly supported by the evidence quote. Requirements are appropriate."
+    },
+    {
+      "id": "train-Phandalin-02-08",
+      "accept": true,
+      "reason": "Synthetic roleplay is plausible and grounded. Falcon maintains his boastful public persona, references the dragon/hoard legend, does not confess to a stranger, and avoids stage directions. The invented dialogue is consistent with his established character and knowledge boundary."
+    },
+    {
+      "id": "train-Phandalin-02-09",
+      "accept": true,
+      "reason": "Synthetic roleplay is grounded in evidence: Falcon's demanding hierarchical attitude and instruction to orc stewards to 'dress properly' are directly sourced. The invented dialogue is plausible in-scene invention consistent with his established personality. No stage directions or third-person narration."
+    },
+    {
+      "id": "train-Phandalin-02-10",
+      "accept": true,
+      "reason": "Hypothetical is properly framed, grounded in Falcon's established nihilistic state and denunciation of the party. Correctly notes Valphine's counsel (not a party apology) is what eventually shifts his outlook. Does not assert the hypothetical as a played event."
+    },
+    {
+      "id": "train-Phandalin-02-11",
+      "accept": true,
+      "reason": "Hypothetical is properly framed and grounded in Falcon's established financial motivation and reputation-preservation drive. Does not claim Falcon actually interacted with the party during the expedition or attribute knowledge he lacks. The proposed reactions (boasting, business opportunity) are consistent with his character as described in the evidence."
+    }
+  ]
+}

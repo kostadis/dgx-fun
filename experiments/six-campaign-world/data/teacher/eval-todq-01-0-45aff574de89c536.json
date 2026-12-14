@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what capabilities does Whistler possess according to his character record, and what magical item did he acquire earlier in the campaign?",
+      "answer": "Whistler's capabilities include psychic blades, telepathic communication, voice mimicry, forgery, and aerial scouting. He also acquired boots of flying earlier in the campaign.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "His capabilities include psychic blades, telepathic communication, voice mimicry, forgery and aerial scouting; he acquired boots of flying earlier in the campaign. [ch 020 / 020.03; ch 016 / 016.01; ch 045 / 045.03; ch 046 / 046.03; ch 066 / 066.05] He later received werebear lycanthropy from a werebear friend of Delaan. [ch 069 / 069.02]",
+      "epistemic_status": "established_fact",
+      "actor": "whistler",
+      "timeline": "chapters 1-73 (range of character record)",
+      "requirements": [
+        "List at least four of Whistler's five stated capabilities (psychic blades, telepathic communication, voice mimicry, forgery, aerial scouting)",
+        "Identify boots of flying as the acquired magical item",
+        "Do not attribute lycanthropy as a 'capability' \u2014 it is described separately"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Chapter 8 Valhingen Graveyard mission in todq, what agreement did the party make before entering the crypts, and how did Whistler react once inside among the wealthy dead?",
+      "answer": "The party agreed not to steal anything and agreed to take novice Cassyt along as a guide. Once deeper in the crypt, where the wealthy are staged in macabre settings, Whistler ponders theft \u2014 despite having already agreed not to steal.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They accept the quest, agree not to steal anything, and agree to take novice Cassyt as a guide. They proceed into the crypts.\n\nDeeper in, they find where the wealthy are \"staged in macabre settings.\" Whistler ponders theft. A side passage leads down a hallway, and further down are ghouls.",
+      "epistemic_status": "played_event",
+      "actor": "whistler",
+      "timeline": "Chapter 8 \u2014 Dues for the Dead (3 May 2021)",
+      "requirements": [
+        "State that the party agreed not to steal anything",
+        "Mention Whistler's reaction of pondering theft after entering the crypts",
+        "Reference the context of wealthy dead staged in macabre settings as the trigger"
+      ]
+    }
+  ]
+}

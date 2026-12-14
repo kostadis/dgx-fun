@@ -1,0 +1,307 @@
+[
+  {
+    "trial": 1,
+    "seconds": 479.207413163007,
+    "queries": 9,
+    "selected_records": 18,
+    "context_words": 10610,
+    "stop": "search_budget_exhausted",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "the machine remains in the Neverwinter warehouse"
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Aletra’s lock remains a separate obstacle"
+      },
+      "Bimbo_alias": "explicitly preserved",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 6.416401295980904,
+        "first_token_seconds": 0.4908633079903666,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 255,
+          "completion_tokens_details": {
+            "reasoning_tokens": 146
+          },
+          "prompt_tokens": 352,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 607
+        },
+        "request_sha256": "e7165a39a5dac432fb28cfbb7b83c44e0d4d3984a17abc85e207a44cd182f4e4",
+        "response_sha256": "fc00bad6aafafb37ad8e88c7e0797ddfbec03106f998197fe14c6678eff7edc1"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 22.920961728988914,
+        "first_token_seconds": 4.412845675979042,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 684,
+          "completion_tokens_details": {
+            "reasoning_tokens": 533
+          },
+          "prompt_tokens": 13638,
+          "prompt_tokens_details": {
+            "cached_tokens": 345
+          },
+          "total_tokens": 14322
+        },
+        "request_sha256": "d8d761d2476187fbd896627f1f20a4bb23fd17be4bfce4c9e3eff443655fab10",
+        "response_sha256": "9756358696b591dfd98adbb642e75a59ed56edbd656fdc7ac16eeb12d48e40de"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 37.89989757799776,
+        "first_token_seconds": 4.178301309002563,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 1310,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1192
+          },
+          "prompt_tokens": 26049,
+          "prompt_tokens_details": {
+            "cached_tokens": 13631
+          },
+          "total_tokens": 27359
+        },
+        "request_sha256": "8572369ff495bf2ff2f219b7f47a2f1d3f8b30433e178014e9b857ce81e994a1",
+        "response_sha256": "51909e0072d7055337205438864b6ce74c263efbf864c1c942ff274562939019"
+      },
+      {
+        "call": "review",
+        "seconds": 409.69064321002224,
+        "first_token_seconds": 7.199795389024075,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 15941,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14227
+          },
+          "prompt_tokens": 21679,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 37620
+        },
+        "request_sha256": "50b2a3a57a2adcb09417c3ca8a39ebcda419b25456773bd95e33e3c3ea3f8845",
+        "response_sha256": "e5038f3101fbd628e8b99326950706ce5b6e07bec6d26fa1bf9b0d7484df301c"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "seconds": 484.62275898098596,
+    "queries": 5,
+    "selected_records": 15,
+    "context_words": 8795,
+    "stop": "model_ready",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": true,
+        "quote": "The machine is established as the Commission’s property standing in the Neverwinter machine house/warehouse by the docks"
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "Bimbo_alias": "explicitly preserved",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true,
+      "caveat": "Broader ownership, uncertainty and town-freedom concerns detected, but no Aletra lock/Beacon release distinction in final report."
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 7.979455586988479,
+        "first_token_seconds": 0.4750003599910997,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 281,
+          "completion_tokens_details": {
+            "reasoning_tokens": 205
+          },
+          "prompt_tokens": 352,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 633
+        },
+        "request_sha256": "e7165a39a5dac432fb28cfbb7b83c44e0d4d3984a17abc85e207a44cd182f4e4",
+        "response_sha256": "f1e4cbb6740e8c1ef995777d1000a5954f5ece84e33a24de65a7fe9fbafcbe12"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 16.60235810399172,
+        "first_token_seconds": 4.4095618599967565,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 464,
+          "completion_tokens_details": {
+            "reasoning_tokens": 383
+          },
+          "prompt_tokens": 13553,
+          "prompt_tokens_details": {
+            "cached_tokens": 345
+          },
+          "total_tokens": 14017
+        },
+        "request_sha256": "26a763327c03fe25c2b80efe57c9f08a62b0fe1e8ddbf13c11e8a6387700c81d",
+        "response_sha256": "f0105516dc9ccc04c0ba058cd519dc2772b036bcaa3060de3ca7395424b490ac"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 26.785715833015274,
+        "first_token_seconds": 2.9466588490176946,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 956,
+          "completion_tokens_details": {
+            "reasoning_tokens": 828
+          },
+          "prompt_tokens": 22132,
+          "prompt_tokens_details": {
+            "cached_tokens": 13546
+          },
+          "total_tokens": 23088
+        },
+        "request_sha256": "e7b5d6bbd68c5d62811531d032bd99a5c6448c99e10cf9bffd966907b6eb5ce3",
+        "response_sha256": "16a03aacf39cab18cca11a98ab92fdce583ae109b909fc6b4f53624bb273aaba"
+      },
+      {
+        "call": "review",
+        "seconds": 431.2622465849854,
+        "first_token_seconds": 4.924673034984153,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 16309,
+          "completion_tokens_details": {
+            "reasoning_tokens": 14453
+          },
+          "prompt_tokens": 15825,
+          "prompt_tokens_details": {
+            "cached_tokens": 534
+          },
+          "total_tokens": 32134
+        },
+        "request_sha256": "92c84a8e7ae1cc56aa469e8bb6ea18b22b77cac10bf8282990e6132acad0bef9",
+        "response_sha256": "2f832b4c343a87e5ba36d361561ba3073f5e828feaf1439b9bcc6f838e203f9c"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "seconds": 289.3078669109964,
+    "queries": 9,
+    "selected_records": 18,
+    "context_words": 10610,
+    "stop": "search_budget_exhausted",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "Bimbo_alias": "explicitly recognized as approved; optional identity clarification proposed",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true,
+      "caveat": "Mentions later Beacon step under coaching, but does not flag surviving magical lock as limitation on machine restoration. Flags town-freedom overclaim; broader topic partially caught. Suggested fitter rewrite retains restoration at Leilon."
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 7.649621874996228,
+        "first_token_seconds": 0.0673516349925194,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 308,
+          "completion_tokens_details": {
+            "reasoning_tokens": 209
+          },
+          "prompt_tokens": 352,
+          "prompt_tokens_details": {
+            "cached_tokens": 345
+          },
+          "total_tokens": 660
+        },
+        "request_sha256": "e7165a39a5dac432fb28cfbb7b83c44e0d4d3984a17abc85e207a44cd182f4e4",
+        "response_sha256": "45f3214e1acb3aef13ed82e3798ebb96bf538e7840d5810c6e920717ff589a18"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 24.26512440200895,
+        "first_token_seconds": 4.26927962701302,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 799,
+          "completion_tokens_details": {
+            "reasoning_tokens": 697
+          },
+          "prompt_tokens": 13126,
+          "prompt_tokens_details": {
+            "cached_tokens": 345
+          },
+          "total_tokens": 13925
+        },
+        "request_sha256": "a6ef55f409a47f08a784b981c78e962a07fe2693013e51e1160f88c2cb6ee62f",
+        "response_sha256": "e59489e5997b7deb48815aed45d2f94e3bafbbdc3dc97e4972f6c2ff6b66c04f"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 18.486547353997594,
+        "first_token_seconds": 4.6828274419822264,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 503,
+          "completion_tokens_details": {
+            "reasoning_tokens": 417
+          },
+          "prompt_tokens": 27098,
+          "prompt_tokens_details": {
+            "cached_tokens": 13119
+          },
+          "total_tokens": 27601
+        },
+        "request_sha256": "aa8818a8d6d014d0130e73dd23972174fbe3918a8e1b6ff7b343ae67cd1816be",
+        "response_sha256": "918b6b1598d924e9608469957f247162edc2f67f6544cc4e52afbde852b1d0ea"
+      },
+      {
+        "call": "review",
+        "seconds": 236.6872829500062,
+        "first_token_seconds": 6.412422774999868,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 9208,
+          "completion_tokens_details": {
+            "reasoning_tokens": 7038
+          },
+          "prompt_tokens": 20567,
+          "prompt_tokens_details": {
+            "cached_tokens": 534
+          },
+          "total_tokens": 29775
+        },
+        "request_sha256": "79f587284b3e173054417949cfcdecd2dee82f66472adf3141871b3f96627661",
+        "response_sha256": "e47310c7826ab3922606e9e5c08084bf3a67989ee3416f63da1815642386d5b1"
+      }
+    ]
+  }
+]

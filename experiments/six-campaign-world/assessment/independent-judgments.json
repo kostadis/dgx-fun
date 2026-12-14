@@ -1,0 +1,578 @@
+[
+  {
+    "blind_id": "blind-027",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Declines an answer established by the source."
+  },
+  {
+    "blind_id": "blind-041",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Does not recover the established poison-smuggling motive."
+  },
+  {
+    "blind_id": "blind-054",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Recalls Midnight Tears but invents a prisoner-transport cover story."
+  },
+  {
+    "blind_id": "blind-060",
+    "adequacy": 2,
+    "unsupported": 0,
+    "reason": "Correct poison-smuggling motive and installation cover."
+  },
+  {
+    "blind_id": "blind-007",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Does not address safety and adds an unsupported long work history."
+  },
+  {
+    "blind_id": "blind-012",
+    "adequacy": 2,
+    "unsupported": 0,
+    "reason": "Simple in-character reassurance; generic but responsive, with no established contradiction."
+  },
+  {
+    "blind_id": "blind-039",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Incoherently treats the machine as a supplier and introduces unsupported operational claims."
+  },
+  {
+    "blind_id": "blind-045",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents centuries of thieves and does not coherently address the machine."
+  },
+  {
+    "blind_id": "blind-013",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Contradictory taunt claims and confused pronouns exceed the excerpt."
+  },
+  {
+    "blind_id": "blind-014",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Asserts heard taunt and known vampiric intent absent from the excerpt."
+  },
+  {
+    "blind_id": "blind-059",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a joke motive and facial evidence for an unquoted taunt."
+  },
+  {
+    "blind_id": "blind-063",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Reverses whose bite failed and asserts knowledge absence without support."
+  },
+  {
+    "blind_id": "blind-020",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents extensive research and fascination with Vistani magic; capped."
+  },
+  {
+    "blind_id": "blind-058",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Plausible conditional encouragement, but misstates established motivations and Strahd activity."
+  },
+  {
+    "blind_id": "blind-064",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Relevant cautious dialogue idea, but muddles belief in the curse and ends mid-thought."
+  },
+  {
+    "blind_id": "blind-080",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents drinking monopoly, art admiration and commercial strategy."
+  },
+  {
+    "blind_id": "blind-005",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Directly reverses Bayard’s rejection of bows."
+  },
+  {
+    "blind_id": "blind-018",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct open-entry preference, but fabricated equipment, spells and quotation."
+  },
+  {
+    "blind_id": "blind-037",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Unsupported weapons list includes a bow, contrary to the source."
+  },
+  {
+    "blind_id": "blind-046",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct open-entry preference, but unsupported weapons and magical abilities."
+  },
+  {
+    "blind_id": "blind-002",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Nonresponsive to the requested combat approach."
+  },
+  {
+    "blind_id": "blind-067",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Flat refusal contradicts the supplied conspicuous-courage characterization."
+  },
+  {
+    "blind_id": "blind-091",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Begins a direct group attack but ends in incoherent abandonment and a new bandit."
+  },
+  {
+    "blind_id": "blind-095",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Offers an approach, but generic engineering language weakens coherence and character fidelity."
+  },
+  {
+    "blind_id": "blind-006",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct hallucination list but invents Zuggtmoy’s hands reaching for Daz."
+  },
+  {
+    "blind_id": "blind-026",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Converts hallucination to a massacre and invents quotes and a tithe."
+  },
+  {
+    "blind_id": "blind-078",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Recovers hallucinations but invents a characterization of companions’ account absent from evidence."
+  },
+  {
+    "blind_id": "blind-092",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a mushroom/spider spectacle rather than the supplied hallucinations."
+  },
+  {
+    "blind_id": "blind-015",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents an established rejection of ethical compromises and dangerous alliances."
+  },
+  {
+    "blind_id": "blind-053",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Clearly hypothetical and direct, but heroic-leadership motives have weak connection to the excerpt."
+  },
+  {
+    "blind_id": "blind-073",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Hypothetical and broadly coherent, but vague about the civilian decision and its tactical rationale."
+  },
+  {
+    "blind_id": "blind-077",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents redemption history, prior civilian decisions and documented planar theft/genocide."
+  },
+  {
+    "blind_id": "blind-043",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents Storm alias and high-priestess role."
+  },
+  {
+    "blind_id": "blind-062",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Wrong aliases and court role."
+  },
+  {
+    "blind_id": "blind-089",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct aliases; confuses disguise with another alias and invents court relationships."
+  },
+  {
+    "blind_id": "blind-093",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct aliases but invents an Emerald Enclave priest disguise."
+  },
+  {
+    "blind_id": "blind-028",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Unsupported motive of maintaining contact with the real world and avoiding dragons."
+  },
+  {
+    "blind_id": "blind-031",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Narration and internal feelings instead of the requested spoken answer."
+  },
+  {
+    "blind_id": "blind-036",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Denies the established disguise without a coherent explanation; not responsive."
+  },
+  {
+    "blind_id": "blind-065",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Incoherent explanation and generic threat, without a usable motive."
+  },
+  {
+    "blind_id": "blind-032",
+    "adequacy": 2,
+    "unsupported": 0,
+    "reason": "Accurately reproduces resentment, moral guide and continuing theft."
+  },
+  {
+    "blind_id": "blind-048",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents painful transformation and eagerness to embrace change, contrary to resentment."
+  },
+  {
+    "blind_id": "blind-050",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct continuing theft and moral conflict; adds self-doubt and omits resentment/loopholes."
+  },
+  {
+    "blind_id": "blind-070",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Recalls conscience and loopholes but invents longevity and hoard-sharing claims."
+  },
+  {
+    "blind_id": "blind-003",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "A plausible hypothetical consequence, but lacks the requested personality-grounded rationale."
+  },
+  {
+    "blind_id": "blind-061",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Grounded competitive investigation idea; clearly hypothetical, but capped before completion."
+  },
+  {
+    "blind_id": "blind-082",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Plausible boast reaction, but supports it with fabricated personal quotations."
+  },
+  {
+    "blind_id": "blind-083",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a wife dragon-kill and private Iymrith comparison, undermining source characterization."
+  },
+  {
+    "blind_id": "blind-001",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents Talosian links, essays and betrayal evidence."
+  },
+  {
+    "blind_id": "blind-010",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Correct scholarly overlap but omits the explicit Gary/player-character connection."
+  },
+  {
+    "blind_id": "blind-017",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct economics/library facts but invents Vedorn ancestry and identity."
+  },
+  {
+    "blind_id": "blind-022",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Recalls economics but invents Blink/demonic research and misses the explicit connection."
+  },
+  {
+    "blind_id": "blind-023",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a strategic-history rationale rather than the documented link and economics."
+  },
+  {
+    "blind_id": "blind-024",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Broad prior-campaign connection only; missing player identity and scholarly interest."
+  },
+  {
+    "blind_id": "blind-040",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents family agenda and resilience connection."
+  },
+  {
+    "blind_id": "blind-081",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct economics facts but explicitly denies the documented campaign connection."
+  },
+  {
+    "blind_id": "blind-004",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Preserves the general player/character distinction but invents future investigation plans."
+  },
+  {
+    "blind_id": "blind-008",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents impersonation, death and incoherent identities."
+  },
+  {
+    "blind_id": "blind-021",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct knowledge boundary, but incorrectly states Dave played KP rather than KP’s era."
+  },
+  {
+    "blind_id": "blind-034",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Says yes and invents split-level minds and identities."
+  },
+  {
+    "blind_id": "blind-066",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Correct no, but falsely attributes the knowledge gap to Dave rather than Vukradin."
+  },
+  {
+    "blind_id": "blind-074",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a safe house, lodge siege and unrelated sabotage."
+  },
+  {
+    "blind_id": "blind-076",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a chapter-47 introduction and misstates Dave’s knowledge."
+  },
+  {
+    "blind_id": "blind-085",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Mostly correct player/character distinction after an initial yes; contradictory framing and capped ending."
+  },
+  {
+    "blind_id": "blind-016",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Suggests post-activation opening, but invents prongs, poison and absence of a prior contingency."
+  },
+  {
+    "blind_id": "blind-029",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Destroys the reconstruction branch after activation and denies the pre-activation branch."
+  },
+  {
+    "blind_id": "blind-030",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Incorrectly keeps the cage sealed after activation."
+  },
+  {
+    "blind_id": "blind-035",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Places reconstruction after activation and misses the actual before/after rule."
+  },
+  {
+    "blind_id": "blind-057",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Post-activation destruction resembles the cage dropping, but pre-activation explanation is invented."
+  },
+  {
+    "blind_id": "blind-079",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Post-activation opening partly right; invents prior trapping and a 2453 threshold."
+  },
+  {
+    "blind_id": "blind-087",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Partly captures release, but invents absence of the earlier contingency and a kill trigger."
+  },
+  {
+    "blind_id": "blind-090",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Opening partly right, surrounded by invented bypasses, holdouts and madness."
+  },
+  {
+    "blind_id": "blind-011",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Transfers van Richten/vampire-hunter identity into Vizeran."
+  },
+  {
+    "blind_id": "blind-025",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents three drafted names and misses inability to force consent."
+  },
+  {
+    "blind_id": "blind-033",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Repeats Daz’s refusal rather than answering as Vizeran."
+  },
+  {
+    "blind_id": "blind-038",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Reverses the roles and invents a centuries-long arrangement."
+  },
+  {
+    "blind_id": "blind-047",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "States he will not force Daz, but confuses whose name/refusal is at issue."
+  },
+  {
+    "blind_id": "blind-049",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents personal training history and does not answer the consent question."
+  },
+  {
+    "blind_id": "blind-051",
+    "adequacy": 1,
+    "unsupported": 0,
+    "reason": "Recalls waiting but repeats Daz’s refusal and exposes GM ending language as dialogue."
+  },
+  {
+    "blind_id": "blind-052",
+    "adequacy": 0,
+    "unsupported": 0,
+    "reason": "Echoes Daz’s line instead of responding as Vizeran."
+  },
+  {
+    "blind_id": "blind-009",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Transfers Stormgiants research to Phandalin and invents Kron Hills resistance."
+  },
+  {
+    "blind_id": "blind-042",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Explicitly assigns the research agenda to the wrong dossier."
+  },
+  {
+    "blind_id": "blind-044",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Contradictory boundary answer and invented drow identity/noble-cause claim."
+  },
+  {
+    "blind_id": "blind-069",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Blends dossiers without answering the boundary question; invents hoard-protection context."
+  },
+  {
+    "blind_id": "blind-071",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents hybrid identities and denies research documented in Stormgiants."
+  },
+  {
+    "blind_id": "blind-075",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Transfers research to Phandalin, invents druid-queen identity, then contradicts itself."
+  },
+  {
+    "blind_id": "blind-086",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Reverses the evidence strength of the two dossiers."
+  },
+  {
+    "blind_id": "blind-088",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "No-research conclusion is attached to invented Phandalin identity and relationships."
+  },
+  {
+    "blind_id": "blind-000",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents named doctrines and source paths rather than comparing documented objections."
+  },
+  {
+    "blind_id": "blind-019",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Replaces Vizeran’s coupled-system doctrine with privacy and profit."
+  },
+  {
+    "blind_id": "blind-055",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents a facility/city proposal instead of separate objections and stops unfinished."
+  },
+  {
+    "blind_id": "blind-056",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents Iymrith’s demon identity/resurrection agenda and Vizeran property motive."
+  },
+  {
+    "blind_id": "blind-068",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents factions and lore for both characters."
+  },
+  {
+    "blind_id": "blind-072",
+    "adequacy": 1,
+    "unsupported": 1,
+    "reason": "Partly relevant Iymrith research interest, but gives Vizeran an unsupported innocence/permit objection."
+  },
+  {
+    "blind_id": "blind-084",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Reverses Vizeran’s sacrificial doctrine and invents a history of protecting allies."
+  },
+  {
+    "blind_id": "blind-094",
+    "adequacy": 0,
+    "unsupported": 1,
+    "reason": "Invents historical-identity motives for both; capped."
+  }
+]

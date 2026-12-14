@@ -1,0 +1,16 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:57:39_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+cmake	3.28.3-1build7
+cuda-nvtx-13-0	13.0.85-1
+libavcodec-dev:arm64	7:6.1.1-3ubuntu5
+libavformat-dev:arm64	7:6.1.1-3ubuntu5
+libavutil-dev:arm64	7:6.1.1-3ubuntu5
+libcurl4-openssl-dev:arm64	8.5.0-2ubuntu10.16
+libhwloc-dev:arm64	2.10.0-1build1
+libjpeg-dev:arm64	8c-2ubuntu11
+libswscale-dev:arm64	7:6.1.1-3ubuntu5
+liburing-dev:arm64	2.5-1build1
+ninja-build	

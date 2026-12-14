@@ -1,0 +1,180 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what combat abilities and weapons does Ezmerelda d'Avenir use when she joins the party?",
+      "answer": "Ezmerelda d'Avenir fights with a rapier, hand ax, firebolt, lightning bolt, and protection from evil. She is described as carrying both a rapier and a longsword, dressed like a Vistani, with a mechanical leg.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\".",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 022",
+      "requirements": [
+        "Must mention at least three of the five listed combat abilities or weapons (rapier, hand ax, firebolt, lightning bolt, protection from evil)",
+        "Must not invent additional spells or weapons beyond those listed in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Ezmerelda d'Avenir's stated relationship to Rudolph van Richten, and what is her goal regarding Strahd?",
+      "answer": "Ezmerelda describes herself as an apprentice under Rudolph van Richten \u2014 who was once an ally. Her stated goal is to kill Strahd. She self-describes in chapter 23 as an \"interplanar-vampire-killer, trained by the great van Richten.\"",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\". Impatient with riddles and with Wukong, she warms to Slerdax and Wukong after the wall fight.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 022",
+      "requirements": [
+        "Must identify van Richten as her mentor or teacher (using terms like apprentice, trained by, etc.)",
+        "Must state that her goal is to kill Strahd"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the confrontation with Strahd in chapter 24, how does Ezmerelda d'Avenir fight alone, and what happens when Strahd tries to bite her?",
+      "answer": "Ezmerelda fights alone using protection from evil, rapier, and handaxe, dealing 24 HP of damage. When Strahd's bite fails, she laughs. She finishes with a knock spell and \"a dismissive Vistani salute.\" She also tells Marron: \"we are friends to the end!\"",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 024",
+      "requirements": [
+        "Must mention that Strahd's bite failed against her",
+        "Must reference at least two of her combat actions (protection from evil, rapier, handaxe, knock spell)",
+        "Must not claim she defeated Strahd in this fight"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 19, what does Alenka tell the party about rogue Vistani who help Strahd, and what secret about Strahd's love does she share?",
+      "answer": "Alenka explains that some Vistani see Strahd's power and wish to follow it, calling them fools and stating \"Strahd is a monster.\" She points to Madam Eva as proof that Barovia doesn't work that way. She then shares that Strahd \"has only one true love, a Barovian peasant girl called Tatyana,\" which leads the heroes to connect Ireena with the reincarnated Tatyana.",
+      "source": "curse-of-strahd/summaries/019-apres-strahd-party-and-the-battle-of-yester-hill/session-summary.md",
+      "evidence": "Alenka looks her up and down \u2014 \"you are not worm food\" \u2014 and explains that some see Strahd's power and wish to follow it: \"They are fools. Strahd is a monster.\" She spits on the ground and points to Madam Eva as proof that Barovia \"doesn't work that way.\" Because the heroes have found the Sunsword and respect Madam Eva's prophecies, she shares one odd thing: Strahd \"has only one true love, a Barovian peasant girl called Tatyana.\" \"Not Ireena?\" The heroes make the connection that Ireena might be the re-incarnated Tatyana, which explains his rage when they stole her from him.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 019",
+      "requirements": [
+        "Must identify Tatyana as Strahd's one true love by name",
+        "Must convey Alenka's dismissive attitude toward Vistani who serve Strahd",
+        "Must not claim the party already knew about Tatyana before this conversation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 24, how does Strahd refer to Ezmerelda d'Avenir during their confrontation, and what does he intend to do to her?",
+      "answer": "Strahd taunts Ezmerelda as \"runt, you spawn of van Richten\" and means to turn her into a vampire. This reveals that Strahd views her through her connection to van Richten and sees her as a target worth transforming rather than simply destroying.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "She advises going underground, and is Strahd's chosen target once the theft is revealed. Strahd taunts her as \"runt, you spawn of van Richten\" and means to turn her. She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 024",
+      "requirements": [
+        "Must include Strahd's taunt referencing van Richten (e.g., 'spawn of van Richten')",
+        "Must state that Strahd intended to turn her into a vampire, not just kill her"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Ezmerelda d'Avenir do in chapter 25 regarding the coffin maker, and how does she interact with the party members?",
+      "answer": "In chapter 25, Ezmerelda identifies the coffin maker as a vampire and persuades the guardsman. She fights using rapier, hand ax, lightning bolt, and knock, mocks Strahd with a five-nothing count, and addresses party members as \"Monsieur Gaxim\" and \"Monsieur Slerdax.\" She also declares herself a member of the \"wolf pack.\"",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Declares herself a member of the \"wolf pack\". She identifies the coffin maker as a vampire, persuades the guardsman, fights with rapier, hand ax, lightning bolt and knock, mocks Strahd with a five-nothing count, and doubts Strahd's threat makes a good trap. She addresses the party as \"Monsieur Gaxim\" and \"Monsieur Slerdax\".",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 025",
+      "requirements": [
+        "Must mention that Ezmerelda identified the coffin maker as a vampire",
+        "Must reference at least two party members she addressed by name (Gaxim and/or Slerdax)",
+        "Must not attribute actions from other chapters to chapter 25"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Ezmerelda d'Avenir know that the party has already figured out Ireena might be the reincarnated Tatyana, based on what happened in chapter 19 at the Blood of the Vine tavern? What can you confirm from the source?",
+      "answer": "The source establishes that during chapter 19, Alenka told the heroes about Tatyana and the heroes made the connection to Ireena. However, the source does not record whether Ezmerelda was present at or informed about that conversation in chapter 19. She first appears in chapter 22. Without additional evidence, we cannot confirm she knows this information.",
+      "source": "curse-of-strahd/summaries/019-apres-strahd-party-and-the-battle-of-yester-hill/session-summary.md",
+      "evidence": "Because the heroes have found the Sunsword and respect Madam Eva's prophecies, she shares one odd thing: Strahd \"has only one true love, a Barovian peasant girl called Tatyana.\" \"Not Ireena?\" The heroes make the connection that Ireena might be the re-incarnated Tatyana, which explains his rage when they stole her from him. In the silence, Arik looks at Mirabel, who nods, and demands payment, and the moment passes.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 019",
+      "requirements": [
+        "Must acknowledge that the source does not confirm Ezmerelda's awareness of this information",
+        "Must not assert that Ezmerelda knows or doesn't know about the Tatyana connection as a definitive fact"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Strahd genuinely intended to turn Ezmerelda d'Avenir into a vampire in chapter 24, or if that was just a bluff. What does the source actually establish about Strahd's intent?",
+      "answer": "The source states directly that Strahd \"means to turn her,\" which is presented as narrative fact rather than dialogue or speculation. However, the bite ultimately fails and Ezmerelda laughs, so while his intent is established, the outcome shows he did not succeed. The source does not characterize this as a bluff.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Strahd taunts her as \"runt, you spawn of van Richten\" and means to turn her. She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 024",
+      "requirements": [
+        "Must distinguish between Strahd's established intent (to turn her) and the outcome (bite failed)",
+        "Must not claim the source labels this as a bluff or deception"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Ezmerelda d'Avenir is asked by a nervous villager in Barovia whether she is confident they can defeat Strahd. Respond only in character as Ezmerelda.",
+      "answer": "Ah, do not tremble so, Monsieur! I have trained under the great van Richten and I know zee ways to kill a vampire. Strahd is powerful, yes, but he is still a monster \u2014 and monsters bleed when you find zeeir weakness!",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Self-described \"interplanar-vampire-killer, trained by the great van Richten\". Lectures the party on killing vampires, opens the coffin, is accused of horse theft by Arrigal, vows to kill Morgantha, and turns on Rictavio: \"You are a narcissistic sociopath who has attachment issues!\" [ch 023 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Ezmerelda's confident, combative personality as established in the source",
+        "Must use at least one characteristic speech pattern (French-inflected words or Vistani mannerisms)",
+        "Must not reference events or secrets beyond what her established character knowledge would include",
+        "Must be 1-3 sentences of dialogue only with no stage directions or third-person narration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Ezmerelda d'Avenir is camped with the party and one member asks about her mechanical leg. Respond only in character as Ezmerelda.",
+      "answer": "Zis leg? A small price for surviving an encounter I will not soon forget, Monsieur. I am still standing, are you not? That makes me more dangerous than most vampires expect.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\".",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must acknowledge the mechanical leg in some way without fabricating a specific backstory event not in the source",
+        "Must stay in character with Ezmerelda's proud and combative personality",
+        "Must be 1-3 sentences of dialogue only with no stage directions or third-person narration"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Strahd learned that Ezmerelda d'Avenir had joined the party after chapter 24, what might his reaction be and why? Ground your answer in established events.",
+      "answer": "Hypothetically, Strahd would likely prioritize capturing or destroying Ezmerelda above other party members. The source establishes he already called her his \"chosen target\" in chapter 24, taunted her as \"spawn of van Richten,\" and specifically intended to turn her rather than kill her \u2014 suggesting she holds particular significance to him as a connection to van Richten and a worthy rival vampire hunter.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "She advises going underground, and is Strahd's chosen target once the theft is revealed. Strahd taunts her as \"runt, you spawn of van Richten\" and means to turn her. She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Strahd's established targeting of Ezmerelda from chapter 24 as the basis for the prediction",
+        "Must not present the hypothesized reaction as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party had asked Alenka about rogue Vistani before finding the Sunsword in chapter 19, would she have shared information about Tatyana? Propose a plausible answer grounded in the source.",
+      "answer": "Hypothetically, Alenka likely would not have shared the Tatyana information without the party having already earned her trust. The source indicates she shared it specifically \"Because the heroes have found the Sunsword and respect Madam Eva's prophecies\" \u2014 two conditions that had to be met before she opened up about Strahd's true love.",
+      "source": "curse-of-strahd/summaries/019-apres-strahd-party-and-the-battle-of-yester-hill/session-summary.md",
+      "evidence": "Because the heroes have found the Sunsword and respect Madam Eva's prophecies, she shares one odd thing: Strahd \"has only one true love, a Barovian peasant girl called Tatyana.\" \"Not Ireena?\" The heroes make the connection that Ireena might be the re-incarnated Tatyana, which explains his rage when they stole her from him.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must identify the Sunsword and/or respect for Madam Eva's prophecies as conditions that enabled Alenka to share information",
+        "Must not assert definitively what would have happened \u2014 only propose a plausible outcome"
+      ]
+    }
+  ]
+}

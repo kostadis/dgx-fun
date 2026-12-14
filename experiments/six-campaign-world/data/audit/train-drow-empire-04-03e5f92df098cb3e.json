@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-04-00",
+      "accept": true,
+      "reason": "Answer matches evidence verbatim: cleric of Istus, role combines healing/protective magic/battlefield control, independent contracting with treasure condition. All three requirements are satisfied by the evidence."
+    },
+    {
+      "id": "train-drow-empire-04-01",
+      "accept": true,
+      "reason": "Answer correctly identifies both signal elements (lightning bolt and hole in wall), connects them to KP's actions (lightning bolt and passwall), and names the responders (Bayard, Gruneel, Rimardo). All grounded in evidence."
+    },
+    {
+      "id": "train-drow-empire-04-02",
+      "accept": true,
+      "reason": "Answer accurately lists Tolub's former titles, identifies both leverage points (Xhalh holding his daughter, Lundbeams' demands), and includes Lundbeams' alignment as a Drow cleric. All details present in evidence."
+    },
+    {
+      "id": "train-drow-empire-04-03",
+      "accept": true,
+      "reason": "Answer covers all required elements: boredom/anxiety as motivation, Rimardo's objection, and consequences (alerting knights/guards and splitting defenders). The 'splitting defenders' consequence is a reasonable inference from the evidence showing KP and Corrin still sneaking while Bayard and Gruneel charge."
+    },
+    {
+      "id": "train-drow-empire-04-04",
+      "accept": true,
+      "reason": "Answer accurately characterizes Rimardo's informal approach to Istus with both specific behaviors from evidence (requests before courtesies, shrugging off withdrawn boon). Matches evidence precisely."
+    },
+    {
+      "id": "train-drow-empire-04-05",
+      "accept": true,
+      "reason": "Near-duplicate of 04-00 with identical evidence and answer content. All requirements satisfied by the evidence."
+    },
+    {
+      "id": "train-drow-empire-04-06",
+      "accept": true,
+      "reason": "Correctly distinguishes in-play shared information from GM-secret knowledge. Evidence shows Tolub explained directly to the party and Rimardo's reaction (smirk) is recorded, confirming he heard the information. Answer accurately concludes this was party-shared, not secret."
+    },
+    {
+      "id": "train-drow-empire-04-07",
+      "accept": true,
+      "reason": "Answer appropriately acknowledges the mixed nature of the character record, distinguishes private consideration from a publicly played event, and does not claim other characters witnessed it. The reasoning about 'privately' suggesting internal consideration is sound."
+    },
+    {
+      "id": "train-drow-empire-04-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is in first-person, reflects Rimardo's pragmatic/transactional personality (payment emphasis, practical view of allies), references Istus naturally, and does not invent historical claims or reference secrets. The 'sense of humor' line is plausible in-character invention consistent with his established familiarity with the deity."
+    },
+    {
+      "id": "train-drow-empire-04-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is in first-person, reflects Rimardo's acquisitive nature (consistent with evidence of him angling for a reward), and does not reference information unavailable at this point in chapter 21. The 'name your price' framing is a plausible in-scene invention grounded in his payment-conscious character."
+    },
+    {
+      "id": "train-drow-empire-04-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' references known dangers (constructs, quaggoths), grounds Rimardo's reaction in his pragmatism and observed pattern of following Bayard, and does not present the outcome as historical. All requirements met."
+    },
+    {
+      "id": "train-drow-empire-04-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds the proposed reaction in Rimardo's established pragmatism and prior Drow accommodation consideration, does not assert this as a historical event, and acknowledges party dynamics (Bayard/KP objections) as factors. All requirements satisfied."
+    }
+  ]
+}

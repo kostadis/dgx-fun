@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Stroud has just been publicly praised for his chess victory over Protanther and his dragon-slaying exploits. As GM, propose a plausible new reaction or consequence for Stroud if a rival adventurer arrives in town claiming to have slain more dragons than he has. Ground the hypothesis in what the source establishes about Stroud's personality.",
+      "answer": "Hypothetically, Stroud would likely feel threatened and immediately attempt to one-up the rival by exaggerating his own dragon kills further or challenging them to a public contest. His established pride, competitiveness, and habit of cultivating a grandiose self-image\u2014evidenced by his self-proclaimed title \"Stroud of the Four Dragons!\" despite no confirmation of four distinct kills\u2014suggest he would not simply concede. He might also try to extract payment from whoever hosts the encounter, consistent with his treasure-driven mercenary outlook.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Stroud is proud, competitive, and eager for recognition. His frustration with relying on Whistler pushes him to prove his own scouting ability, while his dragon exploits and chess victory become recurring subjects of public celebration. Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is clearly labeled as a GM proposal, not a historical event.",
+        "The proposed reaction must be consistent with Stroud's established pride, competitiveness, and desire for recognition.",
+        "The answer references or reflects his treasure/compensation motivations without fabricating specific new loot amounts.",
+        "No claim is made that the rival adventurer actually exists in canon."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, hypothesize a plausible consequence if Stroud's habit of stealing small valuables during investigations is discovered by an ally he respects. Given what the source says about his limits as a mercenary and his capacity for generosity, propose how that ally might respond and how Stroud might react.",
+      "answer": "Hypothetically, an ally who values the First Faction's moral purpose\u2014like someone who shares Stroud's own questioning of faction morality\u2014might confront him privately rather than publicly shame him. Stroud, whose mercenary outlook has limits and who has shown practical generosity toward people like Jansy Chaucer, might respond with deflection or provocative humor at first but could ultimately acknowledge the concern if pressed sincerely. He is unlikely to become hostile over a personal rebuke from someone he respects.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "Payment, treasure, and opportunities for theft strongly influence him. He presses for compensation, worries about concealed loot, and steals small valuables even while investigating dangerous circumstances. His mercenary outlook has limits: he questions the First Faction's moral purpose and objects when Ezra treats Altand's tragedy as an opportunity for career advancement. He also offers reassurance to Cassyt and practical generosity to Janshai \"Jansy\" Chaucer.",
+      "epistemic_status": "hypothetical",
+      "actor": "stroud",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is framed as a GM proposal, not a recorded event.",
+        "The hypothesized ally response must be consistent with someone who shares Stroud's moral questioning rather than being purely punitive.",
+        "Stroud's reaction must reflect both his established theft habit and his documented limits as a mercenary (capacity for generosity, moral questioning).",
+        "No specific new character or event is asserted as canon; the ally remains a hypothetical construct."
+      ]
+    }
+  ]
+}

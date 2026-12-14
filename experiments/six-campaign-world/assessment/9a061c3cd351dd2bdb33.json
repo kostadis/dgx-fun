@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-07-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0188",
+      "reason": "First-person dialogue, no stage directions. Touches on survival and money/assassins but misses the core prompt requirement: Daz should be privately tallying debts and noting who betrayed them. The response is more about financial speculation than the auditing-as-method voice. No debt tallying, no tracking of who has motive toward him. Generic and off-topic for Daz's character.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0402",
+      "reason": "First-person dialogue but incoherent and off-topic. References 'ambush' and 'lost some allies' but the scenario is about being ambushed, not conducting one. 'Standing-room engagement' is nonsensical. No debt tallying, no tracking of betrayal, no Daz voice. Completely misses the prompt's requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0413",
+      "reason": "First-person dialogue. References betrayal and liability, somewhat touches on the idea of tracking who betrayed. However, the voice is generic \u2014 no auditing-as-method, no debt tallying characteristic of Daz. 'Shadow's weight' is vague. The refusal to name the betrayer is appropriate but the overall response lacks Daz's specific character voice and his habit of tallying debts/motives.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0460",
+      "reason": "First-person dialogue but extremely generic. 'I feel conflicted' and 'I'm sorry for the loss' could come from anyone. No debt tallying, no auditing voice, no tracking of who has motive toward Daz. Completely misses Daz's character. The 'I know the truth' line is vague and adds nothing.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0470",
+      "reason": "First-person dialogue. 'I'm tallying the details' touches on Daz's habit of tallying, and 'I don't know who it is' is consistent with the evidence that he can't name the entity. However, this is extremely terse and lacks the auditing-as-method voice, the debt-tracking specificity, or any real character depth. Barely meets the minimum requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0546",
+      "reason": "First-person dialogue but completely generic. 'I'm still recovering from the ambush' says nothing about Daz's character, his tallying habit, debt tracking, or the betrayal. Could be any character in any scenario. Fails all character-specific requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0761",
+      "reason": "First-person dialogue but even more generic than answer-0546. 'I'm still recovering' is a bare statement with no character voice, no debt tallying, no reference to betrayal or tracking motives. Completely fails to capture Daz or address the prompt's requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0773",
+      "reason": "First-person dialogue. 'Still breathing' and 'carrying this weight' are somewhat evocative but generic. No debt tallying, no auditing-as-method voice, no tracking of who betrayed or who has motive toward him. The 'city falls around us' metaphor is vague and doesn't connect to Daz's specific character or the Menzoberranzan/Underdark context. Misses all core requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

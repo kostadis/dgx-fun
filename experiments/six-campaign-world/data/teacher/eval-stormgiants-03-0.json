@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what aliases does Iymrith use, and what role does she assume within the storm giant court under her human disguise?",
+      "answer": "Iymrith is known by the aliases Adimond Kroskas and the Doom of the Desert. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 67 onward",
+      "requirements": [
+        "Must mention at least two of the three aliases: Adimond Kroskas, the Doom of the Desert, or Adimond.",
+        "Must state that Iymrith poses as an alchemist and advisor to Queen Serissa within the storm giant court.",
+        "Must identify her disguise as a human male named Adimond Kroskas."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 28 of the Storm Giants campaign, what route does Orsik propose for the party's journey after leaving the Talking Troll, and what reasoning does he give?",
+      "answer": "Orsik proposes going east to Yartar, then taking a boat north on the Surbrin River to hit Zymorven Hall, followed by Silverymoon to deal with the Harpers. He explains that this route minimizes travel time, hits most of the quests, and keeps them closest to the dwarves' reward.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "Orsik then laid out a route: \"Let's go east to Yartar, then we can take a boat north on the Surbrin River and hit Zymorven Hall. We can go to Silverymoon and then deal with the Harpers.\" The others stared. He explained that \"we minimize travel time, hit most of the quests, and are closest to the reward from the dwarves,\" and, confused by the staring, said \"It's just the Traveling Orc Hoard Problem.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 28 - To Yartar",
+      "requirements": [
+        "Must include all three waypoints in Orsik's proposed route: Yartar, Zymorven Hall via the Surbrin River, and Silverymoon.",
+        "Must mention at least two of Orsik's stated reasons: minimizing travel time, hitting most quests, or being closest to the dwarves' reward.",
+        "Must attribute the route proposal to Orsik."
+      ]
+    }
+  ]
+}

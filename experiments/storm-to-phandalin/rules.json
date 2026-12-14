@@ -1,0 +1,320 @@
+[
+  {
+    "rule_id": "identity",
+    "instruction": "Check every proper name and named title against this campaign's supplied canonical spelling records. Distinguish a garble from an approved alias; do not add a title or name that was not established at this session.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "a-01",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "a-01",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "actor",
+    "instruction": "For each action, utterance, attack, aid or summon, identify the actual actor from the local exchange and speaker map. Separate who suggests an action from who performs it; do not assign actions by prominence or capability alone.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-06",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-07",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "089-the-fall-of-iymrith",
+        "finding": "s0-04",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-10",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "quotation",
+    "instruction": "For every direct quotation, check contiguous wording, speaker boundaries and caption timing. Do not assemble multiple people into one in-fiction speaker or turn an out-of-game joke into an NPC statement. Preserve jokes as attributed speech.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-08",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-12",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-10",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-27",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "completion",
+    "instruction": "Search for wording that turns a proposed action, future action, attempted escape, pursuit or acquisition into a completed result. Check the final state at the session boundary and preserve unfinished outcomes.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-09",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-07",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-20",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "revision",
+    "instruction": "When the source declares an action, inspect the following exchange for a take-back, correction, reversal or later execution. Do not preserve a retracted outcome or treat an initial refusal as the final decision. Ambiguous revisions remain unresolved.",
+    "provenance": [
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-11",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-12",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-13",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-19",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "sequence",
+    "instruction": "Check explicit before/after/then claims, pre-existing conditions and episode boundaries. Separate a prior recap or existing effect from a new event; preserve simultaneous events and time jumps rather than inventing a single linear order.",
+    "provenance": [
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-06",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-08",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-06",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-09",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-28",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-29",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "quantities",
+    "instruction": "Check exact counts, totals, all/every/none claims, kill credit and resource depletion against the whole relevant exchange. Preserve partial damage or partial success; do not fold a separate attack into a group result.",
+    "provenance": [
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-09",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "089-the-fall-of-iymrith",
+        "finding": "s0-03",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md"
+      },
+      {
+        "session": "089-the-fall-of-iymrith",
+        "finding": "s0-14",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-25",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "epistemic",
+    "instruction": "Check whether a boast, fear, suspicion, self-assessment, joke or reported claim became objective fact or party-wide knowledge. Preserve who believes it and the limits of what is established; do not invent motives or widen a scheme to an entire history.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-01",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-05",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "090-battle-in-the-maelstrom",
+        "finding": "s0-27",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/090-battle-in-the-maelstrom/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-16",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-22",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "relations",
+    "instruction": "Verify specific roles, ownership, allegiance, components, item mechanisms and forms separately. Do not broaden a local role into global leadership, confuse one component with a whole artifact, turn transformation into a mount, or infer an item from a capability.",
+    "provenance": [
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-02",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-03",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "089-the-fall-of-iymrith",
+        "finding": "s0-12",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-05",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-17",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      },
+      {
+        "session": "091-the-ordning-restored",
+        "finding": "s0-21",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/091-the-ordning-restored/rulings_stage0.md"
+      }
+    ]
+  },
+  {
+    "rule_id": "precedence",
+    "instruction": "Before proposing a correction, distinguish played evidence from unplayed prep and later campaign state. Session rulings and scoped approvals control their actual scope. Do not add later knowledge, force rulebook mechanics over played rulings, or remove explicitly licensed dramatic language.",
+    "provenance": [
+      {
+        "session": "087-the-grand-performance",
+        "finding": "s0-03",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "087-the-grand-performance",
+        "finding": "rejected-8",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/087-the-grand-performance/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-02",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "088-the-feast-before-the-battle",
+        "finding": "s0-05",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/088-the-feast-before-the-battle/rulings_stage0.md"
+      },
+      {
+        "session": "089-the-fall-of-iymrith",
+        "finding": "s0-11",
+        "manifest": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/consistency_report_stage0_gmassist.sources.yaml",
+        "rulings": "/home/kostadis/storm-giant/stormgiants/summaries/089-the-fall-of-iymrith/rulings_stage0.md"
+      }
+    ]
+  }
+]

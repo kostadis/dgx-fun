@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c1-ea71-7db2-b20e-740df28cd14e"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"Neverember long-term ambition strategy northern protectorate rebuild Neverwinter New Neverwinter Leilon Phandalin mayor Wave Echo Cave legitimacy trade roads\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":26423,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":51,"reasoning_output_tokens":0}}

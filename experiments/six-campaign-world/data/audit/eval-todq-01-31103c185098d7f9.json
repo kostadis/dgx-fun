@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-01-00",
+      "accept": true,
+      "reason": "The answer accurately lists Whistler's capabilities (psychic blades, telepathic communication, voice mimicry, forgery, aerial scouting) and correctly identifies boots of flying as the acquired magical item. All claims are directly supported by the evidence. The requirement to not attribute lycanthropy as a 'capability' is reasonable since the evidence describes it separately as something 'later received.'"
+    },
+    {
+      "id": "eval-todq-01-01",
+      "accept": true,
+      "reason": "The answer correctly states the party agreed not to steal and took novice Cassyt as a guide, and accurately describes Whistler pondering theft deeper in the crypts among the wealthy dead staged in macabre settings. All elements are directly grounded in the evidence text."
+    }
+  ]
+}

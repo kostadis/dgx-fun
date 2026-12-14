@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0019",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Hekaton's position is 'neutrality and focus on the greater good,' directly contradicting the source which establishes he explicitly prioritizes strategic goals over personal emotions and dismisses Thistle's concerns. No reference to the key quote or the specific tension. Fabricates a neutral stance not in the record."
+    },
+    {
+      "sample_id": "answer-0034",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely misses the documented tension. Invents claims about Thistle's 'concern for payment and treasure' conflicting with 'desire for glory,' and fabricates that Hekaton 'actively cultivates' these tensions. None of this is in the source. Does not reference the key quote or the actual dynamic of dismissing personal quests for strategic priorities."
+    },
+    {
+      "sample_id": "answer-0088",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates an elaborate scenario about territorial expansion, financial stakes, and Thistle's ambition being 'a check on his own generosity.' Claims Hekaton 'treats personal quests as compatible with his larger mission,' which contradicts the source where he dismisses them. No reference to the key quote or the actual documented tension."
+    },
+    {
+      "sample_id": "answer-0427",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Accurately reflects Hekaton's documented prioritization of strategic goals over personal emotions, correctly quotes the key line about affairs of the heart vs. realms in danger, and cites the correct chapter. Does not invent new motivations or dialogue. Fully meets all requirements."
+    },
+    {
+      "sample_id": "answer-0436",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly captures the tension between affairs of the heart and danger to the realms, paraphrases the key quote accurately, and reflects Hekaton's prioritization of strategic matters. The additional detail about Thistle dismissing counsel is not contradicted by the source. Meets core requirements."
+    },
+    {
+      "sample_id": "answer-0483",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Partially correct in identifying personal quests as a distraction from a greater mission, but mischaracterizes the mission as 'restoring the world to its former glory' (source says Ordning/Storm Giant dominance) and frames the position as 'maintaining peace and order at the Maelstrom' rather than the documented tension between heart and realms. Does not reference the key quote. Adds unsupported framing."
+    },
+    {
+      "sample_id": "answer-0639",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies that Hekaton dismisses Thistle's concerns as irrelevant and prioritizes political/strategic goals over personal emotions. However, does not reference or paraphrase the specific tension between affairs of the heart and danger to the realms as required. Partially meets requirements but misses the key quote element."
+    },
+    {
+      "sample_id": "answer-0734",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Hekaton 'treats personal quests as compatible with his larger mission,' which contradicts the source where he dismisses them. Fabricates details about offering Thistle 'reassurance and hospitality' and describes traits (pride, generosity) not connected to the documented tension. Does not reference the key quote or the actual dynamic of prioritizing strategy over personal concerns."
+    }
+  ]
+}

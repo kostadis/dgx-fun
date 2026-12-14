@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0178",
+      "reason": "Correctly distinguishes the physical evidence (fall during fight, crawler consumed corpse afterward) from Zeleen's claims. However, attributes an 'apocalyptic earthquake' claim to Zeleen that is not in the evidence\u2014fabricated detail. Core answer is right but the invented Zeleen claim is unsupported.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0181",
+      "reason": "Vague and partially wrong. Says Don-Jon was 'killed in a violent confrontation' (partially correct) but mischaracterizes Zeleen's claim as about 'the death scene being staged' rather than a carrion crawler attack. Omits the fall-during-fight detail, the crawler consuming the corpse, and the dwarf footprints. Fails to meet any specific requirement clearly.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0293",
+      "reason": "Partially correct: mentions the fight and the crawler dragging/consuming the corpse. However, it says 'Zeenel claimed he was killed by a carrion crawler' but then confusingly says 'the actual scene was dominated by the crawler's movements,' which muddies the distinction. Fails to mention the fall during combat or the dwarf footprints. The core distinction between Zeleen's claim and physical evidence is poorly drawn.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0381",
+      "reason": "Completely wrong. Claims both Don-Jon and Zeleen are dead at the barricaded area, which contradicts the evidence. Does not mention the fight, the fall, the crawler, or the footprints. Fails all requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0383",
+      "reason": "Fabricates details not in evidence: 'blast from a carrion crawler's hole,' 'zombies blooming from the ground.' Does not mention the fall during a fight, the dwarf footprints, or correctly distinguish Zeleen's claims. Core answer is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0740",
+      "reason": "Fabricates details: 'lying crushed under his own feet,' 'head barely above the ground,' 'mechanical leg' claim by Zeleen\u2014none of these appear in the evidence. Does not mention the fall during a fight, the crawler consuming the corpse, or the dwarf footprints. Core answer is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0784",
+      "reason": "Correctly states the evidence did not show a carrion crawler attack and mentions footprints leading away toward the people involved. However, omits the key detail that Don-Jon fell during a fight and the crawler consumed the corpse afterward. Partially meets requirements\u2014gets the footprints and the not-crawler distinction but misses the fall-during-fight core.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0797",
+      "reason": "Reverses the facts: claims the evidence showed a carrion crawler attack (wrong\u2014it showed a fall during a fight) and says dwarf footprints contradict Zeleen (wrong\u2014the footprints are part of the physical evidence, not Zeleen's claim). Core answer is inverted and incorrect.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

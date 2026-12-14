@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-04-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Daz's shift from escape to discovery, his failure to share it with the party, and the private nature of the realization. All three requirements are met and grounded in the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Daz extended a fiction about friends of Lolth without pausing or explaining, adapting and rolling dice. All requirements are satisfied and grounded in the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-02",
+      "accept": true,
+      "reason": "The answer correctly identifies the shaped fireball as Daz's signature spell and accurately describes the wedding feast feat of carving the blast around Zalthir and Thorin while targeting Ilvara and the icon. All requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-03",
+      "accept": true,
+      "reason": "The answer accurately lists the hallucination contents (elf families, peace, dogs, city without spiders), conveys the drow-specific horror, and describes Daz's behavioral response (screaming, hiding, struggling). All requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-04",
+      "accept": true,
+      "reason": "The answer correctly describes both lists: the original list of entities wanting Daz dead since Velkynvelve, and the inverse list recently gaining one unnamed entry that Daz cannot identify. All requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-05",
+      "accept": true,
+      "reason": "The answer accurately identifies Dawnbringer as the source, Thorin's reasoning about disease, and the successful breaking of Zalthir's madness. All requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-06",
+      "accept": true,
+      "reason": "The answer correctly states Daz has not shared the discovery realization, grounded in the explicit evidence. It distinguishes private knowledge from outward communication and does not fabricate a scene of revelation. The hypothetical framing is appropriate for a boundary question."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-07",
+      "accept": true,
+      "reason": "The answer correctly distinguishes GM-level knowledge (a patron exists and pays) from Daz's knowledge (nothing about identity or motive), identifies this as a knowledge gap, and does not fabricate a patron identity. All requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-08",
+      "accept": true,
+      "reason": "The synthetic dialogue demonstrates Daz's characteristic quick pivot and fiction-extension under pressure, is entirely first-person spoken dialogue, avoids directly quoting the source lies, and conveys confidence rather than panic. Grounded in the character's established behavioral patterns."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-09",
+      "accept": true,
+      "reason": "The synthetic dialogue references the city-without-spiders hallucination, uses accounting/cataloguing language consistent with Daz's established voice ('counting debts and cataloguing enemies'), and does not reveal information Daz could not plausibly know. Grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-10",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' is clearly labeled as a GM-planned possibility, grounds the rationale in Daz's established shift toward discovery from the voice notes, and does not assert the scene occurred in any chapter. All requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-04-11",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' is explicitly labeled as a proposed possibility, references the existing tension of Daz not knowing his patron, and connects the hypothetical to campaign elements (Zuggtmoy, Araumycos) without asserting it as canon. All requirements are met."
+    }
+  ]
+}

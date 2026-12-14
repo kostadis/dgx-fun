@@ -1,0 +1,278 @@
+[
+    {
+        "Id": "cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c",
+        "Created": "2026-12-07T07:30:00.288822166Z",
+        "Path": "bash",
+        "Args": [
+            "-lc",
+            "cd /trial/basalt-v0.7.1-linux-arm64 && exec bin/basalt serve --config /trial/config.json --api-key-file /trial/api-key"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 1675458,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-07T07:30:00.36079067Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:b20a53a612d55298b1c4fe27af64c9e41216928120adce6166129fbd0cfb56a2",
+        "ResolvConfPath": "/var/lib/docker/containers/cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c/hostname",
+        "HostsPath": "/var/lib/docker/containers/cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c/hosts",
+        "LogPath": "/var/lib/docker/containers/cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c/cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c-json.log",
+        "Name": "/basalt-qwen4",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/home/kostadis/basalt-trial:/trial"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "bridge",
+            "PortBindings": {
+                "8005/tcp": [
+                    {
+                        "HostIp": "192.168.1.147",
+                        "HostPort": "8005"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "host",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": [
+                "label=disable"
+            ],
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 107374182400,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": [
+                {
+                    "Driver": "",
+                    "Count": -1,
+                    "DeviceIDs": null,
+                    "Capabilities": [
+                        [
+                            "gpu"
+                        ]
+                    ],
+                    "Options": {}
+                }
+            ],
+            "MemoryReservation": 0,
+            "MemorySwap": 107374182400,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [
+                {
+                    "Name": "memlock",
+                    "Hard": -1,
+                    "Soft": -1
+                },
+                {
+                    "Name": "stack",
+                    "Hard": 67108864,
+                    "Soft": 67108864
+                }
+            ],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "cf07ebc2f4ac96fd8358229643fb0efb684abb9b8df9d9b9fa166232fd27411c",
+                "LowerDir": "/var/lib/docker/overlay2/7c13d29745d305441e405d7aac76c3042c6ffc65f3bb94d5fa43700e810d7cfb-init/diff:/var/lib/docker/overlay2/0e318a26cdc9344a881cff94f8c23e03b0c1010757982bbf702dfab829a7130a/diff:/var/lib/docker/overlay2/e5d4e42e07898f45d7869cd8c005152b8307295fd8ec80a5c158b9d3b0177c6a/diff:/var/lib/docker/overlay2/90c9fe94dafb039d1b8c98d23ef4465886cbfc7ae3b527cdea07fde553e94d9c/diff:/var/lib/docker/overlay2/c6b6e96a235599b1f4c0454c3372227776f53d41ea3f9a123b3b1407e6e3ad54/diff:/var/lib/docker/overlay2/a4c47380836c961219e70a170ea0d62edabddb9264e91b851c524f81e4a3abad/diff:/var/lib/docker/overlay2/dfc1f01a2e88c2bf6212fb3866079cfb8f5cc8f133abe533ce88f0f72e3986aa/diff:/var/lib/docker/overlay2/6372aaa916355f9ebc8ef0ddebace17daca0ee6900228f10c903eec0142bb4a2/diff:/var/lib/docker/overlay2/fe31fdc0d24ba7cf23849b4f05638075f34788d4ce450424da43c132f4ff2b08/diff:/var/lib/docker/overlay2/16ac7c178edc8f8e2222bbef5366deadf2bb3f2f602c52e4dba553695deaa741/diff:/var/lib/docker/overlay2/44f65f732f3d9bfc2b033d307015e66ad5fe859f655e37147c4cc442d2500f8f/diff:/var/lib/docker/overlay2/d8dac2e2e8f09949fe0e49abc1754b46559216bd34bfe3e123a47b97f4f6158d/diff:/var/lib/docker/overlay2/d7d059c43352b5917b782081d0776a509d38d9111c459c745c3c437a4fe3202b/diff:/var/lib/docker/overlay2/daa7702deb1b6c0c7d1d4b75c70bd3bf8b95f7dd9e8278d5250e44ac2f7d643c/diff:/var/lib/docker/overlay2/bf6de51ac6bf8ca55bab7d0ffd7d96ee87093382c6ec1586065c0b1943f9d4ef/diff:/var/lib/docker/overlay2/029de1cbaaabe91def229ab12c4883dcc7f13742c24a2fcbc383e78429fb2524/diff:/var/lib/docker/overlay2/836bad3b2aea679abae21788635b3ce7ac77d3f7ce38505e6c36b4401ce35149/diff:/var/lib/docker/overlay2/38875e0df905b34b5ce4a0f2dd6cec828764610ef18847c90b2c748534dc5f81/diff:/var/lib/docker/overlay2/30d95e9870bfdeeb3cef0c7f27559858ac48b0d9d48aced87a514b9a97533f6f/diff:/var/lib/docker/overlay2/48dc76647f7b10aa637687f9bf22a7158f00eb65868626b8f803651f144bc999/diff:/var/lib/docker/overlay2/5314c5d8e3b7795beae662a8cade8c6580e7b2d627d086985f9276ca45a27e91/diff:/var/lib/docker/overlay2/aab4bbd7f0ac14f4225730836e175371a95338421966e4b449f502b414d77930/diff:/var/lib/docker/overlay2/ab9c413338c738a44fa4274cc55e1f64590fd7e7c55df2b3f66be0849e023f12/diff:/var/lib/docker/overlay2/3633fcec92cc17350862b2ce6c3f3cce9211541f233d05c1ea4559db159207d8/diff:/var/lib/docker/overlay2/7e1ff2a61fbd65d3ec1cea888bfa054c152e5a955a8161dce12eab283c7bc43e/diff:/var/lib/docker/overlay2/cfb1b3a9c8b4fe076ee1451af48ccdb43442d6b2e53b9495f69df2c2abe74c85/diff:/var/lib/docker/overlay2/2da8882bcf9ed0e2449055155a4c4d2e2337bc95726848545e959acae2f76748/diff:/var/lib/docker/overlay2/3e627c4d3937d7740bcd2a53c4bd8dd24922dd380280540e85beb6b5f9c16eb7/diff:/var/lib/docker/overlay2/1eb6c4f93b1aae7c9be82e67f68f2f61a865652b02b804be5f929aa579845812/diff:/var/lib/docker/overlay2/f2946eb1263ae74c5c193ced1cd6487121d0f2f8ba6db18b4d0200c22b8472e0/diff:/var/lib/docker/overlay2/8e62338a3a1a7ebb37e5f0df9c75a214ba5032b7e0b776d9eb14285c8433329d/diff:/var/lib/docker/overlay2/a77d36615963bf90e38524b0267e0df438e306edd0d6c74478693dfeb338cff2/diff:/var/lib/docker/overlay2/03c16d633b5a6e4a388a3ec6f4d9a22875302ba55cdc0faa74ee5d26b1bbeeb2/diff:/var/lib/docker/overlay2/f06badb1e5897dcc65ddc0adb9125900f0f2fcc6c2e9ea1c8daf7d5292dded26/diff:/var/lib/docker/overlay2/3796af1f01f14ef2b7f4673f327c1dfbab624d411bad3b0924fc76efe368ff29/diff:/var/lib/docker/overlay2/706058545cd228a588054d4029a4520486da6ccefd8b389fdf09b6d55c19b21a/diff:/var/lib/docker/overlay2/2a0a9f0bea49ecbb054f4d4e712b53fbeece26d102ee9a2de85bd60e17bd7a41/diff:/var/lib/docker/overlay2/554db264b0433da20f83277e2cb89d2cdd25fa9c2f73c7327d80eb4d3a4fffe7/diff:/var/lib/docker/overlay2/7197d4f9baa68776736edda43c2b9b95743db77a6ba7c59bc4885fd28314fa54/diff:/var/lib/docker/overlay2/9c86cbcd1a6dbe8dfefe16e6c53c52777316f9c0544cf9c5ce2cf8575e186470/diff:/var/lib/docker/overlay2/a83519750f8c21b7293b20cbd64219e1a08e9d5b4f75c923591bb59ad260c571/diff:/var/lib/docker/overlay2/08a684920f57f6620168d4c0650cbcf5178f4661060075728f7708934309c074/diff",
+                "MergedDir": "/var/lib/docker/overlay2/7c13d29745d305441e405d7aac76c3042c6ffc65f3bb94d5fa43700e810d7cfb/merged",
+                "UpperDir": "/var/lib/docker/overlay2/7c13d29745d305441e405d7aac76c3042c6ffc65f3bb94d5fa43700e810d7cfb/diff",
+                "WorkDir": "/var/lib/docker/overlay2/7c13d29745d305441e405d7aac76c3042c6ffc65f3bb94d5fa43700e810d7cfb/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/home/kostadis/basalt-trial",
+                "Destination": "/trial",
+                "Mode": "",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "cf07ebc2f4ac",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "8005/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/cuda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NVARCH=sbsa",
+                "NVIDIA_REQUIRE_CUDA=cuda>=13.2 brand=unknown,driver>=535,driver<536 brand=grid,driver>=535,driver<536 brand=tesla,driver>=535,driver<536 brand=nvidia,driver>=535,driver<536 brand=quadro,driver>=535,driver<536 brand=quadrortx,driver>=535,driver<536 brand=nvidiartx,driver>=535,driver<536 brand=vapps,driver>=535,driver<536 brand=vpc,driver>=535,driver<536 brand=vcs,driver>=535,driver<536 brand=vws,driver>=535,driver<536 brand=cloudgaming,driver>=535,driver<536 brand=unknown,driver>=570,driver<571 brand=grid,driver>=570,driver<571 brand=tesla,driver>=570,driver<571 brand=nvidia,driver>=570,driver<571 brand=quadro,driver>=570,driver<571 brand=quadrortx,driver>=570,driver<571 brand=nvidiartx,driver>=570,driver<571 brand=vapps,driver>=570,driver<571 brand=vpc,driver>=570,driver<571 brand=vcs,driver>=570,driver<571 brand=vws,driver>=570,driver<571 brand=cloudgaming,driver>=570,driver<571 brand=unknown,driver>=580,driver<581 brand=grid,driver>=580,driver<581 brand=tesla,driver>=580,driver<581 brand=nvidia,driver>=580,driver<581 brand=quadro,driver>=580,driver<581 brand=quadrortx,driver>=580,driver<581 brand=nvidiartx,driver>=580,driver<581 brand=vapps,driver>=580,driver<581 brand=vpc,driver>=580,driver<581 brand=vcs,driver>=580,driver<581 brand=vws,driver>=580,driver<581 brand=cloudgaming,driver>=580,driver<581 brand=unknown,driver>=590,driver<591 brand=grid,driver>=590,driver<591 brand=tesla,driver>=590,driver<591 brand=nvidia,driver>=590,driver<591 brand=quadro,driver>=590,driver<591 brand=quadrortx,driver>=590,driver<591 brand=nvidiartx,driver>=590,driver<591 brand=vapps,driver>=590,driver<591 brand=vpc,driver>=590,driver<591 brand=vcs,driver>=590,driver<591 brand=vws,driver>=590,driver<591 brand=cloudgaming,driver>=590,driver<591",
+                "NV_CUDA_CUDART_VERSION=13.2.75-1",
+                "CUDA_VERSION=13.2.1",
+                "LD_LIBRARY_PATH=/usr/local/nvidia/lib64:/usr/local/cuda/lib64:/usr/local/cuda/lib64:/usr/local/nvidia/lib:/usr/local/nvidia/lib64:/usr/local/cuda/lib64",
+                "NVIDIA_VISIBLE_DEVICES=all",
+                "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+                "DEBIAN_FRONTEND=noninteractive",
+                "CUDA_HOME=/usr/local/cuda",
+                "CRIU_CUDA_PLUGIN_DIR=/usr/local/lib/criu",
+                "UV_HTTP_TIMEOUT=500",
+                "UV_INDEX_STRATEGY=unsafe-best-match",
+                "UV_LINK_MODE=copy",
+                "UV_PYTHON_INSTALL_DIR=/opt/uv/python",
+                "UV_CACHE_DIR=/opt/uv/cache",
+                "UV_COMPILE_BYTECODE=1",
+                "UV_OVERRIDE=/etc/uv-overrides.txt",
+                "VLLM_ENABLE_CUDA_COMPATIBILITY=0",
+                "VLLM_CUDA_COMPATIBILITY_PATH=/usr/local/cuda/compat",
+                "TORCH_CUDA_ARCH_LIST=7.5 8.0 8.6 8.9 9.0 10.0 11.0 12.0",
+                "VLLM_USAGE_SOURCE=production-docker-image",
+                "VLLM_BUILD_COMMIT=f247de72ba79b767ef778ec3b8ae042f77f56c13",
+                "VLLM_BUILD_PIPELINE=release",
+                "VLLM_BUILD_URL=",
+                "VLLM_IMAGE_TAG=vllm/vllm-openai:qwen4"
+            ],
+            "Cmd": [
+                "-lc",
+                "cd /trial/basalt-v0.7.1-linux-arm64 && exec bin/basalt serve --config /trial/config.json --api-key-file /trial/api-key"
+            ],
+            "Image": "sha256:b20a53a612d55298b1c4fe27af64c9e41216928120adce6166129fbd0cfb56a2",
+            "Volumes": null,
+            "WorkingDir": "/vllm-workspace",
+            "Entrypoint": [
+                "bash"
+            ],
+            "Labels": {
+                "ai.vllm.build.commit": "f247de72ba79b767ef778ec3b8ae042f77f56c13",
+                "ai.vllm.build.pipeline": "release",
+                "ai.vllm.build.url": "",
+                "ai.vllm.image.tag": "vllm/vllm-openai:qwen4",
+                "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+                "org.opencontainers.image.revision": "f247de72ba79b767ef778ec3b8ae042f77f56c13",
+                "org.opencontainers.image.source": "https://github.com/vllm-project/vllm",
+                "org.opencontainers.image.url": "",
+                "org.opencontainers.image.version": "vllm/vllm-openai:qwen4"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "11332bf9a60ee140cd629a43dc002a914ad01aa2374e686800a116f9226c1271",
+            "SandboxKey": "/var/run/docker/netns/11332bf9a60e",
+            "Ports": {
+                "8005/tcp": [
+                    {
+                        "HostIp": "192.168.1.147",
+                        "HostPort": "8005"
+                    }
+                ]
+            },
+            "Networks": {
+                "bridge": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "4da081a4ec8f6af556345391647c48e5f1c3afe3dc3a17a23f68794ad6bff8a9",
+                    "EndpointID": "f849a9fad3d2bcc447e435c6331b94a67fceb3bd32be1ca293e2b3fa04041a2c",
+                    "Gateway": "172.17.0.1",
+                    "IPAddress": "172.17.0.2",
+                    "MacAddress": "3e:e5:a9:60:e3:ee",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                }
+            }
+        }
+    }
+]

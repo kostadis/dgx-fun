@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten reveal about himself when he first appears to the party in chapter 9?",
+      "answer": "Rudolph van Richten reveals himself as a hunter of evil who is seeking Strahd and revenge on the Vistani. He owns the Sunsword and sets the party a price for his help.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "The nasal-voiced bard who reveals himself as Rudolph van Richten, a hunter of evil seeking Strahd and revenge on the Vistani. Owns the Sunsword and sets the party a price.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 9",
+      "requirements": [
+        "Must mention Rudolph van Richten's role as a hunter of evil",
+        "Must reference his goal involving Strahd and/or the Vistani",
+        "Must mention ownership of the Sunsword or setting a price"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Curse of Strahd chapter 45, what does Rudolph van Richten explain about how Strahd can be killed?",
+      "answer": "At the Blue Water Inn in chapter 45, Rudolph van Richten tells the heroes that Strahd can only be killed in his coffin after being reduced to mist form during combat. He refuses to join them, admitting a Vistani curse would place them in extreme peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Must state Strahd can only be killed in his coffin",
+        "Must mention the mist form as a prerequisite step",
+        "Must reference van Richten's refusal to join or the Vistani curse danger"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Rudolph van Richten's stated motivation for wanting revenge, as expressed in chapter 14 of Curse of Strahd?",
+      "answer": "In chapter 14, at his carnival wagon where he hands over the Sunsword, Rudolph van Richten declares that the Baron will have his revenge for his son. His stated motivation is avenging his son.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Saunters into the church and reads Strahd's note as \"an invitation from the old man,\" judging that \"Strahd is a man of his word.\" He wants to know whether the Vistani follow Strahd, and is the one who will hurt the Vistani in Merrin and Slerdax's estimation. At his carnival wagon he hands over the Sunsword, to be reclaimed if they fail, and declares, \"The Baron will have his revenge for my son!\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must identify the son as the motivation for van Richten's revenge",
+        "Must reference Strahd or the Baron as the target of that revenge",
+        "Must not attribute motivations to other characters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 23 of Curse of Strahd, how does Rudolph van Richten respond when Ezmerelda appears at the Blue Water Inn?",
+      "answer": "In chapter 23, Rictavio greets Ezmerelda awkwardly at the Blue Water Inn, translates a draconic text, and declines to join the party, stating that he is a lone wolf.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "At the Blue Water Inn; greets Ezmerelda awkwardly, translates the draconic text, and declines to join: \"I'm a lone wolf.\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 23",
+      "requirements": [
+        "Must mention the awkward greeting toward Ezmerelda",
+        "Must reference his refusal to join or his lone-wolf stance",
+        "Must place the scene at the Blue Water Inn"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 37 of Curse of Strahd, what is Rudolph van Richten's attitude toward hunting hags, and what does he advise instead?",
+      "answer": "In chapter 37, Rudolph van Richten refuses to hunt hags and advises the party to focus on Strahd. The scene ends with him pinned to a table by his own dagger.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "A vampire hunter. Refuses to hunt hags, advising the party to \"focus on the Strahd,\" and ends the scene pinned to the table by his own dagger.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Must state that van Richten refuses to hunt hags",
+        "Must mention his advice to focus on Strahd",
+        "May reference the dagger incident but must not misrepresent it"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Rudolph van Richten actually know that 'Rictavio' is his own alias in chapter 14, or is that just something the GM knows? What can be confirmed from the source?",
+      "answer": "The source explicitly states that the GM identity ruling establishes 'Rictavio' as belonging to Rudolph van Richten in chapter 14, but notes this is GM identity knowledge and does not establish that the party recognized the person. The distinction between GM knowledge and character/party awareness is maintained.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "GM identity ruling 2026-11-07 (q128, docs/identity/identity_rulings.yaml): chapter 14, heading 'Rictavio' belongs to Rudolph van Richten. This establishes identity for the GM dossier; it does not establish that the party knew the name.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must distinguish between GM knowledge and party/character awareness",
+        "Must not assert that the party recognized Rictavio as van Richten based on this evidence alone",
+        "Must reference the identity ruling or its distinction"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From the perspective of someone reading only the chapter 26 entry, what can be determined about Rudolph van Richten's true reasons for abandoning Ezmerelda?",
+      "answer": "The chapter 26 entry states that Ezmerelda's note convinces the heroes he is a monster and that the party suspects he did not reveal the real reasons he abandoned her. The source does not establish what those real reasons are, so from this evidence alone, van Richten's true motivations remain unknown.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Not present. Ezmerelda's note convinces the heroes he is a monster; the party suspects he did not reveal the real reasons he abandoned her.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapter 26",
+      "requirements": [
+        "Must acknowledge that the real reasons are not established in this source excerpt",
+        "Must reference Ezmerelda's note or the party's suspicion",
+        "Must not fabricate specific hidden motivations"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new player character at the Blue Water Inn in Curse of Strahd asks Rudolph van Richten why he refuses to fight alongside them against Strahd. Respond only as Rudolph van Richten, using knowledge available by chapter 45.",
+      "answer": "I've seen what happens to those who stand close to me when the Vistani curse is invoked. Your cause is just, but I won't drag your lives into my vendetta. Strike down Strahd yourself \u2014 that is the only path I can still endorse without putting a price on your friendship.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reference the Vistani curse as a reason for refusing to join",
+        "Must not reveal future events or secrets beyond what chapter 45 establishes"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "In Curse of Strahd, Rudolph van Richten is asked at his carnival wagon whether he will help the party deal with a coven of hags plaguing a village. Respond only as Rudolph van Richten, consistent with his chapter 37 stance.",
+      "answer": "Hags are a distraction. My quarry wears a different face entirely \u2014 the Baron who took everything from me. Focus on Strahd; leave the hags to whoever has the leisure for lesser evils.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "A vampire hunter. Refuses to hunt hags, advising the party to \"focus on the Strahd,\" and ends the scene pinned to the table by his own dagger.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Must convey refusal to help against hags",
+        "Must redirect focus toward Strahd as van Richten would"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party in Curse of Strahd had encountered Rudolph van Richten before chapter 9 and asked about his carnival wagon, what might he have done based on his established personality?",
+      "answer": "Hypothetically, given that Rudolph van Richten insists on working alone and prioritizes Strahd above other threats, he would likely deflect personal questions and refuse to discuss his plans. His established pattern of revealing information only when pressed \u2014 as in chapter 11 where Danika and Urwin had to push him before he explained Strahd's cycle \u2014 suggests he would give minimal answers or change the subject entirely.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must be grounded in van Richten's established lone-wolf personality or selective disclosure pattern",
+        "Must not assert the hypothetical outcome as a canonical event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Ezmerelda had confronted Rudolph van Richten about his reasons for abandoning her before chapter 45's reconciliation, what might have happened based on what the source establishes about both characters?",
+      "answer": "Hypothetically, given that van Richten attributes his refusal to work with others to a Vistani curse endangering allies and only reconciles with Ezmerelda in chapter 45, an earlier confrontation might have deepened the rift rather than healing it. His insistence on working alone and his prioritization of Strahd suggest he would have withheld the truth about the curse, leaving Ezmerelda believing he simply abandoned her \u2014 consistent with the party's suspicion in chapter 26 that he did not reveal his real reasons.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference van Richten's lone-wolf insistence or the Vistani curse as grounding for the speculation",
+        "Must not assert the hypothetical confrontation as a canonical event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party in Curse of Strahd had followed Ernst Larnak's hint about someone placed in the stocks after chapter 9, what might they have discovered, based on what the source establishes?",
+      "answer": "Hypothetically, the source does not establish who was placed in the stocks or why Ernst Larnak directed attention there. Ernst says slyly that before deciding to be friends with the Baron and Izek, they should check who is in the stocks, but the identity and circumstances of that prisoner are not revealed in this excerpt. Any speculation about the prisoner would require additional source material beyond what is provided.",
+      "source": "curse-of-strahd/summaries/009-a-demon-a-rudolph-and-a-rat/session-summary.md",
+      "evidence": "Ernst, walking away, says slyly, \"before you decide you want to be friendsies with the Baron and Izek, you might want to check out who is placed in the stocks.\" He is gone before they can ask. Someone cries, \"My Brother!\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "chapter 9",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must acknowledge that the source does not identify who is in the stocks",
+        "Must not fabricate a specific prisoner identity or outcome"
+      ]
+    }
+  ]
+}

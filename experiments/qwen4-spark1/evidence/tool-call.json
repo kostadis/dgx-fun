@@ -1,0 +1,92 @@
+{
+  "request": {
+    "model": "qwen4-35b-a3b-fp8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use get_weather for Paris."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_weather",
+          "description": "Get weather for a city.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "city"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ],
+    "tool_choice": {
+      "type": "function",
+      "function": {
+        "name": "get_weather"
+      }
+    }
+  },
+  "response": {
+    "id": "chatcmpl-b6cd1c32",
+    "object": "chat.completion",
+    "created": 1796426425,
+    "model": "qwen4-35b-a3b-fp8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "call_ee0da58049e74f0d9aab1574",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\": \"Paris\"}"
+              }
+            }
+          ],
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "usage": {
+      "prompt_tokens": 177,
+      "total_tokens": 203,
+      "completion_tokens": 26,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "metrics": null,
+    "system_fingerprint": "vllm-0.1.dev26393+gf247de72b-02a5eeb6",
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null
+  },
+  "seconds": 0.8533752869989257
+}

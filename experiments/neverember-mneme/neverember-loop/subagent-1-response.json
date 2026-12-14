@@ -1,0 +1,13 @@
+{
+  "arm": "sft",
+  "answer": "Lord Neverember wants to unify the divided realms of the North into a single, ordered state governed by a single authority. He believes that the divisions are a result of the dragons' war and that only through this war can the realms be reconciled.",
+  "input_tokens": 86,
+  "output_tokens": 51,
+  "seconds": 1.4226577329973225,
+  "finish_reason": "stop",
+  "request": {
+    "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+    "evidence": []
+  },
+  "wall_seconds": 18.67563914100174
+}

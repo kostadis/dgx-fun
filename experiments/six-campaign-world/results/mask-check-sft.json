@@ -1,0 +1,8 @@
+{
+  "examples": 1318,
+  "max_input_tokens": 473,
+  "input_tokens_per_epoch": 307013,
+  "answer_tokens_per_epoch": 85008,
+  "all_decoded_answers_match": true,
+  "all_prefixes_masked": true
+}

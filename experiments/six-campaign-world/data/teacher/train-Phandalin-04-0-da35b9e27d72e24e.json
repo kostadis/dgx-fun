@@ -1,0 +1,169 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Tamsin's physical appearance as described in the campaign records?",
+      "answer": "Tamsin is a human courier in her forties. She wears a postal clerk's gray coat, has ink on the side of her right hand, and carries a brass parcel stamp at her neck.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "A human courier in her forties, wearing a postal clerk's gray coat, ink on the side of her right hand, and a brass parcel stamp at her neck. The reviewed account describes her as slightly neurodivergent [ch 059 / entry; ch 059 / 059.03].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "Identifies Tamsin as a human courier in her forties",
+        "Mentions at least two physical details: gray coat, ink on hand, or brass parcel stamp",
+        "Does not invent additional appearance details beyond the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What concern does Tamsin have about her employment with Aletra in Phandalin?",
+      "answer": "Tamsin fears that the first failed delivery will cost her Aletra's retainer. She is distressed over the undelivered Model 1486 manual and continues demanding it even while discussing other work.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "States that Tamsin fears losing Aletra's retainer over a failed delivery",
+        "Mentions the undelivered manual or her distress about it",
+        "Does not claim she has already been terminated"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Tamsin know about the Collector and Aletra's employer in Phandalin?",
+      "answer": "Tamsin reports competition from the Collector's agents but does not know the Collector's identity or nature. She denies a Margaster connection and cannot explain Aletra's promise to regain everything. Her knowledge of Aletra's employer is limited to what Aletra told her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "States that Tamsin does not know the Collector's identity or nature",
+        "Mentions her denial of a Margaster connection",
+        "Does not assert she knows who Aletra's employer is"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened when Tamsin met the party at the Fallen Tower in Phandalin?",
+      "answer": "Tamsin waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "Mentions Tamsin waiting at the Fallen Tower",
+        "Includes her rejection of the wrong manual (1489 vs 1486)",
+        "References Soma entering the magical satchel in rat form"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What business arrangement did Tamsin consider for the party's mine in Phandalin, and what was the outcome?",
+      "answer": "Tamsin considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "Identifies the proposed arrangement as a cheese-and-gold route",
+        "States that Vukradin lost interest",
+        "Mentions the courier proposal as the reason for his disinterest"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Tamsin know who the Collector really is, and could she confirm a Margaster connection? What does the campaign record support about her knowledge?",
+      "answer": "The record establishes that Tamsin does not know the Collector's identity or nature. She denies a Margaster connection, but this denial is characterized as testimony\u2014her stated belief\u2014not confirmed fact. Her knowledge of Aletra's employer comes only from what Aletra told her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "Distinguishes Tamsin's denial as testimony rather than confirmed truth",
+        "States that Tamsin does not know the Collector's identity",
+        "Does not assert the Margaster connection is definitively absent or present"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From Tamsin's perspective in Phandalin, what does she actually know about Aletra's plan to regain everything and who her employer might be?",
+      "answer": "Tamsin cannot explain Aletra's promise to regain everything. Her knowledge of Aletra's employer is limited to what Aletra told her\u2014described as a powerful unnamed employer. She has no independent understanding of the restoration plan or the employer's identity.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 59",
+      "requirements": [
+        "Clarifies that Tamsin's knowledge is limited to Aletra's claims, not independent verification",
+        "States she cannot explain the promise to regain everything",
+        "Does not attribute knowledge of the employer's identity beyond what Aletra stated"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A stranger in Phandalin asks Tamsin whether she has ever delivered something she regretted. Respond as Tamsin in dialogue only.",
+      "answer": "I deliver what I'm asked to deliver, and that's all there is to it. I don't get to choose which parcels matter or which ones don't\u2014I just make sure every one arrives on time. That's the whole point of a courier.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person dialogue with no stage directions or third-person actions",
+        "Reflects Tamsin's professional devotion to completing deliveries",
+        "Does not reveal secrets about Aletra, the Collector, or any future events"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Someone offers Tamsin a lucrative job that requires her to abandon her current retainer arrangement. Respond as Tamsin in dialogue only.",
+      "answer": "I appreciate the offer, but I've made my commitments. Aletra's work is steady and predictable, and I'm not about to risk what I have for speculation. Every delivery counts, and I can't afford a single failure right now.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person dialogue with no stage directions or third-person actions",
+        "Reflects Tamsin's fear of losing her retainer and her professional caution",
+        "Does not reveal the Collector's identity, Margaster details, or Aletra's employer"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: What might happen if Tamsin fails to deliver the Model 1486 manual in Phandalin? Propose a plausible consequence grounded in what we know about her situation.",
+      "answer": "Hypothetically, if Tamsin fails to deliver the Model 1486 manual, Aletra could terminate her retainer, leaving Tamsin without employment or income. Given that she already fears this outcome and is distressed over the undelivered manual, such a failure might drive her to seek alternative work\u2014possibly with the Collector's agents she has already reported encountering, though she does not know their true nature.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the consequence in Tamsin's documented fear of losing Aletra's retainer",
+        "Does not present the proposed outcome as an established event or confirmed future plan"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: What might happen if the party in Phandalin asked Tamsin to transport a dangerous item instead of ordinary curios? Propose a plausible reaction grounded in her established character.",
+      "answer": "Hypothetically, Tamsin would likely refuse or negotiate heavily for additional compensation. She is described as highly professional and devoted to completing deliveries, but she transports items on behalf of others rather than obtaining them herself. A dangerous item might trigger her professional caution\u2014she follows procedure precisely, as shown by rejecting the wrong manual\u2014and she may insist on written terms or refuse entirely if the risk threatens her retainer.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Described how generous low-risk jobs and accurate predictions led her to accept Aletra's retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the reaction in Tamsin's established professionalism and risk-averse delivery history",
+        "Does not present the proposed outcome as an established event or confirmed future plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-05-00",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: Falcon boasts of a quarter-share of a dragon's hoard but admits he is a fake/scavenger who looted Iymrith's hoard after her death. All three requirements are met."
+    },
+    {
+      "id": "train-Phandalin-05-01",
+      "accept": true,
+      "reason": "Answer correctly identifies reputation preservation and business model as primary motivation, references guests who 'want to believe,' and notes his pragmatic financial orientation. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-05-02",
+      "accept": true,
+      "reason": "Answer accurately describes the nihilistic shift after the Woodland Manse failure, the trigger event, and Valphine's counsel breaking the despair. All elements match evidence."
+    },
+    {
+      "id": "train-Phandalin-05-03",
+      "accept": true,
+      "reason": "Answer correctly states Don-Jon died from a fall during a fight (not the crawler), mentions dwarf footprints, and notes the crawler consumed the corpse afterward. All three requirements satisfied by evidence."
+    },
+    {
+      "id": "train-Phandalin-05-04",
+      "accept": true,
+      "reason": "Answer correctly identifies the Mountain's Toe Gold Mine as Falcon's investment and does not invent additional investments. Grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-05-05",
+      "accept": true,
+      "reason": "Answer accurately conveys Falcon's claim vs. reality, identifies Iymrith, and references his self-admission as fake/scavenger. All requirements met and grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-05-06",
+      "accept": true,
+      "reason": "Answer appropriately distinguishes in-session observable information (Zeleen's evasiveness, old scar) from later discoveries (dwarf footprints). Correctly preserves uncertainty about Zeleen's direct responsibility during the session. However, the answer states 'dwarf footprints\u2014not wererat tracks\u2014pointing elsewhere' but the evidence does not mention wererat tracks specifically; this is a minor embellishment. Still, the core reasoning about uncertainty is sound and the embellishment does not fundamentally mislead. Acceptable."
+    },
+    {
+      "id": "train-Phandalin-05-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Zeleen's carrion crawler claim from physical evidence showing a fall during a fight with the crawler consuming the corpse afterward. All requirements met and grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-05-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible in-character invention. Reflects Falcon's demanding, hierarchical mindset and the 'dress properly' instruction from evidence. First-person voice maintained, no future secrets revealed. Acceptable in-scene invention."
+    },
+    {
+      "id": "train-Phandalin-05-09",
+      "accept": true,
+      "reason": "Synthetic dialogue appropriately maintains Falcon's fabricated reputation without admitting fraud to a guest. First-person spoken dialogue, no stage directions. The 'frost drake' is a new invention for the hypothetical scenario, which is acceptable as plausible in-scene invention consistent with his character. Requirements met."
+    },
+    {
+      "id": "train-Phandalin-05-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds the consequence in Falcon's established financial motivation and mine investment, references his prior offer of shares to the party, and does not present the outcome as confirmed history. All requirements satisfied."
+    },
+    {
+      "id": "train-Phandalin-05-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' references Falcon's nihilistic stance and denunciation behavior as basis, and does not present the hypothetical outcome as something that actually occurred. Grounded in source facts about his despair and financial ventures. Requirements met."
+    }
+  ]
+}

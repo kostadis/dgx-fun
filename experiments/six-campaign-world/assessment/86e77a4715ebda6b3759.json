@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-05-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0147",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the fates (slaughter, slavery, death) and attributes them to Siuch. However, introduces the unsupported detail 'at the helm' which does not appear in the source. The distinction between Siuch's understanding and party witnessing is reasonable but slightly mischaracterizes the situation."
+    },
+    {
+      "sample_id": "answer-0177",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Accurately identifies the three fates described by Siuch, correctly frames this as Siuch's account rather than confirmed fact, and notes the source doesn't establish full party understanding. Meets all requirements without fabrication."
+    },
+    {
+      "sample_id": "answer-0210",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates details not in the source: a hag being carried through and killed, 'safe house,' 'carnival.' Mischaracterizes the knowledge as witnessed observation rather than Siuch's reported account. Presents invented specifics as fact."
+    },
+    {
+      "sample_id": "answer-0302",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that Siuch believes the Drow were 'manipulating' Caroussel and that 'the party killed the Drow' \u2014 neither appears in the source. Also incorrectly states Siuch doesn't know the actual fate of locals, when the source shows he describes it in detail."
+    },
+    {
+      "sample_id": "answer-0340",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Introduces 'expects to see them coming' and 'rescue' which are not in the source. Fails to identify the specific fates described by Siuch. Incorrectly claims the source doesn't describe what the party learned, when Siuch's detailed account is clearly present."
+    },
+    {
+      "sample_id": "answer-0509",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Claims the knowledge is 'unknown' and 'not part of the party's existing knowledge base,' but the source clearly shows Siuch explained the fates in detail. This is a direct failure to engage with available information."
+    },
+    {
+      "sample_id": "answer-0595",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Partially captures Drow control and the goodberry dependency, but mischaracterizes the situation by saying 'the actual fate of locals depends on their own choices' (contradicting the source's description of slaughter/enslavement) and frames Drow claims as potentially protective rather than recognizing the explicit lethal outcomes Siuch describes. Presents Drow framing uncritically."
+    },
+    {
+      "sample_id": "answer-0640",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Drow control, the goodberry dependency, and vulnerability. However, fails to mention the specific fates (slaughter, enslavement, first-wave death) that Siuch describes, and frames the information as 'safe place' without noting the lethal outcomes. Partially correct but misses the core question about what they know about the fate of locals."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Vizeran DeVir is reviewing the status of House T'sarran's pursuit of Daz. From Vizeran's perspective, what does he know about how House T'sarran located Daz's position in Menzoberranzan, and what blind spot might be affecting his assessment?",
+      "answer": "Vizeran knows House T'sarran is hunting whoever paid to protect Daz and that since Ch. 79 the house has Daz's location. However, he does not know the location was sold by someone in the Black Network without Davra's knowledge. He remains certain his cutouts made Daz invisible, so he never checks\u2014a flaw at work born of overconfidence in his own tradecraft.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "House T'sarran.* It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. [GM 2026-12-06 ADVANCE] **Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79",
+      "requirements": [
+        "State that Vizeran knows House T'sarran has Daz's location and is hunting the protector",
+        "Clarify that Vizeran does NOT know about the Black Network sale of Daz's position",
+        "Identify his blind spot as overconfidence in his cutouts making Daz invisible, preventing him from investigating"
+      ]
+    }
+  ]
+}

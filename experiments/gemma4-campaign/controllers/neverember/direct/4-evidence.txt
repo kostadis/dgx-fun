@@ -1,0 +1,418 @@
+SOURCE notes/session_prep/20260901_the_ninth_crate_v2.md
+# The Ninth Crate
+
+Co-GM working doc. Not canon yet — staging for the session after **Chapter 50, "The Broads of the Common Chord and the Board Laid Bare"** (2026-08-25).
+**Party:** level 7 — Vukradin (Bard, Dave), Soma (Druid, Wade), Valphine (Cleric, Gary), Brewbarry (Barbarian, Stéphane — Gary covers if absent). **Boney** is GM-run.
+**Register:** Underground procedural. Heist staging, a monster-movie middle, and an anticlimax for a climax — they go down hunting a conspiracy and find a frightened contractor who has been holding a door alone for seven tendays.
+
+> **Scope.** Opens at the **Common Chord**, killing time before the third hour. Closes at the **lower docks at dawn**, on Sridar's offer for the manual. Intended order is Scenes 1→8 and they chain tightly; the only sanctioned skip is the homunculus shortcut in Scene 2.
+>
+> **Do not pull forward:** the Neverember dinner, the tear expedition, Aletra on screen, Ruling 11 (Zeleen's dividend / Margaster's forged paper), Grundar as a cameo, or the Harpers' 3A door unless the party goes and knocks on it.
+
+---
+
+> # ⚠ PLAYED 2026-09-01 — READ THIS BEFORE RUNNING ANYTHING BELOW
+>
+> **Scenes 1–4 played and diverged. Scenes 5–8 did not play and are still runnable as written.**
+> **Bimble was not found.** Full record and state: **`20260901_the_ninth_crate_outcome.md`.**
+>
+> **What changed that this document does not say:**
+>
+> - **Open Decision 2 is CLOSED.** The Harpers keep Bimble alive **deliberately and sanctioned**, through
+>   **Lim's** food-delivery account, because they want to understand the Commission. They have never debriefed
+>   him because **the weavers block them** — they can only leave a crate for his homunculus.
+> - **Lim is a Harper** (ruling, 2026-09-01), and the smuggling exists to **fight food prices and subvert
+>   Margaster / the Zhentarim.** Her restaurant is the operation's public argument. This **contradicts the 0825
+>   doc** — see the warning at the top of that file.
+> - **The party found the Harper station**: Denvar → dead drop → **House of a Thousand Faces**. They Knocked the
+>   compartment and put a familiar in the back office. **They have tripped it** — decide the fallout.
+> - **Scene 4 is spent, and it was Rsolk himself.** Two of his five trade items landed. **The drow warning was
+>   withheld**, and that bill is still due at Scene 8.
+> - **The party is contracted to clear the junction.** Doing so unblocks the Dead Rats, the Harpers *and*
+>   Sridar's cell at once. Re-stage Scene 5 for a party arriving **on contract and braced**, not surprised.
+> - **Denvar, the chit format, the weekly settlement cycle and the two-way compartment are now `[TABLE]`**, not
+>   `[OVERLAY]`. They cannot be cut.
+
+---
+
+**Version note — v2.** Same session, same rulings, restructured to the current `gm-session-prep` shape: every scene now carries **Setup / Approach / Branches / NPC notes**, the spine (Win Condition → Default Trajectory → Clever Play) sits unbroken before Scene 1, and the forward-arc material has been moved behind the scenes so nothing after Scene 8 can be mistaken for tonight's play. **No content was cut and no ruling was changed.** v1 is `20260901_the_ninth_crate.md`.
+
+**Supersedes the first cut of this file.** That draft used chuuls and a placed ward. Both are gone: the monsters are **Rift Weavers**, the aversion at the bend is **planar bleed**, and there is now a third party in the tunnel.
+
+**Shape agreed at prep:** They go down. **Bimble is found this session** — that overrides the 0825 doc's "not found in any branch," which was written for a session that has now happened. The Dead Rats **negotiate**. The combat is Rift Weavers. **Sridar's drow cell is following the party**, because the party is loud and the drow have worked out that this is exactly the sort of group that finds people.
+
+**Kit that matters tonight:** Vukradin — Dimension Door, Polymorph, Greater Invisibility, Boots of Elvenkind, **the obsidian sword**. Soma — Moonbeam, Fount of Moonlight, Conjure Animals, CR 2 wild shape, **Meril's Staff**. Valphine — White Dragon Plate +1 (AC 22), Spirit Guardians, Daylight, Sacred Flame. Brewbarry — elven chain, Dragon Slayer Sword, 15 ft reach raging.
+
+---
+
+## How to read this doc — provenance legend
+
+| Tag | Means | Trust |
+|---|---|---|
+| `[MODULE]` | Published Neverwinter material, cited to `docs/NeverwinterExpansionismandtheNorth.md` or the background inventory | Canon |
+| `[TABLE]` | Already played, or a locked ruling — cite the chapter | Canon |
+| `[OVERLAY]` | **Mine.** Invention, staging, statting, connective tissue, recommendations | **Cuttable — nothing downstream breaks** |
+
+**Tiebreak: if an overlay item and a module or table item disagree, the module or the table wins and the overlay is what I got wrong.** The Rift Weavers' behaviour at Axeholm (ch27) and Sridar's ch17 conduct are the two places this doc leans hardest on played history — if your memory of either differs from what is written here, your memory is the authority.
+
+**The load-bearing overlay, stated plainly so you can cut it in one decision:** the Rift-Weavers-as-antivirus reading, Bimble's artificer build, Anomaly Fixation, the drow tail, and everything under *What actually happened*. All of it is invention. The session still runs without any of it — you would have a smuggling route, a wererat toll, a monster fight and a missing gnome, which is a session.
+
+---
+
+## THE CAST — everyone who can walk on tonight
+
+**Module-supplied first. These are the ones that arrive without being anybody's plot.**
+
+| Who | What they are | Why they are here tonight | Tag |
+|---|---|---|---|
+| **Rsolk** | One-eyed wererat, leader of the **Dead Rats** | **Arrives automatically in Scene 4** — somebody got past the bend, and in six years that has not happened. He does not need a reason from the party. | `[MODULE]` — Dead Rats/Bluelake sewers |
+| **Dead Rats** (4–6 on screen) | Wererat gang, Bluelake sewers | Rsolk's escort. Have pulled out of the lower tunnels and will say so. | `[MODULE]` |
+| **Bimble Nackle** | Gnome, **Artificer 7 (Artillerist)** | The objective. Found this session, in the lower-docks storeroom. Party knows the name, the eleven-year maintenance roll and the seven-tenday payment stop from ch50. | `[TABLE]` name + facts / `[OVERLAY]` class build |
+| **Bimble's homunculus** | Brass-and-leather, cat-sized | Collects the ninth crate in Scene 2. Optional shortcut past the fight if followed. | `[OVERLAY]` |
+| **Six Rift Weavers** | Reality's antibodies | At the junction. Six exactly, matching Axeholm. | `[TABLE]` ch27 / `[OVERLAY]` antivirus reading |
+| **Sridar** | Drow artefact collector | Closes the session with an offer for the manual. Party had dinner with her at Falcon's Lodge, **ch17** — sold her an eyewitness account for 30 gp, agreed the Talisman of Moesko for 100 gp and three bottles of wine, **sale never confirmed complete**. | `[TABLE]` ch17 |
+| **Sridar's cell** (3 drow) | Aletra's field team | Following the party from Scene 2. Do not fight unless it goes loud. | `[OVERLAY]` |
+| **Boney** | Sentient skeletal horse | GM-run. Does not breathe — relevant in a flooding chamber. | `[TABLE]` |
+| **Two crate carriers** | Day labourers | Scene 2. Know the hour and the count and nothing else. One looks back down the tunnel. | `[OVERLAY]` |
+| **A local at the Common Chord bar** | Nobody | Supplies the tide, bored and unprompted. Also notes the Chord is unaffordable now, and that this is Vukradin's doing. | `[OVERLAY]` |
+| **Lim** | Tortle chef, proprietor of the **Board Laid Bare** | Only if the party goes back to her. She ordered eight crates and raised the ninth twice. Soma's connection. | `[TABLE]` ch50 |
+| **Bellows** | Warforged host, Board Laid Bare | Same — only if they return. Did not know the name Bimble. | `[TABLE]` ch50 |
+
+**Named tonight but must not appear** — say the name, do not produce the person: **Aletra Sotorra** (offstage all session; Sridar never says her name), **Zeleen Varnaster** (Rsolk's half-beat only), **Grundar Quartzvein** (chalk marks at most), **Aurelan Vance** of the Counting House (ch50), **Lord Neverember and Aldus** (the dinner is not tonight), **Kessa Vaun / Hazel / Horst / the Harpers** (unspent Bluelake threads from the 0825 doc).
+
+**Spoken about inside scenes, so have the answer ready:** **Elara Meliamne** — dead, and Bimble unknowingly explains what she saw him doing at the docks (Scene 7, item 3). **The Carver** — invoked only if you take the obsidian-sword fixation (Scene 5); the sword is on Vukradin's belt and its ownership has been unresolved since ch35. **House Margaster** — named as a *fact* in Bimble's testimony (Scene 7, item 9: they still are not on the Commission). Nobody from the house appears. **The Chief Accountant** — named only if the party wonders where the Axeholm bill went (Scene 7 branch). She is a custody question, not a person who can walk on tonight.
+
+**Forward-arc only, and they must not leak into a scene:** **Brundar**, **Rimardo and Corrin**, **Miraal** and **Cryovain** appear in the sections after Scene 8 and **nowhere in tonight's play**.
+
+---
+
+## ALREADY IN MOTION — running whether or not the party touches it
+
+| What | Where it stands tonight | Tag |
+|---|---|---|
+| **The tide** | Turns twice a day. The tunnel is walkable at the turn and only at the turn — *"if you're not out by the turn you're not out."* Advertised free at the Common Chord in Scene 1, collected at the junction in Scene 5 where the water rises a foot a round for six rounds. | `[OVERLAY]` |
+| **Sridar's cell, tailing** | Behind the party from Scene 2 onward. Stuck at the bend for five tendays — four elites cannot fight a tunnel full of weavers. **Tonight the party clears it for them.** This is Aletra's ch27 play run a second time. | `[OVERLAY]` |
+| **The tear, widening** | Stopped, not destroyed. Two years run hot, then **seven tendays with nobody running the tuning routine.** Weaver pressure has been climbing the whole time and is not level. | `[OVERLAY]` |
+| **The nightly ninth crate** | Arrives at the third hour. Someone unknown pays for it. **If the party loses the tide window, Bimble sees them coming at dawn and moves** — next session opens on a cold room. | `[TABLE]` ch50 count / `[OVERLAY]` feeder |
+| **Bimble's fear of being blamed** | Doing as much work as the drow are. Nine years of maintenance logs, a machine that stopped on his watch, and a Commission that told the city its technician "found nothing." | `[OVERLAY]` |
+| **Grundar Quartzvein, working the tear** | Months of careful survey chalk at the junction. Not present, no cameo — **evidence only, and nobody in the session can read it.** A KP-thinned nexus is the door to the Demonweb Pits he has been looking for. | `[TABLE]` Brundar's Echo (0) / `[OVERLAY]` the tear as his site |
+| **The Neverember dinner** | **Slid twice** — deferred on screen in ch47 and again in ch48, Aldus promising both times. A third slide needs a reason on screen. | `[TABLE]` |
+| **The Commission's public line** | "The technician found nothing." Bimble is the person whose name is on the tenday sheets. | `[TABLE]` |
+| **Harpers door 3A** | Unopened, unspent. Hiding Bimble is the strongest reason yet to go knock — and it inverts the scene, because the party arrives with something to trade. | `[OVERLAY]` |
+| **House Margaster's overland route** | Gains permanently and enormously if the Manifold ever dies. Not visible tonight; it is the bill for Scene-3-of-next-session. | `[TABLE]` |
+
+---
+
+## What I understood  `[TABLE]` where ch50 left them · `[OVERLAY]` everything you gave me at prep
+
+They ate at the Board Laid Bare, got the crate count, and are killing time at **the Common Chord** waiting on the third hour. The plan is to watch and follow. They crossed the Bluelake bridge and engaged with nothing — **Harpers, Kessa, Hazel and Horst are all unspent.**
+
+New from you, and it reorganises the whole session:
+
+- **The Manifold is the same class of machine as the Axeholm Calliope.** Bimble's job included **tuning it to keep the Rift Weavers below a threshold.**
+- **KP gave Aletra a manual.** The manual is the physical link between KP and the operation, and **it was supposed to have been destroyed.**
+- **The machine would not restart**, even though the manual's restart sequence said it would. That is the thing Bimble does not understand.
+- **Aletra runs a small cell of drow.** Its field face is **Sridar** — the drow artefact collector the party met at Falcon's Lodge in ch17.
+- **The drow are hunting Bimble** and are now following the party to find him.
+- **Rift Weavers are not the machine's servants. They are reality's anti-virus** — the immune response to a planar violation. They arrive where reality has been broken and they delete the thing that broke it.
+- **The real cause of the failure is a contract dispute.** The Commission was running the machine **hot**. Aletra wanted more money *and* the right to move her own goods through it in exchange for enabling that — the Codex had told her how. **The Commission said no, so she shut it down out of spite.** A petty drow answer to the campaign's largest mystery.
+- **Bimble does not know any of that.** He thinks he is going to be **blamed for the failure**, and that fear is doing as much work as the drow are.
+
+---
+
+## The three forces in this tunnel (read this before anything else)  `[OVERLAY]`
+
+Everything below is arrangement. This is the actual design.
+
+**1. The party.** Following a crate. Wants a witness.
+
+**2. The Rift Weavers.** Not monsters that wandered in, and **not the machine's servants — they are reality's anti-virus.** They arrive where reality has been violated and they delete the violation. Nobody summons them and nobody owns them.
+
+Ch27 reads correctly under this and better: the weavers were at Axeholm **because the Calliope was the anomaly**, and the machine's counter-move was to flag *Brewbarry* as a spatial anomaly so the antibodies would go for a decoy instead. Aletra's wand pointed them at him. And when the device was finally destroyed, the last weaver — the violation now gone — **simply winked out of existence.** It had nothing left to delete.
+
+> **The horror, stated plainly:** the Neverwinter Manifold was **stopped, not destroyed.** Switching a wound off does not close it. The site is still a tear, the Commission spent two years **running the machine hot** and tearing it wider, and **nobody has run Bimble's tuning routine for seven tendays.** So the antibodies keep arriving, in greater numbers, at a wound nobody is treating.
+>
+> **And they do not care whose side anyone is on.** The party is about to walk into that tunnel carrying several things that are, by any honest reckoning, violations of reality.
+
+**3. Sridar's drow.** Aletra's field cell. They want the manual destroyed and Bimble silenced, and they have been stuck at the same bend as everyone else for seven tendays, because an elite team of four cannot fight through a tunnel full of weavers.
+
+> **This is Aletra's ch27 play, run a second time.** At Axeholm she stood in a delicate equilibrium with the machine and its guardians, marked Brewbarry as the anomaly, let the party do the entire fight, and walked off with the box. **The cell is doing it again: let the loud famous heroes clear the tunnel, then collect.** Players who remember Axeholm should be able to feel it coming, and that is the pleasure.
+
+---
+
+## What actually happened (GM-only, and it stays GM-only all session)  `[OVERLAY]` — the whole answer is invention
+
+> **The Commission was running the Manifold hot.** Throughput above what the machine could carry without tearing, for about two years, which is why Bimble's tuning routine kept failing sooner and why the weaver pressure has been building since long before the shutdown.
+>
+> **Aletra could enable that.** The Codex told her how — carry the extra load without the tear widening. She named her price: **more money, and the right to move her own goods through the machine.** A drow poison-smuggler asking a shipping combine for freight rights, which is the least surprising sentence in this campaign.
+>
+> **The Commission said no. So she turned it off.** Not sabotage in the espionage sense, not a scheme, not a step in a cosmic plan — **a supplier who was told no and broke the thing on her way out.** It was petty and it was personal and it was entirely in character.
+>
+> **This is the second anticlimax of the session and it is deliberate.** The party has spent four chapters believing the Manifold failure is a conspiracy at the heart of the city. It is a contract dispute. **It rhymes exactly with Bimble** — they are hunting a villain and will find a contractor, and they are hunting a conspiracy and will eventually find an invoice.
+>
+> **It also explains the opacity completely.** "Nobody official will say why" is not a cover-up of a murder. **The Commission cannot say that their off-books freight partner switched their engine off because they would not cut her in.** That admission ends careers and invites the Zhentarim. Neverember is sitting on a commercial humiliation, not a crime — which is far more dangerous to him and much harder for the party to prise out.
+>
+> **Not this session.** Nobody in the tunnel knows it. Bimble does not know it. Sridar will not say it. **The dinner is where this becomes gettable**, and the party should arrive there with the manual and no idea what they are actually asking about.
+
+> **The Codex's "other plans" — a proposal, not a ruling.** You have this TBD. One option that costs nothing and fits: the modification Aletra installed did what she wanted *and* quietly did something else — **every crate routed through it was also being measured.** She got her capacity. KP got a survey of how the planes route. **Neither the Commission nor Aletra knows they were the instrument.** That is exactly KP's signature: everybody gets what they negotiated for and he gets the map. Bimble's testimony below is written to support this reading, and works without it if you'd rather keep the Codex's intent open.
+
+---
+
+## The Win Condition  `[OVERLAY]`
+
+**The party finds Bimble, comes out with the manual, and understands that the machine did not break — it refused.**
+
+Three things true at the end:
+
+1. They hold **the manual**, in KP's notation, which was supposed to no longer exist.
+2. They know the weavers in the tunnel are **the Manifold's**, and that a threshold has not been maintained for seven tendays.
+3. **They still have no name** — and now they know there is a hand, and that somebody else is trying very hard to erase it.
+
+**The emotional beat is the trap springing.** Dave has been saying out of character since ch47 that he knows who the gnome is. The table is walking down a sewer expecting a villain. They will find a frightened contractor who has been squaring off crate-slats for seven tendays. **Do not soften it.** The name-hunt dies and something worse replaces it.
+
+---
+
+## The Default Trajectory (if the party does nothing)  `[OVERLAY]`
+
+- **The weaver count keeps climbing.** Nobody is tuning anything. In another two tendays they are above the aqueduct and into cellars in the Tower District, and the city starts calling it something else.
+- **The drow eventually get through** — with more people, or by paying the Dead Rats, or by waiting for the weavers to find Bimble first. Then the manual burns and the KP link is gone permanently.
+- **Bimble runs on his own** inside a tenday and does not make it to a gate.
+- **The Dead Rats abandon the lower tunnels**, the route closes, and the closing route is what starves Bimble out.
+- **House Margaster** signs another tenday of contracts. No scene required.
+
+---
+
+## The Clever Play  `[OVERLAY]`
+
+1. **Bring fire and radiant.** They already know: at Axeholm, Soma's flaming sphere routed them and burned the webs, and Valphine's radiant made one recoil violently. **Soma has Moonbeam and Fount of Moonlight. Valphine has Sacred Flame, Daylight and Spirit Guardians.** This party is built to beat these things and does not know it yet.
+2. **Send Boney or a wild-shaped Soma first.** One does not breathe.
+3. **Follow the crate, not the men.** Established at the table.
+4. **Say Zeleen's name to the Dead Rats.**
+5. **Ask Bimble what he found, not who did it.**
+6. **Check behind them.** Nobody will.
+
+---
+
+## ✅ PLAYED · Scene 1 — The Common Chord (ten minutes, free)  `[TABLE]` the venue and Vukradin's history with it · `[OVERLAY]` the tide, the bar local
+
+### Setup
+- **When:** evening, a couple of hours before the third hour. **Where:** the Common Chord, the Neverwinter dive that used to let Vukradin play and throw him out unpaid.
+- **On screen:** the party, a bored local at the bar. **Offstage:** the two carriers are already staging crates somewhere across the city; Sridar's cell is not on them yet.
+- **Function of the scene:** hand them the tide for free, and let Vukradin have the win he could not buy in ch45.
+
+### Approach — the hardest ticket in the city
+The dive that used to throw him out unpaid is now the hardest ticket in Neverwinter because of his name. In ch45 he offered an autograph for a table and **could not get one.** Tonight he can.
+
+Somebody at the bar supplies **the tide**, bored and unprompted: the water under the aqueduct runs the wrong way, it is walkable twice a day at the turn, *"and if you're not out by the turn you're not out."*
+
+### Branch — if Vukradin plays
+Let it happen and **do not roll.** He is not auditioning any more. Free, and a little sad.
+
+### Branch — if they work the room instead
+The tide comes out anyway — it is bar-talk, not a secret, and it costs nothing. Let one local note, pleasantly, that the Chord is unaffordable now and that this is Vukradin's doing. **Do not resolve it.**
+
+### Branch — if they skip the Chord entirely
+Nothing is lost mechanically; move the tide onto Rsolk in Scene 4 or onto a dockhand at the aqueduct steps. **The tide must be advertised before Scene 5** or the flooding chamber reads as a gotcha instead of a bill coming due.
+
+### NPC notes
+- **A local at the bar** — wants somebody to listen to him for five minutes. Tic: tells you the thing you needed as if it were the third-most-interesting thing he knows. From this scene he wants an audience, and he gets one.
+
+> **Stage direction.** If Vukradin plays, do not roll. Let it be free and a little sad.
+
+---
+
+## ✅ PLAYED · Scene 2 — The Third Hour  `[TABLE]` third hour, nine crates, eight used (ch50) · `[OVERLAY]` the grille, the carriers, the homunculus
+
+### Setup
+- **When:** the third hour. **Where:** the aqueduct steps at the edge of a service lane. Wet stone, cold for summer, the city's noise a street away and then not.
+- **On screen:** two crate carriers, nine crates, the grille. **Offstage and closing:** Sridar's cell picks the party up here and follows from this point on.
+- **Map note:** the grille is the mouth of the maintenance tunnel that runs to the junction (Scene 5) and out at the lower docks (Scene 6).
+
+### Approach — the grille and the delivery
+The grille is mortared, re-mortared, then **cut and re-hung on its own hinges by someone competent within the last few years.** The hinges are the tell.
+
+**The delivery:** two men who are not the same two men. Rope-bound crates, wet on the underside, **no Commission Harbor mark on any of them.** Eight go up. **The ninth stays on the ledge below.**
+
+**The beat that matters:** one carrier stops halfway up and looks back down into the dark. Not at the party. **The way a man checks on somebody he left behind.**
+
+### Branch — if they grab a carrier
+A day labourer, paid at the top of the lane by a man he met once. He knows the hour and the count and nothing else. Costs them stealth and gains them nothing; if they rough him up, the delivery stops for a night and the whole session slides a day.
+
+### Branch — if they wait to see what collects the ninth crate
+Something comes up for it, and it is not a person. Small, quick, brass-and-leather, cat-sized, moving with the unhurried competence of a thing following instructions. It takes the crate and goes back down.
+
+**Do not explain it.** It should read as one more wrong thing in a tunnel full of them. It is Bimble's homunculus, they find that out in three hours, and the retrospective click is worth more than the reveal.
+
+### Branch — if somebody follows the homunculus instead of taking the tunnel straight
+**Reward that enormously.** It knows the safe path, it does not trigger the bend, and it walks them past the junction. **They skip the fight.** That is a legitimate clever outcome; if it happens, move the weavers onto the escape rather than cutting them.
+
+### Branch — if they just go down the tunnel
+The default and the expected line. Straight into Scene 3.
+
+### NPC notes
+- **The two crate carriers** — want to finish the shift and be paid. Tic: neither of them looks at the other. From this scene they want out of the lane before anyone asks a second question; the one who looks back is the only crack in either of them.
+- **The homunculus** — wants the crate downstairs. No interiority to play; play it as *competence without a mind*, which is what makes it unsettling.
+
+> **Plant the tail here and do not call attention to it.** One line, buried in the description of the lane: somewhere behind them a door that was open is closed. That is all. Do not offer a roll. **If anyone actively looks, give it to them** — a passive Perception of 16+ or any deliberate check catches movement at the top of the lane that stops when they stop.
+
+---
+
+## ✅ PLAYED · Scene 3 — The Bend (why nobody has ever robbed this route)  `[OVERLAY]` — entirely mine, including the save DC
+
+### Setup
+- **When:** minutes after Scene 2. **Where:** past the first bend in the maintenance tunnel.
+- **On screen:** nobody. This is the only scene tonight with no NPC in it, which is the point — the obstacle is inside their heads.
+- **Function:** explain, without saying it, why a smuggling route ran for six years unrobbed.
+
+### Approach — the disinterest
+Past the first bend the tunnel does something to the inside of the skull. Not fear. **Disinterest** — a calm, entirely reasonable certainty that this is not worth doing and there is somewhere better to be.
+
+**DC 15 Wisdom save** to push past. Repeat once per attempt; let them keep trying.
+
+### Branch — a character fails the save
+They turn around and **cannot afterwards say why**, and will confabulate fluently and sincerely. Play the confabulation straight and let the rest of the party argue with it — the comedy and the horror are the same beat.
+
+### Branch — somebody says out loud what they are actually down here for
+**Advantage** on the save. Vukradin will do this unprompted, because telling everyone everything immediately is his entire operating system.
+
+### Branch — Soma reads it with Meril's Staff
+**She should be able to get it right.** It is the second time in five chapters she is the only one who can see the shape of something. Give it to her cleanly: not a ward, not a spell, a *leak*.
+
+### NPC notes
+None — deliberately. If the scene needs a voice, it is Soma's or Vukradin's, not a new mouth.
+
+> **GM-only — what it actually is.** Not a ward. **Low-grade spatial bleed**, and it has been here for six years at a level nobody could name, because the Manifold was running and its leak was small. **That is why this smuggling route was safe for six years** — a tunnel nobody can make themselves walk down is the cheapest security in Neverwinter, and the smugglers found it rather than built it.
+>
+> It is much worse now than it was in the spring.
+
+---
+
+## ✅ PLAYED (solo, as Rsolk; drow warning withheld) · Scene 4 — Rsolk and the Dead Rats (negotiation, not combat)  `[MODULE]` Rsolk and the gang · `[TABLE]` the Zeleen credential · `[OVERLAY]` what he trades
+
+### Setup
+- **When:** immediately after the bend. **Where:** the old maintenance tunnel, Dead Rats' ground.
+- **On screen:** Rsolk plus four to six wererats. **Offstage:** Sridar's cell holds back — they will not show themselves to the Dead Rats.
+- **Why he is here:** **somebody got past the bend.** In six years that has not happened. He does not need a reason from the party.
+
+### Approach — the toll that is really a question
+Play him as the 0825 doc has him. He does not care about the Manifold, Margaster or the Commission. He cares that a route through his tunnels has been used for years by people who do not pay him, and that he has never worked out who protects it. **Not frightened. Uninterested in the specific way animals are uninterested in a particular corner.**
+
+**What Rsolk trades:**
+
+- **The route.** Aqueduct steps, old maintenance tunnel, out at the lower docks.
+- **The cargo is food.** *"Nobody gets rich on turnips."*
+- **The new problem.** Two months ago things started coming up the flood line. He has lost men at **the junction where the tunnel meets the old overflow** — not turned back like at the bend, just gone. He has pulled everyone out of the lower tunnels. *"You want to go down there, you go down there. We stopped."*
+- **He describes a weaver** without having a word for it, and the party should recognise it before he finishes: something like a spider, up on the ceiling, and *"the webs are wrong. They're not wet."*
+- **THE WARNING, and this is the important one.** Others have been asking about this tunnel. *"Elves. The other kind."* Three or four, polite, paid well for answers, asked specifically whether anyone had ever got past the bend. **Five tendays ago.** He told them no, because it was true.
+- **What he wants:** a name, a favour, or Brewbarry's word.
+
+### Branch — they say Zeleen's name
+**Gets a conversation instead of a standoff.** Reward it immediately and generously — the whole trade list opens without a roll.
+
+**Plant one line only and do not elaborate even if pushed** — on the name, half a beat too interested: *"Varnaster. She still doing business up the coast?"* Shrug, subject change. (Ruling 11. It belongs to the Commission arc at the dinner. **Do not fire it here.**)
+
+### Branch — Brewbarry offers a reciprocal favour
+Brewbarry invented reciprocal-favour diplomacy on a banker two days ago and will try it on a wererat king. **Let it work.** Same trade list, and Rsolk now has a marker he will call in later.
+
+### Branch — they have no credential and no charm
+He is still not looking for a fight; he is looking for a toll and an explanation. Take coin, take a name, take Vukradin's celebrity. **He gives the route and the junction warning regardless** — those are the two things that must land. He withholds the drow warning, which is the real cost of a bad negotiation and which they will not notice until Scene 8.
+
+### Branch — they bypass him entirely (Dimension Door, stealth, following the homunculus)
+Works, and costs them the drow warning entirely. **Do not chase them with him.** The bill arrives when Sridar walks out of the dark and nobody in the party has any reason to be unsurprised.
+
+### Branch — it goes violent
+Not the design and not his preference, but he is a `[MODULE]` wererat gang leader on his own ground with numbers. If the party starts it, he disengages rather than dies — and the lower tunnels are then closed to them by people rather than by weavers.
+
+### NPC notes
+- **Rsolk** — wants to know who has been protecting a route through his tunnels for six years, because not knowing is an insult. Tic: goes still and slightly too interested for half a beat, then changes the subject. From this scene he wants a name, a favour, or Brewbarry's word — and he will take any of the three.
+- **The Dead Rats** — want to not be sent back down to the junction. Tic: they watch the flood line, not the party. They have already lost men and will say so if asked.
+
+---
+
+## Scene 5 — The Junction (the fight)  `[TABLE]` weaver traits and the count of six (ch27) · `[OVERLAY]` the chamber, the stat chassis, Anomaly Fixation
+
+### Setup
+- **When:** the turn of the tide. **Where:** a wide brick chamber, barrel-vaulted, the old overflow meeting the maintenance tunnel. A ledge along the north wall. Standing water across the floor.
+- **On screen:** **six Rift Weavers**, folded against the vault above, in webs that are not wet. **A previous night's ninth crate sits on the ledge, unopened** — which is how they know they are on the line, and why they stand and fight instead of running past.
+- **Offstage:** Sridar's cell, waiting for the party to clear the room for them. Grundar's survey chalk on the brick, unreadable by anyone present.
+- **Six**, matching Axeholm exactly, because the callback should be precise.
+
+### Statting them
+
+Homebrew from the Axeholm arc — **use your original block if you still have it.** If not, a **phase spider chassis (CR 3)** carries everything canon requires:
+
+- AC 13, HP ~32, bite +4 for 1d10 piercing plus 4d8 poison (DC 11 CON, half).
+- **Ethereal/planar step** — they *"used their cosmic abilities to free themselves from the slowing effects"* at Axeholm. Advantage on saves against restraint and slowing, and they can step out of a grapple.
+- **Webs** — restrain, DC 13 to escape, **destroyed outright by any fire damage.** Established at the table.
+- **Vulnerable to fire and radiant.** Both discovered by the players themselves in ch27. Honour it visibly and let them feel clever.
+- On death, **dissolve into crackling sparkles.**
+
+Six at CR 3 is roughly 8,400 adjusted XP against four level-7s — nominally deadly. **The vulnerabilities cut that roughly in half in practice**, and this party has Moonbeam, Fount of Moonlight, Sacred Flame, Daylight and Spirit Guardians. It should read as terrifying on turn one and turn out to be winnable by turn three. **That is the correct feeling.**
+
+### Anomaly Fixation — the mechanic that makes this the right fight
+
+The weavers do not distribute attacks. **They swarm whatever reads as the largest spatial anomaly in the room**, exactly as the Axeholm machine directed them onto Brewbarry.
+
+**The table will assume it is Brewbarry.** Aletra marked him with a wand and every player at that table remembers it. Let them assume it. Let Brewbarry step forward and rage.
+
+**It is not Brewbarry.** See Open Decisions — my recommendation is **the obsidian sword on Vukradin's belt.**
+
+> **Why the sword.** It was the Carver: an alien intelligence that wore a human being until the original inhabitant was simply gone. Vukradin has carried it since ch35 with its ownership unresolved and the thread has been dormant for fourteen chapters. **Six of reality's own antibodies identifying it, unprompted, as the most wrong thing in a room that also contains a torn planar site is the loudest possible way to wake that thread up** — and it reframes every conversation the party has had about who the sword belongs to. It also puts the squishiest party member in the middle of the swarm, which is a better fight than the barbarian soaking it.
+
+### The terrain
+
+- Standing water is difficult terrain. **The ledge is the only clean footing** and the crate is on it.
+- **The water rises a foot a round for six rounds** — the turn of the tide, exactly as advertised at the Common Chord.
+- Boney does not breathe. A skeletal horse walking the bottom of a flooding chamber is funny and genuinely useful and Soma will think of it.
+
+### Branch — they put the sword down
+**The out is obvious and should work.** Put it down. Throw it. The weavers go to the sword. **Vukradin then has to decide whether to leave it there**, which is a genuinely hard question for him and costs nothing to stage.
+
+### Branch — they fight it straight with fire and radiant
+The intended win. They rediscover their own ch27 findings and it should feel earned. Let them out with the tide window intact and go to Scene 6.
+
+### Branch — they run past to the lower docks
+Legitimate. The weavers follow to the edge of the chamber and no further — they are answering the tear, not hunting the party. Cost: no crate on the ledge to examine, and the escape at the end of the night is through a room they did not clear.
+
+### Branch — failure state (material, not lethal)
+**Nobody dies here.** If it goes badly they are **pushed back and lose the tide window**, surface at the lower docks at dawn in full view of a working harbour, and per the 0825 doc **whoever feeds Bimble sees them coming from two hundred yards.** He moves. Next session opens on a cold room and a workbench.
+
+**And the drow, who are behind them, do not lose their window.** That is the real cost and you should not say it out loud.
+
+### NPC notes
+- **The six Rift Weavers** — want the violation gone. That is the entire interiority and it is enough: they are not cruel, not tactical, not owned, and they will not negotiate, flee, or prioritise a wounded PC over an anomaly. Tic: they move like something correcting a mistake rather than something hunting.
+
+---
+
+## Scene 6 — The Lower Docks  `[OVERLAY]` — the storeroom, the approach evidence, first contact
+
+### Setup
+- **When:** the far side of the tide window; harbour noise starting. **Where:** out at the water — piles, tar, a tide line. Behind a stack of fish crates, **a dry storeroom with a door re-hung on good hinges by the same competent hand as the grille.**
+- **On screen:** Bimble Nackle, one eldritch cannon, one homunculus. **Offstage:** Sridar's cell, closing; whoever feeds him, who is never on screen tonight.
+- **Inside the room:** a workbench, a lamp turned low, a bedroll, seven tendays of crate-slats stacked flat and squared off, and a gnome who has heard them coming for a full minute and has not run, because there is nowhere left to run to.
+
+### Approach — what the party sees before they see him
+
+Stage the evidence in the approach and let them draw the wrong conclusion first:
+
+- **Scorch marks.** Radial, on the brick, at head height, in overlapping arcs — someone has been firing the same weapon from the same spot, many times, for weeks.
+- **Dissolved weaver residue.** Crackling sparkle-ash, swept into a tidy pile against the wall. **Swept.** Somebody has been cleaning up after fights.
+- **An alarm rune on the corridor**, competently done, not concealed.
+
+**The party should conclude they are walking into something dangerous, and they will be right, and it will turn out to be a terrified maintenance contractor. That is the anticlimax landing correctly.**
+
+Then the door: **Bimble Nackle.** Small, older, immaculate. Tools laid out on a cloth in order of size, because it is the only thing left he controls. If anyone comments on it he will be embarrassed.
+
+> *"You're not them."* A pause while he works out what that means. *"...Are you the ones from the temple?"*
+
+He has heard about the sermon. Everyone has. **The most famous people in Neverwinter have come down a sewer to find him and he cannot tell yet whether that is rescue or delivery.**
+
+### Branch — somebody talks him down
+**This is a first-contact danger and you should play it straight.** The party opens that door and there is a **flamethrower on a tripod aimed at it**, and a very frightened, very competent little man behind it. Give them one round where this could go badly. **He will not shoot first** — but he will be shouting, the cannon will be humming, and Brewbarry filling the doorway at seven feet is the worst possible opening image.
+
+**Valphine's unsettled lie-detection is genuinely useful here and so is Vukradin simply telling him everything immediately**, which remains the only social technology that works on frightened people. Once he is talked down, go to Scene 7.
+
+### Branch — somebody moves first
+He fires. Nobody dies — a level-7 Artillerist cannon burst on a raging barbarian in elven chain is a bad thirty seconds, not a TPK — but he has now attacked the people who came to save him, he knows it, and **the testimony in Scene 7 comes out slower, thinner and with the drow item held back.** He is not a coward and he is not stupid; he is a man who has been wrong about a door before.
+
+### B

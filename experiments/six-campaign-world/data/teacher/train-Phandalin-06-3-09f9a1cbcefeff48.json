@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In Phandalin, suppose the party investigates House Sotorra's poison laboratory operations after learning about Aletra Sotorra's smuggling of Midnight Tears drow poison. What is a plausible new consequence or reaction from Aletra, grounded in her established personality and motivations?",
+      "answer": "Hypothetically, Aletra would treat the investigation as a logistics problem rather than a moral confrontation. Given her pragmatic, profit-driven nature and history of lying to protect her extraction operations, she would likely accelerate her smuggling timeline to move remaining Midnight Tears stock before exposure, possibly cutting contacts loose as disposable decoys. She would not appeal to family loyalty or express remorse; instead she might coldly calculate which business relationships are now liabilities and sever them, consistent with how she dismissed Valphine's concerns and treated Brewbarry as expendable.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine\u2019s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is labeled as a GM proposal, not a historical event",
+        "Response reflects Aletra's established pragmatism and profit-driven motivations rather than moral or emotional reasoning",
+        "Response references or aligns with her documented treatment of others as disposable (e.g., Brewbarry as decoy) without fabricating new canonical events",
+        "Answer stays within 75 words and does not quote source text verbatim"
+      ]
+    }
+  ]
+}

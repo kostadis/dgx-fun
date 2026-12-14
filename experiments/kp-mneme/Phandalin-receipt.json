@@ -1,0 +1,18 @@
+{
+  "campaign": "Phandalin",
+  "path": "/home/kostadis/phandalin/Phandalin",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "Phandalin",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/phandalin/Phandalin",
+    "--results",
+    "5"
+  ],
+  "exit_code": 0,
+  "seconds": 1.5553227799973683
+}

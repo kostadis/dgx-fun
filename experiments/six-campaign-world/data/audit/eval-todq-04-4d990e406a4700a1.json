@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-04-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Whistler resents the change, uses Milo as a moral guide, and still engages in theft/pilfering. All three requirements are grounded in the stated evidence. The prompt's framing ('turned into a werebear by the lycanthropy gift from Delaan's friend') is consistent with the evidence's description of werebear lycanthropy turning him from his evil path. No invented facts, no contradictions."
+    },
+    {
+      "id": "eval-todq-04-01",
+      "accept": true,
+      "reason": "The answer faithfully reflects the evidence: Leosin is not grateful, he intentionally allowed capture to gather intelligence, and he views the rescue as having compromised his mission. The Ezra insult is directly quoted from the evidence. All three requirements are met. The prompt's framing ('rescued by Whistler') is a reasonable scene description consistent with the evidence context. No contradictions or invented claims."
+    }
+  ]
+}

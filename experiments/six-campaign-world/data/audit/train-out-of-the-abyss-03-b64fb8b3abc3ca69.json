@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-03-00",
+      "accept": true,
+      "reason": "Answer accurately reflects all three elements of the evidence: directing demons at Menzoberranzan, sealing/welding the city shut with his own life, and the belief that surviving drow would be freed. Requirements match evidence precisely."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: blind placement through cutouts, expiration when Nym and Kaelira escorted Daz to the exit in Ch. 73, and Vizeran ending it on purpose to avoid becoming a beacon. All requirements are grounded in the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-02",
+      "accept": true,
+      "reason": "Answer correctly conveys Vizeran's pity rather than rage and his view that Gromph did what the city was built to eventually do. The additional clause about the Orthodoxy and obedience is a reasonable contextual elaboration consistent with Vizeran's established worldview in the voice document, not a contradiction."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-03",
+      "accept": true,
+      "reason": "Answer accurately identifies Zuggtmoy as the Dark Lady, mentions Gyrgum's cleric training and religion check, and conveys Zuggtmoy's desire to infect living beings with spores. All elements are directly supported by the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-05",
+      "accept": true,
+      "reason": "Answer correctly identifies the observation-only contract with no protection or contact, explains the pattern-detection concern with House T'sarran, and references the Sharran-aligned broker in the Braeryn. All requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-06",
+      "accept": true,
+      "reason": "Answer accurately states Vizeran does not know about the sale, explains his certainty that cutouts made Daz invisible, and distinguishes game-world truth from Vizeran's knowledge. The phrase 'the flaw at work' is drawn directly from the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-07",
+      "accept": true,
+      "reason": "Answer correctly states the party has never met Vizeran, notes first contact is reserved for Menzoberranzan arrival, and clarifies the party has seen fragments (Ch. 56, 72) without synthesis. All requirements are supported by the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-08",
+      "accept": true,
+      "reason": "Synthetic roleplay response is grounded in Vizeran's established voice: nihilistic architect, frames atrocity as necessity and mathematics, believes the system is irredeemable. The Orthodoxy reference is consistent with his worldview from the strategy document. No specific plans about demons, the anchor, or Daz are revealed. Tone and register match the voice document."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-09",
+      "accept": true,
+      "reason": "Synthetic roleplay response matches Vizeran's voice: controlled, analytical, formal, systems-oriented. The content about not approaching directly due to beacon risk is consistent with his established cutout doctrine. No invented historical claims or inappropriate motives."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-10",
+      "accept": true,
+      "reason": "Hypothetical response begins with 'Hypothetically,' does not assert Vizeran currently knows about the sale or T'sarran's investigation, and connects reasoning to his established certainty about cutouts and focus on systemic collapse. The proposed reaction is plausible and grounded in his character doctrine."
+    },
+    {
+      "id": "train-out-of-the-abyss-03-11",
+      "accept": true,
+      "reason": "Hypothetical response begins with 'Hypothetically,' reflects Vizeran's doctrine of avoiding pattern repetition and never renewing the Duskryn contract, prioritizes observation over retaliation, and does not reveal information Vizeran does not possess (such as T'sarran already having Daz's location via the Black Network sale). All requirements are met."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what is Vizeran DeVir's ultimate goal for Menzoberranzan according to his strategy document?",
+      "answer": "Vizeran DeVir aims to direct demons at Menzoberranzan, seal the city shut with his own life, and let the Abyss's lords and Lolth's houses destroy each other inside it until nothing remains to rule. He believes that only through this synchronized systemic collapse can the surviving drow achieve freedom for the first time.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Vizeran has decided to finish it properly: aim the demons at Menzoberranzan, weld the city shut with his own life, and let the Abyss's lords and Lolth's houses kill each other inside it until nothing is left to rule. Then the drow who survive will be, for the first time, free.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 (strategy doc drafted as of this chapter)",
+      "requirements": [
+        "Answer must mention directing demons at Menzoberranzan and sealing/welding the city shut with his own life",
+        "Answer must convey that Vizeran intends Lolth's houses and demon lords to destroy each other inside the city",
+        "Answer must reference Vizeran's belief that surviving drow would be freed as a result"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what was the Duskryn shadow-protection contract placed for Daz, and what happened to it?",
+      "answer": "The Duskryn shadow-protection contract was Vizeran DeVir's only operation touching Daz so far. It was placed blind through cutouts and expired when Nym and Kaelira escorted Daz to the exit in Chapter 73 (offstage). Vizeran ended it on purpose, before two mercs on one nobody became a beacon.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it **expired** when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Ch. 73 (contract expired); strategy doc as of Ch. 79",
+      "requirements": [
+        "Answer must state the contract was placed blind through cutouts",
+        "Answer must indicate it expired when Nym and Kaelira escorted Daz to the exit in Chapter 73",
+        "Answer must note Vizeran ended it on purpose to avoid becoming a beacon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, how does Vizeran DeVir view Gromph Baenre according to his strategy document?",
+      "answer": "Vizeran DeVir does not rage at Gromph. He pities him. He views Gromph as someone who only did, clumsily, what the whole city was built to do eventually \u2014 reach for the Abyss after the Orthodoxy took away drow freedom and sold it back as obedience.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Vizeran does not rage at Gromph. He pities him. Gromph only did, clumsily, what the whole city was built to do eventually.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 (strategy doc drafted as of this chapter)",
+      "requirements": [
+        "Answer must convey that Vizeran feels pity rather than rage toward Gromph",
+        "Answer must reference Vizeran's view that Gromph did what the city was built to eventually do"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what does Gyrgum identify when Sarith mentions visions of the Dark Lady in Chapter 25?",
+      "answer": "Gyrgum draws on his training as a cleric of Bahamut and rolls a 23 on religion. He recognizes that the Dark Lady is Zuggtmoy, the Demon Queen of Fungi, Lady of Rot and Decay \u2014 an alien being whose sole desire is to infect the living with her spores and transform them into mindless servants and decomposing hosts for her fungi.",
+      "source": "out-of-the-abyss/summaries/2025-07-28-chapter_025/session-summary.md",
+      "evidence": "Gyrgum, however, drew on his training as a cleric of Bahamut and rolled a 23 on religion. He recognized the reference: the Dark Lady was Zuggtmoy, the Demon Queen of Fungi, Lady of Rot and Decay. She is an alien being whose sole desire is to infect the living with her spores and transform them into mindless servants, and eventually into decomposing hosts for her fungi.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 25 (2025-07-28)",
+      "requirements": [
+        "Answer must identify the Dark Lady as Zuggtmoy, the Demon Queen of Fungi",
+        "Answer must mention Gyrgum's religion check or his cleric training as a cleric of Bahamut",
+        "Answer must convey that Zuggtmoy seeks to infect living beings with spores"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the out-of-the-abyss voice guide, how does Vizeran DeVir's faerzress blink event affect his worldview and behavior?",
+      "answer": "The blink is a radicalization event, not a possession switch. Before it, Vizeran already distrusted the Orthodoxy and sought systemic correction. During and after it, his certainty hardens, tolerance for delay collapses, and acceptable collateral increases. Responsibility remains Vizeran's \u2014 the blink explains escalation but does not absolve choice.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "The blink event is canonical as a radicalization event, not a possession switch.\n\nRules for portrayal:\n- Before blink: Vizeran already distrusts Orthodoxy and seeks systemic correction.\n- During/after blink: certainty hardens, tolerance for delay collapses, acceptable collateral increases.\n- Responsibility remains Vizeran's. The blink explains escalation; it does not absolve choice.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Character guidance (applies across campaign)",
+      "requirements": [
+        "Answer must characterize the blink as a radicalization event rather than a possession switch",
+        "Answer must mention that Vizeran's certainty hardens and tolerance for collateral increases after the blink",
+        "Answer must note that responsibility remains Vizeran's despite the blink"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Vizeran DeVir know that House T'sarran has Daz's location in Menzoberranzan? From Vizeran's perspective as of Chapter 79, what would he believe about the security of his cutouts?",
+      "answer": "Vizeran does not know about the sale of Daz's location. There is no ledger source establishing his awareness. He is certain his cutouts made Daz invisible, so he never checks. The gap between his confidence and reality is described as 'the flaw at work.'",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "**Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Ch. 79 (strategy doc drafted as of this chapter)",
+      "requirements": [
+        "Answer must clearly state that Vizeran does not know about the sale of Daz's location",
+        "Answer must explain that Vizeran believes his cutouts made Daz invisible and therefore never checks",
+        "Answer should distinguish between what is true in the game world (T'sarran has the location) and what Vizeran knows"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: from the party's perspective as of Chapter 79, do they know that Vizeran DeVir is behind protecting Daz or has any connection to him? What has the party actually seen?",
+      "answer": "The party has never met Vizeran DeVir. First contact is reserved for their arrival in Menzoberranzan. The party has seen 'the shape of it' regarding the Candlekeep erasure (Chapters 56 and 72) without the synthesis \u2014 meaning they have glimpsed evidence but not connected it to Vizeran.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "Has never met the party. First contact is reserved for the party's arrival in Menzoberranzan. [PLAN master plan \u00a7VIII]\n- His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it **expired** when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon. [PLAN daz_heir \u00a7VI]; [TABLE Ch. 53]; [GM 2026-10-26 ADVANCE]\n- Candlekeep: he did the erasure of the DeVir survivor trail years ago; nobody keeps it fresh now. The party has seen the shape of it (Ch. 56, 72) without the synthesis.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Ch. 79 (strategy doc drafted as of this chapter)",
+      "requirements": [
+        "Answer must state that the party has never met Vizeran DeVir",
+        "Answer must note that first contact is reserved for the party's arrival in Menzoberranzan",
+        "Answer should clarify that the party has seen fragments of evidence (Chapters 56, 72) without synthesizing them into a full picture"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "As Vizeran DeVir in the out-of-the-abyss campaign, a fellow mage asks you why you refuse to simply cooperate with Menzoberranzan's existing power structures to reform them from within. Respond in character.",
+      "answer": "Reform is the word they use for tightening the chains and calling it governance. The Orthodoxy took the right to choose and sold it back as obedience \u2014 there is no structural correction available inside a system built to prevent one. I have run the mathematics of every alternative, and every path that preserves the regime returns to the same outcome.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level.\n\nDemonic madness does not invent his worldview; it radicalizes his certainty and shrinks his tolerance for alternatives.\n\nHe frames atrocity as necessity, and necessity as mathematics.\n\nHe does not seek random chaos; he seeks synchronized systemic collapse.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be in first-person spoken words only with no stage directions or third-person actions",
+        "Response must reflect Vizeran's belief that the current system is irredeemable and requires structural-level change",
+        "Response should use analytical, systems-oriented language consistent with his speaking style",
+        "Response must not reveal specific plans about demons, the anchor, or Daz"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "As Vizeran DeVir in the out-of-the-abyss campaign, a young drow survivor of a purged house pleads with you to show mercy and spare their life. Respond in character, consistent with his voice guide.",
+      "answer": "I do not waste lives. I redirect them. Your grief is valid; your survival is not mine to grant or withhold \u2014 it belongs to the mathematics of what must end so that something worth living in can exist afterward. If you cannot see that yet, you will when the structures fall.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is not a sadist.\n\nVizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level.\n\nHe frames atrocity as necessity, and necessity as mathematics.\n\nTone: controlled, quiet, rarely raised voice.\n\nRegister: precise, formal, analytical.\n\nEmotional posture: almost courteous, but never warm.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be in first-person spoken words only with no stage directions or third-person actions",
+        "Response must not be sadistic or gloating \u2014 Vizeran is explicitly not a sadist",
+        "Response should frame individual lives within systemic mathematics rather than expressing personal cruelty",
+        "Tone should be controlled, formal, analytical, and almost courteous but never warm"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for out-of-the-abyss: hypothetically, what might happen if the party arrives in Menzoberranzan before Vizeran DeVir's planned first contact and encounters House T'sarran agents who recognize Daz from the sold location information?",
+      "answer": "Hypothetically, House T'sarran agents could attempt to capture or kill Daz upon his arrival in Menzoberranzan, since they now possess his location sold through the Black Network. Vizeran would remain unaware of this threat because he believes his cutouts made Daz invisible and never checks. This creates dramatic tension: the party might witness an attack they cannot trace to Vizeran's failed protection, while Vizeran simultaneously calculates whether the anchor window is still viable \u2014 potentially forcing a rushed, less careful first contact that reveals more than he intends.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "**Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.\n\n*The anchor.* No decade left; the window must open soon. [PLAN daz_heir \u00a7VII]\n\nHas never met the party. First contact is reserved for the party's arrival in Menzoberranzan.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must reference House T'sarran having Daz's location from the Black Network sale",
+        "Answer must acknowledge that Vizeran does not know about the sale and believes his cutouts work",
+        "Answer should connect to Vizeran's time pressure with the anchor window as a complicating factor"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for out-of-the-abyss: hypothetically, what might happen if the Gravenhollow library shows the party a true vision of Vizeran DeVir's plan to destroy Menzoberranzan before they reach him in the city?",
+      "answer": "Hypothetically, the party would learn the full scope of Vizeran's plan \u2014 that he intends to aim demons at the city and weld it shut \u2014 without context for his decades of grievance or his personal connection to Daz. This could split the party: some members might see him as a rational actor preventing a worse cycle, others as a mass murderer. Since Gravenhollow shows true visions and is 'outside his control,' Vizeran would have no ability to counter the revelation, potentially forcing him into an earlier, riskier first contact where he must justify his doctrine before he has chosen his moment.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "*Gravenhollow.* The party is heading for a library of stone that shows true visions. Anything it shows them about the Blink, or about him, is outside his control. What it shows of him is decided at Gravenhollow prep [GM 2026-12-07].\n\nHas never met the party. First contact is reserved for the party's arrival in Menzoberranzan.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must reference Gravenhollow as a library that shows true visions and is outside Vizeran's control",
+        "Answer should explore consequences for party dynamics or Vizeran's planned timeline for first contact",
+        "Answer must not assert what Gravenhollow actually shows \u2014 only speculate on the possibility"
+      ]
+    }
+  ]
+}

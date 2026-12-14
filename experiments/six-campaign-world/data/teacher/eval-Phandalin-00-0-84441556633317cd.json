@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Aletra Sotorra's stated true motive for her operations involving the Model 1489 Spatial Rectification Calliope, beyond the official reason she gave?",
+      "answer": "Aletra Sotorra's true motive for her operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse. While she ostensibly secured a deal with a king to install the Model 1489 Spatial Rectification Calliope to improve efficiency and profit margins for an unnamed employer's multiplanar experiments, her actual hidden purpose was this illicit poison trade.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer\u2019s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch030-032",
+      "requirements": [
+        "Identifies the true motive as smuggling drow poison, specifically 'Midnight Tears'",
+        "Distinguishes this from the ostensible or official reason for the Calliope installation",
+        "Does not conflate the stated motive with the publicly claimed purpose of efficiency and profit margins"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, how did Aletra Sotorra treat Brewbarry during the events around chapter 031, and what does this reveal about her character?",
+      "answer": "Aletra Sotorra instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap. This reveals that her concern was solely for her own safety and business continuity rather than any altruism toward Brewbarry.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch031",
+      "requirements": [
+        "States that Aletra instructed Valphine to keep Brewbarry alive specifically to prevent Rift Weavers from turning on her",
+        "Includes the comparison of Brewbarry to a disposable decoy in a family trap",
+        "Identifies that her motivation was self-preservation and business continuity, not altruism"
+      ]
+    }
+  ]
+}

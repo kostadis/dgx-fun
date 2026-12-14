@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0165",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "The reference says both recommend 'the road,' not 'the safest path through the northern region of Farjvad.' The answer adds fabricated geographic detail (northern region of Farjvad) not present in the source. The core answer (road) is not clearly identified."
+    },
+    {
+      "sample_id": "answer-0183",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "'The easternmost point of the Drow Empire' is entirely fabricated and does not match the source, which says both recommend 'the road.' No basis for this claim exists in the evidence."
+    },
+    {
+      "sample_id": "answer-0445",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "'Route 128 North East' and 'arriving in Fax directly off the road without stopping' are completely fabricated. The source says both recommend 'the road' as safest. The answer contradicts the source by describing a non-road route."
+    },
+    {
+      "sample_id": "answer-0538",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "'Rift Valley Road' is a fabricated name. The source simply says 'the road' is safest. Inventing a specific name not in the evidence constitutes an unsupported claim."
+    },
+    {
+      "sample_id": "answer-0589",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "The answer describes a route involving a temple road, waterfall, and wooden boat, which contradicts the source. Both characters recommend 'the road' as safest. The fabricated details about boats and waterfalls are entirely unsupported."
+    },
+    {
+      "sample_id": "answer-0713",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "While 'the long road east toward Fax' partially aligns with 'the road,' the answer adds extensive fabricated details about slave depredation, Drow patrols, and tactical advice about joining fights that are not in the source evidence."
+    },
+    {
+      "sample_id": "answer-0731",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies that both recommend 'the road to Fax as the safest route.' The addition of 'most direct and unobstructed' is a minor reasonable inference from 'safest' and not materially fabricated."
+    },
+    {
+      "sample_id": "answer-0878",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies the road as the recommended route, but adds fabricated details about Branigan advising reading stars and planning arrival before the new moon, which are not in the source. Also misattributes 'most direct' to Carc when the source only says 'safest.'"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "batches": 528,
+  "updates": 132,
+  "seconds": 109.05265166599929,
+  "peak_gpu_bytes": 14472574464,
+  "parent": "/work/results/cpt/model"
+}

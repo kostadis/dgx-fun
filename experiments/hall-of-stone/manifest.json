@@ -1,0 +1,50 @@
+{
+  "source_request_sha256": "1af6febee128cacac8308b8315f7deca3ee563a8032756416389ae9fb85f6f5d",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "repeats": 2,
+  "cases": [
+    {
+      "name": "original_packet",
+      "input_words": 2993,
+      "target_units": 8,
+      "sources": 12,
+      "memories": 8
+    },
+    {
+      "name": "paragraph_mixed",
+      "input_words": 1957,
+      "target_units": 1,
+      "sources": 12,
+      "memories": 8
+    },
+    {
+      "name": "paragraph_prophecy_only",
+      "input_words": 207,
+      "target_units": 1,
+      "sources": 1,
+      "memories": 0
+    },
+    {
+      "name": "paragraph_mixed_detailed",
+      "input_words": 1957,
+      "target_units": 1,
+      "sources": 12,
+      "memories": 8
+    },
+    {
+      "name": "paragraph_prophecy_detailed",
+      "input_words": 207,
+      "target_units": 1,
+      "sources": 1,
+      "memories": 0
+    },
+    {
+      "name": "corrected_control",
+      "input_words": 207,
+      "target_units": 1,
+      "sources": 1,
+      "memories": 0
+    }
+  ]
+}

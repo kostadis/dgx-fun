@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what role did Harshnag serve for the party regarding the spirit mounds, and how did he assist them beyond just being a guide?",
+      "answer": "Harshnag served as the party's guide to the Oracle at the Eye of the All-Father. Beyond guiding them, he knew the names and locations of all nine spirit mounds and drew the map of them that the party later used.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "**Role toward the party:** Guide to the Oracle at the Eye of the All-Father [ch 037 / 037.04; ch 038 / 038.01]. He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "established_fact",
+      "actor": "harshnag",
+      "timeline": "chapters 37-52",
+      "requirements": [
+        "Answer must mention Harshnag's role as guide to the Oracle at the Eye of the All-Father.",
+        "Answer must include that he knew the names and locations of all nine spirit mounds.",
+        "Answer must state that he drew the map of the spirit mounds for the party."
+      ]
+    }
+  ]
+}

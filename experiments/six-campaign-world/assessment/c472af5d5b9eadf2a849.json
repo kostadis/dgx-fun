@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0134",
+      "reason": "Matches the reference almost verbatim: relaxed/bored demeanor, encouraged captors to kill her, chose poison over truthful answer, and correctly notes this doesn't confirm explanation for machinery or patron. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0346",
+      "reason": "Matches the reference closely: relaxed/bored demeanor, encouraged captors to kill her, chose poison, and notes lack of confirmed explanation for machinery or patron. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0415",
+      "reason": "Matches the reference almost verbatim: relaxed/bored demeanor, encouraged captors to kill her, chose poison over truthful answer, and correctly notes this doesn't confirm explanation for machinery or patron. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0437",
+      "reason": "Fabricates that Aletra eventually confessed the truth about the manual, claiming she was convinced revealing it could help the party. The reference clearly states she chose poison rather than answer truthfully. This is a direct contradiction of the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0609",
+      "reason": "States Aletra 'did not respond' to the question about the manual. While technically she didn't answer truthfully, this misses the key detail that she chose poison rather than answer, and omits her demeanor and the qualification about machinery/patron. Too vague and incomplete to be fully correct.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0617",
+      "reason": "Correctly states she chose poison rather than providing the truth and notes this doesn't confirm explanation for machinery or patron. However, omits her relaxed/bored demeanor during captivity, which is one of the three requirements.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0726",
+      "reason": "Matches the reference almost verbatim: relaxed/bored demeanor, encouraged captors to kill her, chose poison over truthful answer, and correctly notes this doesn't confirm explanation for machinery or patron. All three requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0774",
+      "reason": "Fabricates an entirely different scenario: claims the party interrogated her in Phandalin, that she called the manual a 'great work of art' and 'great invention of the machine,' and that she claimed never to have seen it. None of this matches the reference, which describes her choosing poison during captivity. This is a wholly invented response.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

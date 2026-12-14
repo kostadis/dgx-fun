@@ -1,0 +1,117 @@
+
+============================================================
+  Results for: "Lord Dagult Neverember goals motives plans for the North Neverwinter Phandalin political strategy"
+  Wing: prep
+============================================================
+
+  [1] prep / npcs
+      Source: dagult-neverember.md
+      Match:  cosine_sim=0.674  bm25=2.556
+
+      ---
+      statblock: inline
+      ---
+      # Lord Dagult Neverember: stat block
+      
+      *Quick-mode block (gm-statblock, 2026-11-11) for the summons in [Scene 1M](../session_prep/20261102_chapter_60_all_roads_lead_to_leilon/scene-01m-the-eastern-quay.md#if-they-stay-in-neverwinter-neverembers-summons-morning-20-kythorn-ruled-2026-11-05) (only if the party is still in Neverwinter on the morning of 20 Kythorn). Dossier: [docs/npcs/dagult-neverember.md](../../docs/npcs/dagult-neverember.md).*
+
+  --------------------------------------------------------
+  [2] prep / prep
+      Source: 20260915_chapter_52_combat_at_last.md
+      Match:  cosine_sim=0.677  bm25=1.929
+
+      solved one, which is itself useful — he stays "unknown/wary" rather than tipping into ally or enemy.
+      
+      ### NPC notes
+      - **Lord Dagult Neverember** — Lord Protector, wary of the party's growing influence over "his" region's gold and governance. Courteous, watching, not yet hostile. Genuinely uncertain about Phandalin's mayoralty until he talks himself into it at the table.
+      - **Aldus** — genuinely on the party's side; nervous about anything that embarrasses his lord; unwittingly the Claudien arc's First Vector — he will never know he consulted anything.
+      
+      ---
+      
+      ## Path B — Push Into the Mystery
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20261102_chapter_60_all_roads_lead_to_leilon.md
+      Match:  cosine_sim=0.666  bm25=1.697
+
+      s offer to Valphine | `[RULED 2026-11-04]`; [block](../statblocks/cullen-and-adrian-reinstated.md) |
+      | **Lord Dagult Neverember**, with **the Brazen Falcons** (his royal guard: two Knights, a War Priest, an Evoker; silent unless he turns to them) | Lord Protector of Neverwinter; a War of the Dragons veteran and a danger in himself `[GM 2026-11-11]` | **Only if the party is still in the city on the morning of 20 Kythorn**: the summons to the castle | `[RULED 2026-11-05]`; scene-01m § Neverember's summons |
+      | **Martisha Vinetalker** | Half-elf owner of the Wayside Inn; cold, calculating, runs it for profit. **Doesn't know** her staff are cultists | Her inn is under attack. The party met her in Ch. 9, when she pointed them to the coast trail | `[MODULE §Location Overview]` `[TABLE Ch. 9]` |
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20260923_chapter_53_the_fall_of_the_rift_weaver_prime.md
+      Match:  cosine_sim=0.692  bm25=0.971
+
+      wary rather than an ally or an enemy. Bimble never comes up, and he is still wherever they left him.
+      
+      ### NPC notes
+      - **Lord Dagult Neverember** — *Stake:* staying the chairman in fact, not just in deference. *Worry:* that the city notices he isn't. *Small goal:* leave dinner with one ally who has standing and owes him. *Tic:* treats outside confirmation as reassuring, never as the reason he acts.
+      - **Aldus** — *Stake:* the dinner going well for everyone he likes, which is everyone at the table. *Worry:* anything that embarrasses his lord. Unwittingly the Claudien First Vector; he will never know he consulted anything.
+      
+      ---
+      
+      ## Path B — The Machine
+
+  --------------------------------------------------------
+  [5] prep / prep
+      Source: 20260915_chapter_52_combat_at_last.md
+      Match:  cosine_sim=0.686  bm25=0.537
+
+      eachable the moment combat ends, if the party pushes that way (Path B) | [TABLE, ruled 2026-09-15] |
+      | **Lord Dagult Neverember** | Lord Protector | Dinner host — **Path A only** | [TABLE] |
+      | **Aldus** | Neverember's steward, secret Vukradin fan | Arranged the dinner; friendly inside channel — **Path A only** | [TABLE] |
+      | **Ilsbeth Marrow** (proposed) | Small independent shipping factor, squeezed by Margaster's post-Manifold dominance | Approaches Valphine believing the drow-advisor rumor, asks a favor — the "leak" | [OVERLAY] |
+      | **Boney** | Skeletal horse, GM-run | With the party in the streets | [TABLE] |
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / npcs
+      Source: dagult-neverember.md
+      Theme:  similarity=0.581  generated_by=unknown
+
+      "One enemy within 30 ft. that can see and hear him: DC 16 Wisdom save or frightened until the end of his next turn."|Neverember;Knights;Lord;Gaius;Dagult|2026-11-11:L1-L6|→drawer_prep_npcs_7a480e2913d254b4ae3fb2f5,drawer_prep_npcs_89cc50758b3b2ab6e6433b39,drawer_prep_npcs_4df3ed49b75a5a22f96ad90d
+
+  ────────────────────────────────────────────────────────
+  [2] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.564  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [3] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.555  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [4] prep / prep
+      Source: 20260616_neverwinter_arrival.md
+      Theme:  similarity=0.547  generated_by=unknown
+
+      chapter 46: the jewel of the north has opinions about you|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      what i understood from the docs|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      the win condition|Neverw
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: valphine-20260915-chapter-53-log.md
+      Theme:  similarity=0.541  generated_by=unknown
+
+      the manifold and elara meliamne|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      immediate obligations in neverwinter|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      protect bimble|Bimble;Commission;Harpers;Rat;Pack|202
+
+  ────────────────────────────────────────────────────────
+

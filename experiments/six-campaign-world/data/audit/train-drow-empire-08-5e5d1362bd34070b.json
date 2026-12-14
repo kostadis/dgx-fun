@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-08-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: inter-planar economics, gnomish libraries of the Kron Hills, patron privacy system, books and theories connecting magic/trade/political power. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-drow-empire-08-02",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence about recklessness, fireball appetite, curiosity about mind flayers offending allies, and fallible scholarship. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-drow-empire-08-03",
+      "accept": true,
+      "reason": "Answer correctly states KP concluded the halflings were not lying and provides both reasoning points (non-suicidal demeanor, inability to afford items given clothing) matching the evidence exactly."
+    },
+    {
+      "id": "train-drow-empire-08-04",
+      "accept": true,
+      "reason": "Answer accurately reproduces Bayard's rationalization with both premises (demon, evil) and the conclusion about lawful order disruption. KP being pleased is also in the evidence. Requirements are well-grounded."
+    },
+    {
+      "id": "train-drow-empire-08-05",
+      "accept": true,
+      "reason": "Answer correctly attributes the zero-tolerance policy quote to KP and places it in the correct narrative sequence (after resting, before marching on the tower), matching the evidence."
+    },
+    {
+      "id": "train-drow-empire-08-06",
+      "accept": true,
+      "reason": "Answer appropriately distinguishes what the character record establishes (fallible scholarship) from what remains unspecified (whether specific characters noticed it in scenes). Does not overclaim or invent character awareness."
+    },
+    {
+      "id": "train-drow-empire-08-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes KP's observational reasoning about the halflings from the documentary confirmation via the majordomo's note, both of which are present in the evidence. Does not claim KP guessed without evidence."
+    },
+    {
+      "id": "train-drow-empire-08-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded in KP's established traits: priority on knowledge/research, economic/scholarly focus, willingness to pursue questions past caution. No invented historical claims or unsupported secret knowledge. First-person spoken words only."
+    },
+    {
+      "id": "train-drow-empire-08-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible: KP favoring magical action over protocol aligns with his recklessness and fireball appetite. Addresses Bayard by name. No invented historical claims. The cone of cold is a reasonable in-scene invention for a wizard character."
+    },
+    {
+      "id": "train-drow-empire-08-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds consequences in documented traits (recklessness, fallible scholarship), and references the slave labor/monopoly rents proposal from the evidence. The claim about accepting morally troubling arrangements is a reasonable inference from the devil contract exploitation trait mentioned in evidence. Does not present hypothetical as actual event."
+    },
+    {
+      "id": "train-drow-empire-08-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references KP's established analytical methods (contractual loopholes, economic incentives, scholarly investigation), connects to the halflings' charmed status from Chapter 42, and does not assert future events as fact. All grounded in evidence."
+    }
+  ]
+}

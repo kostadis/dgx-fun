@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "In the Storm Giants campaign, Hekaton has been captured by the Kraken Society and rescued, returning to his stronghold the Maelstrom to reassert authority. He insists on speaking first in council and claims the party's involvement is a sign guided by the All-Father. Hypothetically, if a rival Storm Giant chief openly challenges Hekaton's right to lead at a war council, how might Hekaton react given his established personality and motivations?",
+      "answer": "Hypothetically, Hekaton would likely double down on his authority rather than concede ground, invoking his quasi-divine status and possibly calling on divination to frame the challenge as the All-Father's test. His tendency to avoid losing face suggests he would refuse to back down publicly, perhaps dismissing the rival as another giant too weak to hold a place in his court \u2014 much as he once bullied weaker giants into submission before the Ordning shattered. He might redirect the confrontation toward the shared threat of restoring giant dominance, framing obedience as duty rather than personal loyalty.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must reflect Hekaton's established insistence on being ultimate authority and speaking first in council",
+        "Response must incorporate his tendency to avoid losing face or rely on pride-driven decision-making such as divination",
+        "Response should connect the hypothetical challenge to his broader goal of restoring the Ordning or reasserting Storm Giant dominance",
+        "Response must not present the rival chief's challenge as a historical event \u2014 it is a hypothetical scenario"
+      ]
+    }
+  ]
+}

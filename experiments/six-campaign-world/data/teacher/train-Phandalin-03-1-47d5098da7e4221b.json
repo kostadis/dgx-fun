@@ -1,0 +1,64 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Aletra Sotorra's stated aim before the warehouse confrontation, and how does she view her sister Valphine's devotion to Lathander?",
+      "answer": "Aletra's stated aim was explicitly the restoration of House Sotorra. She invited Valphine to abandon Lathander and return to the family. Aletra dismissed Valphine as obsessed with pain and mocked her devotion to Lathander, reflecting a cold, transactional relationship between the sisters.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She maintains a cold, transactional relationship with her family, dismissing Valphine as obsessed with pain and mocking her devotion to Lathander [ch 030 / entry; ch 030 / 030.06]. Despite this, she was pleased that Valphine made a genuine attempt to betray her, though she left angry about lost cargo and disappointing her boss [ch 031 / entry; ch 031 / 031.06]. Aletra is knowledgeable about the dangers of her trade, carrying specialized equipment to counter Rift Weavers, which she knew were a predictable side effect of the machinery [ch 032 / entry; ch 032 / 032.01].\n\nBefore the warehouse confrontation, her stated aim was explicitly the restoration of House Sotorra, with Valphine invited to abandon Lathander and return to the family.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 030\u2013059",
+      "requirements": [
+        "Identifies Aletra's stated aim as restoration of House Sotorra",
+        "Mentions Aletra invited Valphine to abandon Lathander and return to the family",
+        "Notes Aletra mocked or dismissed Valphine's devotion to Lathander"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra, a merchant in Phandalin has just learned that a shipment of Midnight Tears was seized by rival smugglers. Respond in character as Aletra.",
+      "answer": "Midnight Tears are irreplaceable only to fools who forget there is always another supplier willing to pay for silence. I will simply restructure the route, absorb the loss against next quarter's margins, and let my rivals celebrate empty crates while I already have a new deal closing by week's end.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra's high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Reflects Aletra's pragmatic, profit-driven character consistent with her established personality",
+        "References or implies involvement with poison smuggling operations without quoting source dialogue verbatim"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra is interrogated by captors in Phandalin who press her about the Model 1486 manual. Respond in character as Aletra.",
+      "answer": "You can keep asking until your patience runs out, but I have no interest in rewarding your curiosity with answers you haven't earned. If killing me would simplify your ledger, go ahead and balance it\u2014I am not in the habit of paying debts to people who hold me against my will.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Conveys Aletra's refusal to answer truthfully about the manual, consistent with her established choice of poison over disclosure",
+        "Reflects her relaxed, almost bored demeanor and willingness to be killed rather than cooperate"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Aletra Sotorra learned that the Phandalin party had secured Tresendar Manor as a temple using blood money from Sister Kaella, how might she react given her known priorities and methods?",
+      "answer": "Hypothetically, Aletra would likely view the Temple of Lathander's Searing Pain of Justice as an opportunity rather than a moral problem. Given her pragmatic, profit-driven nature and her established disdain for moral safeguards, she might see the new temple congregation as potential customers for her poison sideline or as a network she could quietly exploit. She would not object on ethical grounds\u2014her stated aim is House Sotorra's restoration, and any institution that grows local influence, regardless of its ideology, represents either an asset to court or a rival to neutralize through transactional means rather than confrontation.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Reaction is grounded in Aletra's established pragmatism, profit motivation, and disdain for moral safeguards rather than inventing new personality traits",
+        "Does not assert Aletra definitely knows about the temple or its funding as an established fact"
+      ]
+    }
+  ]
+}

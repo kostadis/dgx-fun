@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-08-00",
+      "accept": true,
+      "reason": "The hypothetical answer is well-grounded in the evidence: Thorin's terrain-reading ability ('read terrain like a Drow reads rooms'), his blunt/giant-raised communication style ('giants don't do subtext'), and his direct-decision orientation are all reflected. The invented dialogue line ('They're not worth the fight') is plausible new speech consistent with his voice, not a reused source quote. The framing of sparing civilians as a tactical/resource decision rather than moral principle aligns with the evidence's note about his 'mundane-frames-for-supernatural-problems' tendency and his absorption of Underdark brutality. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "eval-out-of-the-abyss-08-01",
+      "accept": true,
+      "reason": "The hypothetical answer correctly applies the evidence about Thorin refusing to dignify faction mythology and his pattern of naming a solution to end conversation. The invented dialogue ('I don't care what they are. I care where we stand and who swings first') is plausible new speech consistent with his established voice and does not reuse the source quote verbatim. Redirecting from ideological debate to immediate tactical concerns is grounded in the evidence's description of his communication style. Requirements are reasonable and supported by the source material."
+    }
+  ]
+}

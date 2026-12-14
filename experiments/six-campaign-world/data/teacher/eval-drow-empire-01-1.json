@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, Rimardo presents his work with the party as independent contracting. What condition does he explicitly attach to his service, and how would you describe his general attitude toward compensation?",
+      "answer": "Rimardo makes treasure an explicit condition of his service to the party. He is acquisitive and payment-conscious, objects to unpaid commitments, and remains willing to pursue additional compensation even when Bayard declines it.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service. [ch 049 / 049.07; ch 004 / 004.01; ch 008 / 008.09; ch 051 / 051.02]",
+      "epistemic_status": "established_fact",
+      "actor": "rimardo",
+      "timeline": "chapters 4\u201351 (range 1\u201352)",
+      "requirements": [
+        "Answer must state that treasure is an explicit condition of Rimardo's service",
+        "Answer must characterize Rimardo as acquisitive or payment-conscious",
+        "Answer may mention his willingness to pursue compensation even when others decline"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 6 of the drow-empire campaign, after the Drow blockade is defeated at Farjvad, Branigan Cartwright approaches the party. What does he claim about the threat facing the Wild Coast, and what destination does he urge the party to reach?",
+      "answer": "Branigan claims the threat comes from the elves: an elvish kingdom has found dark-skinned elves (the Drow) and plans to invade and seize the land. He urges the party to travel to Fax to warn their allies and find a smithy named Halete who can lead them deeper into the resistance.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "Branigan calls it \"a great victory for the free people of the Wild Coast,\" claiming that \"We have managed to prevent the Orc armies from invading deeper into our lands and averted war.\" The victory, Branigan says, is tenuous, and the party must go to Fax and warn their allies. In Branigan's telling the threat is the elves: \"The elvish kingdom sees our weakness and found some dark-skinned elves they chose to call,\" with the name Drow put in quotation marks, and they are \"planning to invade and seize this land.\" At Fax, Branigan says, there is \"another smithy called Halete\" whom they must find, who \"can lead you deeper into the resistance against the would-be rulers of the Wild Coast.\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 6 (Journey to Fax)",
+      "requirements": [
+        "Answer must identify Branigan's claimed threat as the elves or an elvish kingdom using the Drow",
+        "Answer must state that Branigan urges the party to go to Fax",
+        "Answer may mention Halete or the resistance connection"
+      ]
+    }
+  ]
+}

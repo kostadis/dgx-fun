@@ -1,0 +1,134 @@
+/home/kostadis/src/Mempalace/mempalace/palace/collection.py:320: EmbedderIdentityUnknownWarning: palace collection 'mempalace_drawers' has no recorded embedder identity; assuming the current model 'qwen3-embedding:0.6b'. Run `mempalace palace set-embedder --model <name>` to record it.
+  _enforce_embedder_identity(collection, palace_path, collection_name, create=create)
+
+============================================================
+  Results for: "KP motivation Optimization Codex"
+============================================================
+
+  [1] prep / general
+      Source: The Optimization Codex - Artifact Notes.md
+      Match:  cosine_sim=0.601  bm25=3.848
+
+      # The Optimization Codex
+      
+      ## Artifact Notes
+      
+      # Core Concept
+      
+      The Optimization Codex is KP's research transformed into a true magical artifact.
+      
+      It appears to be a book: a ledger, atlas, spellbook, and working paper bound into one impossible object. Its pages are not fixed. They rearrange, annotate, cross-reference, and revise themselves. Marginalia appears in KP's hand, then in other hands, then in no recognizable hand at all.
+      
+      The user writes a desired optimization into the book. The Codex answers.
+      
+      The answer may be a plan, a route, an equation, a list of necessary sacrifices, a sequence of incentives, a map of flows, a probability tree, or a set of names. It does not merely reveal information. It translates desire into policy.
+      
+      # Apparent Function
+
+  --------------------------------------------------------
+  [2] summaries / general
+      Source: plan-ac47f4c880d3fbd8-r1.json
+      Match:  cosine_sim=0.613  bm25=0.0
+
+      67468a48eb2068cbcb90354c4aaad69336f9dfacba9af33933d2fb05d27d"
+          }
+        ],
+        "stopping_point": "apply"
+      }
+
+  --------------------------------------------------------
+  [3] summaries / general
+      Source: plan-13dc09d663b42ea1-r1.json
+      Match:  cosine_sim=0.6  bm25=0.0
+
+      s.md",
+            "sha256": "1ab98eb4faab79cf2220052d8abe196f4c4ea6ff81319bbd74cb8e5226fcf39a"
+          }
+        ],
+        "stopping_point": "apply"
+      }
+
+  --------------------------------------------------------
+  [4] summaries / general
+      Source: npc.publication.json
+      Match:  cosine_sim=0.591  bm25=0.0
+
+      lan_sha256": "39c0d17fbf684a1715f21ce9535b5bbf140326b9b6e6316257bfb43c0645aad6",
+        "product": "npc",
+        "review_id": "npc-review-a1d9085e70f8",
+        "reviewer": "Kostadis",
+        "rules_sha256": "4f64e25f785a15e44cb6502dd2fb264f353c73bc9e25f5d82a72da97ffb69139",
+        "shared_sha256": "8c5735c5da416525b68aff1c92080aa8ea91f2a1e82f8baca230a8dc1dab97f8"
+      }
+
+  --------------------------------------------------------
+  [5] summaries / general
+      Source: preview.json
+      Match:  cosine_sim=0.591  bm25=0.0
+
+      {
+            "composition_sha256": "e65a4140c1ca9120b6e5af6879297eb9587c604e03bc203846fd55f2414b7ece",
+            "draft_sha256": "54a235ae6ba67d97efef8195ea3120c34729f5b90f585886e97887902069e6a4",
+            "evidence_sha256": "1763a10b6269ffcb8e74ecc61b77e5b768e82e7dbb6c318b870050eb75e070e8",
+            "log_entry_sha256": "6e5a35c862fa65a64ef559906287600ef4ad3bc91340f099ea9744984133ed0b",
+            "slug": "rimardo",
+            "subject": "Rimardo",
+            "target_sha256": "84be4a3685fa815c6755c805c44dfb05136d11845509aafc286539c7c463aca1"
+          }
+        ],
+        "plan_id": "plan-8dfd4851c4c6d3ed",
+        "preview_sha256": "df8db395edbe415b518976512c5e6d5db634e3b817002f31292bcf0cd4e73679"
+      }
+
+  --------------------------------------------------------
+
+/home/kostadis/src/Mempalace/mempalace/palace/collection.py:320: EmbedderIdentityUnknownWarning: palace collection 'mempalace_closets' has no recorded embedder identity; assuming the current model 'qwen3-embedding:0.6b'. Run `mempalace palace set-embedder --model <name>` to record it.
+  _enforce_embedder_identity(collection, palace_path, collection_name, create=create)
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / general
+      Source: The Optimization Codex - Artifact Notes.md
+      Theme:  similarity=0.546  generated_by=unknown
+
+      created by kp|Codex;Dark;Powers;Sotorra;Optimization|2026-10-22:L1-L15|→drawer_prep_general_4c13a8865200dd4d7dbd1f2a,drawer_prep_general_91036992c569df2f6a152802,drawer_prep_general_9a1b7d118c42ebe3b13488f6
+      the optimization codex|Codex;Dark;Powers;Sotorra;Optimization|2026-10-22:L1-L15|→drawer_prep_general_4c13a8865200dd4d7dbd1f2a,drawer_prep_general_91036992c569df2f6a152802,drawer_prep_general_9a1b7d118c42ebe3b13488f6
+      artifact notes|Codex;Dark;Powers;Sotorra;Optimization|2026-10-22:L1-L15|→draw
+
+  ────────────────────────────────────────────────────────
+  [2] npcs / npcs
+      Source: the-factor.md
+      Theme:  similarity=0.522  generated_by=unknown
+
+      secrets|Factor;Bimble;Commission;Vukradin;He|2026-11-05:L1-L19|→drawer_npcs_npcs_7720200ddfedf3e128b51321,drawer_npcs_npcs_842fd2306515a9bd44f4c4af,drawer_npcs_npcs_c4897cb7aa2c568579f416a6
+
+  ────────────────────────────────────────────────────────
+  [3] summaries / general
+      Source: npc.publication.json
+      Theme:  similarity=0.521  generated_by=unknown
+
+      "candidate_sha256"|Kostadis|2026-11-21:L1-L30|→drawer_summaries_general_1bcc8dc6760697087eadb643,drawer_summaries_general_e87cc628837581f377642079,drawer_summaries_general_35f36ce6f581041cc63f8dbd
+      "119db22a15b36ffc1902b449647bf13ae0c6ae0dd18d2dadef5ab8365bbb2870"|Kostadis|2026-11-21:L1-L30|→drawer_summaries_general_1bcc8dc6760697087eadb643,drawer_summaries_general_e87cc628837581f377642079,drawer_summaries_general_35f36ce6f581041cc63f8dbd
+      "decision_revision"|Kostadis|2026-11-21:L1-L30|→drawer_sum
+
+  ────────────────────────────────────────────────────────
+  [4] lore / party
+      Source: KP.md
+      Theme:  similarity=0.513  generated_by=unknown
+
+      created in the|He;Codex;Vukradin;Dave;Darklord|2026-05-31:L1-L6|→drawer_lore_party_9de3e83eb251be84b6bcd96d,drawer_lore_party_a9e65a7f8e528610e4db7e73,drawer_lore_party_5e45cfc6a0547f1fae97471d
+      kp — knazreponnium ketternoppapux|He;Codex;Vukradin;Dave;Darklord|2026-05-31:L1-L6|→drawer_lore_party_9de3e83eb251be84b6bcd96d,drawer_lore_party_a9e65a7f8e528610e4db7e73,drawer_lore_party_5e45cfc6a0547f1fae97471d
+      short version|He;Codex;Vukradin;Dave;Darklord|2026-05-31:L1-L6|→drawer_lore_party_9de3e83eb25
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: Cosmology - Fate, Choice, and the Dark Powers.md
+      Theme:  similarity=0.512  generated_by=unknown
+
+      kp's choice|Dark;Powers;Codex;He;Prisons|2026-08-31:L1-L17|→drawer_prep_general_d664423e2d0088467937589c,drawer_prep_general_e754e40367973e3d24a5ca3f,drawer_prep_general_c48444438066af049760376f
+      the optimization codex|Dark;Powers;Codex;He;Prisons|2026-08-31:L1-L17|→drawer_prep_general_d664423e2d0088467937589c,drawer_prep_general_e754e40367973e3d24a5ca3f,drawer_prep_general_c48444438066af049760376f
+      why fate cannot fight directly|Dark;Powers;Codex;He;Prisons|2026-08-31:L1-L17|→drawer_prep_general_
+
+  ────────────────────────────────────────────────────────
+

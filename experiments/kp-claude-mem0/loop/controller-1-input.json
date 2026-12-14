@@ -1,0 +1,6 @@
+{
+  "question": "What is KP's motivation?",
+  "mode": "First action MUST ask_subagent with no evidence. Then search Mem0 before finishing. You may ask the sub-agent again with retrieved evidence. Remaining search calls: 3; remaining sub-agent calls: 2.",
+  "history": [],
+  "remaining_actions": 7
+}

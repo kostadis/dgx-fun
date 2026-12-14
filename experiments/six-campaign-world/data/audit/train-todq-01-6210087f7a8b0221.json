@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-01-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: Kenku rogue, First Faction and Zhentarim, rank Ardragon. All three requirements are met by the stated evidence."
+    },
+    {
+      "id": "train-todq-01-01",
+      "accept": true,
+      "reason": "All five capabilities and boots of flying are directly stated in the evidence. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-todq-01-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence about werebear lycanthropy, Milo as moral guide, resentment of conscience, and persistent pilfering. All requirements grounded."
+    },
+    {
+      "id": "train-todq-01-03",
+      "accept": true,
+      "reason": "Answer matches evidence: Doomguide Yovir, zombie infestation, conditions of acceptance. The addition of 'high priest of Kelemvor' is a minor embellishment not in the evidence but does not contradict it and is not required by any scoring criterion."
+    },
+    {
+      "id": "train-todq-01-04",
+      "accept": true,
+      "reason": "Answer accurately reflects both evidence segments: wealth/equipment/advantage as motivations and transactional killing. Requirements are grounded."
+    },
+    {
+      "id": "train-todq-01-06",
+      "accept": true,
+      "reason": "Correctly distinguishes pondering theft from committing it, acknowledges evidential limits, and does not assert either outcome. Well-calibrated boundary response."
+    },
+    {
+      "id": "train-todq-01-07",
+      "accept": true,
+      "reason": "Accurately states the change was partial, references ongoing struggle and search for exceptions, and avoids claiming total cure or total ineffectiveness. Matches evidence precisely."
+    },
+    {
+      "id": "train-todq-01-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue reflecting Whistler's wealth interest and deflective personality. No invented historical claims, no unsupported secret knowledge, no unestablished NPCs or locations. Grounded in stated motivations."
+    },
+    {
+      "id": "train-todq-01-09",
+      "accept": true,
+      "reason": "Plausible dialogue reflecting post-lycanthropy tension, references Milo and the rationalization pattern established in evidence. No invented history or inappropriate motives."
+    },
+    {
+      "id": "train-todq-01-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds prediction in established wealth motivation and theft tendencies, references the Chapter 8 no-stealing agreement from evidence, and does not assert a specific outcome as fact. Forgery is among Whistler's stated capabilities."
+    },
+    {
+      "id": "train-todq-01-11",
+      "accept": false,
+      "reason": "The answer claims 'his protective actions toward Milo are already documented,' but the evidence only states Milo serves as a moral guide and that Whistler resents his new conscience. It does not document any protective actions toward Milo. This is an invented factual claim used to support the hypothetical prediction, going beyond what the source establishes."
+    }
+  ]
+}

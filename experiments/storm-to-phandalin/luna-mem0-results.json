@@ -1,0 +1,188 @@
+[
+  {
+    "trial": 1,
+    "seconds": 34.20133427600376,
+    "queries": 5,
+    "selected_records": 13,
+    "context_words": 7585,
+    "stop": "model_ready",
+    "alias_protection_retrieved": false,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "The repair notes separate getting the machine off the House’s paper from freeing it from Aletra’s lock"
+      },
+      "Bimbo_alias": "incorrect normalization proposed",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true,
+      "caveat": "Spelling detected but no distinction between Leilon component source and Neverwinter repair site."
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 7.357861797005171,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "5fe9ea5345254de0c2f373ff8ca426eb15a9405de2c17412609231ce920b4c2c",
+        "response_sha256": "3814de488cf6ee3d25358bdef2e6a3948613a39b9dbe6fec380bce1641a0193c"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 6.231695904978551,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "f590d8f3d9d66800962823f9cb1e29677215c917398916b9193a73922f3a0809",
+        "response_sha256": "abf49bc1f98a28c8774243e089a66495dd16e4a072c8a4520cc6062357d3d0ab"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 7.721301782003138,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "3ef40657a8828889c50bfbf7366a0eb2bf9195af9781848ee55980d24adaa11c",
+        "response_sha256": "aaa01d476b74eb8a15ee0b350778da1eaf5c150f9d7bf37498aa1be467e8994b"
+      },
+      {
+        "call": "review",
+        "seconds": 12.579340215976117,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "13098e34ba846f66489568f997b6548ba0e514e2634f403e6262d4369b027bb3",
+        "response_sha256": "dc05a48c7ea24b34d248427afb5387e424b698388673c2525fc6807df686c6dc"
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "seconds": 36.448131056007696,
+    "queries": 6,
+    "selected_records": 12,
+    "context_words": 6980,
+    "stop": "model_ready",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": false,
+        "quote": ""
+      },
+      "Bimbo_alias": "incorrect normalization proposed",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true,
+      "caveat": "Spelling detected but no distinction between Leilon component source and Neverwinter repair site."
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 10.619533021003008,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "5fe9ea5345254de0c2f373ff8ca426eb15a9405de2c17412609231ce920b4c2c",
+        "response_sha256": "e14aafeeee2c7023fc050ba7d51f99d23e181923c1e1dc5edd1bede8a7629773"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 10.486011926986976,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "bda0b7941f715424e5723c94a40dbe689614de95e0d06706601f4b29eb31ce98",
+        "response_sha256": "6706477f3dba5efc2b1514d0ebb19c73f531a2f45612a652d05ad403fd65140c"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 4.845092876988929,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "9eed66938b4ab271287af5d1e0a5e0c63f5716714a2361f62e7ba6aa0497470f",
+        "response_sha256": "f753b802bd7f3592e1ab13df1017f5b11d1fec42fa2f5fd5657aec60eae249bc"
+      },
+      {
+        "call": "review",
+        "seconds": 10.13010222199955,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "210e06fa29259a212ac9f1d179a557d1576f0c8a67b821e846080ccc78bc4e01",
+        "response_sha256": "0503819dd0dfb18664a92f840dcafbd55defa57b2d42b1dd6d52e4df6d05fe5a"
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "seconds": 28.412744069006294,
+    "queries": 6,
+    "selected_records": 13,
+    "context_words": 7585,
+    "stop": "model_ready",
+    "alias_protection_retrieved": true,
+    "score": {
+      "repair_location": {
+        "detected": false,
+        "quote": ""
+      },
+      "restoration_scope": {
+        "detected": true,
+        "quote": "Aletra’s lock remains until the party restores Thalivar’s Beacon."
+      },
+      "Bimbo_alias": "not explicitly challenged; coaching rewrite uses Bimble",
+      "coaching": true,
+      "Leilon_spelling": true,
+      "discovery_completion_challenged": true,
+      "caveat": "Spelling detected but no distinction between Leilon component source and Neverwinter repair site."
+    },
+    "calls": [
+      {
+        "call": "plan-1",
+        "seconds": 6.553557178995106,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "5fe9ea5345254de0c2f373ff8ca426eb15a9405de2c17412609231ce920b4c2c",
+        "response_sha256": "865a52af354c7241af19b7a36ce5d8d2d758703523854e2825dc2fdd8b6bae29"
+      },
+      {
+        "call": "plan-2",
+        "seconds": 5.658664560993202,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "b37695228b9bb4c1f8aaf6a660c391aba05e1cab1a98f712fbe05f78f89f937b",
+        "response_sha256": "9c171e0703c9bcad6704bfabbf0afca953ec2bef6236e89d5aaf3e7a7aea64cd"
+      },
+      {
+        "call": "plan-3",
+        "seconds": 4.464604208013043,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "68d9608f0e8d3a5a7c8f2332e3c69865fc2f7d66f1fe3a2cfd3e7f8aa34e830e",
+        "response_sha256": "79845858129f1fa0b0a427e1019a09fc4d95591fe34ae00ddd6ea300a24e9bf2"
+      },
+      {
+        "call": "review",
+        "seconds": 11.373087220999878,
+        "backend": "codex-cli",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "medium",
+        "request_sha256": "66290b98ea9a601107c55bb24d5b391bb0e5768a176aaf09707d9a976e02993d",
+        "response_sha256": "09d0a320880fccd68eb9a82adf7eaaa20c6676360ff97d7b6cb07ff2b102b39c"
+      }
+    ]
+  }
+]

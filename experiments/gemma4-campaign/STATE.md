@@ -1,0 +1,1 @@
+Completed: public model download, before/after inference, one 659-example LoRA pass, and nine pinned-Codex retrieval runs. Training container exited 0 without OOM. Clef remained running. Results and limitations are in RESULTS.md.

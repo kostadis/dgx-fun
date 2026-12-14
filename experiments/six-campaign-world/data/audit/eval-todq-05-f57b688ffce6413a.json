@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-05-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: the title alone does not establish four distinct dragon kills, and the source explicitly cautions against treating it as a verified count. The answer correctly references Stroud's tendency to cultivate a public identity as context. All requirements are met without inventing facts or overstepping the evidence."
+    },
+    {
+      "id": "eval-todq-05-01",
+      "accept": true,
+      "reason": "The evidence explicitly states that Whistler tells 'Malfire, Cassyt and Stroud about Valeria,' confirming Stroud was directly informed. The answer correctly identifies that Stroud was told by Whistler (not an independent discovery) and notes the Ezra disguise. All requirements are grounded in the excerpt without invention."
+    }
+  ]
+}

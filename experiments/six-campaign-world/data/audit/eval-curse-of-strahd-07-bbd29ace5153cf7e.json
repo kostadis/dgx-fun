@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-07-00",
+      "accept": false,
+      "reason": "The answer invents 'Gaxim' as Ezmerelda's wolf pack companion, a name and relationship not present in the evidence. The evidence mentions she warms to Slerdax and Wukong after the wall fight, not any entity called Gaxim. This is an invented factual claim (a named NPC/ally) rather than ordinary in-scene invention. Additionally, the prompt frames Wukong as 'that villain,' but the evidence says she warms to Wukong after the wall fight, suggesting a more nuanced relationship than pure villainy; the answer's dismissal of Wukong as untrustworthy without any acknowledgment of warming contradicts the evidence's stated trajectory."
+    },
+    {
+      "id": "eval-curse-of-strahd-07-01",
+      "accept": false,
+      "reason": "The answer claims Ezmerelda says van Richten 'was not always a good man.' The evidence describes her as self-described 'trained by the great van Richten' and notes she turns on Rictavio (calling him a narcissistic sociopath), but Rictavio is a separate character from van Richten. The evidence does not establish that Ezmerelda views van Richten negatively or that she would make such a claim about him. This invents a specific opinion about van Richten's character that is not grounded in the provided sources, and the requirement explicitly states the response should not fabricate specifics about van Richten's past not established in the sources."
+    }
+  ]
+}

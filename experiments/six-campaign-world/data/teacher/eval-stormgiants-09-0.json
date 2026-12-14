@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "If Iymrith were to discover that one of her fairy-dragon hybrid subjects in the Abyss had secretly developed true dragon breath capabilities, how might she react, given what is known about her self-image as a creator and her history with failed experiments like Laela?",
+      "answer": "Hypothetically, Iymrith would experience a volatile emotional swing \u2014 initial horror at losing control over an experiment she believed had failed, quickly followed by genuine scientific fascination. Her established pattern shows she views herself as a creator rather than a villain, and she has already elevated her failed Laela project into sacred philosophy. A successful subject would not confirm her delusion but complicate it: she might obsessively study the new hybrid to understand why success emerged where failure was expected, treating it as proof that her methodology \u2014 not luck \u2014 governs outcomes.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Must reference Iymrith's established self-concept as a creator or scientist, not merely as a villain",
+        "Must acknowledge her volatile temperament or dramatic emotional responses based on source characterization",
+        "Must connect the hypothetical reaction to her documented history with hybridization experiments or the Laela failure"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "If a cult of the Dragon operative in the Abyss reported that Iymrith had attracted disciples who call her 'teacher' and 'creator,' how might Zariel's forces interpret this development strategically, based on the directive's assessment of Iymrith's psychological state?",
+      "answer": "Hypothetically, Zariel's strategists would recognize the disciples as a critical obstacle. The directive explicitly identifies that Iymrith has elevated her failed experiments into dogma and turned weakness into sacred philosophy. Disciples who call her teacher mean that destroying Laela or exposing her fraud would constitute heresy to her followers. This means Avernus forces cannot simply eliminate her project \u2014 they must desecrate the theology itself, making psychological warfare against her followers' faith a prerequisite to any direct assault on Iymrith.",
+      "source": "stormgiants/docs/zariel_general_iymrith_strategy.md",
+      "evidence": "Her current obsession: combining \"the innocence of fairies with the power of dragons.\" The subject was Laela, the captive fairy. That experiment failed. But in the Abyss, failure becomes dogma. Iymrith has elevated her failed project into a **creed**. She speaks of it not as a mistake but as a philosophy. She gathers followers \u2014 not cultists, but disciples \u2014 those who seek meaning in chaos, purpose in entropy. They call her teacher. They call her creator. They believe her lies because she tells them better ones than the demons do.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Must reflect the directive's assessment that Iymrith has turned failure into creed or sacred philosophy",
+        "Must acknowledge that disciples make direct destruction of her work insufficient \u2014 desecration or theological attack is needed",
+        "Must not assert that Zariel's forces have already acted on this assessment; frame as strategic interpretation"
+      ]
+    }
+  ]
+}

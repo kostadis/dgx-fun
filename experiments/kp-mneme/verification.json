@@ -1,0 +1,17 @@
+{
+  "loop": {
+    "complete": true,
+    "searches": 3,
+    "citations_valid": true
+  },
+  "memory_only": {
+    "complete": true,
+    "searches": 2,
+    "citations_valid": true
+  },
+  "diagnostics": {
+    "success": 3,
+    "missing_authority": 3
+  },
+  "spark2_final_container_listing": "clef-card-train Up 10 hours; no temporary child containers"
+}

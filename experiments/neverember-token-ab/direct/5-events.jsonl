@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a25e4a-5ad1-73a3-a57b-630a1ac21ad0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"Neverember \\\"Why this makes Neverember's offer land\\\" motives Leilon Phandalin Protectors offer dinner actual table establish law of Neverwinter adventurers High Road Waterdeep\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":41390,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":59,"reasoning_output_tokens":0}}

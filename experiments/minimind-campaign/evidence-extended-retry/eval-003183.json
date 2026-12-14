@@ -1,0 +1,72 @@
+{
+  "step": 3183,
+  "total_step": 5305,
+  "total_epochs": 5.0,
+  "loss": {
+    "train": 2.0139746963977814,
+    "validation": 4.388915538787842
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "greedy",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Woodland Manse, where the orcs had been waiting to be their leader. The party had not yet seen the orcs, but the orcs had not yet been the Carver\u2019s agents. They had previously encountered the Carver, the Carver\u2019s former gang, and the Carver\u2019s former gang had been killed by the Carver. The Carver had previously been the Carver\u2019s agents, and the Carver had"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "greedy",
+      "completion": "Iymrith was a good person but a dwarf.\"\n\nOrsik shouts, \"I don\u2019t think we could have a deal with a demon.\" Orsik, who had been trying to get a deal with a demon, has a hasteous relationship with the demon, and the dwarf is about to cast a spell on his head. Orsik, who has been stuck in his head, asks, \"What"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "greedy",
+      "completion": "Falcon the Hunter said, \"I am not a demon.\"\n\n### The Ring of Free Action\n#### The party fights the demon lord and the demon.\n- The heroes kill the demon in the catacombs.\n- The heroes kill the demon; the heroes kill the demon and kill the demon.\n- They \"don't have it.\"\n- They \"don't have it"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "greedy",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow, the party, who had a long-standing source of the Underdark. He had been waiting for them to be \"the best of the best.\" He had been the only one who had been the party of the Ember Vanguard, the Ember Vanguard, and the Ember Vanguard to the Stone Guard. The Ember Vanguard had been the Ember Vanguard, the Ember Vanguard, and the Ember Vanguard. They had"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "greedy",
+      "completion": "The party decided to be a group of adventurers, and the party had to go back to the town of Nulb. The party was \"dead as if they weren't dead.\"\n- They found a group of gnolls that had been sent to the Temple of Elemental Evil, \"their new leader, and the Fire Temple were defeated.\"\n- They found a note from the Temple of Elemental Evil, which they"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "greedy",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe Lord Sage, a Lord Protector of Neverwinter, is a high-ranking member of the Lord Protector. [ch 057 / entry; ch 057 / 057.06]\n\n## Personality and Motivations\n\nThe Lord Protector\u2019s account of the party\u2019s arrival is to be the Lord Protector. The Lord Protector has not yet known that the Lord Protector is"
+    },
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "sampled",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the council Report and found the treant. Thomas needed a thousand gold pieces and a small new partner, a handling the party had not returned to the delivery [ch 041 / entry; ch 041 / 041.01]. Status not established in the summaries regarding his presence at the council [ch 041 / entry].\n\n## Relationships\n**Sister Kaella**: Thomas views"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "sampled",
+      "completion": "Iymrith was a moment of pinkons. This is my lich.\"\n- \"It\u2019s an important conversation.\"\n\n### Fibblestibilities\n#### The party explores the Foaming Mug\n. It has not been a set of beak and can be found.\n- The Forgotten Forest is a massive cavern with a massive luminous cavern"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "sampled",
+      "completion": "Falcon the Hunter said, \"The Devil is a good thing.\"\n- Slerdax: \"would we just use the vampire?\"\n- KP casts mirror image on himself, who can move to the coffin.\n- The vampire's lightning bolt deals 8 points of acid damage.\n- The vampire spawn hits Ezmerelda, who now has his.\n- Gaxim kills the halberds and hits it for 15 points of damage.\n"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "sampled",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow who had taken a long rest to be a short and considered getting \u201ca lot of money and a lot of money.\u201d He had a very different deeds that had brought his own therapy, though he did not know why the faerzress came from the other, though the party had not yet to ask\u2014the \u201cmuttle a few of them\u201d\u2014in the same moment"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "sampled",
+      "completion": "The party decided to use it for the party and head toward town to seize control of the castle. Ostler Gundigoot \u2014 with which the party had been under \"Blesslets, Balk, and Star School.\"\n\n### The Inn of the Scarlet Moon\nWhere the party meets Captain Vusk, a trading post and a local man.\n\n### The Welcome Wench\n\""
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "sampled",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\nVillen is an agent of the Chrome Guard, who is identified as a member of the Chrome Guard. [ch 033 / entry; ch 033 / 033.06]\n\n## Personality and Motivations\nDaviculates for the Order of the Gauntlet over a missionable future; his personality is established by the Harpers. [ch 033 / entry; ch 033"
+    }
+  ],
+  "elapsed_seconds": 431.879766079
+}

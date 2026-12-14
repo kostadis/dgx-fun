@@ -1,0 +1,169 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten tell the party about how to kill Strahd when he speaks with them at the Blue Water Inn in chapter 45?",
+      "answer": "Van Richten tells the heroes that Strahd can only be killed in his coffin after being reduced to mist form during combat. He shares this information at the Blue Water Inn but refuses to join the party himself, admitting that a Vistani curse would place them in extreme peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Answer must mention that Strahd can only be killed in his coffin after being reduced to mist in combat",
+        "Answer must reference the Blue Water Inn as the location",
+        "Answer must not claim van Richten joined the party"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Rudolph van Richten's stated reason for refusing to join the party in chapter 37, and how does he redirect the heroes' priorities regarding the hags?",
+      "answer": "Van Richten declares \"I do not work with other men\" and states he is a vampire hunter, not a killer of hags. He advises the party: \"I wouldn't bother trying to kill the hags. I would focus on the Strahd,\" prioritizing his obsession with Strahd over other threats.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Answer must reference van Richten's insistence on working alone or lone-wolf stance",
+        "Answer must mention his advice to focus on Strahd rather than the hags",
+        "Answer must not attribute motivations beyond what the source states"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 14 of Curse of Strahd, what does Rudolph van Richten do at his carnival wagon regarding the Sunsword, and what declaration does he make about his motivation?",
+      "answer": "At his carnival wagon in chapter 14, van Richten hands over the Sunsword to the party, stating it is to be reclaimed if they fail. He declares: \"The Baron will have his revenge for my son!\" revealing that his campaign against Strahd is driven by loss of his son.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Saunters into the church and reads Strahd's note as \"an invitation from the old man,\" judging that \"Strahd is a man of his word.\" He wants to know whether the Vistani follow Strahd, and is the one who will hurt the Vistani in Merrin and Slerdax's estimation. At his carnival wagon he hands over the Sunsword, to be reclaimed if they fail, and declares, \"The Baron will have his revenge for my son!\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must mention the Sunsword being handed over at the carnival wagon",
+        "Answer must include or reference the declaration about the Baron and his son",
+        "Answer must note the Sunsword is to be reclaimed if the party fails"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Ezmerelda describe Rudolph van Richten's character in chapter 37, according to what Gaxim observes about her defense of him?",
+      "answer": "In chapter 37, Ezmerelda tells Rictavio that \"Gaxim has more kindness than you will ever have and has been a champion for saving people, not just pursuing his murderous rampages.\" She opens by saying \"Saving people is not side quests,\" defending the party's humanitarian focus against van Richten's single-minded obsession.",
+      "source": "curse-of-strahd/summaries/037-the-final-sidequests/session-summary.md",
+      "evidence": "Ezmerelda opens with, \"Saving people is not side quests,\" and tells Rictavio that \"Gaxim has more kindness than you will ever have and has been a champion for saving people, not just pursuing his murderous rampages.\" Everyone in the tavern stares. Rictavio shouts at her, \"bah, I am a lone wolf and never needed you.\" It is a severe insult.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Answer must reference Ezmerelda's defense of Gaxim or the party's kindness against van Richten's behavior",
+        "Answer must not misattribute the quote to a different character",
+        "Answer must reflect that this is Ezmerelda speaking, not a narrator"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 23 of Curse of Strahd, how does Rudolph van Richten respond when he encounters Ezmerelda at the Blue Water Inn?",
+      "answer": "At the Blue Water Inn in chapter 23, van Richten greets Ezmerelda awkwardly, translates a draconic text, and declines to join the party by stating \"I'm a lone wolf.\" The encounter is tense given his complicated history with her.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "At the Blue Water Inn; greets Ezmerelda awkwardly, translates the draconic text, and declines to join: \"I'm a lone wolf.\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 23",
+      "requirements": [
+        "Answer must mention that van Richten greets Ezmerelda awkwardly or with tension",
+        "Answer must include his refusal to join using the lone-wolf characterization",
+        "Answer must reference the Blue Water Inn as the location"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Rudolph van Richten actually know that 'Rictavio' and 'Rudolph van Richten' are the same person, or is this just something the GM knows? What does the source establish about identity knowledge?",
+      "answer": "The source explicitly states that the GM identity ruling establishes 'Rictavio' as Rudolph van Richten for the GM dossier, but clarifies: \"This establishes identity for the GM dossier; it does not establish that the party knew the name.\" The distinction between GM knowledge and party knowledge is maintained. Van Richten himself uses both names across chapters, so he presumably knows they are the same person, but the source specifically cautions against assuming the party recognized him.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "GM identity ruling 2026-11-07 (q128, docs/identity/identity_rulings.yaml): chapter 14, heading 'Rictavio' belongs to Rudolph van Richten. This establishes identity for the GM dossier; it does not establish that the party knew the name. Keep the original summary wording unchanged.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must distinguish between GM knowledge and party knowledge regarding the identity link",
+        "Answer must not assert that the party definitely recognized Rictavio as van Richten",
+        "Answer must reference the source's explicit caution about this distinction"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From the perspective of the party in chapter 26, what do they know about Rudolph van Richten's true motivations for abandoning Ezmerelda? What is established versus unknown to them at that point?",
+      "answer": "In chapter 26, the source states that Ezmerelda's note convinces the heroes that van Richten is a monster, and that \"the party suspects he did not reveal the real reasons he abandoned her.\" The party does not know his true motivations \u2014 they only have suspicion. His later explanation about a Vistani curse endangering allies (chapter 45) comes after this point and would not be known to them in chapter 26.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Not present. Ezmerelda's note convinces the heroes he is a monster; the party suspects he did not reveal the real reasons he abandoned her.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 26",
+      "requirements": [
+        "Answer must clarify that the party only has suspicion, not confirmed knowledge of van Richten's true reasons",
+        "Answer must not present chapter 45 reconciliation information as known in chapter 26",
+        "Answer must reference Ezmerelda's note as the source of the party's negative view"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The party has just returned to the Blue Water Inn after a failed attempt to negotiate peace with a local lord. Rudolph van Richten (Rictavio) watches them enter, disapproving of their diplomacy. Respond in character as Rudolph van Richten only.",
+      "answer": "You wasted your breath on politics when the devil who owns this land sits in his castle waiting. I did not come here to watch fools bargain with wolves \u2014 I came for Strahd, and every hour you spend charming lesser tyrants is an hour he grows stronger.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Answer must reflect van Richten's established priority of Strahd over other threats",
+        "Answer must not reveal secrets the character would not share, such as his Vistani curse reasoning or his son Erasmus"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Ezmerelda has just arrived at the Blue Water Inn and spotted Rudolph van Richten at a corner table. She approaches him with cold anger. Respond in character as Rudolph van Richten only, acknowledging her presence but staying in character.",
+      "answer": "I do not work with other men. That is not cruelty, Ezmerelda \u2014 it is the only way I can keep anyone I care for from becoming a target of what hunts me.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "rudolph-van-richten",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must be only first-person spoken dialogue with no stage directions or third-person actions",
+        "Answer must reflect van Richten's established lone-wolf stance and his reasoning about protecting others",
+        "Answer must not fabricate specific events from their shared history beyond what the source establishes"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party had asked Rudolph van Richten to join them before chapter 45 rather than after, how might he have responded based on his established character and motivations?",
+      "answer": "Hypothetically, van Richten would likely have refused even more harshly in earlier chapters, since his insistence on working alone is consistent from chapter 14 through 37, and his reconciliation with Ezmerelda does not occur until chapter 45. His stated reasoning about a Vistani curse endangering allies only surfaces late; before that, he simply declares \"I'm a lone wolf\" and refuses. An earlier request might have been met with outright dismissal rather than the nuanced explanation he eventually offers.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Insists on working alone and prioritizes Strahd over other threats. His later explanation attributes his refusal to a Vistani curse endangering allies; this reconciles him with Ezmerelda.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must be grounded in van Richten's established pattern of refusal across multiple chapters",
+        "Answer must not assert that van Richten would have definitely joined or given a specific different response"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party had followed Rudolph van Richten's advice in chapter 37 and focused entirely on Strahd instead of dealing with the hags, what might have been a plausible consequence based on what the source establishes about the hags' capabilities?",
+      "answer": "Hypothetically, ignoring the hags could have left the children in Barovia vulnerable to continued harm, since the source establishes that families sold children to werewolves \"to collect money for pasties\" and that Morgantha operates freely with her cart. Van Richten's advice to focus on Strahd reflects his single-minded priority, but the party's concern for the children was a separate moral imperative. Without addressing the hags, their network of abduction would likely have continued unchecked while the party pursued Strahd.",
+      "source": "curse-of-strahd/summaries/037-the-final-sidequests/session-summary.md",
+      "evidence": "Gaxim and Merrin, \"always focused on the children,\" raise the matter of the children whose families sold them to the werewolves \"to collect money for pasties.\" The group discusses asking the children whether they would like to be returned to their parents. Slerdax proposes making the children orphans \"through summary justice of their parents.\" But it is not clear how child protective services work in Barovia: perhaps the orphanage would return the children to their parents, and the parents would probably sell them to the hags.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,'",
+        "Answer must reference the established threat the hags pose to children in Barovia",
+        "Answer must not assert a definitive outcome but frame it as plausible consequence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+SOURCE notes/neverwinter/history_of_neverwinter.md
+# History of Neverwinter — Living Reference
+
+*Sourcebook history from Guide to Neverwinter and New Neverwinter. Campaign-layer events marked [Campaign Canon] — these override or augment sourcebook material and are the authoritative record for this campaign. This document is designed to be augmented over time: add entries, correct dates, flag contradictions.*
+
+*Primary narrative source: `docs/NeverwinterExpansionismandtheNorth.md` — Chapter 00, "Excerpt from the Great Sage Konstantinious the 12th."*
+
+---
+
+## Pre-History and Foundation
+
+**-10 DR** — Lord Halueth Never, a sun elf, settles the area and begins construction of Castle Never during his conquest of Illusk.
+
+**87 DR** — The settlement of *Eigersstor* is founded around Castle Never. Later translated to Chondathan as *Neverwinter*. *(New Neverwinter: the city is defended for centuries by the gold dragon Palarandusk, until adventurers attack his lair in 940 DR and he flees.)*
+
+**457 DR** — The School of Wizardry is founded by the Wizards Aganazzar, Ilyykur, Presper, and Grimwald — collectively known as the Covenant.
+
+**955 DR** — Red Wizards of Thay aid orc hordes in the *Orcgates Affair*, beginning a centuries-long feud between Thay and Neverwinter.
+
+**1081 DR** — Red Wizards slay Aganazzar and destroy the School of Wizardry.
+
+---
+
+## The Alagondar Era
+
+**1329 DR** — The popular adventurer Nasher Alagondar becomes ruler of Neverwinter. His rule brings prosperity. *(New Neverwinter: upon his death, his son Bann Alagondar founds the Alagondar royal family.)*
+
+**1372 DR** — The *Wailing Death* — a plague that kills most of Neverwinter's residents within ten days of onset, resisting magical healing. By the time a cure is found, casualties are catastrophic.
+
+---
+
+## The Spellplague and Shard of Night (1379–1385 DR)
+
+**1379 DR** — The Shadovar (Netherese dwellers of the Shadowfell) attack Moonshadow Hall in Yhaunn and tear away one of its towers, sending it to the Shadowfell. Within a few years it will appear over Neverwinter as the floating *Shard of Night*.
+
+**1385 DR** — The Spellplague strikes Toril. For Neverwinter specifically:
+- Chunks of the docks district rise and become floating earthmotes, including the land beneath the Moonstone Mask
+- The Cloak Tower and every wizard inside it vanishes entirely, sent to the Far Realm; the tower returns months later, empty
+- Undead begin rising in Neverdeath graveyard; Neverwinter residents eventually stop burying their dead and burn them instead
+- Netherese use the opportunity to position the Shard of Night over the city, where it absorbs shadow to power teleportation to Xinlenal
+- The Spellplague corrupts a section of the Underdark directly beneath Neverwinter, which will later be exposed as the Chasm
+- *(New Neverwinter: Castle Never gains malevolent sentience and the ability to reshape its corridors at will)*
+
+---
+
+## The Cataclysm (1451 DR)
+
+**1451 DR** — An adventuring party in Gauntlgrym awakens the primordial **Maegera**, causing Mount Hotenow to erupt. The eruption:
+- Destroys most of the city
+- Opens a massive chasm in the southeastern quarter, plunging into a Spellplague-infected section of the Underdark; unnatural beasts emerge from the rift
+- Lays ruin to Castle Never and kills most of its inhabitants
+- Fills Blacklake (later Bluelake) with ash, leaving it choked with sludge
+
+*(New Neverwinter: one of the five party members who triggered this was **Valindra Shadowmantle**, who remains active in the city from the shadows of the graveyard. The Lords of Waterdeep decide to install a Waterdeep noble as the city's new ruler.)*
+
+This event is referred to simply as *the cataclysm*.
+
+---
+
+## New Neverwinter (1467–1489 DR)
+
+**1467 DR** — Dagult Neverember, Lord of Waterdeep, arrives in the ruined city with Mintarn mercenaries and proclaims himself *Lord Protector* of Neverwinter. He claims descent from the Alagondar royal line. His *New Neverwinter* movement begins the commercial and physical reconstruction of the city. The **Neverwinter Commission** is established as the administrative and commercial apparatus of reconstruction.
+
+**1474 DR** — The *Sons of Alagondar* form as a nationalist opposition to Neverember's rule. Two factions:
+- **The Nashers** — violent, seeking to remove Neverember by force
+- **The Graycloaks** — political and subversive, seeking to depose him through law and subterfuge
+
+**1479 DR** — Three events of note:
+- **The Crown Affair:** Seldra Tylmarande uses a replica Crown of Neverwinter and a male disguise to claim the throne; the plot fails. Neverember himself claims to be a legitimate heir but cannot produce a real crown.
+- **The Shard Purified:** Selûne intervenes, sending shards to Toril. Lady Jasmine and Selûnite priestesses, aided by adventurers, cleanse the Shard of Night into the **Shard of the Moon** — alabaster white, with a moonlight stairway that descends when three shards are placed within or below it.
+- **Helm's Hold / Elden Vargas:** A War Wizard from Cormyr drives Neverwinter's populace into madness in a plot involving his wife's captivity by Ashmadai cultists. The conflict results in demons and cultists attacking the Beached Leviathan.
+
+**1485–1486 DR** — The Chasm is magically sealed, at enormous expense — nearly bankrupting the city. Dredging of Blacklake begins; Neverember renames it Bluelake. The sealed Chasm land is declared open for settlement. Neverember's reconstruction narrative peaks.
+
+**1489 DR** — Neverember is ousted as Open Lord of Waterdeep. He redirects his full attention to Neverwinter, accelerating his consolidation of the city-state.
+
+---
+
+## The Era of the Three Wars [Campaign Canon]
+
+*The following events are campaign-specific. Dates are approximate and should be confirmed as the campaign record develops. Source: `docs/NeverwinterExpansionismandtheNorth.md`.*
+
+**~1489–1491 DR — The War of the Dragons (Tyranny of Dragons)**
+
+Tiamat, co-resident of Avernus, used Severin and the Cult of the Dragon to attempt to manifest in the mortal realm. The true architect was Zariel, who found the loophole — she was tired of Tiamat's presence in Avernus and saw an opportunity. The Lord's Alliance and Northern forces mobilized.
+
+Neverwinter bears physical scars from dragon attacks sustained during this period — damaged districts, ruined structures, a population that has lived through aerial bombardment. The war ends with Severin's defeat.
+
+**~1491–1492 DR — The War of the Giants (Storm King's Thunder)**
+
+The All-Father's plans for a giant-dominated North, combined with the chaos from the Underdark events (see below), created conditions for an **Uthgardtian barbarian uprising**. Triboar was razed, Calling Horn obliterated, and villages on the outskirts of Silverymoon and Mirabar were pillaged.
+
+The war ends with **Hekaton, Storm Giant King, aligning with the Lord's Alliance** — a formal alliance between the giant kingdoms and the major cities of the North. The combined strength of giants and city armies put down the Uthgardtian uprising.
+
+**[Campaign Canon] — Iymrith was not defeated.** The campaign's true architect was **Iymrith** — the ancient blue dragon known as *the Doom of the Desert* — who had engineered the disruption of the Ordning and manipulated the giant-mortal conflict from behind the scenes. When the adventurers who freed Hekaton finally reached her desert lair, she did not fall. She fled into **Avernus**. The Lord's Alliance's official account does not mention Iymrith's escape. The formal record celebrates the restoration of the Ordning and the giant-mortal alliance. The fact that the war's actual architect survived and is loose in Avernus is not on any monument.
+
+> **[Campaign Canon] — Political consequence for Neverwinter:** The Uthgardtian tribes are now politically associated with the losing side of a major war. The Commission's post-war expansion into the hinterlands is framed as *civilizing* territory previously in disorder — with the implicit message that the "barbaric" peoples of the North had their chance and took the wrong side. This is the political subtext beneath the Exile Aesthetic: young Neverwinterians wearing tribal markings are making a statement about who the Commission's reconstruction excludes.
+
+**~1491–1492 DR — Out of the Abyss**
+
+Lolth, trapped in a demi-plane as part of a multi-century plan, was thought finished. Her pawn was Gromph Baenre of the First House of Menzoberranzan. His spell was intended to give the Drow control of the Faerzress — the naturally occurring magical substance of the Underdark — but instead weakened the planar bonds between the Abyss and Toril. The demon lords entered the Underdark:
+- Graz'zt instigated widespread insanity and madness
+- Zuggtmoy disseminated perilous fungi
+- Orcus marshaled undead armies
+- Demogorgon wreaked havoc on Menzoberranzan
+
+The chaos in the Underdark destabilized the entire subterranean structure of the North, displacing factions, collapsing alliances, and disrupting the Faerzress. Menzoberranzan's influence collapses. The Underdark beneath Neverwinter — already disrupted by the Chasm and Aboleth Sovereignty presence — is further unsettled.
+
+> **[Campaign Canon] — Valphine's origin:** The madness of the Underdark and the stories of Menzoberranzan's final collapse led Valphine Sotorra to flee to the surface. Her encounter with sunlight was a religious experience. She found a cleric of Lathander and became a devoted follower.
+
+---
+
+## The War Heroes and Their Legacy [Campaign Canon]
+
+*The three wars produced individuals whose personal heroic action changed the trajectory of the world. Their monuments, legends, and philosophical afterlives are woven into Neverwinter's current texture — and represent the central cultural challenge to the Commission's institutional authority.*
+
+---
+
+### The First Faction — Heroes of the War of the Dragons
+
+Four individuals whose combined action clinched the metallic dragon alliance and ended Tiamat's summoning. Each has a distinct iconographic register; all four are present in Neverwinter in some form.
+
+**Stroud** — dwarven rogue. The war ended at *Stroud's Gambit*: Stroud played a centuries-old chess position against the ancient gold dragon Protanther that Protanther's four-hundred years of preparation had never branched on. Protanther's public concession committed the metallic dragons to the alliance. Stroud is **folkloric** — statues, tavern names, *"Stroud's Gambit"* chess diagrams on inn walls, a growing philosophical movement bearing his name. In Neverwinter: a bronze relief of the chess position is mounted in the Hall of Justice antechamber, donated by the Sword Coast Metalworkers' League. *The Gambit* is a tavern name in the Protector's Enclave market district.
+
+**Milo Goodbarrel** — halfling cleric of Bahamut, Order of the Gauntlet. Renowned war participant and author of multiple published accounts of the war, in continuous reprint from Rishaal the Pageturner's in Waterdeep. First book was a huge success; Volume 3 is in its fourteenth printing. Milo is **institutional** — Order of the Gauntlet shrines carry his iconography, halfling Bahamut chapter houses display his portraits, and his books appear in every library of consequence. In Neverwinter: the Order of the Gauntlet chapter at the Hall of Justice holds a full run of his volumes and a bronze frontispiece reproduction of Volume 1. The chapter's inner room has Milo's own painting of *the mountain-top meeting of the metallic dragons and the First Faction* — the iconic image of the war, widely reproduced across the Sword Coast.
+
+**Malfire, the Vindicator of Nature** (also: *the Winterstalker*) — a ranger who personally convinced the Emerald Enclave to join the war alongside the treants and metallic dragons. A diplomatic move whose ripple effects still unfold. In the High Forest, wood elves and rangers speak of him as a protective presence. He is **a wilderness-spirit** — painted at the edge of forests, longbow lowered, enormous grey wolf at his side. In Neverwinter: Milo's painting in the Order of the Gauntlet chapter shows him in green at the back of the group, eyes on the tree line. A small brass plate beneath reads: *"He spoke for the trees, and the trees spoke back. — M.G."*
+
+**Whistler, the Ardragon** — a kenku, mythologized across three competing and simultaneous registers:
+- *Common-folk version:* heroic sacrifice against the white dragon Glazhael. (A spin operation; Whistler did not actually die.)
+- *Zhentarim / Black Network version:* the Ardragon who secured *"the largest hoard in history,"* now retired.
+- *Trade-route myth:* the Shadow Werebear — *"a mute knife that chose righteousness over profit,"* haunting caravan trails.
+
+He is **contested and mythologized**. His canonical visual — a kenku in a black hoodie, hovering a foot above the ground on boots of flying — is preserved in every reference. In Neverwinter: a memorial plaque in the Order of the Gauntlet chapter side aisle reads *"Whistler — kenku of the First Faction, fallen at Glazhael's lair the year of the alliance. Redeemed in life and death. May his silence speak."* The etched silhouette shows him hovering. No one in the Order has ever asked how a kenku flies. A bardic song, *"The Kenku Could Not Fly,"* is known across the Sword Coast.
+
+> **The First Faction painting** (Milo Goodbarrel's last major artwork, painted two days before his final Waterdeep book signing): Stroud at center, Milo at his left, Malfire in green at the back, Whistler in his black hoodie hovering slightly above the ground. The metallic dragons arc above them. This composition is the iconic image of the War of Dragons and is reproduced — bronze, print, painting — across the Sword Coast. The Order of the Gauntlet chapter in Neverwinter has a full-size version.
+
+---
+
+### The Liberators of the Ordning — Heroes of the War of the Giants
+
+The party that freed King Hekaton, supported Princess Serissa's claim, and negotiated the formal alliance between giant-kind and the Lord's Alliance. They are known across the North as heroes of Parnast and minor celebrities in Silverymoon and Yartar.
+
+**Vardis** — wood elf cleric of Corellon (Light Domain), exiled from every temple for theological flexibility, pragmatic and war-tested.
+
+**Orsik** — mountain dwarf fighter and artificer, commander of the Parnast militia (*"Orsik's Guards"*), Zhentarim-affiliated but genuinely reformed in the war's crucible. Carried the Headband of Intellect during the war — the item that made him the group's tactician. After the war, he returned to Parnast and is now captain of the local guard. Vardis returned with him. Known for charging first and for a heroic death ambition he has not yet satisfied. What he did with the Headband after the war is a secret kept in Parnast — see post-war epilogue below.
+
+**Unla Key** — lightfoot halfling wizard, diviner, convinced he has decoded the end of the universe. Ran the operation from Escarlotta's cloud castle.
+
+**Thistle** — the trickster of the group; rescued Laela; increasingly morally complicated by the war's methods.
+
+**Pow** — operates the Kee and Wing Casino (formerly the Grand Dame, Yartar).
+
+Their institutional legacy is more complicated than the First Faction's. The Hekaton alliance is officially celebrated — monuments in major cities of the Lord's Alliance show Hekaton and human representatives in formal council. In Neverwinter: a carved stone plaque in the Protector's Enclave market district commemorates *"the alliance of the Ordning and the Cities of the North — that no single race should bear the burden of the skies alone."* The Uthgardtian uprising these same heroes helped suppress is not mentioned on the plaque.
+
+> **The uncomfortable subtext:** The Liberators of the Ordning are celebrated for restoring the Ordning and enabling the giant-mortal alliance. They are not celebrated for the Uthgardtian suppression — that chapter of the war is omitted from monuments and official memory. The Commission's framing of the hinterland expansion as *"civilizing formerly disordered territory"* quietly requires the Uthgardtians to be forgotten. The Exile Aesthetic refuses that forgetting.
+
+---
+
+### Orsik — Post-War Epilogue and Contested Symbolism [Campaign Canon]
+
+The Lord's Alliance did not forget Orsik. With Iymrith escaped and the formal giant-mortal alliance as the war's official achievement, the Alliance needed a mortal face for what they wanted the war to mean. Orsik — dwarf, working-class origin, militia captain, credentialed hero, Zhentarim-reformed — was exactly the right profile. Accessible. Comprehensible to common people.
+
+**The Alliance's operating message:** *Orsik succeeded because the institutional framework of the Lord's Alliance gave him the resources, legitimacy, and allies he needed. His success is proof that properly organized institutions win wars.* They have not asked him to say this. They are watching to see whether he will say it on his own. When he does not, they will find ways to make his silence more expensive.
+
+**What Orsik actually did (what Neverwinter knows):** He returned to Parnast. The town he commanded before the war. He took the job back. He did not seek a Commission appointment, a noble title, or a posting to Waterdeep. Vardis returned with him. This much is observable. This is what Neverwinter knows.
+
+**What almost nobody knows — the circlet secret:** He left the Headband of Intellect behind. The Alliance is actively suppressing this. If it became known that their institutional champion voluntarily discarded the instrument of his superior intelligence and returned to a town guard captaincy without it, the symbol-management operation collapses. The Alliance needs Orsik to read as proof that institutional backing wins wars. A hero who walked away from his own cognitive enhancement, returned to his first job, and doesn't appear to miss it is not that story.
+
+**The additional complication:** Without the Headband, Orsik doesn't fully understand what he gave up. His reasoning reverted. He may not grasp the significance of his own choice — he knows he left it behind; he doesn't know what the Headband had been doing to him, or how differently he thought while wearing it. He's content. This is its own kind of horror for the Alliance.
+
+**How you learn this:** You go to Parnast. You talk to Vardis, who was there and knows exactly what happened. Or you talk to people in the town who noticed the change in Orsik after the war — not dramatically, just a quieter man, a simpler one, than the campaign reports described. Vardis doesn't volunteer this information. She'll tell someone she trusts.
+
+> **The Stroudite reading — what Neverwinter actually knows:** In underground Stroudite circles, Orsik's choices are their own complete argument. No institution made him a hero. He chose it. No institution could make him stop. He chose that too. He went home. He made no announcement. He just stopped. The Stroudite thesis is that institutions cannot account for either of those choices — the one that changed the world, or the one that walked away from it. Individual agency produces heroes; it also produces the decision to stop being one, on no one's timeline but your own. The circlet is irrelevant to this reading. The visible facts are sufficient.
+
+> **The Lord's Alliance problem:** Orsik as a symbol of individual freedom is manageable when it's just "went home." It becomes unmanageable if the circlet story gets out. The Alliance is not watching Orsik because they fear him. They are watching him because they fear *Vardis* — and what she might say to the wrong person.
+
+> **Vardis is with him.** Whatever community Orsik has built in Parnast, Vardis chose it over the forests of Corellon. She knows the full story. She has not told it. Yet.
+
+> **GM-only — Player metanarrative:** Wade plays both Soma (Phandalin) and Vardis (Storm Giants). Dave plays both Vukradin (Phandalin) and Orsik (Storm Giants). Gary plays both Valphine (Phandalin) and Thistle (Storm Giants). When Vukradin (Dave) encounters Alliance propaganda about Orsik in Neverwinter, he's sitting across from his own prior character's institutionalized legacy — with the out-of-character knowledge that Orsik dropped the circlet, and the in-character ignorance that Vukradin doesn't know this yet. The payoff is Vukradin going to Parnast, finding Vardis, and learning the truth from her directly. That's when Dave's two characters meet. When Soma (Wade) hears about Vardis in Parnast, she is meeting her own prior character's post-war life. Both of these scenes have to happen in Parnast, face to face — they cannot be reported or rumored into existence.
+
+---
+
+### The Question of the Age [Campaign Canon]
+
+Both wars were won by individuals operating largely outside institutional frameworks. The First Faction were not the Lord's Alliance army. The Liberators of the Ordning were not the Lord's Alliance navy. They were adventuring parties — personally powerful, institutionally unaccountable — who changed the trajectory of the world.
+
+The **Stroudite philosophical movement** has crystallized this into a thesis. The pamphlet *Stroud and the Human Agency Hypothesis: A Critique — Dragons and Gods Do Not Rule* (Borrim Pickwhistle imprint) circulates across the Sword Coast. The core argument: the wars proved that individual mortal action — not divine intervention, not institutional authority, not the Lord's Alliance bureaucracy — is the force that actually determines history. Tiamat did not fall because a treaty was signed. She fell because four people sat across from a dragon and didn't blink.
+
+**The Commission's structural problem:** Every monument to the war heroes is implicitly a monument to the proposition that personal heroic action can change the world. The Commission's entire operating model depends on the opposite proposition: that institutional organization is what brings order, that adventurers are instruments of the Commission's agenda rather than agents in their own right, that licensed and taxed heroism is the correct post-war model.
+
+The Stroudite movement says: the Commission is wrong about this. The war proved it.
+
+**Why this is dangerous:** The Stroudite thesis is not seditious in its language — it is a philosophical position about historical causation. But its implications are radical. If dragons and gods do not rule, neither does the Commission. If individual agency is the force that determines history, then adventurers are not instruments to be managed — they are the actual locus of power. The Commission cannot suppress Stroudism without confirming its thesis. It cannot ignore it without ceding the philosophical ground.
+
+**The Exile Aesthetic is Stroudism without knowing it.** Young Neverwinterians wearing tribal markings and listening to Vukradin's early music are asserting that the war's real meaning was carried by people outside the institutional framework — the Uthgardtian peoples, the exiled bard, the Goliath whose exile was unjust. They have arrived at the Stroudite position through culture rather than philosophy. The Commission's response — attempting to co-opt Brewbarry and Vukradin through recognition and studio funding — is the institutional acknowledgment that this is a real threat.
+
+**The Counterforce and the Question of the Age:**
+
+> *See `docs/CounterForce.md` for full doctrine.*
+
+The Counterforce (Rimardo and Corrin — Savras's manifested counterweight to KP) operates through individuals, not institutions. KP is a planar optimizer: he works through infrastructure, treaties, manifolds, institutional access. The Counterforce is, structurally, its opposite — it routes through personal heroic figures, culminating in Vukradin as the structural receiver.
+
+This is the Question of the Age at the cosmic level: does history turn on institutional architecture (KP's model) or on individual action that cannot be predicted, managed, or licensed (the Counterforce's model)? The war heroes are the historical precedent. The Counterforce is the present-day answer.
+
+**The Commission knows this is a problem. It does not know how to solve it.** Neverember's studio offer to Vukradin is not a solution to the Question of the Age — it is an attempt to purchase one of the question's most visible embodiments before the question becomes actionable.
+
+---
+
+## The Commission Era and Hinterland Expansion [Campaign Canon]
+
+*~1492–1495 DR*
+
+**With the three wars concluded**, Neverember turns his attention to the hinterlands — Neverwinter Wood, Phandalin, Leilon, the surrounding territories. The Commission, no longer primarily a reconstruction apparatus, pivots to **territorial expansion and commercial enclosure**:
+- Salvage rights and commercial licensing now extend into the hinterlands
+- The adventurer policy is formalized: parties are recruited to pacify territories the Commission cannot send armies into, offered tax-free plunder, with the understanding that Commission licensing and claims will follow
+- The Wintershield guards serve as the Commission's administrative arm for recruiting and managing adventurers
+
+> *"Lord Neverember has decided to establish the law of Neverwinter in the hinterland. But to do that, those opposing him must be dealt with. He's decided to use adventurers because he can't bring a real army. Once the adventurers have pacified the area, we will arrive and establish order and the proper laws."* — Wintershield guard to Vukradin, ~1495 DR
+
+**The structural logic of the adventurer policy:** Adventurers have personal power but no institutional standing. They can be licensed, taxed, discredited, or eliminated. They are the ideal frontier instrument precisely because they are individually powerful and collectively unorganized. As they succeed, they accumulate wealth and reputation — which is when they become management problems.
+
+**~1493 DR — The Displacement Manifold Incident [Campaign Canon]**
+
+The Commission built and operated a **Displacement Manifold** — a planar routing device — at Neverwinter's docks as a commercial service. The model: goods arrive in Neverwinter by sea through the Commission's Harbor authority, then get distributed via the Manifold to retail destinations across the region. **Lionshield Coster** (HQ: Yartar) was the primary client — the Manifold allowed the Commission to deliver goods to all of Lionshield's stores at low cost, with Neverwinter as the central hub. The Commission monetized both ends: the port and the distribution. The device was serviced by a gnome maintenance technician whose name is not in official records. *(GM: his name is Bimble Nackle — see below.)*
+
+**Aletra Sotorra** (Valphine's sister; on-screen agent of the cosmic entity KP) approached the Commission with an ultimatum: sign a planar routing treaty — which would give KP's faction access to the Commission's planar distribution infrastructure — or the Manifold would cease to function.
+
+The Commission refused. Signing would mean ceding control of their own commercial infrastructure to an outside party. They chose to lose Lionshield as a client rather than let KP's faction inside the architecture of their distribution network.
+
+The Manifold went dark. The maintenance technician — who had been investigating the failure and was approaching the discovery that it was political, not mechanical — was disappeared shortly afterward. His notes, if found, map the same planar architecture KP operates in, because he was independently mapping it from the inside.
+
+> **Current state (~1495 DR):** The Commission publicly describes the Manifold as a maintenance failure — because admitting they refused a treaty that would have kept Lionshield's service running makes them look like they sacrificed a client for politics. Lionshield Coster's distribution network collapsed; their stores stopped receiving goods. Linene Graywind at the Phandalin store knows only that shipments stopped arriving and no explanation was given. House Margaster stepped in to fill the distribution gap, expanding their Neverwinter operation significantly — they now handle the routing the Commission's Manifold used to provide. The technician has not surfaced. The Commission knows exactly why the Manifold stopped working and is not saying so.
+
+> **Lionshield's grievance:** From Lionshield Coster's perspective, the Commission sold them a service, that service failed, and no explanation or remedy has been offered. They have a legitimate commercial claim against the Commission. This is unresolved. Yartar HQ is aware; Linene in Phandalin is not aware of the full picture.
+
+> **GM-only — The technician's name:** Bimble Nackle. Ordinary gnome, alive, hiding in Neverwinter's lower docks district. Not KP. The description Cassian gives the party — older gnome, precise, obsessed with planar architecture, vanished when things went wrong — is accurate and will make every player assume it is KP. Preserve that assumption. The name is the reveal, delivered when the party eventually finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+
+> **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+
+---
+
+## Current State (~1495 DR)
+
+- **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+- **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+- **Mayor Soman Galt** (dwarf, Protector's Enclave) is an Aboleth Sovereignty puppet — a lever inside the Commission's administrative layer
+- **House Margaster** has a relationship with the Harbor authority (Commission sub-body) and benefits from the Manifold being dark
+- **The Aboleth Sovereignty** maintains presence beneath Bluelake via the water column; their surface agent is Soman Galt; the "eyes" forming in the lake sludge suggest active long-range observation
+- **The Exile Aesthetic** — tribal-coded youth culture in Neverwinter — is Stroudism without knowing it: a grassroots assertion that the war's real meaning was carried by people outside the institutional framework; Brewbarry is its unwilling authentic center
+- **The Question of the Age** — the Stroudite philosophical movement argues that individual mortal action, not institutional authority, is the force that determines history; the Commission cannot suppress this without confirming its thesis, and cannot ignore it without ceding the philosophical ground
+- **The party's mine commission cut** is not a tax; it is the Commission asserting commercial jurisdiction over Phandalin — the first formalization of hinterland enclosure
+
+---
+
+## Entries to Add / Dates to Confirm
+
+*Add new events here as they occur in play. Augment with exact dates when known.*
+
+- [ ] Exact DR dates for the three wars (War of Dragons, War of Giants, Out of the Abyss) — currently approximate
+- [ ] Date of the Displacement Manifold incident and Bimble Nackle's disappearance
+- [ ] Date of Elara Seasong Meliamne's death (killed by House Margaster, ~8 days before party arrives in Neverwinter, session Ch. 46)
+- [ ] Any in-play events that establish new Commission canon
+- [ ] Aletra's first public-act payoff (queued for Wayside Inn per `docs/CounterForce.md`)
+- [ ] When the party discovers the Commission's knowledge of the Manifold incident
+- [ ] First in-play Stroudite reference in Neverwinter — confirm which monument / tavern / street texture lands first
+- [ ] Whether Vukradin's absence from Ch. 46 means the Question of the Age surfaces without its most visible embodiment (dramatically correct) or deferred until he arrives
+- [ ] Iymrith's eventual return from Avernus — or in-play confirmation that she does not
+- [ ] Orsik moment in play — when Vukradin first encounters the Alliance's official use of Orsik as institutional symbol (monument, propaganda pamphlet, or Alliance officer invoking his name)
+- [ ] Underground Stroudite circle in Neverwinter — name and location of wherever the circlet-abandonment counter-narrative circulates (candidate: a back room at the Fallen Tower, given its neutral-zone status)
+- [ ] Whether Lord's Alliance surveillance of Orsik escalates before or after the party makes contact with Parnast

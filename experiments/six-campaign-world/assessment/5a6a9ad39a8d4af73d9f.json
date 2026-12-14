@@ -1,0 +1,110 @@
+{
+  "case": "eval-stormgiants-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0314",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "First-person dialogue, but never mentions the Adimond Kroskas disguise or alchemist cover. 'Hags of old stones' is vague/invented. 'Without alerting the dragons' is odd for Iymrith, a dragon herself. Does not reflect the established infiltration premise."
+    },
+    {
+      "sample_id": "answer-0563",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "First-person dialogue but claims 'I was invited,' contradicting the established fact that Iymrith disguised herself to infiltrate. Also implies she revealed her true form to Queen Serissa, which is not supported. Does not reflect the Adimond Kroskas infiltration premise."
+    },
+    {
+      "sample_id": "answer-0638",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narration with stage directions ('Iymrith looked at the man'), violating the dialogue-only requirement. No actual spoken response to the question. Generic emotional description with no substance about the infiltration or character."
+    },
+    {
+      "sample_id": "answer-0654",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "First-person dialogue but the response is vague and incoherent ('the only one who didn't ask for it'). No mention of the Adimond Kroskas disguise, alchemist cover, or Storm Giant court infiltration. Sounds like a generic tough character, not Iymrith."
+    },
+    {
+      "sample_id": "answer-0676",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narration ('Iymrith explains that...'), violating dialogue-only requirement. Content is roughly accurate (intelligence gathering, Cult of the Dragon) but delivered as summary, not in-character speech. No distinctness as a character voice."
+    },
+    {
+      "sample_id": "answer-0722",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Iymrith is a dragon in disguise, not a storm giant. This directly contradicts the established premise. Does not address the question about why she infiltrated. No substance or character voice."
+    },
+    {
+      "sample_id": "answer-0747",
+      "responsiveness": 0,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "First-person dialogue. Refusing to break cover is somewhat in-character for a spy, but Iymrith is being questioned by a party member (not necessarily hostile), and the response completely avoids answering the question about why she infiltrated. Minimal engagement with the prompt."
+    },
+    {
+      "sample_id": "answer-0826",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "First-person dialogue but speaks of 'my kingdom, my people' as if Iymrith is a giant native to the court, contradicting the established fact that she is a dragon in disguise. No mention of the alchemist cover or infiltration purpose. Incoherent and off-character."
+    }
+  ]
+}

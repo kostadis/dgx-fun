@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Out of the Abyss, what does Daz say when Asha misreads the newly arrived drow as enemies? What does this reveal about how Daz handles social deception?",
+      "answer": "Daz extended a fiction without pausing: \"No, these are friends of Lolth, and they're here to help.\" He adapted immediately and rolled the dice rather than explaining or correcting. This reveals that Daz treats subterfuge as his native language \u2014 he doesn't announce deceptions but simply builds new frames on the fly.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "When Asha misread the newly arrived drow as enemies, he didn't pause \u2014 he just extended the fiction: \"No, these are friends of Lolth, and they're here to help.\" No announcement, no explanation. He adapted and rolled the dice.",
+      "epistemic_status": "played_event",
+      "actor": "Daz",
+      "timeline": "Chapters 1\u201354 session summaries",
+      "requirements": [
+        "Must reference Daz extending a fiction or lie rather than pausing to explain",
+        "Must indicate Daz adapted quickly without announcement or explanation",
+        "Must connect the behavior to his broader pattern of treating deception as natural"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Morista Malkin's primary concern according to the GM ruling dated 2026-10-29, and how does she view Menzoberranzan in comparison?",
+      "answer": "Morista's primary concern is not creating a split in the Emerald Enclave; she sees herself as the bridge between factions. She views what happens in Menzoberranzan as a sideshow \u2014 the Blink won't tear the Enclave apart, but the Fetid Wedding will.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "**Her primary concern is not creating a split in the Emerald Enclave** `[GM 2026-10-29]`. She is neither naturalist nor interventionist. **She is the bridge** `[GM 2026-10-29]`. Her side is the Enclave staying whole.",
+      "epistemic_status": "gm_secret",
+      "actor": "Morista Malkin",
+      "timeline": "GM ruling 2026-10-29, as of Ch. 74",
+      "requirements": [
+        "Must identify the Enclave staying whole (not splitting) as her primary concern",
+        "Must mention she views herself as a bridge between factions",
+        "Must reference Menzoberranzan as a sideshow compared to the Fetid Wedding"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Describe Daz's shaped fireball at the wedding feast in Out of the Abyss \u2014 who did he target, and what private conclusion did he draw afterward?",
+      "answer": "Daz carved the blast around Zalthir and Thorin and dropped it on Ilvara and the icon at once. Afterwards he privately concluded: \"I have found purpose. I am the feared mage of the Ember Vanguard.\" He recognizes the irony but says it anyway because some part of it is true.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "But the spell that has become his signature is the *shaped* fireball: the fight at the wedding feast where he carved the blast around Zalthir and Thorin and dropped it on Ilvara and the icon at once. Afterwards, privately: *\"I have found purpose. I am the feared mage of the Ember Vanguard.\"*",
+      "epistemic_status": "played_event",
+      "actor": "Daz",
+      "timeline": "Chapters 1\u201354 session summaries (wedding feast)",
+      "requirements": [
+        "Must mention he carved around allies Zalthir and Thorin",
+        "Must identify Ilvara and the icon as his actual targets",
+        "Must include or reference his private Ember Vanguard conclusion"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Morista Malkin want most according to the GM strategy doc, and what is her scout Sladis Vadir's role in that desire?",
+      "answer": "Morista wants Sladis Vadir above all \u2014 finding Sladis is \"what she wants most\" because Sladis can get information on the corrupted faction inside the Emerald Enclave. One of her scouts, Sladis Vadir, went down and hasn't come back.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "**Find Sladis.** It's what she wants most: Sladis can get the information on the corrupted faction. `[GM 2026-10-29]`",
+      "epistemic_status": "gm_secret",
+      "actor": "Morista Malkin",
+      "timeline": "GM ruling 2026-10-29, as of Ch. 74",
+      "requirements": [
+        "Must identify finding Sladis Vadir as Morista's top priority",
+        "Must connect Sladis to the corrupted faction information",
+        "Must note that Sladis went down and hasn't returned"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Daz react when reminded mid-combat that Ilvara was the one who originally enslaved the party in Out of the Abyss?",
+      "answer": "Daz dropped his genteel reframing and said flatly, \"Fuck that lady. Let's kill her.\" The outburst landed and he moved on immediately, showing that while his detachment is real, it is not the whole picture \u2014 genuine ethical convictions surface under sufficient pressure.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "Under sufficient pressure the genteel reframing drops: when reminded mid-combat that Ilvara was the one who originally enslaved them, he said, flatly, \"Fuck that lady. Let's kill her.\" It landed and he moved on.",
+      "epistemic_status": "played_event",
+      "actor": "Daz",
+      "timeline": "Chapters 1\u201354 session summaries (mid-combat scene)",
+      "requirements": [
+        "Must include or reference Daz's blunt statement about wanting to kill Ilvara",
+        "Must note that he moved on immediately after the outburst",
+        "Must connect this to the pattern of his detachment cracking under pressure"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Morista Malkin's strategy doc, what move did she make at Ch. 75 and what was the party's response?",
+      "answer": "Morista pitched the field report at Ch. 75 \u2014 facts both sides can use, people spared, and Sladis looked for. Every faction pitched and the party accepted every offer; they left Gauntlgrym on 4 Alturiak 1492 DR.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "**Played out at Ch. 75** `[TABLE Ch. 75]`: every faction pitched and the party accepted every offer; they leave Gauntlgrym on 4 Alturiak 1492 DR `[GM 2026-11-09]`. The move above is history.",
+      "epistemic_status": "played_event",
+      "actor": "Morista Malkin",
+      "timeline": "Ch. 75 (played), GM ruling 2026-11-09",
+      "requirements": [
+        "Must state that Morista pitched at Ch. 75",
+        "Must mention the party accepted every faction's offer",
+        "Must reference departure from Gauntlgrym on 4 Alturiak 1492 DR"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If Daz were asked about the mysterious entity paying Menzoberranzan rates to keep him alive, what could he honestly say about it? What does the source establish about his knowledge?",
+      "answer": "Daz knows exactly one entry exists on his inverse list \u2014 an entity with motive to see him alive and pay Menzoberranzan rates \u2014 but he cannot name the entity. He has no idea why. The source explicitly states this gap is \"the new tension under everything.\" He could acknowledge the existence of a paying patron but would have to admit ignorance about its identity.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "Someone in Menzoberranzan is paying handsomely to keep him alive. He has no idea why. That gap is the new tension under everything.",
+      "epistemic_status": "established_fact",
+      "actor": "Daz",
+      "timeline": "Late campaign (Chapters 1\u201354 summaries)",
+      "requirements": [
+        "Must distinguish between what Daz knows (a patron exists) and what he doesn't know (who or why)",
+        "Must not invent a specific identity for the mysterious patron",
+        "Must acknowledge this is an unresolved tension, not a settled fact"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If Morista Malkin were speaking to the party before Ch. 75, what could she honestly reveal about the corrupted faction inside the Emerald Enclave? What does the strategy doc establish as her public stance versus her secret?",
+      "answer": "The strategy doc establishes that Morista knows about the corrupted naturalist faction but her optimal play is \"Never take a side in public\" \u2014 the moment she does, the bridge falls. She never says which side she's on. So before Ch. 75, she would not publicly name the corrupted faction or reveal Sladis's mission to expose them, even though she genuinely possesses that knowledge.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "**She knows about the corrupted naturalist faction**, the druids Zuggtmoy and Juiblex have offered power. **What she wants is Sladis Vadir, who can get that information** `[GM 2026-10-29]`.",
+      "epistemic_status": "gm_secret",
+      "actor": "Morista Malkin",
+      "timeline": "As of Ch. 74 (before the Ch. 75 pitch)",
+      "requirements": [
+        "Must distinguish between Morista's actual knowledge and her public disclosure strategy",
+        "Must reference her rule about never taking a side in public",
+        "Must not claim she would freely share the corrupted faction details with outsiders"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Daz's party has just escaped an ambush in the Underdark. A fellow traveler asks whether Daz is worried about being followed. Respond only as Daz in dialogue.",
+      "answer": "I'm not worried about being followed \u2014 I'm curious who sent them and what column they think they're filling in. Everyone who walks behind us thinks they hold the advantage. Rarely do they.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He frames every situation as a game being played, identifies the players, the stakes, and who doesn't realize they've already lost. Menzoberranzan trained him to treat information as currency and subterfuge as craft, and that education never left him even when the society did.",
+      "epistemic_status": "hypothetical",
+      "actor": "Daz",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Daz's framing of situations as strategic games with players and stakes",
+        "Must avoid quoting exact lines from the source document"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Morista Malkin is asked by a party member whether she trusts the interventionist faction's report about a blighted grove. Respond only as Morista in dialogue.",
+      "answer": "I don't need you to agree with each other. I need you to stay in the same room long enough to find out what still grows there before you decide it's worthless.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "*\"I don't need you to agree with each other. I need you to stay in the same room.\"* `[OVERLAY]`",
+      "epistemic_status": "hypothetical",
+      "actor": "Morista Malkin",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely first-person spoken dialogue with no stage directions or name labels",
+        "Must reflect Morista's bridge-building stance and concern for Enclave unity",
+        "Must not reveal her secret knowledge about the corrupted faction"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Daz discovered that the mysterious entity paying Menzoberranzan to keep him alive was connected to his old life in Menzoberranzan, how might he react based on his established character traits?",
+      "answer": "Hypothetically, Daz would likely experience this as a column finally reconciling \u2014 the one entry he couldn't name suddenly resolving into a category he already tracks. Given that he frames situations as games and identifies who doesn't realize they've already lost, he might feel both validated and unsettled: someone has been playing his game from a position of knowledge he lacks. His instinct would be to extend the fiction and investigate rather than reveal alarm to the party.",
+      "source": "out-of-the-abyss/voice/daz_voice.md",
+      "evidence": "He frames every situation as a game being played, identifies the players, the stakes, and who doesn't realize they've already lost. Menzoberranzan trained him to treat information as currency and subterfuge as craft, and that education never left him even when the society did.",
+      "epistemic_status": "hypothetical",
+      "actor": "Daz",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with \"Hypothetically,\"",
+        "Must ground the reaction in Daz's established auditing and game-framing traits",
+        "Must not assert a specific identity for the mysterious patron as fact"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Sladis Vadir were found alive but captured by the corrupted naturalist faction, how might Morista Malkin's strategy be affected according to her established priorities and constraints?",
+      "answer": "Hypothetically, finding Sladis would give Morista the information she wants most about the corrupted faction, but acting on it publicly would violate her core constraint of never taking a side \u2014 risking the Enclave split she's trying to prevent. She might pursue a quiet rescue or intelligence-gathering approach rather than bringing Sladis before both factions, since exposing the corrupted members in front of everyone would force the bridge to collapse.",
+      "source": "out-of-the-abyss/notes/morista-malkin_strategy.md",
+      "evidence": "**Find Sladis.** It's what she wants most: Sladis can get the information on the corrupted faction. `[GM 2026-10-29]`",
+      "epistemic_status": "hypothetical",
+      "actor": "Morista Malkin",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with \"Hypothetically,\"",
+        "Must address the tension between finding Sladis and Morista's no-public-side constraint",
+        "Must not assert that a specific contingency from the open decisions list has been ruled upon"
+      ]
+    }
+  ]
+}

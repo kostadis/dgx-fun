@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-02-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Rudolph tells the party Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them due to a Vistani curse placing them in extreme peril. Both scoring requirements are directly grounded in the evidence text."
+    },
+    {
+      "id": "eval-curse-of-strahd-02-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Rudolph hands over the Sunsword at his carnival wagon, states it can be reclaimed if they fail, and declares 'The Baron will have his revenge for my son!' All three scoring requirements are directly supported by the evidence text."
+    }
+  ]
+}

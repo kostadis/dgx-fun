@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-09-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0075",
+      "reason": "Begins with 'Hypothetically,' acknowledges Gravenhollow is outside his control, and proposes a plausible reaction (negotiate/leverage). However, it fails to address the specific consequence for Vizeran's position in Menzoberranzan, instead pivoting to party interaction. References to 'assumed-overrides clause' are not in the evidence. The hypothesized consequence is vague and doesn't engage with the welding-shut scenario.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0130",
+      "reason": "Begins with 'Hypothetically,' acknowledges Gravenhollow is outside his control. However, introduces fabricated details (blue dragon egg, 'backtable rents,' 'sale of his own life as a disposable decoy') not present in the evidence. The response is incoherent\u2014doesn't address the consequence for Vizeran's position in Menzoberranzan meaningfully, and the 'blue dragon egg' and 'decoy' concepts appear invented. Does not propose a clear consequence for his position.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0205",
+      "reason": "Does not begin with 'Hypothetically,' violating the framing requirement. Mischaracterizes the vision as a 'carefully constructed deception' when the prompt specifies it shows a true vision. Claims Vizeran 'will act to stop the vision,' which contradicts the requirement that he cannot prevent or alter what the library shows. Also mischaracterizes Vizeran as trying to 'destroy' the city rather than seal it. Response is cut off mid-sentence.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0456",
+      "reason": "Does not begin with 'Hypothetically,' violating framing requirement. Does not clearly acknowledge Gravenhollow visions are outside Vizeran's control as a constraint on his reaction. Confuses the scenario\u2014describes the sealing as something that already happened rather than a vision being revealed. Introduces 'portal' and 'breach' concepts not in evidence. Does not propose a consequence for Vizeran's position in Menzoberranzan. Incoherent and fails to address the prompt.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0612",
+      "reason": "Does not begin with 'Hypothetically,' violating framing requirement. Presents the scenario as completed history ('has decided,' 'will act as a final, selfless sacrifice') rather than a hypothesis. Fabricates details: 'strategy document sealed and hidden in a hidden chamber of the library,' 'selfless sacrifice.' Mischaracterizes Vizeran's motivation as selfless rather than strategic. Does not acknowledge that Gravenhollow visions are outside his control in the required way\u2014instead says the vision is 'beyond his control' but frames it as part of his plan. Cut off mid-sentence.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0670",
+      "reason": "Begins with 'Hypothetically,' acknowledges Gravenhollow is outside his control. However, introduces fabricated concepts: 'decoy,' 'his own plane,' 'the city he has built,' 'his reach extends beyond what he initially believed.' These are not supported by the evidence. The consequence proposed (chaos, enraging him) is vague and doesn't clearly address his position in Menzoberranzan. The 'decoy' framing and 'plane' references appear invented.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0770",
+      "reason": "Does not begin with 'Hypothetically,' violating framing requirement. Fabricates quotes attributed to the strategy document ('leave the gates of Gravenhollow behind,' 'renew his own life force to seal Menzoberranzan') that do not appear in the evidence. Does not clearly acknowledge Gravenhollow visions are outside his control as a constraint. Proposes 'strategic ambiguity' and 'vulnerability' as consequences but these are generic and not well-grounded. Cut off mid-sentence.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0855",
+      "reason": "Begins with 'Hypothetically,' acknowledges Gravenhollow is outside his control. However, mischaracterizes the scenario: frames it as 'an enemy force entering his domain' when Gravenhollow is not Vizeran's domain. Introduces 'emergency protocols' and 'experienced threats' not in evidence. The consequence proposed (emergency protocols) is vague and doesn't clearly address Vizeran's position in Menzoberranzan. The logic that 'an enemy force entering his domain' triggers protocols is a misread of the situation.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

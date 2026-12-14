@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-06-00",
+      "accept": true,
+      "reason": "The answer's core claims are grounded in evidence: the centuries-long trap practice is directly stated, and the honor/promise element is supported by 'held back by his promise of safe passage' and 'he was a man of honor.' The phrasing 'a man of honor demanded safe passage' slightly blurs the evidence (the man of honor is the one who made the promise, not necessarily the one who demanded it), but this is a minor interpretive stretch in a hypothetical scene, not a fabrication. The answer is entirely first-person dialogue as required. All three requirements are satisfiable from the evidence."
+    },
+    {
+      "id": "eval-curse-of-strahd-06-01",
+      "accept": false,
+      "reason": "Requirement 1 demands the answer convey that Strahd 'experienced doubt for the first time yet also felt a sense of being alive as a result.' The evidence contains no mention of doubt, feeling alive, or any such emotional epiphany. The evidence describes anger, possessiveness ('She is mine!'), vengeance, delight at conversation, and frustration \u2014 none of which map to 'doubt' or 'feeling alive through denial.' This requirement invents a specific emotional experience not grounded in the source material, and the answer faithfully reproduces that invention ('For one brief moment I felt doubt \u2014 yet I also felt alive'). The requirement is not supportable by the evidence."
+    }
+  ]
+}

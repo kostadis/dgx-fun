@@ -1,0 +1,62 @@
+{
+  "case": "eval-stormgiants-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0050",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Mentions Laela alive and giants in trouble, but misses the civil war to win favour with their gods, the 'rumoured' nature, and the Fire Giant connection. 'Dying' is vague but not fabricated."
+    },
+    {
+      "sample_id": "answer-0116",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely fabricated: Laela is not described as ruler of Zhentarim or Emerald Enclave. No mention of civil war or Fire Giants. Presents invented information as fact."
+    },
+    {
+      "sample_id": "answer-0530",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "No mention of civil war to win favour with gods. 'Last seen near the sea' is fabricated. Misses Fire Giant connection and rumoured nature of Laela's status."
+    },
+    {
+      "sample_id": "answer-0596",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies civil war to win favour with gods and battles not ending well. However, claims the SEER 'witnessed' Laela's capture and is 'recruiting' Fire Giant allies \u2014 fabricated details not in evidence. Evidence says 'rumoured' and 'perhaps.'"
+    },
+    {
+      "sample_id": "answer-0658",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly identifies civil war to win favour with gods and battles not ending well. But then fabricates information about Iymrith's death and rivals, which is not in the evidence. Completely misses Laela's fate."
+    },
+    {
+      "sample_id": "answer-0692",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Vaguely correct: 'decline' loosely maps to giants in crisis/civil war, 'fate uncertain' loosely maps to rumoured alive. Misses civil war specifics, Fire Giant connection, and rumoured nature, but nothing fabricated."
+    },
+    {
+      "sample_id": "answer-0715",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "All content is fabricated: 'extreme peril,' Ordning restored, giants warping into something evil, Laela exploring Ortho's experiments. None of this appears in the evidence. Completely wrong."
+    },
+    {
+      "sample_id": "answer-0719",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies civil war to gain favor with gods and Laela rumoured to be captured by Fire Giant allies. Misses that she is rumoured to be alive (only mentions capture) and doesn't mention battles not ending well, but core elements are present and 'rumoured' framing is used."
+    }
+  ]
+}

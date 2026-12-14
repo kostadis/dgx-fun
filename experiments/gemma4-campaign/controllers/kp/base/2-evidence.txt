@@ -1,0 +1,157 @@
+
+============================================================
+  Results for: ""KP" "Aletra" "Bimble Nackle" built the model why motive agenda wants"
+  Wing: prep
+============================================================
+
+  [1] prep / world
+      Source: Aletra - Motivation and the Model as Artifact.md
+      Match:  cosine_sim=0.605  bm25=4.317
+
+      gers, and meanings that exceed the person holding them.
+      
+      KP has made an artifact out of information.
+      
+      The model's obvious use is economic: predict flows, route trade, reduce shocks, manage hoards, and optimize circulation.
+      
+      Its deeper use is political: make choice legible enough to steer.
+      
+      Aletra does not need KP's theory. She needs his instrument.
+      
+      # Why She Works for KP
+      
+      Aletra works for KP because proximity is the path to theft.
+      
+      From inside KP's project, she can learn the model, identify its dependencies, map its control points, and understand what KP does not know he has built. She can present herself as useful, loyal, practical, and security-minded while quietly positioning herself to take the artifact when it becomes usable.
+
+  --------------------------------------------------------
+  [2] prep / world
+      Source: Aletra - Motivation and the Model as Artifact.md
+      Match:  cosine_sim=0.643  bm25=3.354
+
+      # Aletra \- Motivation and the Model as Artifact
+      
+      # Core Thesis
+      
+      Aletra is working for KP because she intends to steal the model.
+      
+      She does not see KP's work as a theory, a paper, or a neutral research instrument. She sees it as an artifact: a rare constructed object that grants leverage over reality to whoever can wield it.
+      
+      KP thinks he is building a model.
+      
+      Aletra sees a magical artifact without a vault.
+      
+      Her goal is not multiversal optimization. She lacks KP's visionary scope. She does not want to save the multiverse from stagnation, build a general theory of circulation, or reduce suffering at scale. She wants the power her family lost, and she recognizes KP's model as a tool that can help her take it back.
+      
+      # Family Context
+
+  --------------------------------------------------------
+  [3] prep / summary
+      Source: 20261103-valphine-log-gm-notes.md
+      Match:  cosine_sim=0.573  bm25=0.45
+
+      apters. I have not re-verified each of those against its summary in this run.
+      
+      ## Omitted as GM-only
+      
+      - The registry note that Aletra is an "on-screen agent of cosmic entity KP".
+      - Ch. 60's table-discussion description of KP as a diviner who helps Aletra see the future. It was not clearly said in character. KP appears only through the Ch. 32 manual note and Vukradin's in-fight guess.
+      - The GM's staging of a Phandalin homecoming before Leilon.
+      - Who Notir Sotorra is, and the backstory's loose-end suggestion of "perhaps House Margaster".
+      
+      ## GM rulings (2026-11-04)
+
+  --------------------------------------------------------
+  [4] prep / general
+      Source: 20261103-valphine-log.md
+      Match:  cosine_sim=0.568  bm25=0.436
+
+      ot yet decided whether to thank her.
+      
+      ---
+      
+      ## Things Nobody Has Hired Us For, Which We Notice Anyway
+      
+      - **KP.** Aletra's 1489 manual says "use only if KP isn't watching." Vukradin wondered aloud during the fight whether KP was her patron. She would not tell us whom she served.
+      - **The key she pressed.** One key, while Brewbarry lay at her feet. It did nothing we could see.
+      - **The drow advisor.** Neverember denies having one. I privately thought it was Aletra. Ask again now that she cannot be.
+      - **The Cloak Tower's basement.** Lim mentioned unusual visitors.
+      - **The Talos correspondence.** A Chosen, and "K."
+      - **Rimardo and Corrin.** A sealed door beneath a stage, a strange dragon card, and a performance promised to Vukradin at "the end."
+      
+      ---
+      
+      ## Finished Work
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: Rimardo and Corrin Cameos for Neverwinter Expansionism.md
+      Match:  cosine_sim=0.562  bm25=0.464
+
+      :  
+      NEITHER IS THIS ONE
+      
+      Then he points to Rimardo, who says:  
+      "That is slander. Accurate slander."
+      
+      5\. The Aletra/KP Interruption  
+      When Aletra appears as KP's agent, Rimardo and Corrin should intrude on the scene as unwanted counter-programming.
+      
+      Aletra talks about efficiency, stabilization, routing, and social cohesion as a secondary concern. Rimardo appears as if continuing a show from another room:
+      
+      "And now, ladies and gentlemen, the classic gnomish trick: making consequences disappear\!"
+      
+      Corrin silently opens an empty box. Inside is a displaced object from the party's past, proving KP's optimization has already altered something personal.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / general
+      Source: 20261023_correction_1489_guide.md
+      Theme:  similarity=0.549  generated_by=unknown
+
+      correction: you still have the axeholm manual|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "Why does this thing have a moral compass?"|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+      "use only if KP isn't watching."|Aletra;Axeholm|2026-10-23:L1-L13|→drawer_prep_general_4d1418e511f9a8f92a680233
+
+  ────────────────────────────────────────────────────────
+  [2] prep / world
+      Source: Aletra - Motivation and the Model as Artifact.md
+      Theme:  similarity=0.539  generated_by=unknown
+
+      aletra \- motivation and the model as artifact|Aletra;Drow;Faerzress;Axeholm;Artifact|2026-10-21:L1-L15|→drawer_prep_world_280e89a75dba9a83ad9771cd,drawer_prep_world_3baa6f36402cca45a0531bbe,drawer_prep_world_bd5bb0319ea7d71e522cac8d
+      core thesis|Aletra;Drow;Faerzress;Axeholm;Artifact|2026-10-21:L1-L15|→drawer_prep_world_280e89a75dba9a83ad9771cd,drawer_prep_world_3baa6f36402cca45a0531bbe,drawer_prep_world_bd5bb0319ea7d71e522cac8d
+      family context|Aletra;Drow;Faerzress;Axeholm;Artifact|2026-10-21:L1
+
+  ────────────────────────────────────────────────────────
+  [3] prep / prep
+      Source: 20261021_machine_room_review_todo.md
+      Theme:  similarity=0.531  generated_by=unknown
+
+      pushed too hard|Bimble;Aletra;Leilon;Valphine;Plus|2026-10-21:L1-L7|→drawer_prep_prep_cb35b521c7b1e2bcf7764f75,drawer_prep_prep_571a1c5f96ab927f830bf111,drawer_prep_prep_8a3a97bb7a3ef43e2136c780
+      machine-room prep — review to-do|Bimble;Aletra;Leilon;Valphine;Plus|2026-10-21:L1-L7|→drawer_prep_prep_cb35b521c7b1e2bcf7764f75,drawer_prep_prep_571a1c5f96ab927f830bf111,drawer_prep_prep_8a3a97bb7a3ef43e2136c780
+      rulings needed (gm decides)|Bimble;Aletra;Leilon;Valphine;Plus|2026-10-21:L1-L7|→drawer_prep_
+
+  ────────────────────────────────────────────────────────
+  [4] prep / general
+      Source: 20261027-soma-log.md
+      Theme:  similarity=0.496  generated_by=unknown
+
+      removed from the machine|Aletra;Bimble;Tamsin;Valphine;Collector|2026-10-23:L1-L13|→drawer_prep_general_2a8158c6942c4245dcc169c5,drawer_prep_general_b133c5a6a3337dba8424eb0c,drawer_prep_general_4be89ceb0e6fb441b5515486
+      what still needs doing|Aletra;Bimble;Tamsin;Valphine;Collector|2026-10-23:L1-L13|→drawer_prep_general_2a8158c6942c4245dcc169c5,drawer_prep_general_b133c5a6a3337dba8424eb0c,drawer_prep_general_4be89ceb0e6fb441b5515486
+      we are here|Aletra;Bimble;Tamsin;Valphine;Collector|2026-10-23:L
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: 20261103-valphine-log.md
+      Theme:  similarity=0.486  generated_by=unknown
+
+      quest log|Aletra;Bimble;He;Sotorra;Aldus|2026-11-04:L1-L14|→drawer_prep_general_81909762183a54d2de882eec,drawer_prep_general_20eb39bee4c14f26045e2672,drawer_prep_general_d72d9855cb46cebc378a1f6f
+      we are here|Aletra;Bimble;He;Sotorra;Aldus|2026-11-04:L1-L14|→drawer_prep_general_81909762183a54d2de882eec,drawer_prep_general_20eb39bee4c14f26045e2672,drawer_prep_general_d72d9855cb46cebc378a1f6f
+      my sister|Aletra;Bimble;He;Sotorra;Aldus|2026-11-04:L1-L14|→drawer_prep_general_81909762183a54d2de882eec,dra
+
+  ────────────────────────────────────────────────────────
+

@@ -1,0 +1,79 @@
+2026-12-02 08:17:19.931  INFO  
+configuration  serve
+  file         /trial/trial.toml
+model          path                        /trial/models/qwen3_8_flash_next.ninfer  [file:3]
+               chat_template               ""  [default]
+               vision                      true  [file:4]
+vision         memory_budget               1.00 GiB  [file:24]
+engine         device                      0  [default]
+               max_context                 262144  [file:7]
+               kv_dtype                    fp8  [file:9]
+               swa_kv_dtype                bf16  [default]
+               linear_state_dtype          fp32  [default]
+               context_capacity            8.00 GiB  [file:10]
+               memory_headroom             12.0 GiB  [file:11]
+               prefill_chunk               4096  [file:12]
+               cuda_graph                  true  [file:13]
+observability  gpu_timing                  false  [default]
+engine         max_concurrency             8  [file:8]
+               max_pending_requests        16  [default]
+               pending_timeout             30.0s  [default]
+context_cache  prefix_reuse                true  [file:16]
+               checkpoint_interval         8192  [default]
+               host_capacity               default (target/model)  [default]
+               cost_presets                ""  [default]
+speculative    backend                     mtp  [file:19]
+               draft_tokens                3  [file:20]
+               proposal_head               optimized  [file:21]
+               length_policy               adaptive  [default]
+media          cache_capacity              1.00 GiB  [default]
+               live_capacity               2.00 GiB  [default]
+               preprocess_threads          auto  [default]
+generation     max_tokens                  32000  [file:28]
+               thinking                    false  [file:27]
+               preserve_thinking           model  [default]
+               thinking_budget             none  [default]
+               sampling.temperature        model  [default]
+               sampling.top_k              model  [default]
+               sampling.top_p              model  [default]
+               sampling.min_p              model  [default]
+               sampling.presence_penalty   model  [default]
+               sampling.frequency_penalty  model  [default]
+               sampling.seed               random per request  [default]
+server         host                        0.0.0.0  [file:31]
+               port                        8001  [file:32]
+               api_key                     disabled  [default]
+               model_id                    qwen3.8-flash-next-ninfer  [file:33]
+               cors                        false  [default]
+               max_request_size            384.0 MiB  [default]
+               responses.max_records       1024  [default]
+               responses.max_size          256.0 MiB  [default]
+logging        level                       info  [default]
+               stats_interval              5.0s  [file:37]
+               request_jsonl               /trial/evidence/requests.jsonl  [file:36]
+
+2026-12-02 08:17:19.932  INFO  starting engine
+2026-12-02 08:17:20.860  INFO  loading weights | 73.9 GiB
+2026-12-02 08:17:29.288  INFO  weights ready | 73.9 GiB | 8.4s | 8.76 GiB/s
+2026-12-02 08:17:36.388  INFO  CUDA graph memory calibrated | 7.0s
+2026-12-02 08:17:36.394  INFO  initializing runtime
+2026-12-02 08:17:38.088  INFO  runtime initialized | 1.7s
+2026-12-02 08:17:38.122  INFO  calibrating speculative execution
+2026-12-02 08:17:42.403  INFO  speculative execution calibrated | 4.3s
+2026-12-02 08:17:42.404  INFO  engine ready | qwen3.8-flash-next | total 22.5s | weights 73.9 GiB | CUDA sync spin
+2026-12-02 08:17:42.404  INFO  capacity | kv fp8 | linear state fp32 | 1 ranks | 8 active lanes
+2026-12-02 08:17:42.404  INFO  context | device 8.00 GiB across 1 rank | KV ~570,548 tokens | ~2.2 x 262144-token contexts
+2026-12-02 08:17:42.404  INFO  speculative | mtp | adaptive | draft window 3 | target widths 1, 4 | calibrated 30 anchors across 2 contexts in 4.3s
+2026-12-02 08:17:42.404  INFO  rank 0 | node 0 device 0 | budget 117.7 GiB | runtime 9.66 GiB | startup free 29.4 GiB
+2026-12-02 08:17:42.404  INFO  context | history on | checkpoint interval 8192 tokens
+2026-12-02 08:17:42.404  INFO  media | 16 preprocess workers | cache 1.00 GiB | live 2.00 GiB
+2026-12-02 08:17:42.517  INFO  listening on http://0.0.0.0:8001 | model qwen3.8-flash-next-ninfer | auth disabled
+2026-12-02 08:17:43.482  INFO  req#1 started | openai-chat non-stream | 1 message | max output 1,024 | thinking off
+2026-12-02 08:17:47.518  INFO  throughput | 5.0s | prefill 2.46k tok/s (12,288 tok) | running 1 (prefill 1) | chunk 1.2s | host 60.6% (3.0s)
+2026-12-02 08:17:52.518  INFO  throughput | 5.0s | prefill 3.28k tok/s (16,387 tok) | decode 1.6 tok/s (8 tok) | running 1 (decode-ready 1) | batch 1.00 | chunk 1.0s | step 56.4 ms | draft accepted 6/6 (100.0%) | host 84.5% (4.2s)
+2026-12-02 08:17:54.307  INFO  req#1 done | openai-chat | stop token | prompt 28,675 | output 133 | cache 0 (0.0%) | TTFT 8.9s | total 10.8s | prefill 3.22k tok/s | decode 68.6 tok/s | mtp accepted 99/99 (100.0%)
+2026-12-02 08:17:54.318  INFO  req#2 started | openai-chat non-stream | 1 message | max output 1,024 | thinking off
+2026-12-02 08:17:56.239  INFO  req#2 done | openai-chat | stop token | prompt 28,675 | output 133 | cache 28,666 (100.0%, checkpoint) | TTFT 65.9 ms | total 1.9s | prefill 157.5 tok/s | decode 70.9 tok/s | mtp accepted 99/99 (100.0%)
+2026-12-02 08:17:57.518  INFO  throughput | 5.0s | prefill 1.8 tok/s (9 tok) | decode 51.2 tok/s (256 tok) | running 0 | batch 1.00 | chunk 57.1 ms | step 57.4 ms | draft accepted 192/192 (100.0%) | host 40.3% (2.0s)
+2026-12-02 08:18:42.681  INFO  req#3 started | openai-chat non-stream | 1 message | max output 64 | thinking off
+2026-12-02 08:18:42.882  INFO  req#3 done | openai-chat | stop token | prompt 27 | output 4 | cache 0 (0.0%) | TTFT 142 ms | total 200 ms | prefill 191.1 tok/s | decode 53.1 tok/s | mtp accepted 3/3 (100.0%)

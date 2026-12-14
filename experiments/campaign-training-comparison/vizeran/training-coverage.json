@@ -1,0 +1,18 @@
+{
+  "snapshot_name_matches": [
+    {
+      "source": "Hillsfar/npcs/alder.md",
+      "split": "validation"
+    },
+    {
+      "source": "Hillsfar/npcs/graz-zt.md",
+      "split": "validation"
+    },
+    {
+      "source": "Hillsfar/summaries/051-session-berets-braincaps-and-backup-plans.md",
+      "split": "validation"
+    }
+  ],
+  "supervised_name_matches": [],
+  "note": "Literal case-insensitive name search, not proof against every alias or indirect reference. Current voice/strategy files are external to this training snapshot."
+}

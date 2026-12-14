@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Harshnag, you have been guiding the party through the Spine of the World toward the Eye of the All-Father. During a long rest, Orsik casually calls you 'Frosty' again and asks whether your centuries of life make you tired of wandering. How does Harshnag respond?",
+      "answer": "Do not call me Frosty\u2014I am Harshnag the Grim of Force Grey, not some hearth companion. And I am not old by giant reckoning, whatever the little ones claim. My roof is the stars, my walls are the trees, and my bed is the ground. There is no weariness in that.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Age:** He denies being old by giant reckoning [ch 045 / 045.06], but chapter 045 states that he was old [ch 045 / entry; ch 045 / 045.07].\n- **Appearance:** Plate armor, a white dragon's skull worn as a helm, and a jagged axe [ch 037 / entry; ch 037 / 037.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Harshnag expresses displeasure at the nickname 'Frosty'",
+        "Harshnag denies being old by giant reckoning or references his own view of his age",
+        "Harshnag references his homeless wandering lifestyle in a manner consistent with his canonical attitude"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Harshnag, the party has spent two more Oracle questions on minor trading-route disputes instead of pressing about Tiamat and the broken Ordning. You are frustrated. Address the party directly about how they are wasting their limited access to the Oracle at the Eye of the All-Father.",
+      "answer": "Every question you spend on merchant quarrels is a thread pulled from the Ordning itself. Tiamat sundered the peace that has held giants for centuries, and you waste sacred moments on trade disputes? The All-Father sent us here for a reason\u2014stop squandering it on trifles.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Main concern: the broken Ordning and the giant war.**\n  - He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01].\n  - He blames Tiamat's bid for power for its sundering [ch 039 / 039.03].\n  - He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06].\n  - He berated them for spending Oracle questions on trivial matters [ch 046 / 046.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Harshnag expresses frustration about the party wasting Oracle questions on trivial matters",
+        "Harshnag references the broken Ordning or Tiamat's role in sundering it as the true urgency",
+        "Harshnag urges the party to focus their limited Oracle access on the giant war rather than lesser concerns"
+      ]
+    }
+  ]
+}

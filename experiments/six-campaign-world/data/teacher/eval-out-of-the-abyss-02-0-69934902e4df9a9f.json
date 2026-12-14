@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the out-of-the-abyss campaign, what specific tactical read did Thorin make during the Jorlan glyph confrontation at the bridge, and how did he use his positioning to trigger the Glyph of Warding?",
+      "answer": "Thorin recognized that Jorlan was a man broken by Ilvara whose rage had festered deeply. He read that rage as a predictable vector, planted himself as bait on the narrow bridge near the inscribed Glyph of Warding, and deliberately provoked Jorlan with \"Come get it, idiot!\" to draw him onto the trigger.",
+      "source": "out-of-the-abyss/voice/thorin_voice.md",
+      "evidence": "The Jorlan glyph at the bridge is the signature scene. Ilvara was elevated, the bridge was narrow, the Glyph of Warding was inscribed, and Jorlan was a man broken by Ilvara who had been stewing in it long enough that *the rot had gone all the way through*. Thorin read the rage as a vector, planted himself as bait, and gave Jorlan the line that would get him onto the trigger: *\"Come get it, idiot!\"* Not eloquent. Deliberately positioned.",
+      "epistemic_status": "played_event",
+      "actor": "Thorin",
+      "timeline": "late campaign (referenced in voice notes covering chapters 1\u201354)",
+      "requirements": [
+        "Identify Thorin's tactical assessment of Jorlan's rage as a predictable vector",
+        "Mention that Thorin deliberately positioned himself as bait on or near the Glyph of Warding",
+        "Include the provocation line 'Come get it, idiot!' or its direct meaning as the trigger mechanism"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the party's encounter with the flumph in the Whorlstone Tunnels in out-of-the-abyss, what did the psychic visions reveal about a derro savant named Plinki and her experiments on the stolen red dragon egg?",
+      "answer": "The visions revealed that Plinki was torturing the stolen red dragon egg, attempting to mutate the embryo into a two-headed creature intended as a pet and eventually a grand mount for the demon lord Demogorgon.",
+      "source": "out-of-the-abyss/summaries/2025-05-05-chapter_017/session-summary.md",
+      "evidence": "Through the flumph's psychic revelations, the party learned that a derro savant named Plinki had been torturing the stolen red dragon egg. She was attempting to mutate the embryo into a two-headed creature, a pet and eventually a grand mount for the demon lord Demogorgon.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 017 (2025-05-05)",
+      "requirements": [
+        "Identify Plinki as a derro savant conducting the experiments",
+        "State that she was attempting to mutate the embryo into a two-headed creature",
+        "Connect the goal to Demogorgon as the intended recipient of the creature"
+      ]
+    }
+  ]
+}

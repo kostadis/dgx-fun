@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-02-00",
+      "accept": true,
+      "reason": "Answer accurately states the one-reaction-per-round limitation, connects it to the Sentinel feat, and references the centipede/Chapter 017 context. All three requirements are met and fully grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-01",
+      "accept": true,
+      "reason": "Answer correctly identifies Prayer of Healing, lists all four beneficiaries (Thorin, Daz, Zalthir, ethereal ghostly companion), and notes the short rest benefit. All claims are directly supported by the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-02",
+      "accept": true,
+      "reason": "Answer faithfully conveys all three required elements: credit without ego, immediate action, and no philosophizing. The example quote is drawn directly from the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-03",
+      "accept": true,
+      "reason": "Answer correctly identifies the red dragon egg, both additional items (Demogorgon statuette and incriminating paperwork), and the purpose of persuading the Deepking. All details match the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-04",
+      "accept": true,
+      "reason": "Answer accurately describes the mundane-analogy approach, clarifies it stems from thinking style not confusion, and includes the chicken pox/shingles example. All three requirements are satisfied by the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-05",
+      "accept": true,
+      "reason": "Substantively identical to 02-03 and fully grounded in the evidence. Mentions the egg, both additional items, and the Deepking purpose. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes telepathic revelation from firsthand observation, attributes the source to the flumph's psychic visions, and does not claim Thorin directly witnessed Plinki's actions. All requirements are satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-07",
+      "accept": true,
+      "reason": "Answer confirms Thorin received the information from the flumph, describes the faerzress disruption and its effects, and appropriately acknowledges that causal connections beyond what the flumph stated remain uncertain. All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded in Thorin's established potion-hoarding pattern and self-aware-but-unapologetic voice. Uses direct, flat language consistent with the character. Not a verbatim quote but reflects the same pattern. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is entirely first-person, reflects self-aware but unapologetic acknowledgment of a flaw, and uses plain language consistent with Thorin's voice. The added detail about the bottle feeling better than an empty pouch is plausible in-scene invention, not an invented historical claim."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds predictions in Thorin's established traits (direct naming, mundane framing, stone-weight language), does not fabricate campaign events, and acknowledges uncertainty about the exact reaction. The 'trauma dumped' reference is not in the provided evidence excerpt but is a minor contextual detail; the core reasoning is well-grounded in the voice notes."
+    },
+    {
+      "id": "train-out-of-the-abyss-02-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' correctly identifies the plan's dependence on Jorlan's predictable rage as a vector, references Thorin's role as deliberate bait, and does not assert the alternative outcome as something that actually happened. Grounded in the evidence about Thorin's tactical approach."
+    }
+  ]
+}

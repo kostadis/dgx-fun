@@ -1,0 +1,54 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-06-02",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Strahd's centuries-old trap held back by his promise of safe passage to a man of honor, his attack on Ezmerelda when the promise broke, and his frustration/rage at the chapter's end. All three requirements are satisfied and grounded in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-06-03",
+      "accept": true,
+      "reason": "The answer correctly identifies Doru as the vampire who killed Donavich, connects Mary's reaction to the Gertruda news, and references Doru following the Mad Mage to the Castle. All claims are directly supported by the evidence text."
+    },
+    {
+      "id": "train-curse-of-strahd-06-04",
+      "accept": true,
+      "reason": "The answer accurately describes Morgantha's pie-selling encounter, the party's attack, her defiant quote, and her escape into the ethereal plane. The answer attributes the 36-damage attack to 'a reckless attack' without naming a specific attacker, which aligns with the evidence noting the chapter does not name who made it. All requirements are met."
+    },
+    {
+      "id": "train-curse-of-strahd-06-05",
+      "accept": true,
+      "reason": "The answer correctly identifies Strahd's stated desire to corrupt the heroes' souls, mentions specific offers to named heroes (Slerdax, Marron, Gaxim), and stays within Chapter 018 events. All requirements are satisfied and grounded in the evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-06-06",
+      "accept": true,
+      "reason": "The answer properly distinguishes between what the party witnessed (Strahd blocking the road, letting Wukong go with an offer) and Strahd's narrated motivation (punishment of Lord Urwin regarding Danika). It correctly acknowledges the source does not confirm the heroes understood his internal reasoning. All requirements are met."
+    },
+    {
+      "id": "train-curse-of-strahd-06-07",
+      "accept": true,
+      "reason": "The answer correctly separates Mary's own knowledge about Doru (vampire, killed Donavich, followed Mad Mage to Castle) from the heroes' new information about Gertruda not yet being a vampire. It does not attribute Castle Ravenloft details to Mary beyond what she experienced. All requirements are satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-06-08",
+      "accept": true,
+      "reason": "The response is entirely in first-person spoken dialogue with no stage directions. It reflects Strahd's established manipulative and corruptive nature without quoting source dialogue verbatim. It does not reveal future plot events or secrets beyond what Strahd would know. The hypothetical framing is appropriate."
+    },
+    {
+      "id": "train-curse-of-strahd-06-09",
+      "accept": true,
+      "reason": "The response is entirely in first-person spoken dialogue with no stage directions. It reflects Strahd's arrogance and manipulative persistence. It does not reference specific future events or secrets beyond what Strahd would plausibly know. The hypothetical framing is appropriate."
+    },
+    {
+      "id": "train-curse-of-strahd-06-10",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' grounds the speculation in Strahd's established pattern of seeking corruption over destruction (proxies, selective promises, trapping rather than destroying), and does not present the outcome as something that actually occurred. The reference to Ireena as his prize and calling her Tatyana is consistent with Chapter 018 evidence."
+    },
+    {
+      "id": "train-curse-of-strahd-06-11",
+      "accept": false,
+      "reason": "The answer invents specific character details not grounded in the provided evidence: 'Ezmerelda would likely have pushed for interrogation \u2014 she already identified the hag's curse on Slerdax and lamented lacking her cart's reference books' and 'The party's earlier debate about timing an attack on the windmill' are not present in the evidence excerpt. The evidence describes the windmill debate and Bildrath's Mercantile visit but does not mention Ezmerelda identifying a curse on Slerdax or lamenting lacking reference books. These are invented historical claims about party behavior presented as established facts to ground the hypothetical."
+    }
+  ]
+}

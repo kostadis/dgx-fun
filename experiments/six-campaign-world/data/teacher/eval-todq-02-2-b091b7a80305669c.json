@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what self-proclaimed title has Stroud adopted related to dragons, and does that title confirm he killed four dragons?",
+      "answer": "Stroud's latest self-proclaimed title is \"Stroud of the Four Dragons!\" However, the source explicitly notes that the title alone does not establish four distinct dragon kills. It is a claim Stroud makes about himself, not a verified count.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills. [ch 062 / 062.01; ch 065 / 065.02; ch 073 / 073.06]",
+      "epistemic_status": "established_fact",
+      "actor": "Stroud",
+      "timeline": "chapters 62-73",
+      "requirements": [
+        "Identify the title as 'Stroud of the Four Dragons!'",
+        "State that the title does not confirm four actual dragon kills",
+        "Attribute the title to Stroud's self-proclamation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 15 of todq, what relic did Spernik reveal the Cult of the Dragon sent him to recover, and what was its rumored ability?",
+      "answer": "Spernik revealed that the Cult of the Dragon sent him to recover a relic \"rumored to possess the ability to enslave dragons.\" The Cult wished to use it to unwillingly recruit dragons into their service. He disclosed this after Milo intimidated him into sobbing.",
+      "source": "todq/summaries/015-the-courting-of-fire-5-jul-2021/session-summary.md",
+      "evidence": "Questioned further, he reveals that the Cult of the Dragon sent him to recover a relic \"rumored to possess the ability to enslave dragons,\" which the Cult wishes to use \"to unwillingly recruit dragons into the Cult's service.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 15",
+      "requirements": [
+        "Identify the relic as rumored to enslave dragons",
+        "State the Cult's purpose was to unwillingly recruit dragons into their service",
+        "Note that Spernik revealed this under questioning"
+      ]
+    }
+  ]
+}

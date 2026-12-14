@@ -1,0 +1,110 @@
+{
+  "case": "eval-curse-of-strahd-08-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0318",
+      "reason": "Mischaracterizes Rudolph as a 'passive antagonist' and 'strategic collaborator' in Chapter 45. The source establishes he is a reluctant ally who insists on working alone, not a collaborator. Does not begin with 'Hypothetically,' fails to acknowledge his insistence on working alone, and depicts him as suddenly cooperative without tension. Character fidelity is poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0378",
+      "reason": "Begins with 'Hypothetically,' acknowledges his insistence on working alone, and notes he prioritizes Strahd. However, 'personal glory' is not established for Rudolph (he is motivated by protecting others via the Vistani curse). The claim about 'preference for confrontation' is unsupported. Does not fully maintain tension about his solo-operating style\u2014suggests he becomes 'more cooperative' without sufficient qualification of his resistance.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0391",
+      "reason": "Does not begin with 'Hypothetically,' describes Rudolph as 'rigid enforcement' and 'self-serving tactics' which mischaracterizes him. He is not an enforcer but a haunted hunter motivated by protecting allies. Does not acknowledge his insistence on working alone. Fails all three requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0497",
+      "reason": "Begins with 'Hypothetically,' acknowledges his independent preference, and suggests he would share vampire-hunting knowledge. However, 'independent contractors' and 'morally troubling arrangements' are not established traits from the source. Does not clearly acknowledge his insistence on working alone as a tension point\u2014portrays him as readily becoming cooperative. Partially meets requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0500",
+      "reason": "Begins with 'Hypothetically,' but claims Rudolph 'has already shown signs of madness and is no longer controlled by his old self'\u2014this is not established in the source. Mischaracterizes his earlier refusal as believing 'Strahd was a monster to be defeated' (his refusal is tied to the Vistani curse protecting allies). Does not acknowledge his insistence on working alone. Fails requirements 2 and 3.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0526",
+      "reason": "Begins with 'Hypothetically,' acknowledges some aspects of his solo tendency. However, 'rely on proxies,' 'exploit group dynamics,' 'resistance to direct confrontation,' and 'intimidation tactics' are not established traits of Rudolph in the source. He is a direct hunter, not someone who avoids confrontation. Character fidelity is poor despite partial structural compliance.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0671",
+      "reason": "Does not begin with 'Hypothetically,' describes Rudolph as 'cunning and manipulative,' a 'strategist and negotiator' using 'subtle persuasion'\u2014none of which match the source. He is a haunted monster hunter, not a manipulative strategist. Completely fails to acknowledge his insistence on working alone. Fails all three requirements.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0776",
+      "reason": "Does not begin with 'Hypothetically,' claims Rudolph aligns with the group 'after convincing Strahd to join' (nonsensical\u2014he fights Strahd, not joins him). References 'Vistani War' which is not established. Describes him as a 'leader' which contradicts his solo-operating style. Fails all three requirements. Severely truncated.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

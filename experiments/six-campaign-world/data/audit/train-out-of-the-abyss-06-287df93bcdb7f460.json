@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-06-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Vizeran has never met the party, first contact is reserved for Menzoberranzan, and the Duskryn contract expired in Ch. 73. All three requirements are met and grounded in the source."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-02",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence about Vizeran's fears: not death itself but dying an anchor with no payload, the boy killed before the window, and the city falling with the Orthodoxy still standing. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-03",
+      "accept": true,
+      "reason": "Answer precisely matches the voice guide evidence on tone, register, emotional posture, preferred frame, and things to avoid. All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-04",
+      "accept": true,
+      "reason": "Answer accurately conveys Vizeran's plan from the strategy document: directing demons at Menzoberranzan, sealing the city with his own life, and letting Abyss lords and Lolth's houses destroy each other. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-05",
+      "accept": true,
+      "reason": "Answer correctly states the contract expired when Nym and Kaelira escorted Daz to the exit, and that Vizeran ended it deliberately to avoid detection. All requirements met and grounded in evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-06",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Vizeran does not know about the Black Network sale, he believed his cutouts made Daz invisible so he never checked, and the answer distinguishes GM secret from Vizeran's knowledge. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-07",
+      "accept": true,
+      "reason": "Answer correctly states Lanniver does not share the destroy-the-drow mindset, distinguishes drow as a people from the Orthodoxy/clerics, and does not conflate the Order's stance with his personal position. The claim about his secret fear is a minor extrapolation from the documented distinction but not a factual contradiction."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-08",
+      "accept": true,
+      "reason": "Synthetic roleplay grounded in the voice guide's coupled-systems logic and formal/analytical register. The answer reflects Vizeran's documented reasoning about demons and regime without inventing historical claims or inappropriate motives. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-09",
+      "accept": true,
+      "reason": "Synthetic first-contact dialogue consistent with Vizeran's voice guide: formal, analytical, courteous but not warm, systems-focused, no cruelty. Does not reveal his full plan for the city. Purely in-character speech with no stage directions. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-10",
+      "accept": true,
+      "reason": "Hypothetical properly framed, grounded in documented evidence about Gravenhollow visions being outside Vizeran's control and his fear of the anchor failing. The inference about accelerating first contact is a plausible consequence, not asserted as confirmed. All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-06-11",
+      "accept": true,
+      "reason": "Hypothetical properly framed and grounded in the contingency plan evidence: Lanniver's rage directed at the party first, not his Order, in the context of Menzoberranzan's destruction. The claim about being convinced it wasn't their fault is a minor extrapolation but does not contradict the evidence. All requirements satisfied."
+    }
+  ]
+}

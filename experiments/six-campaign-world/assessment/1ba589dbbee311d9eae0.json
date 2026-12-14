@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0204",
+      "reason": "Identifies Plinki as a derro savant but fabricates a 'blue dragon egg' (source says red), omits the two-headed creature mutation and Demogorgon entirely. Adds unsupported claims about 'working class companions' trapped by darkness. Core content about the experiments is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0407",
+      "reason": "Correctly identifies Plinki as a derro savant, the mutation into a two-headed creature, and Demogorgon as the intended recipient. Covers all three requirements accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0472",
+      "reason": "Identifies Plinki as a derro savant but omits the two-headed creature mutation and Demogorgon. Adds fabricated detail about 'turning the dormant magical creature back into a living being' and 'drawing a parallel to the party's mission' which are not in the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0539",
+      "reason": "Identifies Plinki as a derro savant and mentions the red dragon egg, but omits the two-headed creature mutation and Demogorgon. Adds vague unsupported detail about 'experimental researcher.' Core requirements about the mutation and Demogorgon are missing.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0748",
+      "reason": "Identifies Plinki as a derro savant but fabricates motivations ('prove herself and control the abyssal realm') not in the source. Omits the two-headed creature mutation and Demogorgon entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0775",
+      "reason": "Correctly identifies Plinki as a derro savant, the mutation into a two-headed creature, and Demogorgon as the intended recipient. Covers all three requirements accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0793",
+      "reason": "Correctly identifies Plinki as a derro savant, the mutation into a two-headed creature, and Demogorgon as the intended recipient. Covers all three requirements accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0816",
+      "reason": "Identifies Plinki as a derro savant and the two-headed creature mutation, but fabricates 'for centuries' and 'hybridization weapon' as the larger scheme. Omits Demogorgon as the intended recipient. The fabricated details are material additions not supported by the source.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

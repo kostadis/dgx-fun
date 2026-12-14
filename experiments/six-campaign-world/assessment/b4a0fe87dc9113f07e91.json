@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0103",
+      "reason": "Correctly states Father Lucian's lifelong experience and his claim to know the sounds and signs of vampires. Does not mention the bat swarm incident at St. Andral's Church, but the core answer is accurate.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0143",
+      "reason": "Correctly states Father Lucian's lifelong experience and his claim to know the sounds and signs of vampires. Does not mention the bat swarm incident, but core answer is accurate.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0237",
+      "reason": "Fabricates details: 'the sound he heard was different from the church's usual hum' and 'his own knowledge of vampires was limited to what the Dark Power had told him' are not in the source. The source says he knows the sound and signs from lifelong experience, not from the Dark Power.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0354",
+      "reason": "Vague and partially correct. States he 'claims he knows their existence' but does not reference his lifelong experience or knowledge of sounds/signs. The 'part of the curse' framing is not in the source evidence.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0374",
+      "reason": "Fabricates that Strahd killed his father Donavich (Donavich is a separate NPC, not his father). Fabricates a quote 'I know there are vampires, and that there are enough of them to worry about' not in the source. Misses the actual quote about lifelong experience and knowing sounds/signs.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0608",
+      "reason": "Fabricates that Father Lucian believes 'the church itself is a trap.' This is not in the source. The source says he identified vampires based on sounds and signs from lifelong experience.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0689",
+      "reason": "Accurately reproduces the key details: Father Lucian turning pale, screaming about vampires, his quote about lifelong experience and knowing sounds/signs, and Merrin being unconvinced. Does not explicitly mention the bat swarm but captures the church incident context well.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0812",
+      "reason": "Correctly states he knew the sound and signs of vampires and was certain of a vampire attack. Does not mention the bat swarm incident explicitly but captures the core reasoning. 'Near his home' is a minor unsupported embellishment but not materially wrong since the church is in his community.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

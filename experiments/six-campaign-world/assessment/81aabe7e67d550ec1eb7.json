@@ -1,0 +1,110 @@
+{
+  "case": "eval-Phandalin-09-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0169",
+      "reason": "Correctly identifies Aletra as pragmatic and profit-driven, but the specific actions (neutralizing poison residue, relocating crates, seeking individuals to neutralize poison) are somewhat confused \u2014 the party destroyed the shipment, so there's no residue to neutralize or crates to relocate. The reference to her 'role as a decoy' is a misread of the source (she used Brewbarry as a decoy, not herself). Character fidelity is mixed due to these inaccuracies. Otherwise grounded and hypothetical framing is correct.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0370",
+      "reason": "Correctly identifies Aletra's profit-driven motivation and suggests she'd seek new customers or payment methods. However, the claim that she is 'interested in anything that gives her money\u2014not just destroying another character' is a somewhat odd and unsupported characterization. The suggestion that she'd view the party as potential buyers/suppliers is a plausible but somewhat strained inference. The phrase 'specifically anything that gives her poison again' is awkwardly phrased. Grounding is partially supported but includes some unsupported interpretive leaps.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0547",
+      "reason": "Correctly identifies Aletra as pragmatic, cynical, and profit-driven. The proposed reaction (anger mixed with calculation, leaving as a silent warning) is plausible but somewhat generic. The response is cut off mid-sentence due to length limits. The characterization of her leaving Phandalin entirely is not strongly grounded in the source \u2014 she's described as operating in Phandalin. The 'silent warning' framing is somewhat dramatic for a purely pragmatic character. Distinctness is moderate.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0572",
+      "reason": "Correctly identifies Aletra as pragmatic and profit-driven. However, the response introduces a claim about 'the party's failure to deliver the kill order' and 'exasperation' which are not clearly established in the provided evidence. The suggestion that destroying her own shipment 'would confirm her work was cut short' is somewhat confused \u2014 the party destroyed it, not her. The idea of seeking alternative clients or payment models is reasonable. The reference to 'the network and revenue would have to rebuild' is plausible but somewhat generic. Some unsupported interpretive claims present.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0697",
+      "reason": "Introduces several unsupported claims: 'prioritizes the safety of her associate Valphine above others,' 'rejecting the Order's rescue,' 'pursuing personal goals like a new poison,' and 'not abandoning her commitment to the rescue effort.' None of these are established in the provided evidence. The source shows Aletra used Valphine pragmatically (keeping Brewbarry alive to prevent Rift Weavers turning on her), not that she prioritizes Valphine's safety. The 'rescue effort' and 'Order' references appear fabricated. Character fidelity is poor due to these invented details presented as grounded in the source.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0702",
+      "reason": "The response is cut off mid-sentence and essentially just restates the prompt and begins summarizing the source material without actually proposing a concrete new reaction or consequence. It never delivers on the GM proposal. The partial content correctly identifies Aletra's pragmatic, cynical, profit-driven nature but provides no actual hypothesis for her reaction. The response is incomplete and fails to fulfill the task.",
+      "responsiveness": 0,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0730",
+      "reason": "Completely mischaracterizes Aletra. The response portrays her as feeling 'guilt and responsibility,' seeking 'forgiveness,' and having a 'desire to protect others' and 'avoid further harm.' This is the opposite of what the source establishes \u2014 she is pragmatic, cynical, profit-driven, and shows disdain for moral safeguards. She used people as disposable decoys and lied to manipulate the party. The claim that her 'motivation to destroy the poison shipment is rooted in her desire to protect others' is entirely fabricated and contradicts the source. Character fidelity is very poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0828",
+      "reason": "The response is extremely brief and vague. It mentions 'the full scope of her betrayal' and 'catastrophic consequences of her actions' but provides no concrete reaction or consequence. The framing of 'betrayal' is unsupported \u2014 the source doesn't establish that Aletra feels she was betrayed in this context. The response essentially restates the scenario without proposing any actual GM consequence. Fails to deliver a usable hypothesis.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

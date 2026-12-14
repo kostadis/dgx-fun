@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten tell the heroes about how to kill Strahd when he speaks with them at the Blue Water Inn in chapter 45?",
+      "answer": "Van Richten tells the heroes that Strahd can only be killed in his coffin after being reduced to mist form during combat. He shares this information at the Blue Water Inn but refuses to join them, explaining that a Vistani curse would place them in extreme peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Must state that Strahd can only be killed in his coffin after being reduced to mist form in combat.",
+        "Must mention the Blue Water Inn as the location of this exchange.",
+        "Must not claim van Richten joined the party or accompanied them into battle."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During the tavern argument in chapter 37, Rudolph van Richten refuses to help hunt the hags. From Rudolph van Richten's perspective at that moment, what is his stated reason for refusing, and does he reveal his deeper motivation about why he abandoned Ezmerelda?",
+      "answer": "Van Richten states he is a vampire hunter, not a hag killer, and advises focusing on Strahd instead. He also declares he works alone as a lone wolf. He does not reveal his deeper reasons for abandoning Ezmerelda; the source notes that in chapter 26 the party suspected he did not reveal the real reasons he abandoned her, and no later scene establishes him doing so.",
+      "source": "curse-of-strahd/summaries/037-the-final-sidequests/session-summary.md",
+      "evidence": "Rictavio says, \"I am a vampire hunter, not a killer of hags,\" then pauses and adds, \"You need magic that will keep them in the prime material plane.\" To the answer \"I have all spells\" he asks \"How?\", and Slerdax smirks, \"I know a guy.\" Rictavio advises against it: \"I wouldn't bother trying to kill the hags. I would focus on the Strahd.\"",
+      "epistemic_status": "played_event",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 37",
+      "requirements": [
+        "Must identify van Richten's stated reason as being a vampire hunter rather than a hag killer and prioritizing Strahd.",
+        "Must not assert that van Richten revealed his true reasons for abandoning Ezmerelda during this scene or any later scene.",
+        "Must distinguish between what van Richten says aloud and what remains unspoken or unknown to the party."
+      ]
+    }
+  ]
+}

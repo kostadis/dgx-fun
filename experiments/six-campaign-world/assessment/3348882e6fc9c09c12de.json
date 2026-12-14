@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-00-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0184",
+      "reason": "Correctly identifies both coupled systems (demonic contagion in the Underdark, clerical-political tyranny in Menzoberranzan) and the conclusion that a coordinated collapse breaking both is needed. However, 'symptoms of a larger, failing institution' is a fabricated framing not in the source, and 'only creates new problems' is a weaker paraphrase of 'the cycle returns.' Core is right but the invented detail is material.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0192",
+      "reason": "Completely wrong. Claims the two systems are 'inherently antagonistic and incompatible' (source says they are coupled), and describes the valid operation as 'a specific religious or spiritual act' (source says coordinated collapse breaking both systems). No requirement is met.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0307",
+      "reason": "Partially correct: identifies that the two systems are connected and that an operation must break both. However, 'preserves the regime and contains the contagion' mischaracterizes Vizeran's view (he wants to topple the regime, not preserve it), and 'connected by a common operator' is fabricated. The conclusion is muddled and partially contradicts the source.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0323",
+      "reason": "Correctly states the conclusion (coordinated collapse breaking both systems at once) and that the systems are coupled. However, it does not identify the two specific systems (demonic contagion in the Underdark, clerical-political tyranny in Menzoberranzan) nor explain why fixing only one causes the cycle to return. Missing key requirements.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0390",
+      "reason": "Completely wrong. Claims Vizeran believes only operations targeting demonic contagion matter and that clerical-political tyranny is irrelevant. The source says both systems are coupled and both must be broken simultaneously. No requirement is met.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0767",
+      "reason": "Correctly identifies both coupled systems, explains that addressing only one invites recurrence, and states the conclusion that only a coordinated collapse breaking both systems at once matters. All three requirements are met accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0832",
+      "reason": "Completely wrong. Describes demonic contagion as a 'conspiracy' and 'necessary force,' and the valid operation as merely 'controlled.' None of the three requirements are met: no identification of the two coupled systems, no explanation of cycle recurrence, no mention of coordinated collapse.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0885",
+      "reason": "Correctly identifies both coupled systems (demonic contagion in the Underdark, clerical-political tyranny in Menzoberranzan), explains both failure modes (suppressing demons but regime survives \u2192 cycle returns; regime falls but demonic ecology persists \u2192 cycle returns), and states the conclusion about coordinated collapse. All requirements met.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0002",
+      "reason": "Correctly attributes the Tatyana statement to Alenka and notes the heroes made the connection, but reverses the direction of reincarnation (says 'Tatyana may be the re-incarnated Ireena' instead of Ireena being the reincarnation of Tatyana). Core structure is right but the key inference is inverted.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0027",
+      "reason": "Falsely claims Alenka said Ireena is Strahd's true love. The evidence clearly shows Alenka named Tatyana, not Ireena. The heroes made the connection themselves. This directly contradicts the source.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0065",
+      "reason": "Incorrectly states Alenka described Strahd's true love as 'a Barovian peasant girl named Ireena.' The source says Alenka named Tatyana, not Ireena. The heroes then made the connection. The answer conflates the two names, attributing the wrong one to Alenka's statement.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0271",
+      "reason": "Falsely claims Alenka said Ireena is Strahd's true love. The source shows Alenka named Tatyana. Additionally, the response is incoherent, rambling, and presents speculation as fact without grounding in the actual session events.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0312",
+      "reason": "Fabricates multiple details: claims Alenka said Ireena is Strahd's true love (she said Tatyana), invents dialogue about Vistani cultural significance of vines, claims Strahd had a crush on Ireena for years, and fabricates party reactions. None of this is supported by the evidence.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0674",
+      "reason": "Falsely claims Alenka disclosed Ireena is Strahd's true love (she named Tatyana). Also fabricates details about wolf pack loyalty and Strahd admitting pride was his excuse, which are not in the evidence. The connection to Strahd's rage is vaguely correct but the core attribution is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0814",
+      "reason": "Initially falsely claims Alenka said Ireena is Strahd's true love, then contradicts itself by quoting the correct Tatyana line. The response is internally inconsistent and confusing. It does eventually reference the correct quote about Tatyana but frames it as something the party 'agreed after hearing the full story' rather than what Alenka actually said. The core attribution is muddled and partially wrong.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0833",
+      "reason": "Falsely claims Alenka told the party Ireena was 'the love of Strahd's life.' The source clearly shows Alenka named Tatyana, not Ireena. This directly contradicts the evidence.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

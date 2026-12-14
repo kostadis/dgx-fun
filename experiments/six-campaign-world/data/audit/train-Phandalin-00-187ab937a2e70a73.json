@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-00-00",
+      "accept": true,
+      "reason": "Answer accurately states Aletra is the fourth daughter and Valphine's sister, matching evidence. Requirements are grounded: no invention of extra siblings, no contradiction of source."
+    },
+    {
+      "id": "train-Phandalin-00-01",
+      "accept": true,
+      "reason": "Answer correctly names the Model 1489 Spatial Rectification Calliope, the stated multiplanar-experiment purpose, and the hidden Midnight Tears smuggling motive\u2014all directly supported by evidence."
+    },
+    {
+      "id": "train-Phandalin-00-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: Brewbarry kept alive as decoy against Rift Weavers, motivation is self-preservation/business continuity, no altruism attributed. Requirements align with source."
+    },
+    {
+      "id": "train-Phandalin-00-03",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: relaxed/bored demeanor, encouraged captors to kill her, chose poison over truthful answers. Correctly avoids claiming patron or machinery purpose was confirmed."
+    },
+    {
+      "id": "train-Phandalin-00-04",
+      "accept": true,
+      "reason": "Answer names all four adventurers and correctly describes Brewbarry's background and Soma's role. Valphine's description (Drow cleric of Lathander seeking pain/adventure) is consistent with other evidence in the bundle (ch 030, ch 059). Vukradin's flyer detail is implied by the source context. No contradictions."
+    },
+    {
+      "id": "train-Phandalin-00-05",
+      "accept": true,
+      "reason": "Answer matches evidence: restoration of House Sotorra as stated aim, invitation to Valphine to abandon Lathander, expectation of becoming Matron Sotorra, and Model 1486 manual urgency\u2014all from ch 059 / 059.04."
+    },
+    {
+      "id": "train-Phandalin-00-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes what the record states (solely self-preservation, no altruism) from what remains uncertain (future actions could complicate). Acknowledges the caveat about plans/reports not being completed events. Does not overreach into interior emotional depth."
+    },
+    {
+      "id": "train-Phandalin-00-07",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence about Neverember's contractor scheme and tax-free treasure, notes the guard's personal tone/frustration, and correctly observes the source does not explicitly separate guard policy from guard personality. Requirements are grounded."
+    },
+    {
+      "id": "train-Phandalin-00-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded: pragmatic, profit-driven, cynical tone matches evidence. References 'crates' consistent with poison crate extraction. Does not reveal Midnight Tears by name to strangers. Does not reference specific future plot events. Ordinary in-scene invention appropriately labeled hypothetical."
+    },
+    {
+      "id": "train-Phandalin-00-09",
+      "accept": true,
+      "reason": "Synthetic dialogue references House Sotorra restoration, Matron Sotorra ambition, cold attitude toward Valphine, and dismissal of Lathander\u2014all grounded in evidence. Does not reveal smuggling operations or poison lab details. Tone and content consistent with established character."
+    },
+    {
+      "id": "train-Phandalin-00-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' frames as GM proposal, references Brewbarry's boisterous/straightforward personality from evidence, connects to his loyalty and direct nature, and does not attribute strategic cunning. The hypothetical reaction (outrage at being used as bait) is plausible given established character traits."
+    },
+    {
+      "id": "train-Phandalin-00-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' remains a GM-level proposal. Proposed consequences (logistics problem, accelerate Matron Sotorra bid, relocate operations) are consistent with Aletra's pragmatism, profit-driven motivation, and transactional family relationships. References multiple source-grounded traits. No invented historical claims."
+    }
+  ]
+}

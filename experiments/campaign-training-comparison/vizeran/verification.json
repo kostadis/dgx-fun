@@ -1,0 +1,11 @@
+{
+  "outputs": 72,
+  "errors": 0,
+  "capped": {
+    "baseline": 0,
+    "cpt": 3,
+    "sft": 0,
+    "cpt-sft": 0
+  },
+  "input_hashes_verified": true
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what practical abilities does Milo Goodbarrel possess according to his character record, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is that of an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "milo-goodbarrel",
+      "timeline": "chapters 35\u201372",
+      "requirements": [
+        "Answer must list at least three of Milo Goodbarrel's four practical abilities (magical invention, restorative medicine, Draconic, impersonation).",
+        "Answer must identify 'auditor' as the recurring cover identity.",
+        "Answer must not attribute abilities or identities to other characters."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of todq, what was the conflict between Grim and Igan Sokol regarding the Jade Idol beneath Sokol Keep, and how did it end?",
+      "answer": "Igan Sokol detected that the Jade Idol was magical and evil and wanted to let it go, but Grim wanted to take it. Grim killed Igan over the dispute. After his confession, Grim was taken back as a prisoner.",
+      "source": "todq/summaries/001-secrets-of-sokol-keep-21-feb-2021/session-summary.md",
+      "evidence": "Grim admits killing Igan over the Jade Idol. Igan had detected that the Jade Idol on the altar was \"magical and evil\"; Grim wanted to take it and Igan wanted to let it go. Grim killed Igan, the skeletons and ghouls attacked, the guards lost a man and hid in the adjoining room.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 (Secrets of Sokol Keep)",
+      "requirements": [
+        "Answer must state that Igan wanted to leave the idol alone because it was magical and evil.",
+        "Answer must state that Grim wanted to take the idol.",
+        "Answer must identify that Grim killed Igan over this conflict."
+      ]
+    }
+  ]
+}

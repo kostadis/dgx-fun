@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-05-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: dwarf, sword-using rogue, First Faction. All three requirements are met by the answer and grounded in the source."
+    },
+    {
+      "id": "train-todq-05-01",
+      "accept": true,
+      "reason": "Answer accurately reproduces the self-proclaimed title and correctly conveys the source's caveat that the title alone does not establish four distinct dragon kills. All requirements satisfied."
+    },
+    {
+      "id": "train-todq-05-02",
+      "accept": true,
+      "reason": "Answer faithfully covers both the questioning of the First Faction's moral purpose and the specific acts of generosity/reassurance listed in the evidence. Requirements met."
+    },
+    {
+      "id": "train-todq-05-03",
+      "accept": true,
+      "reason": "Answer accurately describes the painting distraction, Whistler's search, and the discovery of the stone on Valeria Severin, all matching the evidence. Requirements satisfied."
+    },
+    {
+      "id": "train-todq-05-04",
+      "accept": true,
+      "reason": "Answer correctly describes Samardag's interpretation of reluctance, Malfire's intervention, and Samardag's late arrival, all grounded in the evidence. Requirements met."
+    },
+    {
+      "id": "train-todq-05-05",
+      "accept": true,
+      "reason": "Substantively identical to train-todq-05-01 with the same evidence. Answer includes the exact title and correctly states the source does not confirm four dragon kills. Requirements satisfied."
+    },
+    {
+      "id": "train-todq-05-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes what Stroud was told (Whistler's report about Valeria) from what he observed (Valeria's reaction), and appropriately hedges on whether Stroud heard the 'another thief' musing. All requirements met."
+    },
+    {
+      "id": "train-todq-05-07",
+      "accept": true,
+      "reason": "Answer correctly identifies the 'another thief' musing as potentially private and notes the source does not confirm Stroud heard it. Properly distinguishes shared information from internal reflection. Requirements satisfied."
+    },
+    {
+      "id": "train-todq-05-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in Stroud's established theft tendency and treasure motivation. Reference to Ortho is supported by the evidence ('descendant of Ortho'). First-person dialogue with no stage directions. No future events referenced."
+    },
+    {
+      "id": "train-todq-05-09",
+      "accept": true,
+      "reason": "Synthetic dialogue plausibly reflects Stroud's provocative personality commenting on the established fact that Samardag arrived after the fight. First-person dialogue, no stage directions, no invented historical claims. The tone is consistent with Stroud's character."
+    },
+    {
+      "id": "train-todq-05-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled, grounded in Stroud's established theft habits and limits on greed (generosity toward Jansy). Does not present the scenario as played. All requirements met."
+    },
+    {
+      "id": "train-todq-05-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded in Samardag's established tendency to interpret events through heroism/moral framing (reading reluctance as devotion). Does not assert actual knowledge of theft. All requirements satisfied."
+    }
+  ]
+}

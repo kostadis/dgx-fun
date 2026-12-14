@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What is Falcon the Hunter's claimed backstory regarding how he financed his hunting lodge in Neverwinter Wood?",
+      "answer": "Falcon the Hunter claims that his lodge was financed by a quarter-share of a slain dragon's hoard, presenting himself as a retired adventurer and high-level ranger who killed the dragon to claim it.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20-21",
+      "requirements": [
+        "Must mention the lodge was financed by a share of a dragon's hoard",
+        "Must reference Falcon's claimed identity as a retired adventurer or high-level ranger",
+        "Must not state Falcon actually slew the dragon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is the truth behind Falcon the Hunter's dragon-slaying legend, and which dragon was involved?",
+      "answer": "Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger.\" He did not slay the dragon Iymrith but instead scavenged a ring and coins from her hoard after hearing of her death.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 21-25",
+      "requirements": [
+        "Must name the dragon as Iymrith",
+        "Must state Falcon scavenged rather than slew the dragon",
+        "Must mention he obtained items such as a ring or coins from the hoard"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Falcon the Hunter's temperament and outlook change after the party failed to clear the Woodland Manse?",
+      "answer": "After his lodge was destroyed and his girlfriend killed following the party's failure at the Woodland Manse, Falcon adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 41",
+      "requirements": [
+        "Must mention the lodge was destroyed and his girlfriend killed",
+        "Must describe a nihilistic or despairing shift in outlook",
+        "Must reference the Woodland Manse as the triggering failure"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 14, what task did Adabra assign to the party regarding the Whispering Grove, and who accompanied them?",
+      "answer": "Adabra, the midwife, tasked the party with rooting out the source of a mysterious magical blight in the Whispering Grove. The group included Vukradin the bard, Valphine the drow musician, Soma the druid, and Brewbarry the barbarian.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Together with Soma the druid and the towering barbarian Brewbarry, the group set off on the one-hour hike from Phandalin toward the Whispering Grove, tasked by the midwife Adabra with rooting out the source of a mysterious magical blight that had taken hold of the forest.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must identify Adabra as the one who assigned the task",
+        "Must mention the task involves a magical blight in the Whispering Grove",
+        "Must name at least three party members who accompanied on the mission"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What unusual abilities did the stag in the Whispering Grove display when the party encountered it in Chapter 14?",
+      "answer": "The stag's fur shimmered and flickered, phasing in and out of reality. Its antlers twisted through shapes belonging to more dimensions than the world possessed, and it could teleport about fifteen feet at a time, leaving an afterimage for several seconds after each jump.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Its fur shimmered and flickered, phasing in and out of reality, and its great antlers twisted through shapes that seemed to belong to more dimensions than the world possessed. The creature teleported about fifteen feet at a time, leaving an afterimage behind for several seconds after each jump.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must mention the stag's ability to phase or teleport",
+        "Must describe something unusual about its antlers",
+        "Must reference the approximate teleportation distance of fifteen feet"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened when Soma inspected the thorny bramble thicket in the Whispering Grove during Chapter 14?",
+      "answer": "When Soma moved within ten feet to inspect the thicket more closely, it lashed out with thorny tendrils that pierced her flesh, inflicted necrotic harm, and flooded her veins with a creeping poison.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "As Soma moved within ten feet to inspect it more closely, the thicket lashed out with thorny tendrils, piercing her flesh, inflicting necrotic harm, and flooding her veins with a creeping poison.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must mention Soma was the one who inspected or approached the thicket",
+        "Must reference necrotic harm or piercing damage",
+        "Must mention poison or a creeping toxic effect"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: From Falcon the Hunter's perspective during Chapter 21, does he know that his dragon-slaying reputation is based on scavenging rather than actual combat?",
+      "answer": "Yes. The source establishes that Falcon himself admits to being \"a bit of a fake\" and \"a bit of a scavenger,\" acknowledging he scavenged from Iymrith's hoard after her death rather than slaying her. This is his own admission, not a secret hidden from him.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 21",
+      "requirements": [
+        "Must confirm Falcon knows the truth about his own fabrication",
+        "Must distinguish between what he tells guests versus what he admits privately",
+        "Must not treat the scavenging as unknown to Falcon"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: During Chapter 14, does Soma know the ultimate cause of the Whispering Grove's blight before the party arrives?",
+      "answer": "The source establishes that Soma sensed something was deeply off but could not initially identify any visible source. She knew something was wrong but did not have confirmed knowledge of the specific cause\u2014planar leakage or bleeding\u2014until examination deeper in the grove.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Soma, attuned to the natural world, felt that something was deeply off, though the forest wore its corruption like a mask, hiding it beneath a veneer of unsettling, too-vivid green. \"Guys, something is off,\" she warned, even though she could not initially identify any visible source.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must distinguish between Soma's vague sense of wrongness and specific knowledge of the cause",
+        "Must acknowledge she could not initially identify the source",
+        "Must not attribute full diagnostic knowledge to Soma before examination"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A wealthy traveler arrives at Falcon's Hunting Lodge in Neverwinter Wood and asks Falcon whether he truly slew a dragon himself. Respond as Falcon the Hunter.",
+      "answer": "Ah, Iymrith was a fearsome beast\u2014don't I know it. Let's just say I was there when it mattered most and walked away with more than my hide. A quarter-share of her hoard built this fine lodge, and I wouldn't trade that story for all the gold in the North.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in Falcon's voice, maintaining his boastful public persona",
+        "Must not have Falcon openly confess the truth to a stranger",
+        "Must reference the dragon or the hoard as part of his legend",
+        "Must not contain stage directions or third-person narration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Falcon the Hunter has just received new orc stewards at his lodge and wants them to understand proper conduct. Respond as Falcon in character.",
+      "answer": "Right, listen up\u2014I didn't build a place like this with savages who roll in the mud. You'll learn to dress properly, speak when spoken to, and keep those tusks clean. This lodge runs on standards, not chaos.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He displays a ruthless streak in combat, shooting down fleeing enemies despite protests [ch 046 / 046.06], and pivots quickly to a demanding, hierarchical mindset when given new subordinates, instructing his new orc stewards to learn to \"dress properly\" [ch 046 / 046.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Falcon's demanding, hierarchical attitude toward subordinates",
+        "Must be addressed to or about orc stewards or similar new hires",
+        "Must not contain stage directions or third-person narration",
+        "Must sound authoritative and slightly condescending"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, if the party returns to Phandalin after Falcon's lodge was destroyed and his girlfriend killed, how might Falcon react if they try to apologize before he speaks at the Druid Council?",
+      "answer": "Hypothetically, Falcon would likely refuse to hear them out initially. The source establishes that after losing his lodge and girlfriend, he adopted a nihilistic stance claiming \"intervention itself was the cause of his suffering\" and actively denounced the party at a Druid Council. An apology offered before that confrontation would probably be met with bitterness or dismissal, since his despair had not yet been broken by Valphine's counsel.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "chapter 41 context, hypothetical scenario",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the predicted reaction in Falcon's established nihilistic state",
+        "Must acknowledge that Valphine's counsel is what eventually shifts his outlook, not a direct apology from the party",
+        "Must not assert this hypothetical interaction as a played event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, if the dire wolf pack in Chapter 14's Whispering Grove had also been affected by planar leakage like the stag and thicket, what might that imply about the blight's spread?",
+      "answer": "Hypothetically, if the dire wolves with their ominous red eyes were also manifestations of planar leakage rather than merely corrupted beasts, it would suggest the blight extends beyond plant life to affect creatures directly. The source establishes planar leakage as a suspected cause for the thicket's behavior and describes the wolves as having supernatural qualities\u2014their howls seemed caught between realities\u2014supporting the inference that the corruption permeates multiple forms of life in the grove.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Their examination suggested planar leakage or bleeding rather than an ordinary plant disease. The eerie quiet that followed was broken by howls\u2014distant at first, then overlapping and out of sync with the world around them, as though the sound itself was caught between realities. A dire wolf and its pack emerged from the shadows, all bearing ominous red eyes.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "chapter 14 context, hypothetical scenario",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference planar leakage as the suspected cause from the source",
+        "Must connect the wolves' supernatural traits to the broader blight hypothesis",
+        "Must not assert as fact that the wolves are confirmed planar entities"
+      ]
+    }
+  ]
+}

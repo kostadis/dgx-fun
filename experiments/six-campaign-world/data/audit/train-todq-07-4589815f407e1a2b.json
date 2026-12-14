@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-07-01",
+      "accept": true,
+      "reason": "Answer accurately lists all five documented capabilities (psychic blades, telepathic communication, voice mimicry, forgery, aerial scouting) and mentions boots of flying, matching the evidence verbatim. Requirements are reasonable."
+    },
+    {
+      "id": "train-todq-07-02",
+      "accept": true,
+      "reason": "Answer faithfully reflects the evidence: lycanthropy redirected Whistler from evil, Milo serves as moral guide, he resents his conscience, and pilfering persists. All three requirements are grounded in the cited chapters."
+    },
+    {
+      "id": "train-todq-07-03",
+      "accept": true,
+      "reason": "Answer accurately covers both evidence segments: wealth/equipment/personal advantage as motivations, and transactional killing tied to victims' money. Requirements match the evidence."
+    },
+    {
+      "id": "train-todq-07-04",
+      "accept": true,
+      "reason": "Evidence explicitly states 'Whistler is a Kenku rogue.' Answer correctly identifies both race and class. Requirements are straightforward and grounded."
+    },
+    {
+      "id": "train-todq-07-05",
+      "accept": true,
+      "reason": "Evidence explicitly names First Faction, Zhentarim, and Ardragon as latest confirmed rank. Answer matches precisely."
+    },
+    {
+      "id": "train-todq-07-06",
+      "accept": true,
+      "reason": "Evidence shows planning.md contains only placeholder headers with no substantive content. Answer correctly acknowledges this and does not fabricate GM plans. Requirements are appropriate for a boundary question."
+    },
+    {
+      "id": "train-todq-07-07",
+      "accept": true,
+      "reason": "Answer correctly cites the record's statement about 'without his initial knowledge' and appropriately notes the record doesn't specify when Whistler discovered his condition. The prompt's mention of 'Delaan's friend' is not confirmed by evidence, but the answer wisely avoids endorsing or denying that detail and focuses on what the record does state. Requirements are well-calibrated."
+    },
+    {
+      "id": "train-todq-07-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in established traits: preference for reconnaissance over confrontation, cost-benefit assessment, and use of boots of flying. The utterance is plausible in-scene invention without inventing historical claims or unsupported secret knowledge. Requirements are reasonable."
+    },
+    {
+      "id": "train-todq-07-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects Whistler's established wealth/plunder motivation and his tendency to rationalize theft. The self-justifying tone ('just a little skim') is consistent with his documented habit of searching for permissible exceptions. No invented historical claims or unsupported secret knowledge. Requirements are appropriate."
+    },
+    {
+      "id": "train-todq-07-10",
+      "accept": true,
+      "reason": "Hypothetical scenario is properly labeled and grounded in established evidence about Whistler's post-lycanthropy tension between conscience and theft habits, and Milo's role as moral guide. Proposes plausible reactions without asserting definitive outcomes. Requirements are reasonable."
+    },
+    {
+      "id": "train-todq-07-11",
+      "accept": true,
+      "reason": "Hypothetical scenario is properly labeled and connects to established evidence: aerial scouting ability, boots of flying, Zhentarim affiliation, Ardragon rank, and preference for evasion/disguise over confrontation. Proposes a plausible complication without asserting definitive outcomes. Requirements are grounded."
+    }
+  ]
+}

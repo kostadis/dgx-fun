@@ -1,0 +1,9 @@
+loop 1 ask_subagent
+loop 2 campaign_search
+loop 3 campaign_search
+loop 4 campaign_search
+loop 5 finish
+memory_only 1 campaign_search
+memory_only 2 campaign_search
+memory_only 3 finish
+EXPERIMENT_COMPLETE

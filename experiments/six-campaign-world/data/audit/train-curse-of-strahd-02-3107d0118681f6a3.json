@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-curse-of-strahd-02-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: hunter of evil, seeking Strahd and revenge on the Vistani, owns the Sunsword, sets a price. All three requirements are met without invention."
+    },
+    {
+      "id": "train-curse-of-strahd-02-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: coffin kill after mist form, refusal to join, Vistani curse danger. All requirements satisfied and grounded in the source."
+    },
+    {
+      "id": "train-curse-of-strahd-02-02",
+      "accept": true,
+      "reason": "Answer correctly identifies the son as the motivation for revenge and references the Baron as target, matching the evidence quote 'The Baron will have his revenge for my son!' All requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-02-03",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: awkward greeting to Ezmerelda, draconic text translation, lone-wolf refusal, Blue Water Inn setting. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-02-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: refuses to hunt hags, advises focusing on Strahd, ends pinned by his own dagger. All requirements met without misrepresentation."
+    },
+    {
+      "id": "train-curse-of-strahd-02-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes GM identity knowledge from party awareness, references the identity ruling, and does not assert the party recognized Rictavio. All requirements satisfied."
+    },
+    {
+      "id": "train-curse-of-strahd-02-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes GM identity knowledge from in-game character knowledge and explicitly acknowledges the source provides no evidence about van Richten's own awareness of the alias. Both requirements met."
+    },
+    {
+      "id": "train-curse-of-strahd-02-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue grounded in chapter 45 evidence: references the Vistani curse as reason for refusal, stays first-person, reveals no future secrets. The 'price on your friendship' line is a reasonable in-scene invention, not a factual claim."
+    },
+    {
+      "id": "train-curse-of-strahd-02-09",
+      "accept": true,
+      "reason": "Plausible in-character dialogue consistent with chapter 37 evidence: refuses to help against hags, redirects focus to Strahd. 'The Baron who took everything from me' is a reasonable in-scene elaboration of his established revenge motivation, not an invented historical claim."
+    },
+    {
+      "id": "train-curse-of-strahd-02-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in van Richten's established lone-wolf personality and selective disclosure pattern. The reference to chapter 11 (Danika and Urwin pushing him) is not in the provided evidence excerpt but is a minor contextual detail within a hypothetical scenario; the core reasoning is grounded in the stated personality traits. Does not assert the outcome as canonical."
+    },
+    {
+      "id": "train-curse-of-strahd-02-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in van Richten's lone-wolf insistence and the Vistani curse explanation from the evidence. The reference to chapter 26 party suspicion is not in the provided evidence but is a minor contextual detail; the core speculation about deepening the rift is logically derived from the established facts. Does not assert the confrontation as canonical."
+    }
+  ]
+}

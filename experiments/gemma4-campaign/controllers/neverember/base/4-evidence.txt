@@ -1,0 +1,73 @@
+SOURCE notes/arc_cleanup/campaign_spine.md
+# Campaign Spine
+*Draft for review — working toward a cleaned-up campaign arc.md*
+
+## Overview
+
+The campaign runs levels 1–20 across four published modules with a custom epic tier. Level bands are approximate — transitions between modules are soft, not hard stops.
+
+| Levels | Module | Mechanical Reference | One-Line Purpose |
+|--------|--------|---------------------|-----------------|
+| 1–6 | *Dragon of Icespire Peak* | `docs/tracking.txt` | Party defeats Cryovain and the Carver, clears the local orc threat, and gets first hints of three larger forces: the Talosian cult, the Kraken Society, and KP's planar misadventures |
+| 7–9 | *Storm Lord's Wrath* | `docs/tracking-storm-lords-wrath.txt` | Party arrives in Leilon; Talos and Myrkul cults are fighting over the region; Kraken Society steps up; Ruinstone first mentioned |
+| 9–11 | *Sleeping Dragon's Wake* | `docs/tracking-sleeping-dragons-wake.txt` | Both cults escalate; Claugiyliamatar drawn in; Ularan's ritual, with Glazhael's help, reaches for Ebondeath; Iymrith tweaks it from Avernus and possesses her instead (unrevealed) [GM 2026-12-06] |
+| 11–13 | *Divine Contention* | `docs/tracking-devine-contention.txt` | Leilon besieged; both cult climaxes; Ruinstone contested; the dragon in Claugiyliamatar's body is not who anyone thinks |
+| 13–14 | Threshold | — | Iymrith steps out of Claugiyliamatar and reveals herself; the regional squabble becomes an existential threat |
+| 14–20 | Epic Tier (custom) | `notes/epic_tier/` | The party must break Iymrith's gold anchor and follow her to Avernus for the permanent kill |
+
+---
+
+## Scope by Tier — what the party can act on
+
+*(GM ruling, 2026-08-24.)*
+
+**5e scopes by tier: levels 1–5 a village, 5–10 a region, 10–15 a kingdom.**
+
+| Tier | Scope | This campaign |
+|---|---|---|
+| 1–5 | A village | **Phandalin.** Cryovain, the Carver, the local orc threat. Delivered. |
+| 5–10 | **A region** | **The Leilon–Phandalin–Neverwinter hinterland.** ← *the party is here (level 7)* |
+| 10–15 | A kingdom | Neverwinter as an institution; the Commission; House Margaster as a house rather than a fixer. |
+
+**The operative consequence at level 7: Neverwinter-as-institution is one tier above them.** They can be famous in the city, dine with its Lord Protector, bank at its counting house and be courted by its factions — but they cannot *take on* the Commission, House Margaster, or the Crown as institutions, and the campaign should not offer that as an available win. The city is the setting; it is not yet the opponent.
+
+**What is winnable now is the region** — the High Road, Leilon's reconstruction, the Phandalin corridor between them. Which happens to be exactly what Lord Neverember needs (see `notes/neverwinter/the_commission.md` Ruling 13: Margaster holds the port, so the overland road is his only alternative, and the road is not safe).
+
+**This also explains, rather than excuses, several things already true at the table:**
+
+- The party holds **two identified forgeries and has spent neither.** That is a kingdom-tier weapon held at region tier. Their instinct to sit on it has been correct.
+- The Commission cannot be defeated, only *survived and understood.* Its stated win condition — getting one Factor out — is a **personal** victory, which is what a region-tier party can achieve against a kingdom-tier institution.
+- House Margaster is currently a **fixer with a writ**, not a house at war with them. Cullen Sharpe is the correct scale of Margaster antagonist for level 7.
+
+---
+
+## The Shape of the Campaign
+
+Levels 1–13 are a regional conflict. Multiple factions — two death cults, a Kraken Society, a cosmic agent, personal vendettas — are squabbling over the same geography and the same artifacts. The party is a major player but the threat feels local in scale.
+
+The threshold is levels 13–14. When Iymrith steps out of Claugiyliamatar's body and reveals herself, the frame changes. What looked like a regional power struggle was always downstream of something larger. The party's world doesn't end with a bang — it ends with a rewrite, unless they stop her.
+
+---
+
+## A Note on Player Choice
+
+The local campaign (levels 1–13) is a complete arc. The party defeats the Carver, survives the siege of Leilon, and resolves the divine contention. That's a win.
+
+The epic tier is an offer, not an obligation. When Iymrith reveals herself, the party learns the win is temporary — she has a gold anchor and she'll come back. Pursuing the permanent kill requires following her to Avernus. That's a different campaign in scale, and the players choose whether to take it.
+
+This matters because the players were promised a local campaign. Levels 1–13 deliver that promise. The epic tier is available for a table that wants it — but no one is obligated to keep going.
+
+---
+
+## What the Tracking Files Are
+
+Each module has a corresponding tracking file listing quests, encounters, NPC events, and major plot beats from the published source material. These are the mechanical ground truth for what happens in each module.
+
+The tracking files are **not modified by custom content**. Custom arcs and faction overlays are documented separately and describe only what changes from the module — not what the module already contains.
+
+| File | Module |
+|------|--------|
+| `docs/tracking.txt` | *Dragon of Icespire Peak* |
+| `docs/tracking-storm-lords-wrath.txt` | *Storm Lord's Wrath* |
+| `docs/tracking-sleeping-dragons-wake.txt` | *Sleeping Dragon's Wake* |
+| `docs/tracking-devine-contention.txt` | *Divine Contention* |

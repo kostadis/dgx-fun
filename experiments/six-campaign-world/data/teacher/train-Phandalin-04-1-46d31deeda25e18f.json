@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what reason does Tamsin give for having accepted Aletra's retainer as a courier, and how did she come to transport the curios including the familiar wolf pelt?",
+      "answer": "Tamsin explains that generous low-risk jobs and accurate predictions led her to accept Aletra's retainer. She transported the curios\u2014including the familiar wolf pelt\u2014rather than obtaining them herself, acting purely as a delivery courier for Aletra.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Described how generous low-risk jobs and accurate predictions led her to accept Aletra\u2019s retainer. She transported curios, including the familiar wolf pelt, rather than obtaining them herself [ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "State that generous low-risk jobs and accurate predictions motivated Tamsin to accept Aletra's retainer.",
+        "Note that Tamsin transported the curios as a courier rather than obtaining them herself.",
+        "Mention the familiar wolf pelt specifically as one of the items she carried."
+      ]
+    }
+  ]
+}

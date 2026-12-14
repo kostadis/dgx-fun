@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Based on what Harshnag himself has said or done in the campaign, does he actually hide useful items inside temples to test smaller adventurers? What can we confirm from his own actions versus other characters' claims?",
+      "answer": "The source records no instance of Harshnag hiding items in a temple. The claim that he does so comes from a control-room giant who said it while Harshnag was not present. That giant's account is a reported belief, not confirmed behavior. What Harshnag's own actions do establish is that he refused to shield the party from frost giants and treated the fight as a test, concluding afterward that they were heroes.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "The control-room giant claimed that Harshnag hides needed items in the temple to test little people. This is that giant's account; Harshnag was not present [ch 059 / entry; ch 059 / 059.07].",
+      "epistemic_status": "reported_belief",
+      "actor": "Harshnag",
+      "timeline": "Chapter 059 (control-room giant's claim); Chapters 041\u2013042 (Harshnag's own test behavior)",
+      "requirements": [
+        "Must distinguish the control-room giant's claim as a reported belief from Harshnag's own confirmed actions",
+        "Must note that Harshnag was not present when the hiding-items claim was made, or that it is attributed to another character",
+        "Must not assert that Harshnag actually hides items in temples as established fact"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From what Harshnag has directly told the party during their travels, what is his stated view on his own age and living situation? Can we treat those statements as reliable narration of his condition?",
+      "answer": "Harshnag told the party he has no fixed home, saying his roof is the stars, walls are the trees, and bed is the ground. He also denies being old by giant reckoning. However, the source record separately states that he was indeed old. His self-statements about age should be treated as his own characterization rather than authoritative narration; the campaign record contradicts his denial.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He denies being old by giant reckoning [ch 045 / 045.06], but chapter 045 states that he was old [ch 045 / entry; ch 045 / 045.07].",
+      "epistemic_status": "established_fact",
+      "actor": "Harshnag",
+      "timeline": "Chapter 045",
+      "requirements": [
+        "Must identify that Harshnag's own statements about his age and homelessness are character claims, not narrator assertions",
+        "Must reference the source record's separate statement that he was old, contradicting or complicating his denial",
+        "Must not treat Harshnag's self-description as fully reliable narration of his condition"
+      ]
+    }
+  ]
+}

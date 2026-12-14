@@ -1,0 +1,4 @@
+/home/kostadis/src/Mempalace/mempalace/palace/collection.py:320: EmbedderIdentityUnknownWarning: palace collection 'mempalace_drawers' has no recorded embedder identity; assuming the current model 'qwen3-embedding:0.6b'. Run `mempalace palace set-embedder --model <name>` to record it.
+  _enforce_embedder_identity(collection, palace_path, collection_name, create=create)
+/home/kostadis/src/Mempalace/mempalace/palace/collection.py:320: EmbedderIdentityUnknownWarning: palace collection 'mempalace_closets' has no recorded embedder identity; assuming the current model 'qwen3-embedding:0.6b'. Run `mempalace palace set-embedder --model <name>` to record it.
+  _enforce_embedder_identity(collection, palace_path, collection_name, create=create)

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262be-1faa-7a61-945d-556c7af62ac0"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"read\",\"query\":\"\",\"source\":\"history_of_neverwinter.md\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":29720,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":30,"reasoning_output_tokens":0}}

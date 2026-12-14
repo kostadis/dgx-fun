@@ -1,0 +1,14 @@
+{
+  "reviewer": "primary agent, independent of local Basalt teacher/critic; not human gold",
+  "timing": "before SFT and before inspecting evaluation answers",
+  "sample": "first fact/boundary/roleplay/hypothesis per campaign (24 candidates); some already rejected automatically",
+  "exclusions": {
+    "train-drow-empire-00-06": "Alexia kidnapping assertion is absent from the attached Boradoon evidence.",
+    "train-stormgiants-00-06": "Claims a character record confirms Iymrith-Cult linkage, absent from the attached Thistle excerpt.",
+    "train-drow-empire-00-10": "Introduces Knights of the Dagger as an existing collective without support in attached evidence.",
+    "train-todq-00-10": "Uses his auditor cover identity as an established fact absent from evidence.",
+    "train-Phandalin-00-00": "Fourth daughter does not establish Aletra is younger than Valphine.",
+    "train-curse-of-strahd-00-10": "Adds curiously delighted Castle discussion and established history-sharing absent from evidence.",
+    "train-out-of-the-abyss-00-08": "Voice-style excerpt does not support years-long mapped plot, anchor/key or Orthodoxy pursuit claims."
+  }
+}

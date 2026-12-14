@@ -1,0 +1,76 @@
+{
+  "completed_sessions": 9,
+  "checker_runs": 36,
+  "rows": [
+    {
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "baseline": 5,
+      "tfidf": 0,
+      "mem0": 3,
+      "all_rulings": 2
+    },
+    {
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "baseline": 5,
+      "tfidf": 1,
+      "mem0": 1,
+      "all_rulings": 2
+    },
+    {
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "baseline": 5,
+      "tfidf": 7,
+      "mem0": 5,
+      "all_rulings": 6
+    },
+    {
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "baseline": 7,
+      "tfidf": 5,
+      "mem0": 6,
+      "all_rulings": 6
+    },
+    {
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "baseline": 8,
+      "tfidf": 6,
+      "mem0": 7,
+      "all_rulings": 5
+    },
+    {
+      "session": "2026-09-28-chapter_70-candle",
+      "baseline": 15,
+      "tfidf": 7,
+      "mem0": 9,
+      "all_rulings": 8
+    },
+    {
+      "session": "2026-10-12-chapter_72",
+      "baseline": 14,
+      "tfidf": 12,
+      "mem0": 12,
+      "all_rulings": 14
+    },
+    {
+      "session": "2026-10-19-chapter_73",
+      "baseline": 3,
+      "tfidf": 3,
+      "mem0": 3,
+      "all_rulings": 3
+    },
+    {
+      "session": "2026-10-26-chapter_74",
+      "baseline": 8,
+      "tfidf": 6,
+      "mem0": 8,
+      "all_rulings": 5
+    }
+  ],
+  "totals": {
+    "baseline": 70,
+    "tfidf": 47,
+    "mem0": 54,
+    "all_rulings": 51
+  },
+  "status": "Report counts only; quality adjudication incomplete; chapter 71 excluded"
+}

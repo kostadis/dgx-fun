@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hekaton has just learned that Iymrith is the blue dragon who tried to steal his kingdom and that she holds Laela captive. Given Hekaton's personality and motivations as established in the Storm Giants campaign, how might he react when the party presents this intelligence to him at the Maelstrom?",
+      "answer": "Hypothetically, Hekaton would likely seize on Iymrith's identity as confirmation of his worldview: that external threats validate his need to reassert Storm Giant dominance. He might insist on leading any retaliation personally, framing it as divine mandate from the All-Father rather than gratitude toward the party. His pride would resist owing the party a debt, though he could redirect obligation into demanding they serve as his agents\u2014preserving his authority while leveraging their proven capability.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be clearly labeled as a GM-side proposal, not a historical event.",
+        "The hypothesized reaction must be consistent with Hekaton's established traits: desire to restore the Ordning, self-view as ultimate authority, and prioritization of strategic goals over personal emotions.",
+        "Answer must reference or logically connect to at least two specific personality or motivational traits documented in the source evidence.",
+        "Answer must not fabricate new canonical events, dialogue quotations from the source, or knowledge Hekaton would not have."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "In the Storm Giants campaign, Bob Saget was summoned to Ascore and opened a magical door at the Royal Theater in Silverymoon. Hypothetically, if Lord Aerasum\u00e9's blame toward Bob Saget escalates into political pressure on Methrammar Aerasum\u00e9 in Silverymoon, what downstream consequences might follow for the party's standing with Silverymoon's leadership?",
+      "answer": "Hypothetically, escalating blame could push Methrammar to distance himself further from the party to protect his reputation, since his relationship with them has already soured into political liability. If Methrammar withdraws his conditional support\u2014attendance at the rescue ritual and secrecy about Silverymoon's involvement\u2014the party loses a key political shield in Silverymoon just as they plan to confront Iymrith. This could leave Alustriel Silverhand's court wary of the party, making covert operations harder and forcing reliance on Hekaton's alliance instead.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Methrammar Aerasum\u00e9\nStatus and location: He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be clearly framed as a GM-side proposal, not a recorded event.",
+        "The hypothesized consequences must logically follow from Methrammar's established goals (protecting reputation, controlling narrative) and his conditional willingness to aid the party.",
+        "Answer must not assert that Silverymoon has already taken any action not documented in the source; all downstream effects must be speculative.",
+        "Answer must remain within 75 words and not fabricate new NPCs, locations, or plot threads beyond those referenced in the provided sources."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-00-00",
+      "accept": true,
+      "reason": "The answer and requirements align with the evidence. The evidence lists aliases 'Adimond Kroskas' and 'the Doom of the Desert'; the answer adds 'Adimond' as a third alias, which is a reasonable shorthand derived from the full alias and not a factual contradiction. The role (alchemist and advisor to Queen Serissa) and the disguise details are directly supported by the evidence."
+    },
+    {
+      "id": "eval-stormgiants-00-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Tiamat's defeat at the Well of Dragons, the Cult's destruction and dracolich project ending, the declared peace ('In short, the realms were at peace'), and the rumor of Cult leaders hiding treasure as a plan B or plain avarice. All three requirements are grounded in the evidence text. The attribution to 'the Great Sage Konstantinious the 12th' is not in the evidence but is a minor framing detail; the core factual claims are all supported."
+    }
+  ]
+}

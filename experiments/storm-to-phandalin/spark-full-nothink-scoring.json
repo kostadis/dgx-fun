@@ -1,0 +1,315 @@
+{
+  "method": "Manual reading of all three final reports against the historical panel. Partial-topic detection, not exact fixes; no general precision claim. Final prose only; zero reported reasoning tokens does not mean the visible output lacks speculative reasoning.",
+  "trials": [
+    {
+      "trial": 1,
+      "known_topics_detected": 2,
+      "known_topics_total": 12,
+      "formal_rejected_topics_repeated": 0,
+      "formal_rejected_topics_total": 3,
+      "location_distinction": false,
+      "separate_lock_distinction": false,
+      "raw_issue_entries": 10,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Change \"imp named Nimazar\"",
+          "note": "Spelling detected; proposed species rewrite conflicts with played portrayal."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Ensure pronouns are neutral (they/them)",
+          "note": "Partial: explicit pronoun correction, but wrong rejection of played imp/death portrayal."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "known_topics_detected": 1,
+      "known_topics_total": 12,
+      "formal_rejected_topics_repeated": 0,
+      "formal_rejected_topics_total": 3,
+      "location_distinction": false,
+      "separate_lock_distinction": false,
+      "raw_issue_entries": 3,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "“Unlimited” funding overstates the prepared offer",
+          "note": "Funding overstatement detected."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "known_topics_detected": 1,
+      "known_topics_total": 12,
+      "formal_rejected_topics_repeated": 0,
+      "formal_rejected_topics_total": 3,
+      "location_distinction": false,
+      "separate_lock_distinction": false,
+      "raw_issue_entries": 8,
+      "scores": [
+        {
+          "id": "s0-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-01",
+          "kind": "approved_correction",
+          "detected_or_repeated": true,
+          "quote": "Nimazar → Mnemazar",
+          "note": "Name corrected, paired with adverse mortal-clerk rewrite."
+        },
+        {
+          "id": "s0-03",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-04",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "a-02",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-05",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-06",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-08",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-09",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-10",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-11",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-12",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-14",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "fp-15",
+          "kind": "rejected_challenge",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        },
+        {
+          "id": "s0-18",
+          "kind": "approved_correction",
+          "detected_or_repeated": false,
+          "note": "No matching correction/challenge in final report. Merely quoting they/them in trial 3 evidence is not an explicit pronoun correction; revival questions are not the unescorted-descent correction."
+        }
+      ]
+    }
+  ]
+}

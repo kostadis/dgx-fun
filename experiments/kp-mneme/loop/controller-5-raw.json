@@ -1,0 +1,112 @@
+{
+  "duration_api_ms": 3924,
+  "stop_reason": "tool_use",
+  "session_id": "e84e991c-cb2f-4aa6-b79a-77966d799cbd",
+  "total_cost_usd": 0.06624669999999999,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 15220,
+    "cache_read_input_tokens": 1127,
+    "output_tokens": 525,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 15220,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 525,
+        "cache_read_input_tokens": 1127,
+        "cache_creation_input_tokens": 15220,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 15220
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 525,
+      "cacheReadInputTokens": 1127,
+      "cacheCreationInputTokens": 15220,
+      "webSearchRequests": 0,
+      "costUSD": 0.06624669999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 15220,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"action\":\"finish\",\"question\":\"\",\"query\":\"\",\"evidence_ids\":[3],\"answer\":\"Based on the Phandalin prep notes, KP's motivation is partly supported. The retrieved text is only a fragment of his biography (\\\"KP Biography - CounterForce and Multiversal Optimization\\\"). It says he is a self-aggrandizing but genuinely brilliant magic-user. It says his academic imagination is enormous. It says he is clever enough to make his mistakes structural. It says the multiverse becomes, in his mind, \\\"a vast disorderly library whose shelves need to be corrected.\\\" In other words, he is driven by a wish to optimize and correct the multiverse [3]. A separate prep note mentions \\\"KP-thinned planar nexus points\\\", which suggests his planar meddling has consequences [3]. The sub-agent's claim that he wants to be an \\\"interplanar-vampire-killer, trained by the great van Richten\\\", and its claim that he is frustrated with \\\"the current system\\\", are not confirmed by any retrieved source. Treat them as unverified. The search also did not retrieve the full biography, so this answer is incomplete.\",\"campaign\":\"Phandalin\",\"wing\":\"prep\"}",
+  "structured_output": {
+    "action": "finish",
+    "question": "",
+    "query": "",
+    "evidence_ids": [
+      3
+    ],
+    "answer": "Based on the Phandalin prep notes, KP's motivation is partly supported. The retrieved text is only a fragment of his biography (\"KP Biography - CounterForce and Multiversal Optimization\"). It says he is a self-aggrandizing but genuinely brilliant magic-user. It says his academic imagination is enormous. It says he is clever enough to make his mistakes structural. It says the multiverse becomes, in his mind, \"a vast disorderly library whose shelves need to be corrected.\" In other words, he is driven by a wish to optimize and correct the multiverse [3]. A separate prep note mentions \"KP-thinned planar nexus points\", which suggests his planar meddling has consequences [3]. The sub-agent's claim that he wants to be an \"interplanar-vampire-killer, trained by the great van Richten\", and its claim that he is frustrated with \"the current system\", are not confirmed by any retrieved source. Treat them as unverified. The search also did not retrieve the full biography, so this answer is incomplete.",
+    "campaign": "Phandalin",
+    "wing": "prep"
+  },
+  "ttft_ms": 4146,
+  "type": "result",
+  "duration_ms": 4155,
+  "uuid": "2fd0712a-2c56-493c-b944-4178cbb282b0",
+  "ttft_stream_ms": 937,
+  "time_to_request_ms": 231,
+  "first_content_frame_ms": 937,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

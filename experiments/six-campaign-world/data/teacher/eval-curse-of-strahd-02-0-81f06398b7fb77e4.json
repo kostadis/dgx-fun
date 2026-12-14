@@ -1,0 +1,33 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten tell the party about how to kill Strahd when he speaks with them at the Blue Water Inn in chapter 45?",
+      "answer": "Rudolph van Richten tells the party that Strahd can only be killed in his coffin after being reduced to mist form during combat. He also refuses to join them, explaining that a Vistani curse would place them in extreme peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "established_fact",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Answer must state that Strahd can only be killed in his coffin after being reduced to mist form in combat.",
+        "Answer must mention Rudolph van Richten's refusal to join the party and cite the Vistani curse as his reason."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten do with the Sunsword in chapter 14, and what does he declare about his motivations at that time?",
+      "answer": "In chapter 14, Rudolph van Richten hands over the Sunsword at his carnival wagon, saying it can be reclaimed if the party fails. He declares, \"The Baron will have his revenge for my son!\" revealing that his motivation is personal vengeance against Strahd.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Saunters into the church and reads Strahd's note as \"an invitation from the old man,\" judging that \"Strahd is a man of his word.\" He wants to know whether the Vistani follow Strahd, and is the one who will hurt the Vistani in Merrin and Slerdax's estimation. At his carnival wagon he hands over the Sunsword, to be reclaimed if they fail, and declares, \"The Baron will have his revenge for my son!\"",
+      "epistemic_status": "established_fact",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must state that Rudolph van Richten hands over the Sunsword at his carnival wagon in chapter 14.",
+        "Answer must mention the condition that it can be reclaimed if the party fails.",
+        "Answer must reference his declaration about the Baron having revenge for his son."
+      ]
+    }
+  ]
+}

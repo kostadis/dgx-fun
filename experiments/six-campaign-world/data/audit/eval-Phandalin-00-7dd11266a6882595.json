@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-00-00",
+      "accept": true,
+      "reason": "The prompt, answer, requirements, and evidence are fully aligned. The evidence explicitly states Aletra's true motive is smuggling drow poison ('Midnight Tears') as a private sideline, distinguishes it from the ostensible reason (Calliope installation for efficiency/profit margins), and the answer and requirements accurately reflect this distinction. No invented facts or contradictions."
+    },
+    {
+      "id": "eval-Phandalin-00-01",
+      "accept": true,
+      "reason": "The prompt, answer, requirements, and evidence are fully aligned. The evidence explicitly states Aletra instructed Valphine to keep Brewbarry alive only to prevent Rift Weavers from turning on her, uses the disposable decoy comparison, and identifies her motivation as self-preservation/business continuity. The answer and all three requirements faithfully reproduce these elements without invention or contradiction."
+    }
+  ]
+}

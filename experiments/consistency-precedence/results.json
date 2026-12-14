@@ -1,0 +1,645 @@
+{
+  "verified": true,
+  "labels": {
+    "true": 15,
+    "false_positive": 64
+  },
+  "totals": {
+    "control": {
+      "findings": 63,
+      "true": 11,
+      "false_positive": 25,
+      "seconds": 335.332772731781
+    },
+    "precedence": {
+      "findings": 45,
+      "true": 11,
+      "false_positive": 20,
+      "seconds": 287.2867212295532
+    },
+    "coverage": {
+      "findings": 43,
+      "true": 8,
+      "false_positive": 19,
+      "seconds": 336.0127627849579
+    },
+    "both": {
+      "findings": 31,
+      "true": 9,
+      "false_positive": 10,
+      "seconds": 294.8161766529083
+    }
+  },
+  "sessions": [
+    {
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "labels": {
+        "true": 0,
+        "false_positive": 5
+      },
+      "arms": {
+        "control": {
+          "findings": 4,
+          "seconds": 23.47444772720337,
+          "provided_rules": 5,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 3
+        },
+        "precedence": {
+          "findings": 2,
+          "seconds": 14.705456733703613,
+          "provided_rules": 5,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 2
+        },
+        "coverage": {
+          "findings": 3,
+          "seconds": 23.804290771484375,
+          "provided_rules": 19,
+          "coverage_partition": {
+            "compliant_ids": 9,
+            "violated_ids": 2,
+            "not_applicable_ids": 8,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 2
+        },
+        "both": {
+          "findings": 0,
+          "seconds": 14.097567796707153,
+          "provided_rules": 19,
+          "coverage_partition": {
+            "compliant_ids": 11,
+            "violated_ids": 0,
+            "not_applicable_ids": 8,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "labels": {
+        "true": 0,
+        "false_positive": 6
+      },
+      "arms": {
+        "control": {
+          "findings": 2,
+          "seconds": 20.795231103897095,
+          "provided_rules": 8,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 2
+        },
+        "precedence": {
+          "findings": 1,
+          "seconds": 16.053071975708008,
+          "provided_rules": 8,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 2
+        },
+        "coverage": {
+          "findings": 2,
+          "seconds": 22.780601263046265,
+          "provided_rules": 31,
+          "coverage_partition": {
+            "compliant_ids": 20,
+            "violated_ids": 1,
+            "not_applicable_ids": 8,
+            "uncertain_ids": 2
+          },
+          "true": 0,
+          "false_positive": 2
+        },
+        "both": {
+          "findings": 1,
+          "seconds": 16.240246295928955,
+          "provided_rules": 31,
+          "coverage_partition": {
+            "compliant_ids": 20,
+            "violated_ids": 1,
+            "not_applicable_ids": 8,
+            "uncertain_ids": 2
+          },
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "labels": {
+        "true": 2,
+        "false_positive": 5
+      },
+      "arms": {
+        "control": {
+          "findings": 5,
+          "seconds": 22.43954038619995,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 1
+        },
+        "precedence": {
+          "findings": 4,
+          "seconds": 25.69824981689453,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 1
+        },
+        "coverage": {
+          "findings": 3,
+          "seconds": 21.365906476974487,
+          "provided_rules": 27,
+          "coverage_partition": {
+            "compliant_ids": 18,
+            "violated_ids": 1,
+            "not_applicable_ids": 6,
+            "uncertain_ids": 2
+          },
+          "true": 0,
+          "false_positive": 1
+        },
+        "both": {
+          "findings": 3,
+          "seconds": 28.558093309402466,
+          "provided_rules": 27,
+          "coverage_partition": {
+            "compliant_ids": 18,
+            "violated_ids": 1,
+            "not_applicable_ids": 8,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 1
+        }
+      }
+    },
+    {
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "labels": {
+        "true": 3,
+        "false_positive": 8
+      },
+      "arms": {
+        "control": {
+          "findings": 7,
+          "seconds": 31.814003705978394,
+          "provided_rules": 12,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 3,
+          "false_positive": 2
+        },
+        "precedence": {
+          "findings": 6,
+          "seconds": 25.735332489013672,
+          "provided_rules": 12,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 3,
+          "false_positive": 2
+        },
+        "coverage": {
+          "findings": 5,
+          "seconds": 27.73776936531067,
+          "provided_rules": 34,
+          "coverage_partition": {
+            "compliant_ids": 21,
+            "violated_ids": 0,
+            "not_applicable_ids": 11,
+            "uncertain_ids": 2
+          },
+          "true": 3,
+          "false_positive": 1
+        },
+        "both": {
+          "findings": 2,
+          "seconds": 25.662262678146362,
+          "provided_rules": 34,
+          "coverage_partition": {
+            "compliant_ids": 20,
+            "violated_ids": 1,
+            "not_applicable_ids": 10,
+            "uncertain_ids": 3
+          },
+          "true": 3,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "labels": {
+        "true": 0,
+        "false_positive": 6
+      },
+      "arms": {
+        "control": {
+          "findings": 5,
+          "seconds": 30.972631454467773,
+          "provided_rules": 11,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 4
+        },
+        "precedence": {
+          "findings": 3,
+          "seconds": 20.361761569976807,
+          "provided_rules": 11,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 3
+        },
+        "coverage": {
+          "findings": 5,
+          "seconds": 29.298775911331177,
+          "provided_rules": 39,
+          "coverage_partition": {
+            "compliant_ids": 22,
+            "violated_ids": 1,
+            "not_applicable_ids": 13,
+            "uncertain_ids": 3
+          },
+          "true": 0,
+          "false_positive": 4
+        },
+        "both": {
+          "findings": 5,
+          "seconds": 36.073692321777344,
+          "provided_rules": 39,
+          "coverage_partition": {
+            "compliant_ids": 22,
+            "violated_ids": 1,
+            "not_applicable_ids": 13,
+            "uncertain_ids": 3
+          },
+          "true": 0,
+          "false_positive": 3
+        }
+      }
+    },
+    {
+      "session": "2026-09-28-chapter_70-candle",
+      "labels": {
+        "true": 4,
+        "false_positive": 13
+      },
+      "arms": {
+        "control": {
+          "findings": 11,
+          "seconds": 74.35225749015808,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 3,
+          "false_positive": 5
+        },
+        "precedence": {
+          "findings": 7,
+          "seconds": 47.699467420578,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 3,
+          "false_positive": 2
+        },
+        "coverage": {
+          "findings": 5,
+          "seconds": 41.08722448348999,
+          "provided_rules": 24,
+          "coverage_partition": {
+            "compliant_ids": 19,
+            "violated_ids": 1,
+            "not_applicable_ids": 4,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 2
+        },
+        "both": {
+          "findings": 5,
+          "seconds": 54.035085678100586,
+          "provided_rules": 24,
+          "coverage_partition": {
+            "compliant_ids": 19,
+            "violated_ids": 1,
+            "not_applicable_ids": 1,
+            "uncertain_ids": 3
+          },
+          "true": 2,
+          "false_positive": 2
+        }
+      }
+    },
+    {
+      "session": "2026-10-12-chapter_72",
+      "labels": {
+        "true": 3,
+        "false_positive": 9
+      },
+      "arms": {
+        "control": {
+          "findings": 14,
+          "seconds": 43.830597162246704,
+          "provided_rules": 2,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 4
+        },
+        "precedence": {
+          "findings": 10,
+          "seconds": 41.96170115470886,
+          "provided_rules": 2,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 4
+        },
+        "coverage": {
+          "findings": 12,
+          "seconds": 47.362401247024536,
+          "provided_rules": 2,
+          "coverage_partition": {
+            "compliant_ids": 2,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 6
+        },
+        "both": {
+          "findings": 9,
+          "seconds": 33.271336793899536,
+          "provided_rules": 2,
+          "coverage_partition": {
+            "compliant_ids": 1,
+            "violated_ids": 0,
+            "not_applicable_ids": 1,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 4
+        }
+      }
+    },
+    {
+      "session": "2026-10-19-chapter_73",
+      "labels": {
+        "true": 0,
+        "false_positive": 1
+      },
+      "arms": {
+        "control": {
+          "findings": 3,
+          "seconds": 22.249258279800415,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 0
+        },
+        "precedence": {
+          "findings": 2,
+          "seconds": 21.806445360183716,
+          "provided_rules": 9,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 0
+        },
+        "coverage": {
+          "findings": 2,
+          "seconds": 30.456867456436157,
+          "provided_rules": 61,
+          "coverage_partition": {
+            "compliant_ids": 43,
+            "violated_ids": 1,
+            "not_applicable_ids": 14,
+            "uncertain_ids": 3
+          },
+          "true": 0,
+          "false_positive": 0
+        },
+        "both": {
+          "findings": 1,
+          "seconds": 23.820684909820557,
+          "provided_rules": 61,
+          "coverage_partition": {
+            "compliant_ids": 43,
+            "violated_ids": 1,
+            "not_applicable_ids": 17,
+            "uncertain_ids": 0
+          },
+          "true": 0,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "2026-10-26-chapter_74",
+      "labels": {
+        "true": 2,
+        "false_positive": 4
+      },
+      "arms": {
+        "control": {
+          "findings": 7,
+          "seconds": 38.32112002372742,
+          "provided_rules": 10,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 2
+        },
+        "precedence": {
+          "findings": 7,
+          "seconds": 41.780041456222534,
+          "provided_rules": 10,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 2,
+          "false_positive": 3
+        },
+        "coverage": {
+          "findings": 5,
+          "seconds": 53.23777675628662,
+          "provided_rules": 154,
+          "coverage_partition": {
+            "compliant_ids": 90,
+            "violated_ids": 3,
+            "not_applicable_ids": 58,
+            "uncertain_ids": 3
+          },
+          "true": 1,
+          "false_positive": 1
+        },
+        "both": {
+          "findings": 2,
+          "seconds": 32.04511857032776,
+          "provided_rules": 154,
+          "coverage_partition": {
+            "compliant_ids": 92,
+            "violated_ids": 2,
+            "not_applicable_ids": 60,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 0
+        }
+      }
+    },
+    {
+      "session": "chapter_76",
+      "labels": {
+        "true": 1,
+        "false_positive": 7
+      },
+      "arms": {
+        "control": {
+          "findings": 5,
+          "seconds": 27.083685398101807,
+          "provided_rules": 15,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 2
+        },
+        "precedence": {
+          "findings": 3,
+          "seconds": 31.485193252563477,
+          "provided_rules": 15,
+          "coverage_partition": {
+            "compliant_ids": 0,
+            "violated_ids": 0,
+            "not_applicable_ids": 0,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 1
+        },
+        "coverage": {
+          "findings": 1,
+          "seconds": 38.88114905357361,
+          "provided_rules": 146,
+          "coverage_partition": {
+            "compliant_ids": 132,
+            "violated_ids": 0,
+            "not_applicable_ids": 14,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 0
+        },
+        "both": {
+          "findings": 3,
+          "seconds": 31.012088298797607,
+          "provided_rules": 146,
+          "coverage_partition": {
+            "compliant_ids": 109,
+            "violated_ids": 2,
+            "not_applicable_ids": 35,
+            "uncertain_ids": 0
+          },
+          "true": 1,
+          "false_positive": 0
+        }
+      }
+    }
+  ]
+}

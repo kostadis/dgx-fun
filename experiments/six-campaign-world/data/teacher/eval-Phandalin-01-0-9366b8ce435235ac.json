@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what route did Tamsin consider arranging for the party's mine, and what happened when she proposed it to Vukradin?",
+      "answer": "Tamsin considered arranging a cheese-and-gold route for the party's mine at a suitable price. However, Vukradin lost interest in the proposal when she suggested sending another courier to handle it.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must identify the route as involving cheese and gold",
+        "Must state that Vukradin lost interest in the proposal",
+        "Must mention that Tamsin proposed sending another courier"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Tamsin's knowledge of the Collector and any connection to Margaster, according to her own account?",
+      "answer": "Tamsin reported competition from the Collector's agents but does not know the Collector's identity or nature. She denies any connection to Margaster and cannot explain Aletra's promise to regain everything. Her knowledge comes through agents rather than direct experience.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must state that Tamsin does not know the Collector's identity or nature",
+        "Must note that she denies a Margaster connection",
+        "Must indicate this is her reported testimony rather than confirmed fact"
+      ]
+    }
+  ]
+}

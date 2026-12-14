@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c2-b401-7f40-8276-c2488cc7299f"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"\\\"KP\\\" \\\"Aletra\\\" \\\"Bimble Nackle\\\" built the model why motive agenda wants\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":26117,"cached_input_tokens":21888,"cache_write_input_tokens":0,"output_tokens":45,"reasoning_output_tokens":0}}

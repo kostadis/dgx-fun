@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-04-00",
+      "accept": true,
+      "reason": "Answer and requirements align precisely with the evidence: Force Grey, legendary good-aligned frost giant, specific details from Orsik's description all match the source paragraph."
+    },
+    {
+      "id": "train-stormgiants-04-01",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: guide to Oracle at Eye of All-Father, knowledge of nine spirit mounds, drew the map. Requirements are grounded in the cited chapters."
+    },
+    {
+      "id": "train-stormgiants-04-02",
+      "accept": true,
+      "reason": "Answer faithfully reflects evidence: refused to defend, treated fight as test, concluded 'They are the heroes.' All three requirements match the source."
+    },
+    {
+      "id": "train-stormgiants-04-03",
+      "accept": true,
+      "reason": "Answer matches evidence on all three requirements: free agent not Cult member, hybrid creature creation as rumor, those who knew him are dead. The Silverymoon/library detail in the answer is not contradicted by evidence and is a minor addition."
+    },
+    {
+      "id": "train-stormgiants-04-04",
+      "accept": true,
+      "reason": "Answer and requirements align with evidence: broken Ordning as concern, Tiamat's bid for power as cause, pushing party toward Oracle. All three points are directly cited."
+    },
+    {
+      "id": "train-stormgiants-04-05",
+      "accept": true,
+      "reason": "Near-duplicate of 04-01 but evidence is equally complete (includes the role citation). Answer and requirements match the source."
+    },
+    {
+      "id": "train-stormgiants-04-06",
+      "accept": true,
+      "reason": "Excellent boundary handling: distinguishes the claim as the giant's account, notes Harshnag was not present, and explicitly acknowledges uncertainty about his awareness. All requirements met."
+    },
+    {
+      "id": "train-stormgiants-04-07",
+      "accept": true,
+      "reason": "Correctly identifies Urlam's information as rumor/speculation, notes those who knew Kroskas are dead, and advises GM to treat it as reported belief. All grounded in evidence."
+    },
+    {
+      "id": "train-stormgiants-04-08",
+      "accept": true,
+      "reason": "Synthetic roleplay grounded in Harshnag's stated views on the Ordning and Tiamat. No invented history, no future secrets, plausible in-character dialogue. Requirements are reasonable."
+    },
+    {
+      "id": "train-stormgiants-04-09",
+      "accept": true,
+      "reason": "Synthetic roleplay grounded in Harshnag's stated wandering nature. The quote about roof/walls/bed is from the source and used as in-scene dialogue, which is appropriate. Requirements are reasonable."
+    },
+    {
+      "id": "train-stormgiants-04-10",
+      "accept": true,
+      "reason": "Hypothetical clearly framed, grounded in Unla Key's established traits (admires Hyuth, self-centered, dreams of destabilizing communities). Does not assert as fact, does not invent new backstory."
+    },
+    {
+      "id": "train-stormgiants-04-11",
+      "accept": true,
+      "reason": "Hypothetical clearly framed, grounded in Harshnag's established priority of reaching the Oracle and his tendency to berate the party. Proposes a new plausible reaction without asserting it as campaign history."
+    }
+  ]
+}

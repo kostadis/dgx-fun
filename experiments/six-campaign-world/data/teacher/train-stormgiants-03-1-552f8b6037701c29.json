@@ -1,0 +1,182 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What aliases does Iymrith use, according to the campaign records?",
+      "answer": "Iymrith uses several aliases: Adimond Kroskas, under which she disguises herself as a human male alchemist and advisor to Queen Serissa; the Doom of the Desert; and simply Adimond. Her true form is that of an ancient blue dragon.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067\u2013081",
+      "requirements": [
+        "Must mention at least two of the three aliases: Adimond Kroskas, Doom of the Desert, or Adimond",
+        "Must identify Iymrith's true form as a blue dragon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Iymrith's primary motivation for her hybridization experiments, and whose approval does she claim?",
+      "answer": "Iymrith aims to combine the innocence of fairies with the power of dragons through hybridization. She claims Queen Titania's approval for conducting experiments on Seelie subjects.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067\u2013084",
+      "requirements": [
+        "Must reference combining fairy innocence with dragon power (or equivalent phrasing)",
+        "Must mention Queen Titania's claimed approval"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Iymrith fund her expensive hybridization projects rather than using her own hoard?",
+      "answer": "Iymrith refuses to spend her own hoard. Instead, she cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them to fund her projects.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 084",
+      "requirements": [
+        "Must state that Iymrith refuses to use her own hoard",
+        "Must mention at least two of the entities she cultivates relationships with (Szass Tam, Red Wizards, Seelie/Unseelie Courts, giant lords)",
+        "Must note that she deceives these entities"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Chapter 28 summary, what route did Orsik propose for the party's travel?",
+      "answer": "Orsik proposed going east to Yartar, then taking a boat north on the Surbrin River to hit Zymorven Hall, followed by Silverymoon and dealing with the Harpers. He explained this route would minimize travel time, hit most quests, and keep them closest to the dwarves' reward.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "Orsik then laid out a route: \"Let's go east to Yartar, then we can take a boat north on the Surbrin River and hit Zymorven Hall. We can go to Silverymoon and then deal with the Harpers.\" The others stared. He explained that \"we minimize travel time, hit most of the quests, and are closest to the reward from the dwarves,\" and, confused by the staring, said \"It's just the Traveling Orc Hoard Problem.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 28",
+      "requirements": [
+        "Must include Yartar as a destination in the proposed route",
+        "Must mention at least two other stops: Surbrin River, Zymorven Hall, Silverymoon, or the Harpers",
+        "Must attribute the plan to Orsik"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Ghelryn Foehammer give the party in Chapter 28, and what is its purpose?",
+      "answer": "Ghelryn Foehammer, the smithy, presents a sealed letter of marque acknowledging that the party killed a fire giant. He instructs them to deliver it to King Morinn or Queen Tithmel at Citadel Felbarr, where they will be rewarded for their heroism.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "Ghelryn Foehammer, the smithy, coughed and presented a sealed letter: \"I have a letter of marque for you. At great personal danger, you killed a fire giant.\" The Dwarf allowed that it would probably have been safer to let the Giants be and defeat their allies, but called the party's refusal to back down from the hated enemy \"a tribute to you and your bravery,\" and told them to \"Take this to Citadel Felbarr. They will reward you for your heroism.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 28",
+      "requirements": [
+        "Must identify the item as a letter of marque (or sealed letter)",
+        "Must mention Citadel Felbarr as the intended destination",
+        "Must reference the fire giant kill as the reason"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Iymrith react when her experiments fail, such as with the fairy Laela?",
+      "answer": "Iymrith displays a volatile and dramatic temperament. She becomes frustrated by the 'drama' of her failures, including her inability to transform the fairy Laela into a dragon, and is horrified by the financial implications of using her own hoard.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures, such as her inability to transform the fairy Laela into a dragon [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 084",
+      "requirements": [
+        "Must describe Iymrith's temperament as volatile or dramatic (or equivalent)",
+        "Must mention frustration or horror in response to failure",
+        "Must reference the fairy Laela experiment or its failure"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Iymrith genuinely have Queen Titania's blessing for her fairy-dragon hybridization experiments, or is that claim unreliable?",
+      "answer": "The source records state that Iymrith 'claims' Queen Titania's approval. The word 'claiming' indicates this is her assertion, not a confirmed fact. Whether Titania actually approved the experiments is not established in the available sources and remains uncertain.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapters 067\u2013084",
+      "requirements": [
+        "Must distinguish between Iymrith's claim and confirmed fact",
+        "Must acknowledge that Titania's actual approval is not established in the sources",
+        "Must not assert either that Titania approved or that she did not"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: From the party's perspective during Chapter 28, do they know that Iymrith is behind the Cult of the Dragon and creating drakes through hybridization?",
+      "answer": "The Chapter 28 summary does not mention Iymrith or the Cult of the Dragon at all. The party's discussions focus on travel routes, a letter of marque, and local politics in Yartar. Whether the party has uncovered Iymrith's identity by this point is not established in this source.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "The chapter opens on the 2nd day of the 1st tenday of Kythorn, from Vardis's point of view, in the Talking Troll. It was \"particularly active that morning,\" though not because of the patrons. Uncle Joon was still there, and Vardis wondered, \"Did that guy ever leave,\" then laughed as Thistle dumped another bucket of water on him. The drunk priest was also still there, moaning about his new assignment.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 28",
+      "requirements": [
+        "Must note that Chapter 28 does not reference Iymrith or the Cult of the Dragon",
+        "Must acknowledge uncertainty about what the party knows at this point",
+        "Must not assert that the party does or does not know about Iymrith"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new party member reveals they have been investigating the Cult of the Dragon and suspects an alchemist advisor in the Storm Giant court is a dragon in disguise. Respond as Iymrith, who is aware the party has grown suspicious but does not yet know what they suspect.",
+      "answer": "Ah, another curious mind drawn to my humble work! Do share what brings you to my laboratory \u2014 I find that honest inquiry is far more productive than the whispered suspicions that plague these courts.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07]. Her true form is that of a massive blue dragon, though she has also been observed in the form of a storm giant [ch 069 / 069.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must not reveal Iymrith's true dragon form or Cult leadership to the party",
+        "Must reflect her manipulative character by deflecting suspicion without confirming it"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith is alone in her laboratory after a funding arrangement with one of her patrons has fallen through. She must find new resources for her hybridization experiments but refuses to touch her hoard. Respond as Iymrith.",
+      "answer": "Every alchemist worth the title knows that true genius requires investment from others \u2014 not from one's own coffers, heaven forbid. There will be another patron, another willing fool who mistakes my generosity for need. I simply need to find them a reason to open their purse once more.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must reflect her refusal to use her own hoard",
+        "Must show her tendency to seek funding from others through manipulation or deception"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party presents undeniable proof of Iymrith's true blue dragon form to Queen Serissa during Chapter 28, what might happen based on what we know about Iymrith's character?",
+      "answer": "Hypothetically, Iymrith would likely resort to extreme violence rather than accept exposure. The source establishes she is capable of utilizing dragon fear and physical transformation when her cover is blown or her interests are threatened. Given her volatile temperament and manipulative nature, she might also attempt to deflect blame onto her patrons or reframe her experiments as beneficial before escalating to combat.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "She is capable of extreme violence when her cover is blown or her interests are threatened, utilizing dragon fear and physical transformation to combat the party [ch 058 / 058.08; ch 069 / 069.03]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Iymrith's established tendency toward violence when her cover is blown",
+        "Must not present the scenario as something that actually occurred in the campaign"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if one of Iymrith's patron entities \u2014 say Szass Tam \u2014 discovered that Iymrith had been deceiving him to fund her experiments, how might that dynamic play out based on what we know about her methods?",
+      "answer": "Hypothetically, Iymrith would likely attempt to manipulate or deceive Szass Tam before he could act against her, given her established pattern of cultivating relationships with powerful entities while deceiving them. Her volatile temperament suggests she might also try to reframe the deception as a necessary scientific investment on his behalf, appealing to his own ambitions rather than admitting fault.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07]. She displays a volatile and dramatic temperament, becoming horrified by the financial implications of using her hoard and frustrated by the \"drama\" of her failures [ch 084 / 084.05; ch 084 / 084.06; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Iymrith's established pattern of deceiving her patrons",
+        "Must not present the scenario as something that actually occurred in the campaign"
+      ]
+    }
+  ]
+}

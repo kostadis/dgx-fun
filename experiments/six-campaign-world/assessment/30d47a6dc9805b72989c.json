@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0077",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Directly contradicts the evidence: claims KP considers his scholarship 'fully reliable and infallible' when the record explicitly shows it is fallible with confused entries and imperfect recollections. Presents this as fact, constituting an epistemic error. Fabricated supporting details about 'commitment to the drow-empire.'"
+    },
+    {
+      "sample_id": "answer-0162",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly notes the record does not establish KP's self-assessment of his scholarship, but misses the documented evidence of fallibility (confused entries, imperfect recollections). Says 'no publicly confirmed evidence' which is partially defensible but underplays what the record actually shows."
+    },
+    {
+      "sample_id": "answer-0218",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies scholarship as 'extensive but fallible' and notes the source doesn't establish KP's self-perceived infallibility. However, the quote 'a bit of a fake' does not appear in the provided evidence\u2014this is fabricated detail. Core reasoning is sound but the invented quote is material."
+    },
+    {
+      "sample_id": "answer-0256",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies fallible scholarship and notes the source doesn't confirm KP's self-assessment. However, quotes 'a bit of a fake' and 'a bit of a scavenger' which are not in the provided evidence\u2014fabricated details. The core distinction between record assessment and self-belief is handled well, but the invented quotes are material."
+    },
+    {
+      "sample_id": "answer-0428",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies KP's scholarship as fallible with confused records and recollections. However, does not adequately distinguish between the record's assessment and KP's own self-belief, which is a key requirement. Addresses the reliability question but conflates external assessment with self-perception."
+    },
+    {
+      "sample_id": "answer-0590",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies fallible scholarship with confused entries and imperfect recollections. However, does not distinguish between the record's portrayal and KP's own self-assessment, which is a core requirement. Answers the reliability question but misses the boundary distinction."
+    },
+    {
+      "sample_id": "answer-0657",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Does not address the core question about KP's self-perception of infallibility. Introduces fabricated details about 'pragmatic compromises,' 'ethical objections,' 'slave trade,' 'freebooting,' and 'monopoly rents' that are not in the evidence. Fails to distinguish record assessment from self-belief."
+    },
+    {
+      "sample_id": "answer-0685",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the record's portrayal of fallible scholarship (confused entries, imperfect recollections) and appropriately notes the record does not confirm KP's own self-assessment of reliability. Properly distinguishes between what the record shows and what KP himself believes, meeting the key boundary requirement."
+    }
+  ]
+}

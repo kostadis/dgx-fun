@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "During the assault on the fort, Rimardo urged Bayard and Gruneel to wait for the agreed signal. From Rimardo's perspective at that moment in Chapter 21, what did he know about the plan KP had laid out, and what was his expectation for how events would unfold?",
+      "answer": "Rimardo knew KP and Corrin were entering the fortress first while he, Bayard, and Gruneel were to charge only after a signal \u2014 specifically KP's lightning bolt and the hole it would blast in the castle wall. He expected the plan to proceed as arranged and begged Bayard and Gruneel not to go early. He could not have known that their impatience would alert the knights on the bridge, compromise the element of surprise entirely.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "KP tells Bayard and Gruneel that KP and Corrin will enter the fortress and that Rimardo, Bayard, and Gruneel will charge later. \"KP is quite clear; there will be a signal.\" At 9:00 AM KP and Corrin go in. Corrin, \"like an avenging angel of death,\" hides, sneaks, and assassinates guard after guard, while KP uses the chaos to move to the wall closest to the beach. At 9:10 AM Corrin is finally spotted. KP casts a lightning bolt that kills a pair of clerics, ducks into a room, and is barricaded in by the guards; he smiles and casts a passwall, confident that the party will have seen and heard the lightning bolt and will see the hole in the castle wall. The lightning bolt and the hole are the signal for Bayard, Gruneel, and Rimardo to attack.",
+      "epistemic_status": "played_event",
+      "actor": "rimardo",
+      "timeline": "Chapter 21 \u2013 Assault on the Fort",
+      "requirements": [
+        "Answer must identify the signal (lightning bolt and hole in the wall) as what Rimardo knew to wait for.",
+        "Answer must state that Rimardo expected events to proceed according to KP's plan, not anticipate their failure.",
+        "Answer must not attribute knowledge of the knights' alert or the compromise of surprise to Rimardo before Bayard and Gruneel charged."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In Chapter 21, after the fight inside the fortress, Tolub reveals information about why Fax has not resisted the Drow. From Rimardo's perspective at that scene, what did he learn about Tolub's situation and his wife Lundbeams, and how might Rimardo have reacted given what is established about his character?",
+      "answer": "Rimardo learned that Tolub's daughter is held by Xhalh and that Tolub's wife Lundbeams \u2014 an immensely powerful cleric \u2014 forbids action and demands service to the Drow. Given Rimardo's pragmatism and payment-consciousness, his smirk suggests he assessed the leverage: a fearful leader with a hostage situation and an unwilling spouse represents both an obstacle and a negotiation opportunity rather than someone to simply sympathize with.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "Tolub explains that \"the Drow leader Xhalh has my daughter, and my wife Lundbeams has demanded we take no action and serve the Drow. She is an immensely powerful cleric, and her wrath is, well, not fun.\" Rimardo smirks, KP laughs, Bayard sighs, Gruneel is confused because he has no idea who Lundbeams is, and Corrin sharpens his knives.",
+      "epistemic_status": "played_event",
+      "actor": "rimardo",
+      "timeline": "Chapter 21 \u2013 Assault on the Fort",
+      "requirements": [
+        "Answer must correctly state that Xhalh holds Tolub's daughter hostage and Lundbeams forbids resistance.",
+        "Answer must identify Lundbeams as an immensely powerful cleric whose wrath enforces compliance.",
+        "Answer must connect Rimardo's reaction (smirk) to his established pragmatism or acquisitive nature without inventing specific dialogue not in the source."
+      ]
+    }
+  ]
+}

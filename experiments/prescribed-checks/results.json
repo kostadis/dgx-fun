@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "case": "hall-corrected",
+      "expected": "pass",
+      "actual": "pass",
+      "passed": true
+    },
+    {
+      "case": "hall-original",
+      "expected": "violation",
+      "actual": "violation",
+      "passed": true
+    },
+    {
+      "case": "philemon-corrected",
+      "expected": "pass",
+      "actual": "pass",
+      "passed": true
+    },
+    {
+      "case": "philemon-original",
+      "expected": "violation",
+      "actual": "violation",
+      "passed": true
+    }
+  ],
+  "verified": true
+}

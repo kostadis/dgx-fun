@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what weapons does Bayard have access to through his divine abilities, and how does he feel about using ranged weapons like bows in combat?",
+      "answer": "Bayard's divine abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. Despite having these powers, he rejects bows on principle and prefers conspicuous courage such as entering an enemy castle openly rather than adopting a disguise.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. [ch 003 / 003.09; ch 036 / 036.04; ch 038 / 038.02] He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic. [ch 052 / 052.05; ch 052 / 052.06]\n\n## Personality and Motivations\nBayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "bayard",
+      "timeline": "chapters 3\u201346 (abilities and personality traits documented across campaign)",
+      "requirements": [
+        "Answer must mention at least two of Bayard's divine abilities (divine smiting, healing, curing poison, aura of courage)",
+        "Answer must state that Bayard rejects bows on principle or uses equivalent phrasing about refusing ranged weapons",
+        "Answer must connect his weapon preference to his value of conspicuous courage or open heroism"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 1 of the drow-empire campaign, what happens when the party encounters aquatic zombies on their boat ride, and how does Alexia Boulderdown react to the zombie threat along the Tlerowth River?",
+      "answer": "Four aquatic zombies attempt to board the party's boat; after grappling and jostling, the party kills them all. Notably, the zombies ignore Alexia throughout the fight. Despite surviving the attack, Alexia is furious that Major Carc Mistsplitter refuses to address the zombie problem and insists no boatman speak of it publicly because it would hurt tourism.",
+      "source": "drow-empire/summaries/001-the-inn-at-the-river/session-summary.md",
+      "evidence": "The ride is uneventful until four aquatic zombies try to board the little boat. There is grappling, jostling and jumping, and the zombies keep refusing to die. Everyone notices that the zombies ignore Alexia. Boradoon is grappled and crushed by a zombie, and then Reepicheep is grappled too; Reepicheep at first escapes, but Boradoon is not as lucky. The Triton forks the zombies and Dimitrov casts spells \"like it was going out of style,\" searing them with guiding bolts while the trident chews them up. The party slaughters the zombies before they take anyone. Zombie monsters have apparently been catching unwary travelers for a while, and Alexia is furious that the Major refuses to do anything about it and insists that no boatman speak of it, because it would be bad for tourism.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 1 \u2013 The Inn at the River",
+      "requirements": [
+        "Answer must state that four aquatic zombies attacked the boat and were killed by the party",
+        "Answer must mention that the zombies ignored Alexia during the encounter",
+        "Answer must convey Alexia's anger at the Major for not addressing the zombie problem and her concern about tourism"
+      ]
+    }
+  ]
+}

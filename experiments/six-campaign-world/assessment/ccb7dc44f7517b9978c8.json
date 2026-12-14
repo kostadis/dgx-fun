@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0003",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely fabricated details: 'killed in the rubble,' party laughing, quote 'I am still alive, are you not?', advising a guardsman. None of this appears in the source. Misses all three requirements: no butcher knife, no killing one hobgoblin first, no 'better talker than fighter' characterization."
+    },
+    {
+      "sample_id": "answer-0144",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Attributes Fat Mar's death to the Zhentarim, which is fabricated and contradicts the source (killed by the remaining hobgoblin). Misses all three requirements: no butcher knife, no killing one hobgoblin, no 'better talker' detail."
+    },
+    {
+      "sample_id": "answer-0224",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Fat Mar is killed during the confrontation outside the Laughing Goblin, but omits all three requirements: no mention of killing a hobgoblin with a butcher knife first, no 'better talker than fighter' characterization, no attribution to the remaining hobgoblin. Barely correct but insufficient."
+    },
+    {
+      "sample_id": "answer-0241",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that 'the fairy Laela tortures him' and that his corpse remains with the party until rescue. None of this is in the source. Misses all three requirements entirely."
+    },
+    {
+      "sample_id": "answer-0248",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states Fat Mar is killed during the confrontation outside the Laughing Goblin, but omits all three requirements: no butcher knife, no killing one hobgoblin first, no 'better talker than fighter' characterization, no attribution to the remaining hobgoblin. Barely correct but insufficient."
+    },
+    {
+      "sample_id": "answer-0304",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Correctly mentions Fat Mar running out with a butcher knife and killing one hobgoblin. However, adds fabricated details about the area being 'under siege from both sides' and 'hobgoblins with weapons and a sword,' and misrepresents the sequence (heroes deciding to leave rather than jumping out to attack). Misses the 'better talker than fighter' characterization and doesn't clearly attribute his death to the remaining hobgoblin."
+    },
+    {
+      "sample_id": "answer-0419",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely fabricated: 'laughter ward,' 'injured by the rapier,' 'rescued,' 'trapped under his own dagger.' None of this appears in the source. Misses all three requirements entirely."
+    },
+    {
+      "sample_id": "answer-0732",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Nonsensical and self-contradictory: 'killed by the hobgoblin who had already killed him during the earlier confrontation.' This is incoherent and fabricated. Misses all three requirements: no butcher knife, no killing one hobgoblin first, no 'better talker' detail."
+    }
+  ]
+}

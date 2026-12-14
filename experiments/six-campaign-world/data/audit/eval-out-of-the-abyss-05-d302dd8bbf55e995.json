@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-05-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Gyrgum recalled the curse and madness effect (correctly attributed as Gyrgum's knowledge, not Thorin's personal confirmation), and the scroll's effectiveness is appropriately left uncertain ('might remove the curse'). The requirements are grounded in the source and test legitimate epistemic distinctions (secondhand knowledge, unverified scroll efficacy). The prompt's framing about 'safely use it as a weapon' is consistent with the party's own realization in the evidence."
+    },
+    {
+      "id": "eval-out-of-the-abyss-05-01",
+      "accept": true,
+      "reason": "The answer faithfully reports both elements from the evidence: Dawnbringer's threat (Charisma save to impose her will) and Thorin's offer (a finer scabbard). The requirement to acknowledge that the full nature of any binding agreement is not established is reasonable \u2014 the source describes a negotiation but does not confirm resolution or additional terms. No facts are invented, and the uncertainty acknowledgment is appropriate given the limited source material."
+    }
+  ]
+}

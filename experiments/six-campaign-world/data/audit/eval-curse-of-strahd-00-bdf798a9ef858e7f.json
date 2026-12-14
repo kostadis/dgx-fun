@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-00-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Strahd wants entertainment and says 'I want to corrupt your souls,' and the answer correctly references the individual hero interactions (Slerdax, Marron, Gaxim) as described in the ch 018 evidence. All requirements are grounded in the source."
+    },
+    {
+      "id": "eval-curse-of-strahd-00-01",
+      "accept": false,
+      "reason": "The evidence states Strahd 'lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\"' The offer is directed at Wukong, not Gaxim. The answer incorrectly attributes the offer ('a place for you in my kingdom') to Gaxim, conflating Wukong's interaction with Gaxim's resistance to charm. The evidence clearly distinguishes these as separate events: the offer goes to Wukong, while Gaxim separately resists Strahd's charm. The answer misattributes who received the offer."
+    }
+  ]
+}

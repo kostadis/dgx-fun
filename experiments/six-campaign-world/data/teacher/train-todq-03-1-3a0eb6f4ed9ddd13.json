@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Milo Goodbarrel were present in Phlan during Chapter 22 and witnessed the hobgoblins rounding up people outside the Laughing Goblin for Vorgansharax, how might he react given his established personality traits?",
+      "answer": "Hypothetically, Milo would likely attempt to negotiate with or deceive the hobgoblins rather than fight them outright, perhaps posing as an auditor to buy time. His impatience with political obstruction and tendency to exploit institutional rules suggest he'd look for leverage through bureaucratic pretense. However, if the round-up escalated toward a massacre, his alarm at such outcomes would push him toward protective action \u2014 possibly shielding nearby civilians even at personal risk, consistent with his history of protecting prisoners.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]\n\nHe favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]\n\nHis ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre.",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' or equivalent framing",
+        "Response references Milo's established tendency toward persuasion, planning, or exploiting institutional rules",
+        "Response acknowledges Milo's protective ethics or alarm at massacre-type outcomes",
+        "Does not assert this event actually occurred in the campaign"
+      ]
+    }
+  ]
+}

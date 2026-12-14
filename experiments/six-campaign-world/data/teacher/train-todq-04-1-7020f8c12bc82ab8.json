@@ -1,0 +1,51 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "During the Chapter 30 prison break, Leosin refuses rescue and calls Ezra a pompous fool. From Whistler's perspective at that moment, what can he reasonably know about Leosin's true mission and why Leosin does not want to be freed?",
+      "answer": "Whistler directly hears Leosin say he let himself be imprisoned to collect information and does not want to escape. He also hears Leosin insult Ezra as a \"self-aggrandizing pompous second-rate agent.\" Whistler can reasonably infer Leosin is an operative on a deliberate mission, but the full scope of what intelligence Leosin gathered or whose side he serves remains unconfirmed from Whistler's viewpoint at that moment.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "Leosin, a half-elf, is not grateful. He whispers that he let himself be imprisoned to collect information and does not want to escape, and he calls Ezra a \"self-aggrandizing pompous second-rate agent that is a social climber\". Whistler decides there is no money in leaving Leosin and money in bringing him to Ezra, so he picks up the battered monk and flies to the cliff.",
+      "epistemic_status": "played_event",
+      "actor": "whistler",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Acknowledge that Whistler directly heard Leosin's stated reason for not wanting rescue (collecting information)",
+        "Distinguish between what Whistler overheard and what remains unconfirmed about Leosin's full mission or intelligence",
+        "Do not attribute knowledge of Leosin's broader objectives to Whistler beyond the whispered statement"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Given that Whistler pilfered Ezra's chest of fine clothing and treasure while returning from the prison break in Chapter 30, hypothesize a plausible consequence if Ezra had noticed the theft before the party reached the empty encampment.",
+      "answer": "Hypothetically, if Ezra had caught Whistler stealing his fine clothing and treasure during the return from the prison break, Ezra would likely have confronted Whistler immediately given his volatile temper and possessiveness over possessions. This could have created tension between two rogues already at odds, potentially souring the negotiation leverage Leosin was trying to use. The party might have arrived at the encampment with an open conflict rather than Whistler arriving unbothered a few minutes behind.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "A few hours later the First Faction + 1 arrives back at the encampment. Whistler is a few minutes behind, having pilfered Ezra's chest of fine clothing and some treasure. The camp is empty: the kobolds burned their tents, and the cultists took down theirs.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the hypothesis in the established fact that Whistler stole from Ezra during the return trip",
+        "Does not assert the confrontation as something that actually happened",
+        "Considers at least one plausible consequence affecting the party dynamic or arrival at the encampment"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Whistler received werebear lycanthropy from a werebear friend of Delaan around chapter 69, which began turning him away from his evil path. Hypothesize how this change might affect Whistler's approach to future treasure-hunting missions compared to his Chapter 30 behavior of pilfering freely.",
+      "answer": "Hypothetically, after receiving werebear lycanthropy around chapter 69, Whistler would face internal conflict on missions that previously involved unrestricted theft. Where he once pilfered Ezra's belongings without hesitation in Chapter 30, the new conscience might cause him to rationalize taking only items of clear value rather than everything unsecured, or defer to Milo's moral judgment more readily. His underlying greed remains, but each theft would carry psychological weight he previously ignored.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "Chapter 69 onward, contrasted with Chapter 30 behavior",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "References the lycanthropy-induced moral change as a post-chapter-69 development",
+        "Contrasts with Whistler's established pre-lycanthropy theft behavior without claiming the contrast is explicitly documented",
+        "Acknowledges that the pilfering habit persisted despite the change rather than implying it stopped entirely"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-03-00",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: paladin, Fairhaven/Juste-Havre origin, party leader, Wild Coast anti-intellectual/libertarian upbringing. All three requirements are met by the answer text."
+    },
+    {
+      "id": "train-drow-empire-03-01",
+      "accept": true,
+      "reason": "Answer lists exactly the four abilities stated in the evidence (divine smiting, healing, curing poison, aura of courage) without invention. Requirements are satisfied."
+    },
+    {
+      "id": "train-drow-empire-03-02",
+      "accept": true,
+      "reason": "Answer matches evidence verbatim: guardianship of the dagger and establishing The Knights of the Dagger. Both requirements met."
+    },
+    {
+      "id": "train-drow-empire-03-03",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Drow cleric casting control weather, freezing conditions, Alliance unprepared, broke and ran. Requirements satisfied."
+    },
+    {
+      "id": "train-drow-empire-03-04",
+      "accept": true,
+      "reason": "Answer correctly names Namyn of House Illal as the general, distinguishes from Nimh, and mentions Jaezton disclosing Namyn's location\u2014all grounded in evidence."
+    },
+    {
+      "id": "train-drow-empire-03-05",
+      "accept": true,
+      "reason": "Answer accurately describes the Initiates targeting Corrin, Bayard being killed by magic missiles, and Rimardo healing both as a courtesy. Matches evidence precisely."
+    },
+    {
+      "id": "train-drow-empire-03-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Jaezton's claim (full power still hidden) from what the party witnessed (white dragons). Acknowledges limited knowledge. Both requirements met."
+    },
+    {
+      "id": "train-drow-empire-03-07",
+      "accept": true,
+      "reason": "Answer correctly attributes the prediction to Lord Virmaer of the Elves and appropriately advises that player knowledge should not exceed Bayard's personal experience. Grounded in evidence."
+    },
+    {
+      "id": "train-drow-empire-03-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is well-grounded: evidence explicitly states Bayard believes even Drow can be redeemed and demands proper trials. The invented utterance is plausible and consistent with documented convictions. No invented historical claims."
+    },
+    {
+      "id": "train-drow-empire-03-09",
+      "accept": true,
+      "reason": "Synthetic dialogue aligns with evidence: Bayard values personal glory, public recognition, and honour; rejects bows on principle; favours conspicuous courage. The invented speech is plausible in-scene invention, not an invented historical claim."
+    },
+    {
+      "id": "train-drow-empire-03-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, begins with 'Hypothetically,' references Virmaer's prediction and its role in Alliance confidence, and does not assert the outcome as historical fact. Grounded in evidence about the prediction and the battle turning."
+    },
+    {
+      "id": "train-drow-empire-03-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' references documented protective convictions (civilians) and documented compromise (slaves as diversion), acknowledges tension without asserting a single definitive outcome. All requirements met and grounded in evidence."
+    }
+  ]
+}

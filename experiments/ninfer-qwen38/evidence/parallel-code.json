@@ -1,0 +1,376 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "seconds": 14.820764714386314,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with generic typing, expiration, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic key and value types\n- Time-based expiration of entries\n- Cache statistics (hits, misses, evictions, etc.)\n- Thread safety via locking\n\nThe cache uses an OrderedDict internally to maintain LRU order, and a separate\nlock to ensure thread-safe access.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar, Union\n\n# Type variables for generic key and value types\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits (successful get operations).\n        misses: Number of cache misses (failed get operations).\n        evictions: Number of entries evicted due to capacity limits.\n        expirations: Number of entries removed due to expiration.\n        insertions: Number of entries inserted into the cache.\n        removals: Number of entries explicitly removed from the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n    removals: int = 0\n\n    @property\n    def total_requests(self) -> int:\n        \"\"\"Total number of get requests (hits + misses).\"\"\"\n        return self.hits + self.misses\n\n    @property\n    def hit_rate(self)",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-703301fd799e053d",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 347,
+          "draft_n_accepted": 267,
+          "predicted_ms": 13282.586185,
+          "predicted_n": 384,
+          "predicted_per_second": 28.834746085255684,
+          "predicted_per_token_ms": 34.680381684073105,
+          "prompt_ms": 229.12571300000002,
+          "prompt_n": 61,
+          "prompt_per_second": 266.229395214146,
+          "prompt_per_token_ms": 3.756159229508197
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 1,
+      "seconds": 15.039013149216771,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic typing for keys and values\n- Time-based expiration of cached items\n- Cache statistics (hits, misses, evictions, etc.)\n- Thread safety via locking\n\nThe cache uses an OrderedDict internally to maintain LRU order, and a lock to\nensure thread safety.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar\n\n# Type variables for generic key and value types\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits.\n        misses: Number of cache misses.\n        evictions: Number of items evicted due to capacity limits.\n        expirations: Number of items removed due to expiration.\n        insertions: Number of items inserted into the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n\n    @property\n    def total_requests(self) -> int:\n        \"\"\"Total number of get requests (hits + misses).\"\"\"\n        return self.hits + self.misses\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Hit rate as a fraction between 0 and 1. Returns 0 if no requests.\"\"\"\n        total = self.total_requests\n",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199311,
+        "id": "chatcmpl-91a7814b337cd852",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 372,
+          "draft_n_accepted": 258,
+          "predicted_ms": 14749.6353,
+          "predicted_n": 384,
+          "predicted_per_second": 25.966743733656926,
+          "predicted_per_token_ms": 38.51079712793734,
+          "prompt_ms": 132.331279,
+          "prompt_n": 61,
+          "prompt_per_second": 460.96433481913226,
+          "prompt_per_token_ms": 2.1693652295081964
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 2,
+      "seconds": 15.246246829628944,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic typing for keys and values\n- Time-based expiration of cached items\n- Cache statistics (hits, misses, evictions, etc.)\n- Thread safety via locking\n\nThe cache uses an OrderedDict internally to maintain LRU order, and a lock to\nensure thread safety.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar\n\n# Type variables for generic key and value types\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits.\n        misses: Number of cache misses.\n        evictions: Number of items evicted due to capacity limits.\n        expirations: Number of items removed due to expiration.\n        insertions: Number of items inserted into the cache.\n        removals: Number of items explicitly removed from the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n    removals: int = 0\n\n    @property\n    def total_requests(self) -> int:\n        \"\"\"Total number of get requests (hits + misses).\"\"\"\n        return self.hits + self.misses\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Hit rate as a",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-61ab93495ecdc8a5",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 369,
+          "draft_n_accepted": 259,
+          "predicted_ms": 13942.875581999999,
+          "predicted_n": 384,
+          "predicted_per_second": 27.46922596759352,
+          "predicted_per_token_ms": 36.40437488772846,
+          "prompt_ms": 224.390191,
+          "prompt_n": 61,
+          "prompt_per_second": 271.8478901780515,
+          "prompt_per_token_ms": 3.6785277213114753
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 3,
+      "seconds": 14.906368349213153,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nA thread-safe LRU cache with generic typing, expiration, and statistics.\n\nThis module provides a `LRUCache` class that implements a Least Recently Used\n(LRU) cache with the following features:\n- Thread safety via a reentrant lock\n- Generic typing support for keys and values\n- Optional time-based expiration of entries\n- Statistics tracking (hits, misses, evictions, expirations)\n- Configurable maximum size\n- Proper handling of edge cases (empty cache, expired entries, etc.)\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Generic, Hashable, Optional, TypeVar, Dict, Any\n\n# Type variables for generic typing\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits.\n        misses: Number of cache misses.\n        evictions: Number of entries evicted due to size limit.\n        expirations: Number of entries removed due to expiration.\n        size: Current number of entries in the cache.\n        max_size: Maximum number of entries allowed in the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    size: int = 0\n    max_size: int = 0\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Calculate the hit rate as a percentage.\n\n        Returns:\n            The hit rate as a float between 0.0 and 100.",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-8060c9b2cce2811e",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 347,
+          "draft_n_accepted": 267,
+          "predicted_ms": 13134.497749999999,
+          "predicted_n": 384,
+          "predicted_per_second": 29.159851201771307,
+          "predicted_per_token_ms": 34.29372780678851,
+          "prompt_ms": 235.66376,
+          "prompt_n": 61,
+          "prompt_per_second": 258.843362254765,
+          "prompt_per_token_ms": 3.8633403278688525
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 4,
+      "seconds": 14.601774553768337,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic typing (key and value types)\n- Time-based expiration of entries\n- Cache statistics (hits, misses, evictions, expirations)\n- Thread safety via reentrant locks\n\nThe cache uses an OrderedDict internally to maintain LRU order, with the most\nrecently used items at the end and least recently used at the beginning.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar, Union\n\n# Type variables for generic typing\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits (successful get operations).\n        misses: Number of cache misses (failed get operations).\n        evictions: Number of entries evicted due to capacity limits.\n        expirations: Number of entries removed due to expiration.\n        size: Current number of entries in the cache.\n        max_size: Maximum capacity of the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    size: int = 0\n    max_size: int = 0\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Calculate the hit rate as a percentage.\n\n        Returns:\n            Hit rate as a float between 0.0",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-7d3d655f01e68502",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 351,
+          "draft_n_accepted": 265,
+          "predicted_ms": 13922.447584,
+          "predicted_n": 384,
+          "predicted_per_second": 27.50953075522098,
+          "predicted_per_token_ms": 36.35103807832898,
+          "prompt_ms": 198.66871,
+          "prompt_n": 61,
+          "prompt_per_second": 307.04382184793974,
+          "prompt_per_token_ms": 3.256864098360656
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 5,
+      "seconds": 14.905833325814456,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic typing for keys and values\n- Time-based expiration of cached items\n- Comprehensive statistics tracking\n- Thread safety via locking\n\nThe cache evicts the least recently used items when it reaches its maximum capacity.\nItems can optionally expire after a specified time-to-live (TTL).\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Generic, TypeVar, Optional, Callable, Any, Dict, Tuple\n\n# Type variables for generic typing\nK = TypeVar(\"K\")\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits (successful lookups).\n        misses: Number of cache misses (failed lookups).\n        evictions: Number of items evicted due to capacity limits.\n        expirations: Number of items removed due to expiration.\n        insertions: Number of items inserted into the cache.\n        removals: Number of items explicitly removed from the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n    removals: int = 0\n\n    @property\n    def total_requests(self) -> int:\n        \"\"\"Total number of get requests (hits + misses).\"\"\"\n        return self.hits + self.misses\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-665f9f41d61e9e5c",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 357,
+          "draft_n_accepted": 263,
+          "predicted_ms": 14032.039634,
+          "predicted_n": 384,
+          "predicted_per_second": 27.2946777510506,
+          "predicted_per_token_ms": 36.63717920104439,
+          "prompt_ms": 197.27000999999998,
+          "prompt_n": 61,
+          "prompt_per_second": 309.22084912957627,
+          "prompt_per_token_ms": 3.2339345901639343
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 6,
+      "seconds": 14.601133468095213,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic key and value types\n- Time-based expiration of entries\n- Cache statistics (hits, misses, evictions, etc.)\n- Thread safety via locking\n\nThe cache uses an OrderedDict internally to maintain LRU order, and a separate\nlock to ensure thread safety.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar\n\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits.\n        misses: Number of cache misses.\n        evictions: Number of entries evicted due to capacity limits.\n        expirations: Number of entries removed due to expiration.\n        insertions: Number of entries inserted into the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n\n    @property\n    def total_requests(self) -> int:\n        \"\"\"Total number of get requests (hits + misses).\"\"\"\n        return self.hits + self.misses\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Hit rate as a fraction between 0 and 1. Returns 0 if no requests.\"\"\"\n        total = self.total_requests\n        if total == 0:\n            return ",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-95b7c9915352727a",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 348,
+          "draft_n_accepted": 267,
+          "predicted_ms": 13516.933529999998,
+          "predicted_n": 384,
+          "predicted_per_second": 28.334828986911504,
+          "predicted_per_token_ms": 35.29225464751958,
+          "prompt_ms": 208.13473199999999,
+          "prompt_n": 61,
+          "prompt_per_second": 293.0793885952682,
+          "prompt_per_token_ms": 3.4120447868852457
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    },
+    {
+      "index": 7,
+      "seconds": 14.480132346972823,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "length",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```python\n\"\"\"\nThread-safe LRU Cache with expiration, generic typing, and statistics.\n\nThis module provides a thread-safe Least Recently Used (LRU) cache implementation\nwith support for:\n- Generic key and value types\n- Time-based expiration of entries\n- Cache statistics (hits, misses, evictions, etc.)\n- Thread safety via locking\n\nThe cache uses an OrderedDict internally to maintain LRU order, and a separate\nlock to ensure thread safety.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport threading\nimport time\nfrom collections import OrderedDict\nfrom dataclasses import dataclass, field\nfrom typing import Any, Generic, Hashable, Optional, TypeVar\n\n# Type variables for generic key and value types\nK = TypeVar(\"K\", bound=Hashable)\nV = TypeVar(\"V\")\n\n\n@dataclass\nclass CacheStats:\n    \"\"\"Statistics for the LRU cache.\n\n    Attributes:\n        hits: Number of cache hits.\n        misses: Number of cache misses.\n        evictions: Number of entries evicted due to capacity limits.\n        expirations: Number of entries removed due to expiration.\n        insertions: Number of entries inserted into the cache.\n        removals: Number of entries explicitly removed.\n        size: Current number of entries in the cache.\n        max_size: Maximum capacity of the cache.\n    \"\"\"\n\n    hits: int = 0\n    misses: int = 0\n    evictions: int = 0\n    expirations: int = 0\n    insertions: int = 0\n    removals: int = 0\n    size: int = 0\n    max_size: int = 0\n\n    @property\n    def hit_rate(self) -> float:\n        \"\"\"Calculate the hit rate as",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199312,
+        "id": "chatcmpl-7b1b3cce012ef032",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 354,
+          "draft_n_accepted": 265,
+          "predicted_ms": 13999.303624,
+          "predicted_n": 384,
+          "predicted_per_second": 27.358503700383775,
+          "predicted_per_token_ms": 36.55170659007833,
+          "prompt_ms": 187.358838,
+          "prompt_n": 61,
+          "prompt_per_second": 325.5784496272335,
+          "prompt_per_token_ms": 3.0714563606557377
+        },
+        "usage": {
+          "completion_tokens": 384,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 61,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    }
+  ],
+  "seconds": 15.249116053804755,
+  "completion_tokens": 3072,
+  "aggregate_wall_tok_s": 201.45429998439258,
+  "passed": true
+}

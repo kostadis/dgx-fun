@@ -1,0 +1,38 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "seconds": 875.9952190869953,
+      "first_token_seconds": 5.569601399998646,
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 32000,
+        "completion_tokens_details": {
+          "reasoning_tokens": 32000
+        },
+        "prompt_tokens": 139533,
+        "prompt_tokens_details": {
+          "cached_tokens": 123414
+        },
+        "total_tokens": 171533
+      },
+      "payload_sha256": "83e26d47485bf81782202c738ca3ef94f971c0fdbd0c539e4e7b1f823f30896c",
+      "original_request_sha256": "e4ffe76f9c2b75589d550808f94bbf3ed5ed6681e1aba7f5c681d21523b87c98",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reasoning_chars": 133155,
+      "normal_stop": false
+    }
+  ],
+  "target_words": 3702,
+  "context_identical_to_paragraph": true,
+  "non_target_settings_identical": true,
+  "total_seconds": 875.9952190869953,
+  "median_seconds": 875.9952190869953,
+  "normal_stops": 0,
+  "planned_trials": 3,
+  "attempted_trials": 1,
+  "unattempted_trials": [
+    2,
+    3
+  ]
+}

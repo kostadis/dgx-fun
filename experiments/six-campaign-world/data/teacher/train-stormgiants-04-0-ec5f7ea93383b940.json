@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what organization does Harshnag belong to, and how does Orsik describe him when he first appears on the road in Chapter 37?",
+      "answer": "Harshnag belongs to Force Grey. Orsik describes him as a legendary good-aligned frost giant, remembered in Waterdeep as the largest member of Force Grey, which is \"a notoriously destructive adventuring company.\" Orsik also says Harshnag is believed to be hundreds of years old and wanders the wilderness seeking to lay his evil giant brethren low.",
+      "source": "stormgiants/summaries/037-on-the-road-again/session-summary.md",
+      "evidence": "Orsik delivers a complete paragraph on who Harshnag is: a legendary good-aligned frost giant, a monster to some and a hero to others, remembered in Waterdeep as the largest member of Force Grey, \"a notoriously destructive adventuring company,\" believed to be hundreds of years old and wandering the wilderness \"seeking to lay his evil giant brethren low.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Must identify Force Grey as Harshnag's organization",
+        "Must mention Orsik's description of Harshnag as a legendary good-aligned frost giant",
+        "Must reference at least one specific detail from Orsik's description (age, size, purpose, or reputation)"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to the Storm Giants campaign records, what is Harshnag's role toward the party in their journey, and what specific knowledge does he possess that aids them?",
+      "answer": "Harshnag serves as the party's guide to the Oracle at the Eye of the All-Father. He knows the names and locations of all nine spirit mounds, and he drew a map of them that the party later used on their journey.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 37-52",
+      "requirements": [
+        "Must identify Harshnag's role as guide to the Oracle at the Eye of the All-Father",
+        "Must mention his knowledge of the nine spirit mounds (names and locations)",
+        "Must reference that he drew a map used by the party"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 41 of Storm Giants, how does Harshnag respond when the party ignores his warnings and faces two frost giants, and what is his stated reasoning?",
+      "answer": "Harshnag refuses to defend the party against the two frost giants. He treats the fight as a test rather than an emergency requiring intervention, and after observing the outcome he concludes \"They are the heroes.\"",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "When the party ignored his warnings, he refused to defend them against two frost giants. He treated the fight as a test and concluded \"They are the heroes\" [ch 041 / 041.03; ch 041 / 041.04].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 41",
+      "requirements": [
+        "Must state that Harshnag refused to defend the party",
+        "Must explain he treated it as a test",
+        "Must include his conclusion that they are the heroes"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Harshnag say about his home, and how do Orsik and Vardis refer to him by nickname in the Storm Giants campaign?",
+      "answer": "Harshnag tells the party he has no fixed home, saying: \"My roof is the stars, my walls are the trees, and my bed is the ground.\" Orsik and Vardis call him \"Frosty,\" a nickname he privately resents as disrespectful.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He told the party he has no fixed home: \"My roof is the stars, my walls are the trees, and my bed is the ground\" [ch 045 / 045.05]. Orsik and Vardis call him \"Frosty\" [ch 038 / 038.01; ch 046 / 046.03].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 38-45",
+      "requirements": [
+        "Must include or paraphrase Harshnag's statement about having no fixed home with the stars/trees/ground imagery",
+        "Must identify 'Frosty' as the nickname used by Orsik and Vardis",
+        "Must note that Harshnag resents this nickname"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 37 of Storm Giants, what information does Urlam Stockspool provide about Adimond Kroskas when Thistle Wendrod asks about him?",
+      "answer": "Urlam says he hasn't heard the name in a long time. He describes Adimond Kroskas as not a member of the Cult of the Dragon but a free agent \u2014 \"one messed-up dude\" whom people paid to do things. By rumor, if you needed someone to create a hybrid magical creature, he was your guy. Urlam says those who knew him are dead and suggests looking in Silverymoon for schools of magic with great libraries.",
+      "source": "stormgiants/summaries/037-on-the-road-again/session-summary.md",
+      "evidence": "Urlam said Adimond Kroskas was not a member of the Cult but a free agent \u2014 \"He was one messed-up dude. People paid him to do things.\" \u2014 and that, by the rumours and speculation he had heard, \"if you ever needed somebody to create a hybrid magical creature, he was your guy.\" The people who knew him, Urlam said, are dead, and those who may know are very senior in the Zhentarim hierarchy; the Zhentarim were involved in the events surrounding the fall of the Cult of the Dragon.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Must identify Adimond Kroskas as a free agent, not a Cult member",
+        "Must mention his association with creating hybrid magical creatures (as rumor)",
+        "Must note that Urlam says those who knew him are dead"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Harshnag's main concern in the Storm Giants campaign regarding giant society, and what does he blame for its disruption?",
+      "answer": "Harshnag's main concern is the broken Ordning and the resulting giant war. He frames the Ordning as what \"has kept the peace for so many centuries\" and blames Tiamat's bid for power for sundering it. This drives him to push the party toward the Oracle.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01]. He blames Tiamat's bid for power for its sundering [ch 039 / 039.03]. He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 38-42",
+      "requirements": [
+        "Must identify the broken Ordning as his main concern",
+        "Must mention Tiamat's bid for power as the cause of sundering",
+        "Must connect this to his pushing the party toward the Oracle"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Harshnag know that a giant in the temple claimed he hides needed items there specifically to test little people? What can Harshnag himself be assumed to know about this claim from Chapter 59?",
+      "answer": "The source explicitly states that the control-room giant's claim about Harshnag hiding items to test little people is \"that giant's account\" and notes that \"Harshnag was not present.\" There is no evidence in the record that Harshnag ever heard this claim. We cannot confirm what Harshnag knows about it; the source does not establish his awareness of that statement.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "The control-room giant claimed that Harshnag hides needed items in the temple to test little people. This is that giant's account; Harshnag was not present [ch 059 / entry; ch 059 / 059.07].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Must distinguish that the claim is the control-room giant's account, not an established fact about Harshnag",
+        "Must note that Harshnag was not present when the claim was made",
+        "Must acknowledge uncertainty about whether Harshnag knows of this claim"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: From Urlam Stockspool's perspective in Chapter 37, does he know definitively what happened to Adimond Kroskas, or is he reporting secondhand information? What distinction should the GM make?",
+      "answer": "Urlam explicitly frames his knowledge as rumor and speculation. He says \"by the rumours and speculation he had heard\" regarding Kroskas's abilities, and notes that the people who actually knew him are dead. Urlam is not reporting firsthand experience of Kroskas's activities \u2014 he is relaying secondhand Zhentarim intelligence. The GM should treat Urlam's account as reported belief rather than established fact.",
+      "source": "stormgiants/summaries/037-on-the-road-again/session-summary.md",
+      "evidence": "Urlam said Adimond Kroskas was not a member of the Cult but a free agent \u2014 \"He was one messed-up dude. People paid him to do things.\" \u2014 and that, by the rumours and speculation he had heard, \"if you ever needed somebody to create a hybrid magical creature, he was your guy.\" The people who knew him, Urlam said, are dead, and those who may know are very senior in the Zhentarim hierarchy; the Zhentarim were involved in the events surrounding the fall of the Cult of the Dragon.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 37",
+      "requirements": [
+        "Must identify Urlam's information as rumor/speculation rather than firsthand knowledge",
+        "Must note that Urlam says those who knew Kroskas are dead",
+        "Must distinguish reported belief from established fact in the GM's treatment"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The party has just survived an ambush by duergar in the Underdark. Harshnag is unharmed but annoyed that the party nearly triggered a cave-in. In character, Harshnag remarks on their lack of caution and compares it to something about giant-kind's reputation.",
+      "answer": "Caution? Is that what you call it? My grandmother was more cautious than all of you put together, and she once stepped on a frost salamander by accident. The Ordning may be shattered, but at least the giants before Tiamat's meddling knew when to watch their footing \u2014 you lot would trample a bridge and blame the river.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01]. He blames Tiamat's bid for power for its sundering [ch 039 / 039.03]. He berated them for spending Oracle questions on trivial matters [ch 046 / 046.07]. Twice he brought his axe close to Unla Key when provoked [ch 038 / 038.02; ch 039 / 039.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in Harshnag's first-person voice with no stage directions or third-person actions",
+        "Must reflect his canonical personality: brusque, prideful, concerned with giant heritage or the Ordning",
+        "Must not reveal secrets Harshnag would not know or reference events he was not present for",
+        "Must be 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The party is camped near ice scenery. Unla Key makes a snide comment about giants being relics of a bygone age. Harshnag overhears and responds in character, defending giant-kind's former glory without revealing any future plans.",
+      "answer": "Relics? Aye, we are relics to small folk who owe us nothing. But do not mistake patience for weakness \u2014 the Ordning held this world together long before your cities laid their first stones, and if you think a hundred years of wandering has made me forget what we were, you mistake my silence for senility.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Rejects the idea that biology determines morality [ch 038 / 038.02]. Spits at mention of the Lords' Alliance [ch 038 / 038.03]. Disdains cloud and fire giants [ch 044 / 044.01]. Holds that between giant and dragon there are \"Only ceasefires\" [ch 039 / 039.03]. He bristles at being called homeless or old [ch 045 / 045.05; ch 045 / 045.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in Harshnag's first-person voice with no stage directions or narration",
+        "Must reflect his canonical pride and sensitivity about being dismissed as old or irrelevant",
+        "Must not reference future events, GM secrets, or information Harshnag would not possess",
+        "Must be 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If the party had asked Harshnag directly about Adimond Kroskas during their travels in Chapter 37 rather than waiting to reach Urlam, what might his reaction be, given what we know about his opinions on giants, dragons, and morality?",
+      "answer": "Hypothetically, Harshnag would likely respond with dismissive contempt for anyone who creates hybrid creatures \u2014 he disdains cloud and fire giants, holds that between giant and dragon there are only ceasefires, and rejects the idea that biology determines morality. He might view Kroskas as an abomination regardless of his allegiance, possibly warning the party that such work invites the kind of divine or natural retribution a frost giant devoted to the All-Father would recognize as blasphemous against the natural order.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Rejects the idea that biology determines morality [ch 038 / 038.02]. Spits at mention of the Lords' Alliance [ch 038 / 038.03]. Disdains cloud and fire giants [ch 044 / 044.01]. Holds that between giant and dragon there are \"Only ceasefires\" [ch 039 / 039.03]. He prays to the All-Father [ch 041 / 041.03; ch 041 / 041.04] and reads events as signs (\"The All-Father sent a sign\") [ch 042 / moment].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the hypothesized reaction in Harshnag's established opinions (disdain for certain giants, view on giant-dragon relations, rejection of biological determinism, or devotion to the All-Father)",
+        "Must not assert this as something that actually happened in the campaign",
+        "Must remain plausible given his canonical personality without inventing new lore"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If Orsik had not been there to deliver an exposition about Harshnag in Chapter 37, and Unla Key had reacted purely on instinct rather than social pressure, what might have happened given Unla Key's established character traits?",
+      "answer": "Hypothetically, Unla Key would likely have been more hostile or cautious rather than merely impressed. He is characterized as self-centered and scheming \u2014 he privately compares himself to Hyuth, admires someone obsessed with his own importance, and dreams of retiring to terrorize people and destabilize communities. Without Orsik's social framing establishing Harshnag as a legendary ally, Unla Key might have treated the frost giant's arrival as a threat to be neutralized or manipulated rather than an opportunity, possibly probing for weakness to exploit rather than cooperation.",
+      "source": "stormgiants/summaries/037-on-the-road-again/session-summary.md",
+      "evidence": "Unla Key thinks about Hyuth, who is his kind of guy: self-centered, obsessed with his own importance, putting his needs above everyone else's. \"I like him,\" Unla Key says \u2014 then catches himself: \"I mean, I don't \u2013 like \u2013 anyone\u2026.\" The halfling reflects silently that if the world does not end he could retire like Hyuth, with a big house, terrorizing people, involved in manic plots to destabilize the local community.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the hypothesized reaction in Unla Key's established character (self-centered, scheming, admires Hyuth's traits, dreams of destabilizing communities)",
+        "Must not assert this as something that actually happened \u2014 clearly framed as a what-if",
+        "Must remain plausible given canonical personality without inventing new backstory for Unla Key"
+      ]
+    }
+  ]
+}

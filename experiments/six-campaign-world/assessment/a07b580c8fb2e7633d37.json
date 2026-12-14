@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0245",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Full name is wrong (Kephalus vs Knazreponnium Ketternoppapux), race is wrong (Drow vs gnome), and no scholarly pursuits are mentioned. All core facts are incorrect."
+    },
+    {
+      "sample_id": "answer-0301",
+      "correctness": 2,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correct name and race. Scholarly pursuits partially correct (inter-planar economics) but 'magical invention' and 'restoration of lost libraries' are not in the evidence\u2014fabricated details."
+    },
+    {
+      "sample_id": "answer-0507",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correct name, race, and scholarly pursuits (patron privacy system, writing books, theories connecting magic/trade/political power) all match the evidence precisely."
+    },
+    {
+      "sample_id": "answer-0704",
+      "correctness": 2,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correct name and race. Writing books and theories connecting magic/trade/political power are correct, but 'consulting with high-level authorities' is not supported by the evidence."
+    },
+    {
+      "sample_id": "answer-0714",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Full name is wrong (Kael Drow vs Knazreponnium Ketternoppapux), race is wrong (Drow vs gnome), and scholarly pursuits are fabricated (ancient Drow lore, nature of the Drow race)."
+    },
+    {
+      "sample_id": "answer-0785",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correct name, race, and scholarly pursuits (writing books, theories connecting magic/trade/political power) all match the evidence. Does not mention inter-planar economics but covers required elements."
+    },
+    {
+      "sample_id": "answer-0795",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correct name, race, and scholarly pursuits. Inter-planar economics and writing are supported; spellcasting is mentioned in the evidence as part of his repertoire, so acceptable."
+    },
+    {
+      "sample_id": "answer-0817",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correct name and race. 'Inter-planar economics' is correct, but 'nature of magical commerce' and 'political ecology of the Kron Hills' are embellished/fabricated terms not in the evidence. The Kron Hills reference is from the libraries context, not a scholarly topic."
+    }
+  ]
+}

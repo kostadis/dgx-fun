@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-04-00",
+      "accept": true,
+      "reason": "Answer accurately reproduces all physical details from evidence (human courier, forties, gray coat, ink on hand, brass parcel stamp). No invented details. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-Phandalin-04-01",
+      "accept": true,
+      "reason": "Answer correctly states Tamsin's fear of losing Aletra's retainer over a failed delivery and her distress about the undelivered manual, both directly supported by evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-Phandalin-04-02",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: Tamsin doesn't know the Collector's identity/nature, denies Margaster connection, cannot explain Aletra's promise. The addition about her knowledge of Aletra's employer being limited to what Aletra told her is a reasonable inference from 'Aletra's claim of a powerful unnamed employer.'"
+    },
+    {
+      "id": "train-Phandalin-04-03",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: waiting at Fallen Tower with untouched drink, rejecting Model 1489 for Model 1486, allowing Soma in rat form into the magical satchel. All details sourced."
+    },
+    {
+      "id": "train-Phandalin-04-04",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: cheese-and-gold route proposal, Vukradin's loss of interest when another courier was proposed. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-Phandalin-04-05",
+      "accept": true,
+      "reason": "Answer correctly states generous low-risk jobs and accurate predictions as motivation, notes she transported rather than obtained curios, and mentions the familiar wolf pelt. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-04-06",
+      "accept": true,
+      "reason": "Appropriately distinguishes Tamsin's denial as testimony rather than confirmed fact, states she doesn't know the Collector's identity, and avoids asserting the Margaster connection is definitively absent. The claim about her employer knowledge being from Aletra is a reasonable inference from evidence."
+    },
+    {
+      "id": "train-Phandalin-04-07",
+      "accept": true,
+      "reason": "Correctly states Tamsin cannot explain Aletra's promise, limits her employer knowledge to Aletra's claims, and avoids attributing independent verification. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-04-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded in Tamsin's established professionalism and devotion to deliveries. No invented historical claims, no secret knowledge revealed, no inappropriate motives. First-person dialogue format maintained."
+    },
+    {
+      "id": "train-Phandalin-04-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible: reflects Tamsin's fear of losing her retainer, professional caution, and preference for steady work. No secret knowledge revealed. Grounded in established character traits."
+    },
+    {
+      "id": "train-Phandalin-04-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled, grounded in Tamsin's documented fear of losing Aletra's retainer, and does not present the outcome as established. The suggestion about Collector's agents is a plausible extension of her reported encounters, not an invented fact."
+    },
+    {
+      "id": "train-Phandalin-04-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded in Tamsin's established professionalism, risk-averse history (low-risk jobs), and procedural precision (rejecting wrong manual). Does not present outcome as established event."
+    }
+  ]
+}

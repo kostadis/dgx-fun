@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-00-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0071",
+      "reason": "Describes many events from the dinner but completely omits Strahd's stated desire to corrupt the heroes' souls, which is the core of the question. The answer describes surrounding events but fails to answer what Strahd says he wants.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0182",
+      "reason": "Correctly quotes 'I want to corrupt your souls' as Strahd's stated desire. However, several details appear fabricated or unsupported: 'feigns ignorance about the Baron's plans,' 'speaks of Dimitrov and the heroes' families,' and claims he boasts about being 'a self-described hero' and 'a champion' \u2014 none of which appear in the evidence. The core answer is correct but material fabricated details are present.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0199",
+      "reason": "Correctly identifies Strahd's stated desire ('I want to corrupt your souls'), references the correct chapter context, and all supporting details (sizing up heroes, offering Slerdax employment, taunting Marron, offering Gaxim help, Knazaporium rebellion, Tatyana and Sergei, plan for Ireena, threatening Vallaki) are consistent with the evidence.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0223",
+      "reason": "Correctly states Strahd wants to corrupt the heroes' souls and mentions the threat to burn down Vallaki. Both details are supported by the evidence. Concise but captures the core answer accurately.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0326",
+      "reason": "Strahd's stated desire was to corrupt the heroes' souls, not to 'destroy the city and return to his family estate in Vallaki.' This misattributes his goal entirely. The evidence says he threatens to burn down Vallaki but his stated want is corruption of souls.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0343",
+      "reason": "Correctly states that Strahd wants to corrupt the souls of the heroes during the dinner meeting in Chapter 018. This directly answers the question with the correct core claim, correct chapter attribution, and no fabricated details.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0395",
+      "reason": "Strahd did not say he wants to destroy the world. His stated desire was to corrupt the heroes' souls. This is entirely wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0679",
+      "reason": "Correctly quotes 'I want to corrupt your souls' and provides accurate supporting details (sizing up heroes, offering Slerdax employment, taunting Marron, threatening to burn down Vallaki) all consistent with the evidence. Core answer is correct and well-supported.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

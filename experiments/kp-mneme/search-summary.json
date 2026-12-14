@@ -1,0 +1,110 @@
+[
+  {
+    "campaign": "Phandalin",
+    "path": "/home/kostadis/phandalin/Phandalin",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "Phandalin",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/phandalin/Phandalin",
+      "--results",
+      "5"
+    ],
+    "exit_code": 0,
+    "seconds": 1.5553227799973683
+  },
+  {
+    "campaign": "drow-empire",
+    "path": "/home/kostadis/drow-empire/drow-empire",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "drow-empire",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/drow-empire/drow-empire",
+      "--results",
+      "5"
+    ],
+    "exit_code": 0,
+    "seconds": 1.6920300190031412
+  },
+  {
+    "campaign": "todq",
+    "path": "/home/kostadis/todq/todq",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "todq",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/todq/todq",
+      "--results",
+      "5"
+    ],
+    "exit_code": 1,
+    "seconds": 0.20806011999957263
+  },
+  {
+    "campaign": "stormgiants",
+    "path": "/home/kostadis/storm-giant/stormgiants",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "stormgiants",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/storm-giant/stormgiants",
+      "--results",
+      "5"
+    ],
+    "exit_code": 1,
+    "seconds": 0.20691517800150905
+  },
+  {
+    "campaign": "out-of-the-abyss",
+    "path": "/home/kostadis/out-of-the-abyss/out-of-the-abyss",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "out-of-the-abyss",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/out-of-the-abyss/out-of-the-abyss",
+      "--results",
+      "5"
+    ],
+    "exit_code": 0,
+    "seconds": 1.5723073999979533
+  },
+  {
+    "campaign": "curse-of-strahd",
+    "path": "/home/kostadis/curse-of-strahd/curse-of-strahd",
+    "query": "KP motivation goals wants",
+    "command": [
+      "/home/kostadis/.venvs/main/bin/mneme",
+      "mp",
+      "search",
+      "curse-of-strahd",
+      "KP motivation goals wants",
+      "--dir",
+      "/home/kostadis/curse-of-strahd/curse-of-strahd",
+      "--results",
+      "5"
+    ],
+    "exit_code": 1,
+    "seconds": 0.21174788199277828
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-09-00",
+      "accept": true,
+      "reason": "Answer correctly states the tribal initiation name Vedorn, matching the evidence exactly. Chapter reference aligns with the cited source."
+    },
+    {
+      "id": "train-todq-09-02",
+      "accept": true,
+      "reason": "Answer mentions the First Faction (directly in evidence) and the Order of the Gauntlet rank (in evidence text). Tribal connection via Vedorn is also supported. Requirements are grounded."
+    },
+    {
+      "id": "train-todq-09-03",
+      "accept": true,
+      "reason": "All four abilities and the auditor cover identity are directly stated in the evidence. Answer faithfully reproduces the source content."
+    },
+    {
+      "id": "train-todq-09-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: concern for payment/expenses, compensation compatible with doing good, and defense of embellishment as consistent with the essence of events. All grounded in cited chapters."
+    },
+    {
+      "id": "train-todq-09-05",
+      "accept": true,
+      "reason": "Answer precisely mirrors the evidence's description of ethical tension (protecting prisoners vs. coercion/harsh treatment) and the alarm about the massacre possibility. No invented details."
+    },
+    {
+      "id": "train-todq-09-06",
+      "accept": true,
+      "reason": "Answer correctly identifies the planning document as containing only placeholder headers with no filled-in content, matching the evidence exactly. Properly avoids fabricating content."
+    },
+    {
+      "id": "train-todq-09-07",
+      "accept": true,
+      "reason": "Answer accurately cites the record type and status warning from the evidence, correctly conveying that the document mixes history with beliefs and plans and should not be treated as uniformly reliable."
+    },
+    {
+      "id": "train-todq-09-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is grounded in Milo's documented defense of embellishment and concern for payment/pricing. The invented utterance is plausible for the character and labeled hypothetical. No invented historical claims."
+    },
+    {
+      "id": "train-todq-09-09",
+      "accept": true,
+      "reason": "Synthetic dialogue reflects Milo's documented tendency to exploit institutional rules and his weakening patience with obstructive authority. The frustration and appeal-to-higher-authority are plausible in-scene inventions grounded in the evidence."
+    },
+    {
+      "id": "train-todq-09-10",
+      "accept": true,
+      "reason": "Hypothesis properly begins with 'Hypothetically,' reflects both sides of the documented ethical tension, and does not assert the scenario as historical campaign events. Grounded in evidence."
+    },
+    {
+      "id": "train-todq-09-11",
+      "accept": true,
+      "reason": "Hypothesis begins with 'Hypothetically,' grounds the consequence in Milo's documented defense of embellishment, and does not assert the scenario as a historical event. The political-figure consequence is a plausible hypothetical extension."
+    }
+  ]
+}

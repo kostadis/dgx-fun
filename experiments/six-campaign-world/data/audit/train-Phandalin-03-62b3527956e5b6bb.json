@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-03-00",
+      "accept": true,
+      "reason": "Answer and all three requirements faithfully reproduce the evidence: restoration of House Sotorra as stated aim, invitation to Valphine to abandon Lathander, and expectation of becoming Matron Sotorra. All details trace to ch 059/059.04."
+    },
+    {
+      "id": "train-Phandalin-03-01",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Aletra's public role (businesswoman/technician, Model 1489 deal) from her true motive (Midnight Tears smuggling). Evidence supports both aspects across ch 030\u2013032. Requirements align with evidence."
+    },
+    {
+      "id": "train-Phandalin-03-02",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: Brewbarry kept alive only to prevent Rift Weavers turning on Aletra, compared to a disposable decoy, revealing self-preservation over altruism. All three requirements match ch 031 evidence."
+    },
+    {
+      "id": "train-Phandalin-03-03",
+      "accept": true,
+      "reason": "Answer correctly states the fifty-gold fee, Harbin's suggestion of privacy from the council, and the receivership transfer. The additional detail about the party paying from two hundred gold is consistent with the session summary context and does not contradict evidence."
+    },
+    {
+      "id": "train-Phandalin-03-04",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence about Brin and Giles's beliefs regarding sunlight searing the body for purity, their embrace of rumors about a drow worshiper, and their belief that only a drow could understand through direct experience. All requirements match."
+    },
+    {
+      "id": "train-Phandalin-03-05",
+      "accept": true,
+      "reason": "Answer correctly identifies House Sotorra restoration as Aletra's aim, the invitation to Valphine, and her mockery/dismissal of Valphine's Lathander devotion. All three elements are supported by the evidence across ch 030 and ch 059."
+    },
+    {
+      "id": "train-Phandalin-03-06",
+      "accept": true,
+      "reason": "Answer properly distinguishes the established fact (Aletra chose poison rather than answer about the manual) from what remains unknown (full explanation of machinery or patron). It correctly avoids asserting whether she would confess under other circumstances, matching the evidence's explicit limitation."
+    },
+    {
+      "id": "train-Phandalin-03-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Harbin's claim (community donation) from the actual source (blood money), notes the group's avoidance of explaining the truth, and appropriately does not assert whether Vukradin later learned the truth. All requirements are met."
+    },
+    {
+      "id": "train-Phandalin-03-08",
+      "accept": true,
+      "reason": "Synthetic roleplay grounded in established character traits: pragmatic, profit-driven, involved with Midnight Tears smuggling. The hypothetical scenario (seized shipment) is plausible and the response reflects her cold, transactional personality without inventing historical claims or requiring unsupported knowledge."
+    },
+    {
+      "id": "train-Phandalin-03-09",
+      "accept": true,
+      "reason": "Synthetic roleplay consistent with established evidence: Aletra's relaxed/bored demeanor in captivity, encouragement of captors to kill her, and refusal to answer about the manual. The dialogue reflects these traits without contradicting the source or inventing unsupported claims."
+    },
+    {
+      "id": "train-Phandalin-03-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in Aletra's established goals (House Sotorra restoration, Valphine abandoning Lathander, expectation of becoming Matron Sotorra). Uses conditional language throughout and does not assert confirmed future events. The temple detail comes from the prompt's hypothetical premise, not invented lore."
+    },
+    {
+      "id": "train-Phandalin-03-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in Aletra's established pragmatism, profit motivation, and disdain for moral safeguards. Uses conditional language and does not assert she knows about the temple. The poison-sideline-as-opportunity inference is a reasonable extrapolation from her character, not an invented fact."
+    }
+  ]
+}

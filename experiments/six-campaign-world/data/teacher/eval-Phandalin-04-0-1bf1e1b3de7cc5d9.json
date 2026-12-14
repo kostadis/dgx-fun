@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Tamsin is discussing her courier work with Aletra in Phandalin. A party member asks Tamsin who the Collector is and whether Margaster is behind Aletra's mysterious employer. Based on what Tamsin actually knows from her own experience, what can she tell them about the Collector's identity and nature?",
+      "answer": "Tamsin cannot identify the Collector or explain the Collector's nature. She has only heard of competition from the Collector's agents through Aletra. She denies a Margaster connection but offers no alternative explanation. Her knowledge of Aletra's powerful unnamed employer is limited to what Aletra told her, and she cannot explain Aletra's promise to regain everything.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector\u2019s agents and Aletra\u2019s claim of a powerful unnamed employer. She does not know the Collector\u2019s identity or nature, denies a Margaster connection, and cannot explain Aletra\u2019s promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "established_fact",
+      "actor": "tamsin",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Answer must state that Tamsin does not know the Collector's identity or nature.",
+        "Answer must acknowledge that Tamsin denies a Margaster connection without asserting it is definitively false.",
+        "Answer must distinguish between what Tamsin knows directly versus what she learned through Aletra's claims."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In Phandalin, the party asks Harbin Wester about Neverwinter's condition and Lord Neverember's efforts. A player wants to know whether Vukradin was already aware of Neverwinter's recent reforms and troubles before Harbin explained them in Chapter 27. What does the record establish about Vukradin's prior awareness?",
+      "answer": "The record establishes that Vukradin was not previously aware of these events. He realized with embarrassment that he had been so devoted to his musical studies that he had completely missed Neverwinter's major events\u2014decades of catastrophes, corruption, crime, rebellion, and violence, as well as Lord Neverember's progressive reforms.",
+      "source": "Phandalin/summaries/2025-12-17-chapter_27-the-ale-the-ex-and-axeholm/session-summary.md",
+      "evidence": "Harbin then revealed Neverwinter\u2019s troubled history\u2014decades of catastrophes, corruption, crime, rebellion, and violence that Lord Neverember was attempting to remedy through progressive reforms and efforts to make the city modern and exciting. Vukradin realized with some embarrassment that he had been so devoted to his musical studies that he had completely missed these major events unfolding around him.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 27: The Ale, the Ex, and Axeholm",
+      "requirements": [
+        "Answer must confirm Vukradin was unaware of Neverwinter's recent events prior to Harbin's explanation.",
+        "Answer must reference his devotion to musical studies as the reason for his lack of awareness.",
+        "Answer must not claim Vukradin had partial or vague prior knowledge beyond what the source states."
+      ]
+    }
+  ]
+}

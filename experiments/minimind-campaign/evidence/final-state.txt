@@ -1,0 +1,12 @@
+{"Status":"exited","Running":false,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":0,"ExitCode":0,"Error":"","StartedAt":"2026-12-09T18:44:58.247475019Z","FinishedAt":"2026-12-09T18:50:10.267730985Z"}
+3a349c885b77cef9de0858a446c2b6c9ca49a7518bc14006357fc76389895212  /home/kostadis/minimind-campaign-v1/run/checkpoint-000000.pt
+f4663860fe1bbc8048859de9c08b50937312575e82a1ec1c3b7c37146cb540f4  /home/kostadis/minimind-campaign-v1/run/checkpoint-000250.pt
+dc575e17271a9f9443305caf2ef5e1ddf2882ae9f866b9e4e6ffabf1e1b8ca23  /home/kostadis/minimind-campaign-v1/run/checkpoint-000500.pt
+c12577d65578717efcdcec402e6d38d3a369acdeea8679e592606fe892054335  /home/kostadis/minimind-campaign-v1/run/checkpoint-000750.pt
+1ff032ad4dcfa97435c9c9a98d669de5793d7a8c1d3a7690458fb666cabc6d83  /home/kostadis/minimind-campaign-v1/run/checkpoint-001000.pt
+bd3cc79c1619d1469fbdf707b10621884b03b9f114aa1b9580cecac3bf8a1f1c  /home/kostadis/minimind-campaign-v1/run/checkpoint-001250.pt
+d6a4b8b177b007f121ced64f55a216c8a8cf93f585ed9761e58dfce390d546ee  /home/kostadis/minimind-campaign-v1/run/checkpoint-001500.pt
+44e3eb850ee831f96ce9b98e81f578f9792b97b484ede48575a8333f4dd4339d  /home/kostadis/minimind-campaign-v1/run/checkpoint-001750.pt
+9a61915f783c7541a5e6a51f39c163b55a1b58580bbc741dfd0302102c91449f  /home/kostadis/minimind-campaign-v1/run/checkpoint-002000.pt
+96c673081e9b4cc1473a6a70756f0877e7162169201575657670d44e7c1228bb  /home/kostadis/minimind-campaign-v1/run/checkpoint-002122.pt
+clef-card-train Up 4 days

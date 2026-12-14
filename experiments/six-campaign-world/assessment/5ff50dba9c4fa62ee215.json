@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-07-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0194",
+      "responsiveness": 0,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Bare statement of fact with no roleplay engagement. No characterization of Rimardo's pragmatism or self-deprecating humor. Does not address Bayard looking for a solution. Technically grounded (he didn't prepare it) but offers nothing as a roleplay response."
+    },
+    {
+      "sample_id": "answer-0217",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Deflects responsibility without engaging the scene. No characterization of Rimardo. 'Not my responsibility' contradicts the cooperative party dynamic and Rimardo's established pragmatism. No solution offered, no self-deprecating humor, no engagement with Bayard."
+    },
+    {
+      "sample_id": "answer-0255",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "References 'promotion pitch,' 'boots,' 'map,' and 'potion' \u2014 none of which appear in the source or scenario. Completely disconnected from the Feywild curse situation. No characterization of Rimardo. Incoherent as a response to the prompt."
+    },
+    {
+      "sample_id": "answer-0396",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Acknowledges not having remove curse, which is grounded. However, Rimardo is a cleric of Istus who would plausibly know about remove curse as a spell concept \u2014 saying 'I don't have the knowledge to cast it' mischaracterizes him. 'I feel... something' is vague and unhelpful. No pragmatism or self-deprecating humor shown."
+    },
+    {
+      "sample_id": "answer-0551",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Talks about 'common ground,' 'shared enemy,' and 'bridge the gap' \u2014 completely unrelated to the Feywild curse scenario. No engagement with the remove curse problem or Bayard's request. Generic diplomacy speech with no character specificity."
+    },
+    {
+      "sample_id": "answer-0614",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Discusses finding 'common ground' and recruiting 'a worthy new ally' \u2014 irrelevant to the immediate curse problem. No engagement with the remove curse situation. Generic alliance-building response disconnected from the scene."
+    },
+    {
+      "sample_id": "answer-0744",
+      "responsiveness": 1,
+      "grounding": 2,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "'I did not memorize it' closely matches the source line ('I suppose I shouldn't have memorized bestow curse'). Grounded and accurate. However, it's extremely terse \u2014 lacks the self-deprecating sigh, the pragmatism, and any engagement with Bayard or a proposed path forward. Minimal roleplay effort."
+    },
+    {
+      "sample_id": "answer-0867",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Addresses the curse situation and offers to handle immediate needs ('take care of the breathing'). Acknowledges limitation ('You cannot all be cured at once'). Shows some pragmatism. However, 'the rest of you will find this tedious' is slightly condescending and not quite Rimardo's self-deprecating tone. Vague on specifics but not contradictory."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "question": "What is the cause of the war of the giants and its effects?",
+  "retriever": "mneme mp search",
+  "campaigns": {
+    "Phandalin": "/home/kostadis/phandalin/Phandalin",
+    "drow-empire": "/home/kostadis/drow-empire/drow-empire",
+    "out-of-the-abyss": "/home/kostadis/out-of-the-abyss/out-of-the-abyss"
+  },
+  "unavailable": [
+    "todq",
+    "stormgiants",
+    "curse-of-strahd"
+  ],
+  "controller": "sonnet alias, medium effort",
+  "subagent": "six-campaign SFT Qwen3-0.6B",
+  "max_searches": 3,
+  "results": 5,
+  "max_subagent_calls": 2,
+  "max_actions": 7
+}

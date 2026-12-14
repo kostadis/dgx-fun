@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "What are Milo Goodbarrel's primary creative professions and what is his tribal initiation name?",
+      "answer": "Milo Goodbarrel is an artist, author, and member of the First Faction. His work includes paintings, a book on his painting school, and accounts of the party's adventures. His tribal initiation name is Vedorn.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 1\u201373 (identity section)",
+      "requirements": [
+        "Must identify Milo as an artist and/or author",
+        "Must mention Vedorn as his tribal initiation name",
+        "Must not conflate his roles with unrelated professions"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What practical abilities does Milo Goodbarrel possess, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 1\u201373 (identity section)",
+      "requirements": [
+        "Must list at least three of the four stated abilities",
+        "Must identify auditor as his recurring cover identity",
+        "Must not attribute abilities to other characters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Milo Goodbarrel view compensation and artistic embellishment in his work?",
+      "answer": "Milo treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. He values artistic struggle and defends embellishment in his writing as consistent with the essence of events.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 34\u201364 (personality section)",
+      "requirements": [
+        "Must convey that Milo sees payment as compatible with good works",
+        "Must mention his defense of embellishment in writing",
+        "Must not claim he is purely altruistic without financial concern"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 22, what job does Knight Aleyd Burral offer the heroes at the Laughing Goblin, and what concern does he raise about Spernik?",
+      "answer": "Knight Aleyd Burral asks the heroes to investigate ongoing corruption with the chrome guard. He wonders why Spernik is treated as an honoured guest instead of a prisoner in Stojanow Gate while on trial.",
+      "source": "todq/summaries/022-the-scroll-thief-tyranny-in-phlan-12-oct-2021/session-summary.md",
+      "evidence": "The heroes get a job offer from \"an old friend, Knight Aleyd Burral.\" The job: dig into \"some ongoing corruption with the chrome guard. Someone is up to no good.\" The knight wonders why Spernik is treated as \"an honoured guest instead of a prisoner in Stojanow Gate while on trial.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 22",
+      "requirements": [
+        "Must identify the job as investigating corruption with the chrome guard",
+        "Must mention Aleyd's concern about Spernik's treatment as an honoured guest rather than a prisoner",
+        "Must not attribute the job offer to anyone other than Knight Aleyd Burral"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happens to Markoth Hasselpond (Fat Mar) during the confrontation outside the Laughing Goblin in Chapter 22?",
+      "answer": "Fat Mar runs out with a butcher knife and kills one of the hobgoblins rounding up food for the Green Dragon. However, he was a better talker than a fighter, and the remaining hobgoblin kills him.",
+      "source": "todq/summaries/022-the-scroll-thief-tyranny-in-phlan-12-oct-2021/session-summary.md",
+      "evidence": "Fat Mar runs out \"with a butcher knife\" and kills one hobgoblin; the remaining hobgoblin kills him.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 22",
+      "requirements": [
+        "Must state that Fat Mar killed one hobgoblin with a butcher knife",
+        "Must state that Fat Mar was killed by the remaining hobgoblin",
+        "Must not suggest Fat Mar survived the encounter"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What ethical tensions are noted in Milo Goodbarrel's character record regarding prisoners and captives?",
+      "answer": "Milo's ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 16\u201347 (personality section)",
+      "requirements": [
+        "Must mention both sides of Milo's ethical tension regarding prisoners",
+        "Must reference his use of coercion or harsh treatment proposals",
+        "Must not resolve the tension into a single consistent moral stance"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Knight Aleyd Burral know that someone in Phlan has a plan to hurt the city, as stated by the GM before the Green Dragon appears? What can be determined from the available records?",
+      "answer": "The statement 'Someone has a plan that will hurt the city. Unfortunately that someone is already here' is GM narration, not dialogue spoken by any character in the scene. The source does not establish whether Knight Aleyd Burral or any other NPC within the story knows about this plan. It remains a GM-level secret.",
+      "source": "todq/summaries/022-the-scroll-thief-tyranny-in-phlan-12-oct-2021/session-summary.md",
+      "evidence": "> \"Someone has a plan that will hurt the city. Unfortunately that someone is already here.\" \u2014 GM\n\n*GM narration, just before the Green Dragon shows up.*",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "Chapter 22",
+      "requirements": [
+        "Must identify the statement as GM narration rather than in-game dialogue",
+        "Must not assert that any NPC character knows about the plan",
+        "Must distinguish between GM-level information and character knowledge"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Milo Goodbarrel's rank of Vindicator in the Order of the Gauntlet is something he has already achieved or merely a future goal. What does the source record establish?",
+      "answer": "The source states that Milo holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. This is recorded as an established fact in his character record at chapter 73, not as a future plan or aspiration.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 73 (identity section)",
+      "requirements": [
+        "Must confirm the rank is stated as held/achieved, not aspirational",
+        "Must reference the description of Vindicator as champion, exemplar, and mentor",
+        "Must not invent additional Order ranks or promotions beyond what the source states"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Milo Goodbarrel has just finished a new painting depicting the party's battle in Phlan. A fellow artist asks whether he will include the dramatic details of Fat Mar's last stand exactly as they happened, or embellish them for artistic effect. Respond in character as Milo.",
+      "answer": "Essence matters more than ledger-keeping, my friend. I write what carries the truth of the moment \u2014 and sometimes truth demands a broader brush. The harbour was quiet that day, but the story deserves more than quiet.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Milo's established defense of embellishment as consistent with essence of events",
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must not reveal GM secrets or future plot events the character could not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Milo Goodbarrel is negotiating with a city official about funding for relief efforts. The official keeps stalling with bureaucratic procedures. Milo is losing patience. Respond in character as Milo.",
+      "answer": "I appreciate your diligence, truly, but the people outside do not care for permits and signatures. I have no objection to proper channels \u2014 I simply find that good works rarely wait politely for them.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must convey Milo's waning patience with bureaucratic obstruction of collective action",
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must not reference specific events or NPCs not established in the source"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might happen if Knight Aleyd Burral's investigation into chrome guard corruption in Phlan reveals that the Black Fist is acting under orders from someone already inside the city?",
+      "answer": "Hypothetically, this could deepen the heroes' distrust of local institutions and force them to choose between relying on Knight Aleyd Burral's authority or operating independently. The source establishes that the GM hinted someone in the city has a plan to hurt it, and that the Black Fist is already active at the docks dragging sailors off ships. A revelation of internal orders would connect these threads and raise the stakes from street-level corruption to coordinated betrayal.",
+      "source": "todq/summaries/022-the-scroll-thief-tyranny-in-phlan-12-oct-2021/session-summary.md",
+      "evidence": "The GM's note is blunt: \"Someone has a plan that will hurt the city. Unfortunately that someone is already here.\" Members of the Black Fist drag sailors off the Vigilant.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must connect the hypothesis to established Chapter 22 elements (Black Fist activity, GM hint about someone in the city)",
+        "Must not assert the hypothesis as a confirmed future event or GM plan"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, what might be a plausible consequence if Milo Goodbarrel's account of the party's adventures in Phlan includes embellished details that Knight Aleyd Burral later reads and finds inaccurate?",
+      "answer": "Hypothetically, Knight Aleyd Burral might confront Milo about discrepancies between his published account and the events at the Laughing Goblin, creating tension between Milo's artistic license and the knight's need for reliable records. The source establishes that Milo defends embellishment as consistent with the essence of events, while Aleyd is a practical figure concerned with corruption and justice \u2014 their perspectives on truth could clash meaningfully.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the hypothesis in Milo's established stance on embellishment",
+        "Must not present the confrontation as a historical event that already occurred"
+      ]
+    }
+  ]
+}

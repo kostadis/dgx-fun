@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-01-00",
+      "accept": true,
+      "reason": "All requirements (protection from evil, rapier, handaxe; knock spell and Vistani salute as ending; Strahd as solo opponent) are directly grounded in the evidence. The answer accurately reflects the played_event without inventing facts or blurring timeline."
+    },
+    {
+      "id": "eval-curse-of-strahd-01-01",
+      "accept": true,
+      "reason": "All requirements (Donavich's horror and 'supposed to die' statement; party realizing Donavich set them up as food for his son; Gaxim's fury over no treasure) are directly supported by the evidence. The answer is faithful to the played_event without invention or distortion."
+    }
+  ]
+}

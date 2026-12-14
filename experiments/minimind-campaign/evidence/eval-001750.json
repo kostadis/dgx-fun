@@ -1,0 +1,34 @@
+{
+  "step": 1750,
+  "loss": {
+    "train": 3.186537653207779,
+    "validation": 4.230562806129456
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn, and the Stonehill Inn at the Stonehill Inn.\n\n## NPCs\n\n### The Falcon\n\nA half-orc elf who was a human woman who was a member of the party. He was a member of the party\u2019s arrival, and the party\u2019s arrival at the Stonehill Inn. He was a member of the party"
+    },
+    {
+      "prompt": "Iymrith was",
+      "completion": "Iymrith was a member of the Cambion of the Crag, and I have been waiting for you to find my friend. I am not a member of the Cult of the Dragon. I am the Dragon, and I have been waiting for you to get my revenge. I have a deal with you. I have a job. I have a job. I am not a member of the Dragon. I"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "completion": "Falcon the Hunter said, \"I am a cleric of Lolth.\"\n- The party decides to leave the Drow Empire's forces.\n- The party decides to leave the portal and kill the Drow.\n\n### The Githyanki\n#### The party returns to the portal and is killed.\n- The Drow Empire's forces are \"a very long time to be the Drow.\"\n- The Drow Empire is a Drow"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow's first attempt to leave the party's attention.\n\n## NPCs\n\n### The party\n\nA cleric of St. Cuthbert who had been killed by the party. He was killed by the party, who was killed by Calmer, and was killed by Calmer's second-level Magic Missile. He was killed by Calmer's second-level Magic Missile, and he was killed by Calmer's second"
+    },
+    {
+      "prompt": "The party decided to",
+      "completion": "The party decided to be a pendant, with a small, unmistakable, and a small, unmistakable, unlikely a toury voice, and a small, unmistakable voice.\n- The party discusses whether the party can be found, but the GM notes that the party can be found in the Underdark.\n- The party discusses whether the party"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe party is a merchant who has been taken from the city of the city of the city of the city of the city of the city of the city of the city of Dragons, and the city of Dragons, the city of Dragons, and the city of the city of the city of Dragons. The city is the only one of the city's Drow, and the city"
+    }
+  ],
+  "elapsed_seconds": 247.09288153564557
+}

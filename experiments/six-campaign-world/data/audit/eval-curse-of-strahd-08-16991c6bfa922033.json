@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-08-00",
+      "accept": true,
+      "reason": "Properly labeled hypothetical. The answer's core claims\u2014guardedness, reluctance to collaborate, and redirecting focus toward Strahd\u2014are directly grounded in the evidence (insistence on working alone, prioritizing Strahd over other threats). The Vistani-curse detail from the evidence is used to contextualize his attitude rather than invented. Requirements are reasonable and evidence-aligned."
+    },
+    {
+      "id": "eval-curse-of-strahd-08-01",
+      "accept": true,
+      "reason": "Properly labeled hypothetical. The answer stays consistent with evidence: maintaining a solo-operating style aligns with 'insists on working alone,' and the speculation about resentment/withdrawal is a plausible in-scene inference from his established personality, not an invented historical claim. The Vistani-curse reference is drawn from the evidence. Requirements are grounded and reasonable."
+    }
+  ]
+}

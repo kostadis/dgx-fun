@@ -1,0 +1,62 @@
+2026-12-02 07:59:57.772  INFO  
+configuration  serve
+  file         /trial/trial.toml
+model          path                        /trial/models/qwen3_8_flash_next.ninfer  [file:3]
+               chat_template               ""  [default]
+               vision                      true  [file:4]
+vision         memory_budget               1.00 GiB  [file:24]
+engine         device                      0  [default]
+               max_context                 262144  [file:7]
+               kv_dtype                    fp8  [file:9]
+               swa_kv_dtype                bf16  [default]
+               linear_state_dtype          fp32  [default]
+               context_capacity            8.00 GiB  [file:10]
+               memory_headroom             12.0 GiB  [file:11]
+               prefill_chunk               4096  [file:12]
+               cuda_graph                  true  [file:13]
+observability  gpu_timing                  false  [default]
+engine         max_concurrency             8  [file:8]
+               max_pending_requests        16  [default]
+               pending_timeout             30.0s  [default]
+context_cache  prefix_reuse                false  [file:16]
+               checkpoint_interval         8192  [default]
+               host_capacity               default (target/model)  [default]
+               cost_presets                ""  [default]
+speculative    backend                     mtp  [file:19]
+               draft_tokens                3  [file:20]
+               proposal_head               optimized  [file:21]
+               length_policy               adaptive  [default]
+media          cache_capacity              1.00 GiB  [default]
+               live_capacity               2.00 GiB  [default]
+               preprocess_threads          auto  [default]
+generation     max_tokens                  32000  [file:28]
+               thinking                    false  [file:27]
+               preserve_thinking           model  [default]
+               thinking_budget             none  [default]
+               sampling.temperature        model  [default]
+               sampling.top_k              model  [default]
+               sampling.top_p              model  [default]
+               sampling.min_p              model  [default]
+               sampling.presence_penalty   model  [default]
+               sampling.frequency_penalty  model  [default]
+               sampling.seed               random per request  [default]
+server         host                        0.0.0.0  [file:31]
+               port                        8001  [file:32]
+               api_key                     disabled  [default]
+               model_id                    qwen3.8-flash-next-ninfer  [file:33]
+               cors                        false  [default]
+               max_request_size            384.0 MiB  [default]
+               responses.max_records       1024  [default]
+               responses.max_size          256.0 MiB  [default]
+logging        level                       info  [default]
+               stats_interval              5.0s  [file:37]
+               request_jsonl               /trial/evidence/requests.jsonl  [file:36]
+
+2026-12-02 07:59:57.773  INFO  starting engine
+2026-12-02 07:59:58.778  INFO  loading weights | 73.9 GiB
+2026-12-02 08:00:08.077  INFO  weights ready | 73.9 GiB | 9.3s | 7.94 GiB/s
+2026-12-02 08:00:16.018  INFO  CUDA graph memory calibrated | 7.9s
+2026-12-02 08:00:16.023  INFO  initializing runtime
+2026-12-02 08:00:17.798  INFO  runtime initialized | 1.8s
+2026-12-02 08:00:17.837  INFO  calibrating speculative execution
+/trial/ninfer/src/ops/common/host/launch.h:20: CUDA_CHECK(status) failed: cudaErrorIllegalInstruction: an illegal instruction was encountered

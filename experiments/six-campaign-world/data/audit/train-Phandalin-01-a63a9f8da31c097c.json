@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-01-00",
+      "accept": true,
+      "reason": "Answer faithfully reproduces all physical details from the evidence (gray coat, ink on right hand, brass parcel stamp, forties, neurodivergent). Requirements are reasonable and grounded in the source."
+    },
+    {
+      "id": "train-Phandalin-01-01",
+      "accept": true,
+      "reason": "Answer accurately covers the model number discrepancy (1489 vs 1486), Soma entering the satchel in rat form, and Aletra as the satchel's source, all directly supported by the evidence."
+    },
+    {
+      "id": "train-Phandalin-01-02",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: Collector's agents as competitors, unnamed employer, denial of Margaster connection, inability to explain Aletra's promise. Requirements are grounded."
+    },
+    {
+      "id": "train-Phandalin-01-03",
+      "accept": true,
+      "reason": "Answer accurately captures Adabra's argument about Vukradin being principled, the investment-in-moral-fabric framing, and correctly attributes these words to Adabra rather than Harbin. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-01-04",
+      "accept": true,
+      "reason": "Answer correctly identifies this as Vukradin's private assessment, includes both his reservation and acknowledgment of artistic value, and mentions the condition about Valphine's role. Matches evidence exactly."
+    },
+    {
+      "id": "train-Phandalin-01-05",
+      "accept": true,
+      "reason": "Answer accurately states Tamsin's unresolved employment status, the manual remaining with the party, and the future dead drop as intended delivery method. All directly supported by evidence."
+    },
+    {
+      "id": "train-Phandalin-01-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Tamsin's reported knowledge from established fact, acknowledges her denial of Margaster connection as testimony, and limits her knowledge to what Aletra told her. Requirements are well-grounded."
+    },
+    {
+      "id": "train-Phandalin-01-07",
+      "accept": true,
+      "reason": "Answer accurately identifies Harbin's constraint as lack of coin due to bandit siege (not stinginess), notes the Stonehill Inn resolution, and avoids attributing unstated motivations. Matches evidence."
+    },
+    {
+      "id": "train-Phandalin-01-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible for Tamsin's professional character. However, the claim 'I have never missed a delivery' is an invented historical claim not supported by the evidence, which only states she is devoted to completing deliveries and fears failure. This constitutes an unsupported factual assertion about her track record."
+    },
+    {
+      "id": "train-Phandalin-01-09",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible. Tamsin references the Collector's agents (which she reported knowing about), her fear of losing Aletra's retainer (established), and does not claim secret knowledge of the Collector's identity. The dialogue is grounded in stated character knowledge and emotions."
+    },
+    {
+      "id": "train-Phandalin-01-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the consequence in Tamsin's stated fear, does not assert replacement employment as fact, and clearly labels the scenario as speculation. All requirements met."
+    },
+    {
+      "id": "train-Phandalin-01-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds reasoning in Adabra's established values from Chapter 8, explicitly acknowledges the source does not confirm how Adabra would react, and does not fabricate a historical encounter. All requirements satisfied."
+    }
+  ]
+}

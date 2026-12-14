@@ -1,0 +1,54 @@
+{
+  "judgments": [
+    {
+      "id": "train-Phandalin-08-00",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence: Falcon did not slay the dragon, scavenged from Iymrith's hoard after hearing of her death, admits being a fake/scavenger, and presents plunder publicly as if he killed the dragon. All three requirements are met and grounded in the cited evidence."
+    },
+    {
+      "id": "train-Phandalin-08-03",
+      "accept": true,
+      "reason": "Answer correctly describes Falcon's hierarchical/demanding attitude toward new orc stewards and references the 'dress properly' instruction, both directly supported by the evidence from ch 046. Requirements are satisfied."
+    },
+    {
+      "id": "train-Phandalin-08-04",
+      "accept": true,
+      "reason": "Answer accurately states Falcon did not slay the dragon, identifies Iymrith, references scavenging after her death, and includes his self-admission of being a fake/scavenger. The note about guests preferring the legend is a minor embellishment but consistent with the evidence's description of his boasting. All requirements met."
+    },
+    {
+      "id": "train-Phandalin-08-05",
+      "accept": true,
+      "reason": "Answer faithfully covers all three required elements: lodge destruction and girlfriend's death as consequences of the failed Woodland Manse mission, Falcon's nihilistic shift with the 'intervention itself was the cause of his suffering' claim, and Valphine's counsel leading to the apology to Vukradin and recommitment. All grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-08-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Falcon's public boasting (quarter-share of a slain dragon's hoard) from the established truth (scavenging from Iymrith's hoard after her death), identifies the boasting as self-promotion, and references his admission of being a fake. All requirements satisfied and grounded in evidence."
+    },
+    {
+      "id": "train-Phandalin-08-07",
+      "accept": true,
+      "reason": "Answer correctly distinguishes Falcon's public persona from his private admission, establishes that he knows both versions (not deceived about his own fraud), and references Iymrith and the specific nature of his admission. The note about guests 'wanting to believe' is a minor addition consistent with the evidence. All requirements met."
+    },
+    {
+      "id": "train-Phandalin-08-08",
+      "accept": true,
+      "reason": "Synthetic roleplay is appropriate: first-person dialogue only, reflects Falcon's public boasting persona about the dragon kill, and does not reveal his secret admission to a stranger. The invented arrow detail is ordinary in-scene invention consistent with his claimed dragon-slaying narrative. Requirements satisfied."
+    },
+    {
+      "id": "train-Phandalin-08-09",
+      "accept": true,
+      "reason": "Synthetic roleplay is appropriate: first-person dialogue only, references his prior nihilistic stance and Valphine's counsel, and acknowledges the debt of apology to Vukradin. The reflective language is plausible in-scene invention grounded in the established emotional arc. No fabricated new events. Requirements satisfied."
+    },
+    {
+      "id": "train-Phandalin-08-10",
+      "accept": true,
+      "reason": "Hypothetical scenario begins with 'Hypothetically,' references Ninsel's established drink-delivering/upper-hand behavior, and grounds Falcon's reaction in his hospitality focus and susceptibility to wonder (both from his record). The interaction is a plausible hypothetical grounded in both characters' established traits. Requirements satisfied."
+    },
+    {
+      "id": "train-Phandalin-08-11",
+      "accept": true,
+      "reason": "Hypothetical scenario begins with 'Hypothetically,' references Falcon's volatile temperament (bravado and despair pattern), and acknowledges his private admission about being a fake as a possible resolution path. All grounded in the evidence. Requirements satisfied."
+    }
+  ]
+}

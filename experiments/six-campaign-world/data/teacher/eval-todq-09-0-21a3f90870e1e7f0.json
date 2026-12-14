@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel is known for his persistent concern about payment and expenses, yet he also commits proceeds from his work to relief efforts. Hypothetically, if a wealthy patron offered Milo a large sum to paint a propaganda portrait glorifying a faction he privately distrusts, how might Milo react given his established personality traits?",
+      "answer": "Hypothetically, Milo would almost certainly negotiate the fee upward, citing the extraordinary materials and time required. Given his tendency to favor persuasion and exploit institutional rules, he would likely accept the commission while finding creative ways to embed subtle contradictions or demand clauses that limit how the portrait could be used\u2014satisfying his financial instincts without fully betraying his principles.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05] Milo favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Milo's established concern for payment and expenses as a core motivation",
+        "Response incorporates his tendency to favor persuasion and exploit institutional rules rather than direct confrontation",
+        "Does not assert that Milo would refuse money outright, since the source establishes he treats compensation as compatible with doing good"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel holds the Order of the Gauntlet rank of Vindicator and has expressed alarm at the possibility that the party's intervention caused a massacre. Hypothetically, if the party later discovered that Milo had been secretly documenting their every misstep in his accounts of their adventures, what might be a plausible consequence for the group's relationship with him?",
+      "answer": "Hypothetically, the party might feel betrayed upon learning Milo embellished events to serve his narrative rather than accurate record-keeping. Given that he defends embellishment as consistent with the essence of events and has expressed alarm at possible consequences of their actions, the group could interpret his accounts as self-serving justification\u2014undermining trust in his role as a Vindicator and mentor figure.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02] He expresses alarm at the possibility that the party's intervention caused a massacre. [ch 047 / 047.06]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response connects Milo's documented habit of embellishment to a plausible interpersonal consequence",
+        "Does not assert that Milo secretly documented missteps as an established fact\u2014treats it as a proposed scenario",
+        "References at least one canonical trait such as his role as author, his defense of embellishment, or his Vindicator rank"
+      ]
+    }
+  ]
+}

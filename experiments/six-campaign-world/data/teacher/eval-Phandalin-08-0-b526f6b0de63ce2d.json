@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Falcon the Hunter learned that a rival adventurer in Neverwinter Wood was claiming to have slain Iymrith herself and collecting dragon-slaying commissions based on it, how might Falcon react given his own fabricated reputation and volatile temperament?",
+      "answer": "Hypothetically, Falcon would likely first deflect with exaggerated bravado\u2014boasting about his own supposed duel with Iymrith\u2014but if pressed by someone who clearly knew the truth, he might oscillate between doubling down on the lie and a nihilistic outburst. His established pattern is to protect the business model above all, so he would probably try to discredit or buy off the rival before admitting anything himself.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' or otherwise clearly label itself as a hypothetical scenario",
+        "Must reference Falcon's fabricated dragon-slaying reputation (scavenged rather than slain Iymrith) as motivation for his reaction",
+        "Must reflect his established volatile temperament\u2014shifting between bravado and despair\u2014or his priority of protecting the business model"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Falcon the Hunter's new orc stewards from chapter 46 later arrived at Falcon's Hunting Lodge in Neverwinter Wood looking for guidance on how to run a proper establishment, how might Falcon respond based on his established behavior toward subordinates and hospitality business?",
+      "answer": "Hypothetically, Falcon would likely adopt an air of hierarchical authority, issuing pointed instructions about etiquette and presentation\u2014much as he told his orc stewards to learn to 'dress properly.' He would frame the guidance as an investment in both their competence and his lodge's reputation, possibly offering them a share of the Mountain's Toe mine as incentive rather than wages, consistent with his tendency to prioritize monetary stakes over straightforward generosity.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry]. Falcon exhibits a volatile temperament, shifting between arrogant bravado and nihilistic despair. He displays a ruthless streak in combat, shooting down fleeing enemies despite protests [ch 046 / 046.06], and pivots quickly to a demanding, hierarchical mindset when given new subordinates, instructing his new orc stewards to learn to \"dress properly\" [ch 046 / 046.06]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' or otherwise clearly label itself as a hypothetical scenario",
+        "Must reflect Falcon's demanding, hierarchical attitude toward subordinates as established in his interactions with orc stewards",
+        "Must incorporate his financially motivated approach\u2014such as offering mine shares rather than straightforward payment\u2014as consistent with documented behavior"
+      ]
+    }
+  ]
+}

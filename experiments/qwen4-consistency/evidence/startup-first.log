@@ -1,0 +1,385 @@
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38] 
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38]        █     █     █▄   ▄█
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.1.dev26393+gf247de72b
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38]   █▄█▀ █     █     █     █  model   /models/qwen4
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:38] 
+(MainProcess pid=1) INFO 12-04 20:50:44 [startup.py:96] non-default args: {'model_tag': '/models/qwen4', 'api_server_count': 1, 'enable_auto_tool_choice': True, 'tool_call_parser': 'qwen4', 'host': '0.0.0.0', 'model': '/models/qwen4', 'max_model_len': 1048576, 'served_model_name': ['qwen4-35b-a3b-fp8'], 'reasoning_parser': 'qwen4', 'gpu_memory_utilization': 0.62, 'kv_cache_dtype': 'fp8', 'enable_prefix_caching': True, 'max_num_seqs': 1, 'enable_flashinfer_autotune': False, 'speculative_config': {'method': 'mtp', 'num_speculative_tokens': 1, 'index_share_for_mtp_iteration': True}, 'engram_config': EngramConfig(cpu_offload=True, disk_offload=True, embedding_across_dp=False, dp_shared_memory=None, use_thp=False, peer_group_size=0, peer_group_transport='nvlink', peer_group_fetch='sync', peer_group_rdma_inflight=8, peer_group_thp_dir=None, peer_group_store=None)}
+(MainProcess pid=1) INFO 12-04 20:50:49 [model.py:789] Resolved architecture: Qwen4MoeForConditionalGeneration
+(MainProcess pid=1) INFO 12-04 20:50:49 [model.py:846] Defaulting to tokenizer_mode='qwen4' for Qwen4MoeForConditionalGeneration
+(MainProcess pid=1) INFO 12-04 20:50:49 [model.py:2407] Using max model len 1048576
+(MainProcess pid=1) INFO 12-04 20:50:52 [cache.py:517] Using fp8 data type to store kv cache. It reduces the GPU memory footprint and boosts the performance. Meanwhile, it may cause accuracy drop without a proper scaling factor
+(MainProcess pid=1) INFO 12-04 20:50:57 [model.py:789] Resolved architecture: Qwen4ExpMTP
+(MainProcess pid=1) INFO 12-04 20:50:57 [model.py:2407] Using max model len 1048576
+(MainProcess pid=1) INFO 12-04 20:50:57 [vllm.py:1587] Resolved Engram configuration: EngramConfig(cpu_offload=True, disk_offload=True, embedding_across_dp=False, dp_shared_memory=False, use_thp=False, peer_group_size=0, peer_group_transport='nvlink', peer_group_fetch='sync', peer_group_rdma_inflight=8, peer_group_thp_dir=None, peer_group_store=None)
+(MainProcess pid=1) INFO 12-04 20:50:57 [vllm.py:924] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(MainProcess pid=1) INFO 12-04 20:50:57 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+(MainProcess pid=1) WARNING 12-04 20:50:57 [vllm.py:2478] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+(MainProcess pid=1) INFO 12-04 20:50:57 [compilation.py:446] Enabled custom fusions: norm_quant, act_quant
+(MainProcess pid=1) INFO 12-04 20:50:57 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+(MainProcess pid=1) INFO 12-04 20:50:57 [utils.py:464] Launching Rust frontend: /usr/local/lib/python3.14/dist-packages/vllm/vllm-rs frontend --listen-fd 32 --input-listener-fd 33 --output-listener-fd 34 --engine-start-index 0 --engine-count 1 --data-parallel-size 1 --args-json {"enable_auto_tool_choice": true, "enable_flashinfer_autotune": false, "enable_prefix_caching": true, "engine_ready_timeout_secs": 600, "engram_config": {"cpu_offload": true, "disk_offload": true, "dp_shared_memory": false, "embedding_across_dp": false, "peer_group_fetch": "sync", "peer_group_rdma_inflight": 8, "peer_group_size": 0, "peer_group_store": null, "peer_group_thp_dir": null, "peer_group_transport": "nvlink", "use_thp": false}, "eplb_config": {"communicator": null, "draft_num_redundant_experts": null, "enable_migration_batching": false, "log_balancedness": false, "log_balancedness_interval": 1, "num_redundant_experts": 0, "policy": null, "step_interval": 3000, "use_async": true, "window_size": 1000}, "gpu_memory_utilization": 0.62, "host": "0.0.0.0", "http_timeout_keep_alive": 5, "kv_cache_dtype": "fp8", "logging_config": {"formatter": "text", "log_level": "INFO"}, "max_model_len": 1048576, "max_num_seqs": 1, "model": "/models/qwen4", "model_tag": "/models/qwen4", "reasoning_parser": "qwen4", "served_model_name": ["qwen4-35b-a3b-fp8"], "speculative_config": {"index_share_for_mtp_iteration": true, "method": "mtp", "num_speculative_tokens": 1}, "structured_outputs_config": {"backend": "auto", "disable_additional_properties": false, "disable_any_whitespace": false, "enable_in_reasoning": false, "reasoning_parser": "qwen4", "reasoning_parser_plugin": ""}, "tool_call_parser": "qwen4"}
+[0;36m(RustFrontend pid=229)[0m [33mWARNING[0m [90m12-04 20:50:57[0m [90m[unsupported.rs:64][0m argument 'enable_auto_tool_choice' currently has no effect in Rust frontend, ignoring
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:57[0m [90m[tiktoken.rs:284][0m loading tokenizer with riptoken (BPE file) [3mpath[0m[2m=[0m/models/qwen4/tiktoken.model
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:58[0m [90m[hf/mod.rs:84][0m loaded text backend with Hugging Face model files [3mmodel_id[0m[2m=[0m"/models/qwen4"
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:58[0m [90m[parsers.rs:155][0m using tool parser [3mparser_name[0m[2m=[0m"qwen4"
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:58[0m [90m[parsers.rs:177][0m using reasoning parser [3mparser_name[0m[2m=[0m"qwen4"
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:58[0m [90m[hf.rs:152][0m loaded chat backend with Hugging Face model files [3mmodel_id[0m[2m=[0m"/models/qwen4" [3mmodel_type[0m[2m=[0m"qwen4_moe" [3mrenderer[0m[2m=[0mqwen4
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:50:58[0m [90m[server/src/lib.rs:239][0m resolved coordinator mode [3mengine_count[0m[2m=[0m1 [3mmodel_is_moe[0m[2m=[0mtrue [3mcoordinator_mode[0m[2m=[0mNone
+(EngineCore pid=228) INFO 12-04 20:51:01 [core.py:156] Initializing a V1 LLM engine (v0.1.dev26393+gf247de72b) with config: model='/models/qwen4', speculative_config=SpeculativeConfig(method='mtp', model='/models/qwen4', num_spec_tokens=1), tokenizer='/models/qwen4', skip_tokenizer_init=False, tokenizer_mode=qwen4, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=1048576, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=fp8, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=fp8, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='qwen4', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=qwen4-35b-a3b-fp8, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['+quant_fp8', 'all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': True, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4], 'max_prefill_cudagraph_capture_tokens': 4, 'decode_cudagraph_capture_request_sizes': [1], 'max_decode_cudagraph_capture_requests': 1, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 4, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native']), enable_flashinfer_autotune=False, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+(EngineCore pid=228) INFO 12-04 20:51:01 [parallel_state.py:1981] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_3439dc03e0f64092b984fb7ecdeeb54f backend=nccl
+(EngineCore pid=228) INFO 12-04 20:51:01 [parallel_state.py:2465] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=228) INFO 12-04 20:51:02 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(EngineCore pid=228) INFO 12-04 20:51:02 [model_runner.py:422] Loading model from scratch...
+(EngineCore pid=228) INFO 12-04 20:51:04 [qwen_gdn_linear_attn.py:405] Using FlashInfer GDN prefill kernel (requested=auto, head_k_dim=128).
+(EngineCore pid=228) INFO 12-04 20:51:04 [qwen_gdn_linear_attn.py:942] GDN spec decode kernel: cuda
+(EngineCore pid=228) INFO 12-04 20:51:05 [ngram_embedding.py:492] Initialized PLE embedding language_model.model.layers.1.ple.ple_embedding.ngram_embedding: quantization_config=Fp8Config, quantization_method=Qwen4ExpPLEFp8EmbeddingMethod, weight_dtype=torch.float8_e4m3fn, weight_device=cuda:0, pinned=False
+(EngineCore pid=228) WARNING 12-04 20:51:06 [compilation.py:1530] Op 'quant_fp8' not present in model, enabling with '+quant_fp8' has no effect
+(EngineCore pid=228) INFO 12-04 20:51:06 [base_loader.py:149] Initializing model took 4.061732 seconds
+(EngineCore pid=228) INFO 12-04 20:51:06 [weight_utils.py:1090] Filesystem type for checkpoints: EXT4. Checkpoint size: 56.03 GiB. Available RAM: 76.45 GiB.
+(EngineCore pid=228) INFO 12-04 20:51:06 [weight_utils.py:1113] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/33 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  33% Completed | 11/33 [00:00<00:00, 34.29it/s]
+Loading safetensors checkpoint shards:  45% Completed | 15/33 [00:03<00:05,  3.33it/s]
+Loading safetensors checkpoint shards:  52% Completed | 17/33 [00:05<00:06,  2.53it/s]
+Loading safetensors checkpoint shards:  55% Completed | 18/33 [00:05<00:06,  2.25it/s]
+Loading safetensors checkpoint shards:  58% Completed | 19/33 [00:06<00:06,  2.01it/s]
+Loading safetensors checkpoint shards:  61% Completed | 20/33 [00:07<00:07,  1.82it/s]
+Loading safetensors checkpoint shards:  64% Completed | 21/33 [00:08<00:07,  1.67it/s]
+Loading safetensors checkpoint shards:  67% Completed | 22/33 [00:09<00:07,  1.56it/s]
+Loading safetensors checkpoint shards:  70% Completed | 23/33 [00:09<00:06,  1.47it/s]
+Loading safetensors checkpoint shards:  73% Completed | 24/33 [00:10<00:06,  1.41it/s]
+Loading safetensors checkpoint shards:  76% Completed | 25/33 [00:11<00:04,  1.66it/s]
+Loading safetensors checkpoint shards:  79% Completed | 26/33 [00:11<00:04,  1.68it/s]
+Loading safetensors checkpoint shards:  82% Completed | 27/33 [00:11<00:02,  2.02it/s]
+Loading safetensors checkpoint shards:  85% Completed | 28/33 [00:12<00:01,  2.50it/s]
+Loading safetensors checkpoint shards:  88% Completed | 29/33 [00:12<00:01,  2.91it/s]
+Loading safetensors checkpoint shards:  91% Completed | 30/33 [00:12<00:00,  3.44it/s]
+Loading safetensors checkpoint shards:  94% Completed | 31/33 [00:12<00:00,  3.92it/s]
+Loading safetensors checkpoint shards:  97% Completed | 32/33 [00:12<00:00,  4.78it/s]
+Loading safetensors checkpoint shards: 100% Completed | 33/33 [00:12<00:00,  2.59it/s]
+
+(EngineCore pid=228) INFO 12-04 20:51:19 [default_loader.py:570] Loading weights took 12.75 seconds
+(EngineCore pid=228) INFO 12-04 20:51:19 [deep_gemm.py:274] deep_gemm not found in site-packages, trying vendored vllm.third_party.deep_gemm
+(EngineCore pid=228) INFO 12-04 20:51:19 [deep_gemm.py:301] DeepGEMM PDL enabled on vllm.third_party.deep_gemm.
+(EngineCore pid=228) INFO 12-04 20:51:19 [deep_gemm.py:213] DeepGEMM E8M0 enabled on current platform.
+(EngineCore pid=228) INFO 12-04 20:51:23 [base.py:314] Using MoEPrepareAndFinalizeNoDPEPModular
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418] Backends selected for Qwen4ExpForConditionalGeneration (/models/qwen4):
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   layer     | count | backend                                                    | modules
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   attention |    27 | FLASH_ATTN                                                 | visual.blocks.[0-26].attn.attn
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   attention |    30 | GDN_ATTN                                                   | language_model.model.layers.[0-38 (30)].linear_attn
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   attention |     1 | PLE_SHORT_CONV_ATTN                                        | language_model.model.layers.[1].ple
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   attention |    10 | QWEN4_EXP_QSA_TRITON [kv_cache=fp8]                        | language_model.model.layers.[3-39 (10)].self_attn
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   attention |    20 | QWEN4_EXP_QSA_INDEXER                                      | language_model.model.layers.[3-39 (10)].self_attn.indexer.{raw_key_cache,compressed_key_cache}
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   linear    |   575 | unquantized [w=bfloat16]                                   | visual.merger.{linear_fc1,linear_fc2}, visual.blocks.[0-26].attn.{qkv,proj}, visual.blocks.[0-26].mlp.{linear_fc1,linear_fc2}, language_model.model.embed_tokens, language_model.model.layers.[0-38 (30)].linear_attn.{conv1d,in_proj_qkvz,in_proj_ba,out_proj}, language_model.model.layers.[0-39].mlp.{gate,shared_expert_gate}, language_model.model.layers.[0-39].mlp.shared_expert.{gate_up_proj,down_proj}, language_model.model.layers.[0-39].attn_hyper_connection.{input_mix_weight_down_block_inject,input_mix_weight_up}, language_model.model.layers.[0-39].mlp_hyper_connection.{input_mix_weight_down_block_inject,input_mix_weight_up}, language_model.model.layers.[1].ple.kv_proj, language_model.model.layers.[3-39 (10)].self_attn.{qkv_proj,o_proj}, language_model.model.hyper_connection_mixer.{input_mix_weight_down,input_mix_weight_up}, language_model.lm_head
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   linear    |     1 | Qwen4ExpPLEFp8EmbeddingMethod                              | language_model.model.layers.[1].ple.ple_embedding.ngram_embedding
+(EngineCore pid=228) INFO 12-04 20:51:27 [utils.py:418]   moe       |    40 | TritonOrDeepGemmExperts [w=float8_e4m3fn, a=float8_e4m3fn] | language_model.model.layers.[0-39].mlp.experts.routed_experts
+(EngineCore pid=228) INFO 12-04 20:51:27 [vllm.py:1587] Resolved Engram configuration: EngramConfig(cpu_offload=True, disk_offload=True, embedding_across_dp=False, dp_shared_memory=False, use_thp=False, peer_group_size=0, peer_group_transport='nvlink', peer_group_fetch='sync', peer_group_rdma_inflight=8, peer_group_thp_dir=None, peer_group_store=None)
+(EngineCore pid=228) INFO 12-04 20:51:27 [vllm.py:924] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(EngineCore pid=228) INFO 12-04 20:51:27 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+(EngineCore pid=228) WARNING 12-04 20:51:27 [vllm.py:2478] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+(EngineCore pid=228) INFO 12-04 20:51:27 [compilation.py:446] Enabled custom fusions: norm_quant, act_quant
+(EngineCore pid=228) INFO 12-04 20:51:27 [base_loader.py:149] Initializing model took 0.115626 seconds
+(EngineCore pid=228) INFO 12-04 20:51:27 [weight_utils.py:1090] Filesystem type for checkpoints: EXT4. Checkpoint size: 56.03 GiB. Available RAM: 73.41 GiB.
+Loading safetensors checkpoint shards:   0% Completed | 0/33 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  45% Completed | 15/33 [00:00<00:00, 145.28it/s]
+Loading safetensors checkpoint shards:  91% Completed | 30/33 [00:00<00:00, 63.78it/s]
+ Loading safetensors checkpoint shards: 100% Completed | 33/33 [00:00<00:00, 57.66it/s]
+
+(EngineCore pid=228) INFO 12-04 20:51:28 [default_loader.py:570] Loading weights took 0.57 seconds
+(EngineCore pid=228) WARNING 12-04 20:51:28 [speculator.py:325] Draft model Qwen4ExpMTP does not support external multimodal embeddings. Embeddings from the target model will not be passed to the drafter; using text-only draft inputs instead.
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418] Backends selected for Qwen4ExpMTP (/models/qwen4):
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418]   layer     | count | backend                                                    | modules
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418]   attention |     1 | QWEN4_EXP_QSA_TRITON [kv_cache=fp8]                        | model.layers.[0].self_attn
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418]   attention |     2 | QWEN4_EXP_QSA_INDEXER                                      | model.layers.[0].self_attn.indexer.{raw_key_cache,compressed_key_cache}
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418]   linear    |    16 | unquantized [w=bfloat16]                                   | model.{fc_embedding,fc_hidden,embed_tokens}, model.layers.[0].self_attn.{qkv_proj,o_proj}, model.layers.[0].mlp.{gate,shared_expert_gate}, model.layers.[0].mlp.shared_expert.{gate_up_proj,down_proj}, model.layers.[0].attn_hyper_connection.{input_mix_weight_down_block_inject,input_mix_weight_up}, model.layers.[0].mlp_hyper_connection.{input_mix_weight_down_block_inject,input_mix_weight_up}, model.hyper_connection_mixer.{input_mix_weight_down,input_mix_weight_up}, lm_head
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:418]   moe       |     1 | TritonOrDeepGemmExperts [w=float8_e4m3fn, a=float8_e4m3fn] | model.layers.[0].mlp.experts.routed_experts
+(EngineCore pid=228) INFO 12-04 20:51:28 [model_runner.py:462] Model loading took 37.4 GiB memory and 26.436085 seconds
+(EngineCore pid=228) INFO 12-04 20:51:28 [topk_topp_sampler.py:132] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=228) INFO 12-04 20:51:28 [torch_utils.py:302] Reducing Torch threads from 20 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=228) INFO 12-04 20:51:28 [interface.py:1195] Setting attention block size to 2112 tokens to ensure that attention page size is >= mamba page size.
+(EngineCore pid=228) INFO 12-04 20:51:28 [utils.py:428] Using BLNHC KV cache layout.
+[transformers] You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Process EngineCore:
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] EngineCore failed to start.
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] Traceback (most recent call last):
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 289, in get_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     processor = processor_cls.from_pretrained(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         processor_name,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<3 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         **kwargs,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1856, in from_pretrained
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     args = cls._get_arguments_from_pretrained(pretrained_model_name_or_path, processor_dict, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1981, in _get_arguments_from_pretrained
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     tokenizer = cls._load_tokenizer_from_pretrained(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         sub_processor_type, pretrained_model_name_or_path, subfolder=subfolder, **kwargs
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1917, in _load_tokenizer_from_pretrained
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     tokenizer = auto_processor_class.from_pretrained(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         pretrained_model_name_or_path, subfolder=subfolder, **kwargs
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/transformers/models/auto/tokenization_auto.py", line 960, in from_pretrained
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     trust_remote_code = resolve_trust_remote_code(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         trust_remote_code, pretrained_model_name_or_path, has_local_code, has_remote_code, upstream_repo
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/transformers/dynamic_module_utils.py", line 791, in resolve_trust_remote_code
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     raise ValueError(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<2 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] ValueError: The repository /models/qwen4 contains custom code which must be executed to correctly load the model. You can inspect the repository content at /models/qwen4 .
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]  You can inspect the repository content at https://hf.co//models/qwen4.
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] Please pass the argument `trust_remote_code=True` to allow custom code to be run.
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] 
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] The above exception was the direct cause of the following exception:
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] 
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] Traceback (most recent call last):
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1767, in run_engine_core
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return func(*args, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1431, in __init__
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     super().__init__(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ~~~~~~~~~~~~~~~~^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         vllm_config,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         ^^^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<3 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         internal_dp_balancing,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         ^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 181, in __init__
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     kv_cache_config = self._initialize_kv_caches(vllm_config)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return func(*args, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 342, in _initialize_kv_caches
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     available_gpu_memory = self.model_executor.determine_available_memory()
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/abstract.py", line 196, in determine_available_memory
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return self.collective_rpc("determine_available_memory")
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/uniproc_executor.py", line 103, in collective_rpc
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     result = run_method(self.driver_worker, method, args, kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/serial_utils.py", line 508, in run_method
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return func(*args, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return func(*args, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu_worker.py", line 799, in determine_available_memory
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     self.model_runner.profile_run(randomize_inputs=self.randomize_dummy_inputs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return func(*args, **kwargs)
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu/model_runner.py", line 1109, in profile_run
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     mm_budget = MultiModalBudget(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         self.vllm_config, self.mm_registry, enable_cache=False
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/encoder_budget.py", line 91, in __init__
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     all_mm_max_toks_per_item = get_mm_max_toks_per_item(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         processor,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         cache=cache,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         mm_counts=dict.fromkeys(active_modalities, 1),
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/encoder_budget.py", line 28, in get_mm_max_toks_per_item
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     max_tokens_per_item = processor.info.get_mm_max_tokens_per_item(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         seq_len=processor.info.ctx.model_config.max_model_len,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         mm_counts=mm_counts,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen2_vl.py", line 985, in get_mm_max_tokens_per_item
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     max_image_tokens = self.get_max_image_tokens()
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen2_vl.py", line 1131, in get_max_image_tokens
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     image_processor = self.get_image_processor()
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen3_vl.py", line 946, in get_image_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return self.get_hf_processor(**kwargs).image_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen3_vl.py", line 940, in get_hf_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return self.ctx.get_hf_processor(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]            ~~~~~~~~~~~~~~~~~~~~~~~~~^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         Qwen3VLProcessor,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         ^^^^^^^^^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         **kwargs,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         ^^^^^^^^^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ^
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/processing/context.py", line 394, in get_hf_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return cached_processor_from_config(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         self.model_config,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<2 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         **merged_kwargs,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 467, in cached_processor_from_config
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     return cached_get_processor_without_dynamic_kwargs(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         model_config.model,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<3 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         **_merge_mm_kwargs(model_config, processor_cls, **kwargs),
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 435, in cached_get_processor_without_dynamic_kwargs
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     processor = cached_get_processor(
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         processor_name,
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     ...<2 lines>...
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]         processor_cls=processor_cls,  # type: ignore[arg-type]
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     )
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]   File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 311, in get_processor
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796]     raise RuntimeError(err_msg) from e
+(EngineCore pid=228) ERROR 12-04 20:51:29 [core.py:1796] RuntimeError: Failed to load the processor. If the processor is a custom processor not yet available in the HuggingFace transformers library, consider setting `trust_remote_code=True` in LLM or using the `--trust-remote-code` flag in the CLI.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 289, in get_processor
+    processor = processor_cls.from_pretrained(
+        processor_name,
+    ...<3 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1856, in from_pretrained
+    args = cls._get_arguments_from_pretrained(pretrained_model_name_or_path, processor_dict, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1981, in _get_arguments_from_pretrained
+    tokenizer = cls._load_tokenizer_from_pretrained(
+        sub_processor_type, pretrained_model_name_or_path, subfolder=subfolder, **kwargs
+    )
+  File "/usr/local/lib/python3.14/dist-packages/transformers/processing_utils.py", line 1917, in _load_tokenizer_from_pretrained
+    tokenizer = auto_processor_class.from_pretrained(
+        pretrained_model_name_or_path, subfolder=subfolder, **kwargs
+    )
+  File "/usr/local/lib/python3.14/dist-packages/transformers/models/auto/tokenization_auto.py", line 960, in from_pretrained
+    trust_remote_code = resolve_trust_remote_code(
+        trust_remote_code, pretrained_model_name_or_path, has_local_code, has_remote_code, upstream_repo
+    )
+  File "/usr/local/lib/python3.14/dist-packages/transformers/dynamic_module_utils.py", line 791, in resolve_trust_remote_code
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: The repository /models/qwen4 contains custom code which must be executed to correctly load the model. You can inspect the repository content at /models/qwen4 .
+ You can inspect the repository content at https://hf.co//models/qwen4.
+Please pass the argument `trust_remote_code=True` to allow custom code to be run.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1800, in run_engine_core
+    raise e
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1767, in run_engine_core
+    engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1431, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        vllm_config,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        internal_dp_balancing,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 181, in __init__
+    kv_cache_config = self._initialize_kv_caches(vllm_config)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 342, in _initialize_kv_caches
+    available_gpu_memory = self.model_executor.determine_available_memory()
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/abstract.py", line 196, in determine_available_memory
+    return self.collective_rpc("determine_available_memory")
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/uniproc_executor.py", line 103, in collective_rpc
+    result = run_method(self.driver_worker, method, args, kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/serial_utils.py", line 508, in run_method
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu_worker.py", line 799, in determine_available_memory
+    self.model_runner.profile_run(randomize_inputs=self.randomize_dummy_inputs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu/model_runner.py", line 1109, in profile_run
+    mm_budget = MultiModalBudget(
+        self.vllm_config, self.mm_registry, enable_cache=False
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/encoder_budget.py", line 91, in __init__
+    all_mm_max_toks_per_item = get_mm_max_toks_per_item(
+        processor,
+        cache=cache,
+        mm_counts=dict.fromkeys(active_modalities, 1),
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/encoder_budget.py", line 28, in get_mm_max_toks_per_item
+    max_tokens_per_item = processor.info.get_mm_max_tokens_per_item(
+        seq_len=processor.info.ctx.model_config.max_model_len,
+        mm_counts=mm_counts,
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen2_vl.py", line 985, in get_mm_max_tokens_per_item
+    max_image_tokens = self.get_max_image_tokens()
+  File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen2_vl.py", line 1131, in get_max_image_tokens
+    image_processor = self.get_image_processor()
+  File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen3_vl.py", line 946, in get_image_processor
+    return self.get_hf_processor(**kwargs).image_processor
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/qwen3_vl.py", line 940, in get_hf_processor
+    return self.ctx.get_hf_processor(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        Qwen3VLProcessor,
+        ^^^^^^^^^^^^^^^^^
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/multimodal/processing/context.py", line 394, in get_hf_processor
+    return cached_processor_from_config(
+        self.model_config,
+    ...<2 lines>...
+        **merged_kwargs,
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 467, in cached_processor_from_config
+    return cached_get_processor_without_dynamic_kwargs(
+        model_config.model,
+    ...<3 lines>...
+        **_merge_mm_kwargs(model_config, processor_cls, **kwargs),
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 435, in cached_get_processor_without_dynamic_kwargs
+    processor = cached_get_processor(
+        processor_name,
+    ...<2 lines>...
+        processor_cls=processor_cls,  # type: ignore[arg-type]
+    )
+  File "/usr/local/lib/python3.14/dist-packages/vllm/transformers_utils/processor.py", line 311, in get_processor
+    raise RuntimeError(err_msg) from e
+RuntimeError: Failed to load the processor. If the processor is a custom processor not yet available in the HuggingFace transformers library, consider setting `trust_remote_code=True` in LLM or using the `--trust-remote-code` flag in the CLI.
+Traceback (most recent call last):
+  File "/usr/local/bin/vllm", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/main.py", line 117, in main
+    args.dispatch_function(args)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/serve.py", line 153, in cmd
+    run_multi_api_server(args)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/serve.py", line 358, in run_multi_api_server
+    with launch_core_engines(
+         ~~~~~~~~~~~~~~~~~~~^
+        vllm_config, executor_class, collect_stats, addresses
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as engine_launch:
+    ^
+  File "/usr/lib/python3.14/contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1410, in launch_core_engines
+    wait_for_engine_startup(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        handshake_socket,
+        ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        launch,
+        ^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1494, in wait_for_engine_startup
+    raise RuntimeError(
+    ...<8 lines>...
+    )
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+[0;36m(RustFrontend pid=229)[0m [32mINFO[0m [90m12-04 20:51:31[0m [90m[cmd/src/main.rs:78][0m received shutdown signal (SIGTERM), shutting down...
+[0;36m(RustFrontend pid=229)[0m [33mWARNING[0m [90m12-04 20:51:31[0m  Could not delete unix socket at /tmp/4dd60131-5d6f-4515-b30c-6ab5b1df493f: background task failed
+(MainProcess pid=1) INFO 12-04 20:51:31 [utils.py:725] [shutdown] Process manager: send sigterm to process EngineCore

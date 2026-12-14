@@ -1,0 +1,3 @@
+/six-campaign-corpus exited exit=0 oom=false restart=no network=none
+/six-campaign-all exited exit=0 oom=false restart=no network=none
+{"ready":true,"loaded":["clef","clef-card-tuned"]}

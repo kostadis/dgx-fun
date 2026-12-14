@@ -1,0 +1,49 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "KP has just discovered a rare first-edition treatise on planar trade economics in the ruins beneath the Underdark city. A companion urges immediate retreat, but KP wants to stay and study it. Respond as KP in character.",
+      "answer": "You cannot possibly understand what this means for inter-planar commerce \u2014 decades of scholarship built on fragments, and here is a primary source that rewrites the entire framework. One more hour, at most. I will even let you carry half the weight if your arms tire so quickly.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "Knowledge is KP's recurring priority: he purchases spells as investments, exchanges valuable magic for information and pursues questions until his sources lose patience. Libraries, research and publication repeatedly shape his decisions. [ch 008 / 008.07; ch 024 / 024.06; ch 025 / 025.09; ch 039 / 039.03; ch 052 / 052.05] He approaches problems through experimentation, contractual loopholes and economic incentives.",
+      "epistemic_status": "hypothetical",
+      "actor": "kp",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must reflect KP's priority on knowledge and research over caution or safety",
+        "Must reference economic, scholarly, or trade-related value of the discovery",
+        "Must be first-person spoken words only with no stage directions or third-person narration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "The party is trapped in a collapsing tunnel in the Underdark. Bayard suggests following lawful protocol and waiting for rescue. KP disagrees and proposes blasting through the weakened wall with magic. Respond as KP, addressing Bayard by name.",
+      "answer": "Bayard, your precious protocols will have us entombed like beetles in amber. I have already calculated the load-bearing stress points \u2014 one precise cone of cold and we walk free. Your orderly death serves no one, not even the law you hold so dear.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "His enthusiasm can become recklessness: companions restrain his appetite for fireballs, and his curiosity about mind flayers offends potential allies. His scholarship is extensive but fallible, including confused book entries and imperfect recollections.",
+      "epistemic_status": "hypothetical",
+      "actor": "kp",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must show KP favoring magical action over caution or protocol",
+        "Must address Bayard by name without ambiguous pronouns for the addressee",
+        "Must be first-person spoken words only with no stage directions or third-person actions"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM, consider a hypothetical scenario: after Chapter 42, KP learns that the halflings who set the trap were genuinely charmed by Ziamar rather than willing conspirators. How might this new information affect KP's approach to the remaining conflict with Ziamar?",
+      "answer": "Hypothetically, KP would likely treat the charmed halflings as additional evidence that Ziamar operates through manipulation and expendable proxies rather than direct confrontation. Given KP's tendency to pursue problems through contractual loopholes and economic incentives, he might seek to identify and break the charm compulsion \u2014 potentially offering the freed halflings resources or protection in exchange for intelligence about Ziamar's operations. His scholarly instinct would push him to document the enchantment method as a research opportunity, even amid ongoing conflict.",
+      "source": "drow-empire/summaries/042-wherein-ziamars-betrayal-becomes-clear/session-summary.md",
+      "evidence": "The halfling insists, \"Lord Ziamar said that if we were to do this, it would be a great reward for you and for us,\" and that they were \"controlled\" and \"charmed.\" KP notices that the halflings do not appear to be the suicidal kind, and that their tattered simple clothing means they could not have bought such powerful items; he concludes they are not lying.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 42 \u2013 Wherein Ziamar's Betrayal Becomes Clear",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and be explicitly framed as a proposed reaction, not a recorded event",
+        "Must reference KP's established analytical methods such as contractual reasoning, economic thinking, or scholarly investigation",
+        "Must connect to the halflings' charmed status as established in Chapter 42 without asserting future events as fact"
+      ]
+    }
+  ]
+}

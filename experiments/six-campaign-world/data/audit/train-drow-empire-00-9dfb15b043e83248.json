@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-00-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: paladin from Fairhaven/Juste-Havre, party leader, Wild Coast anti-intellectual libertarian upbringing. All three requirements are met by the answer and grounded in the source."
+    },
+    {
+      "id": "train-drow-empire-00-01",
+      "accept": true,
+      "reason": "All four abilities (divine smiting, healing, curing poison, aura of courage) are directly listed in the evidence. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-drow-empire-00-02",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: rejects bows on principle, prefers open confrontation over disguise. Requirements match the source content."
+    },
+    {
+      "id": "train-drow-empire-00-03",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: Walter Caskbow (half-orc) expelled them at 17:00 because Triton got drunk and cursed. All requirements are grounded in the source."
+    },
+    {
+      "id": "train-drow-empire-00-04",
+      "accept": false,
+      "reason": "The answer adds that Alexia 'expressed fury that the Major refuses to act on zombie attacks because it would be bad for tourism.' This claim does not appear in the provided evidence, which only covers Alexia spilling the secret about kidnappings. The tourism/zombie-attack detail is invented beyond the source."
+    },
+    {
+      "id": "train-drow-empire-00-05",
+      "accept": true,
+      "reason": "Answer faithfully reproduces Boradoon's deduction from the evidence: zombies were organised, someone trained them, someone targeted the party, and a necromancer was responsible. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-00-06",
+      "accept": true,
+      "reason": "Correctly distinguishes Boradoon's deduction from other characters' knowledge, does not assert Bayard's presence in Chapter 1 without evidence, and acknowledges uncertainty about who specifically is behind the attacks. Well-calibrated boundary answer."
+    },
+    {
+      "id": "train-drow-empire-00-07",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Bayard supported Freedahl's conquest as a pragmatic exchange for protecting his plane, framed alongside his flexible honour. Correctly avoids claiming genuine ideological support and distinguishes the decision from motivation."
+    },
+    {
+      "id": "train-drow-empire-00-08",
+      "accept": false,
+      "reason": "The response has Bayard flatly refuse to use hostages as a diversion ('I won't trade one chain for another'). The evidence explicitly states he 'accepts severe compromises, including using slaves as a diversion despite warnings of slaughter.' The dialogue contradicts his established willingness to make this exact compromise, misrepresenting his character even in a hypothetical scene."
+    },
+    {
+      "id": "train-drow-empire-00-09",
+      "accept": false,
+      "reason": "The response has Bayard refuse the plan ('I will not sit here and call a massacre strategic when better options remain untried'), contradicting the evidence that he does accept severe compromises including using slaves as a diversion. The requirement asks for tension between convictions and willingness to compromise, but the answer only shows the protective side and flatly rejects the compromise Bayard is documented to have accepted."
+    },
+    {
+      "id": "train-drow-empire-00-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in Bayard's established pragmatism (dagger guardianship) and pattern of reconsideration (liberation's aftermath, gnomes as redemption). Does not present the scenario as historical. The reference to Knights of the Dagger is a reasonable inference from the evidence mentioning 'the dagger's guardianship.'"
+    },
+    {
+      "id": "train-drow-empire-00-11",
+      "accept": false,
+      "reason": "The answer claims 'Walter cared about \u79e9\u5e8f in Fhuu' \u2014 this detail about Walter's concern for order in a place called Fhuu does not appear in the provided evidence. The evidence only shows Walter expelling drunkards from his inn. This is an invented character trait for Walter presented as established fact within the hypothetical."
+    }
+  ]
+}

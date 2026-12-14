@@ -1,0 +1,303 @@
+{
+  "verified": true,
+  "labels": {
+    "true": 15,
+    "false_positive": 64
+  },
+  "totals": {
+    "fresh_combined": {
+      "findings": 26,
+      "true": 6,
+      "false_positive": 12
+    },
+    "discovery": {
+      "findings": 51,
+      "true": 9,
+      "false_positive": 28
+    },
+    "filtered": {
+      "findings": 42,
+      "true": 9,
+      "false_positive": 21
+    }
+  },
+  "decisions": {
+    "keep": 38,
+    "suppress": 9,
+    "uncertain": 4
+  },
+  "sessions": [
+    {
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "arms": {
+        "fresh_combined": {
+          "findings": 0,
+          "true": 0,
+          "false_positive": 0
+        },
+        "discovery": {
+          "findings": 3,
+          "true": 0,
+          "false_positive": 3
+        },
+        "filtered": {
+          "findings": 3,
+          "true": 0,
+          "false_positive": 3
+        }
+      },
+      "decisions": {
+        "keep": 2,
+        "suppress": 0,
+        "uncertain": 1
+      },
+      "removed_labels": []
+    },
+    {
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "arms": {
+        "fresh_combined": {
+          "findings": 2,
+          "true": 0,
+          "false_positive": 1
+        },
+        "discovery": {
+          "findings": 2,
+          "true": 0,
+          "false_positive": 3
+        },
+        "filtered": {
+          "findings": 2,
+          "true": 0,
+          "false_positive": 3
+        }
+      },
+      "decisions": {
+        "keep": 1,
+        "suppress": 0,
+        "uncertain": 1
+      },
+      "removed_labels": []
+    },
+    {
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "arms": {
+        "fresh_combined": {
+          "findings": 4,
+          "true": 0,
+          "false_positive": 2
+        },
+        "discovery": {
+          "findings": 4,
+          "true": 0,
+          "false_positive": 3
+        },
+        "filtered": {
+          "findings": 3,
+          "true": 0,
+          "false_positive": 2
+        }
+      },
+      "decisions": {
+        "keep": 3,
+        "suppress": 1,
+        "uncertain": 0
+      },
+      "removed_labels": [
+        "false_positive-3"
+      ]
+    },
+    {
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "arms": {
+        "fresh_combined": {
+          "findings": 2,
+          "true": 3,
+          "false_positive": 0
+        },
+        "discovery": {
+          "findings": 5,
+          "true": 3,
+          "false_positive": 2
+        },
+        "filtered": {
+          "findings": 4,
+          "true": 3,
+          "false_positive": 0
+        }
+      },
+      "decisions": {
+        "keep": 4,
+        "suppress": 1,
+        "uncertain": 0
+      },
+      "removed_labels": [
+        "false_positive-4",
+        "false_positive-5"
+      ]
+    },
+    {
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "arms": {
+        "fresh_combined": {
+          "findings": 2,
+          "true": 0,
+          "false_positive": 2
+        },
+        "discovery": {
+          "findings": 5,
+          "true": 0,
+          "false_positive": 4
+        },
+        "filtered": {
+          "findings": 5,
+          "true": 0,
+          "false_positive": 4
+        }
+      },
+      "decisions": {
+        "keep": 5,
+        "suppress": 0,
+        "uncertain": 0
+      },
+      "removed_labels": []
+    },
+    {
+      "session": "2026-09-28-chapter_70-candle",
+      "arms": {
+        "fresh_combined": {
+          "findings": 3,
+          "true": 0,
+          "false_positive": 2
+        },
+        "discovery": {
+          "findings": 9,
+          "true": 2,
+          "false_positive": 3
+        },
+        "filtered": {
+          "findings": 7,
+          "true": 2,
+          "false_positive": 2
+        }
+      },
+      "decisions": {
+        "keep": 6,
+        "suppress": 2,
+        "uncertain": 1
+      },
+      "removed_labels": [
+        "false_positive-10"
+      ]
+    },
+    {
+      "session": "2026-10-12-chapter_72",
+      "arms": {
+        "fresh_combined": {
+          "findings": 7,
+          "true": 1,
+          "false_positive": 4
+        },
+        "discovery": {
+          "findings": 11,
+          "true": 2,
+          "false_positive": 5
+        },
+        "filtered": {
+          "findings": 11,
+          "true": 2,
+          "false_positive": 5
+        }
+      },
+      "decisions": {
+        "keep": 11,
+        "suppress": 0,
+        "uncertain": 0
+      },
+      "removed_labels": []
+    },
+    {
+      "session": "2026-10-19-chapter_73",
+      "arms": {
+        "fresh_combined": {
+          "findings": 1,
+          "true": 0,
+          "false_positive": 0
+        },
+        "discovery": {
+          "findings": 1,
+          "true": 0,
+          "false_positive": 0
+        },
+        "filtered": {
+          "findings": 1,
+          "true": 0,
+          "false_positive": 0
+        }
+      },
+      "decisions": {
+        "keep": 1,
+        "suppress": 0,
+        "uncertain": 0
+      },
+      "removed_labels": []
+    },
+    {
+      "session": "2026-10-26-chapter_74",
+      "arms": {
+        "fresh_combined": {
+          "findings": 3,
+          "true": 1,
+          "false_positive": 1
+        },
+        "discovery": {
+          "findings": 6,
+          "true": 1,
+          "false_positive": 3
+        },
+        "filtered": {
+          "findings": 4,
+          "true": 1,
+          "false_positive": 2
+        }
+      },
+      "decisions": {
+        "keep": 3,
+        "suppress": 2,
+        "uncertain": 1
+      },
+      "removed_labels": [
+        "false_positive-3"
+      ]
+    },
+    {
+      "session": "chapter_76",
+      "arms": {
+        "fresh_combined": {
+          "findings": 2,
+          "true": 1,
+          "false_positive": 0
+        },
+        "discovery": {
+          "findings": 5,
+          "true": 1,
+          "false_positive": 2
+        },
+        "filtered": {
+          "findings": 2,
+          "true": 1,
+          "false_positive": 0
+        }
+      },
+      "decisions": {
+        "keep": 2,
+        "suppress": 3,
+        "uncertain": 0
+      },
+      "removed_labels": [
+        "false_positive-2",
+        "false_positive-3"
+      ]
+    }
+  ]
+}

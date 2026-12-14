@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Curse of Strahd campaign, what does Urwin report about Strahd von Zarovich's actions inside the church in chapter 13?",
+      "answer": "According to Urwin's account, Strahd entered the church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. Urwin refers to him as \"The Devil himself.\" This is what Urwin reported, not necessarily an independently confirmed event.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Named as \"The Devil himself.\" Per Urwin, he entered the Church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. [ch 013 / entry]",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 13",
+      "requirements": [
+        "Must mention that Strahd killed Lucian and Ismark inside the church",
+        "Must note this is Urwin's account or report, not independently confirmed",
+        "Must reference Ireena as the person Strahd was about to take"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During his dinner with the heroes in chapter 18 of Curse of Strahd, what does Strahd von Zarovich say he wants from them?",
+      "answer": "Strahd tells the heroes directly: \"I want to corrupt your souls.\" He nearly loses his temper at Slerdax but remembers his vow when shown the letter. The record notes that these recorded campaign actions \u2014 using invitations, threats, proxies, and selective promises to manipulate the heroes \u2014 are not new tactical plans.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count, \"the devil.\" Arrives late after an illusion greets the party, and scolds Rahadin for it. Sizes up each hero: offers Slerdax employment, taunts Marron about the absent Cleric, offers Gaxim help against the hags. Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter. Wants entertainment: \"I want to corrupt your souls.\" [ch 018 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 18",
+      "requirements": [
+        "Must include Strahd's stated desire to corrupt the heroes' souls",
+        "Must reference at least one specific interaction with a named hero from the dinner",
+        "Must not present his manipulative behavior as merely planned rather than enacted"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 26 of Curse of Strahd, what happens when Strahd von Zarovich encounters Gaxim on the road, and how does Strahd react internally?",
+      "answer": "Strahd blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go and salutes him, offering \"a place for you in my kingdom.\" When Gaxim resists his charm, Ezmerelda breaks his hold and his spawn is banished. For the first time there is doubt in Strahd's head, yet he feels alive. He leaves as a bat, thinking about how to defeat these heroes.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 26",
+      "requirements": [
+        "Must mention Strahd's internal doubt for the first time",
+        "Must reference Gaxim resisting his charm or Ezmerelda breaking his hold",
+        "Must note that Strahd felt alive despite the setback"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 42 of Curse of Strahd, what does KP realize about how Strahd might know the party's movements, and what do the other heroes reveal?",
+      "answer": "KP remembers that Strahd has the power to scry anyone who eats at his table. He asks if any of them ate anything in his castle. Slerdax remarks the food \"was really good,\" and the group notes the Champagne was remarkably tasty \u2014 \"There are simply no more bottles of that particular vintage.\" This means Strahd likely knows their movements through the dinner they attended.",
+      "source": "curse-of-strahd/summaries/042-the-search-for-sergeis-tomb/session-summary.md",
+      "evidence": "KP is really annoyed that Strahd and his creatures know what the party is doing at any time. He ponders and remembers that Strahd has the power to scry anyone who eats at his table, and asks, \"Did any of you eat anything in his castle?\" When everyone stares at him confused, he grumbles, \"fools! He knows everything that we are doing! Why would you eat anything from his dinner plates!\" Slerdax, who always wanted to be a famous chef, remarks, \"It was really good,\" and the rest of the group notes that the Champagne was remarkably tasty: \"There are simply no more bottles of that particular vintage.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 42",
+      "requirements": [
+        "Must identify the scrying mechanism as tied to eating at Strahd's table",
+        "Must reference KP's reaction or realization about the party's vulnerability",
+        "Must mention that the heroes did eat at his castle, confirming Strahd can scry them"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does the ghost docent in Ravenloft's crypts claim about Artimus in chapter 42 of Curse of Strahd, and what do the heroes actually find?",
+      "answer": "The docent claims that Artimus was killed after he built the keep so no one could learn its secrets. However, inside the crypt the party finds a skeleton draped in rags atop a marble slab with no signs of violence, dead for centuries \u2014 proving the docent lied. The chapter explicitly notes: \"The docent lied.\"",
+      "source": "curse-of-strahd/summaries/042-the-search-for-sergeis-tomb/session-summary.md",
+      "evidence": "Someone asks whether this is \"one of those: kill the architect after he builds the building so no one can learn its secrets?\", and the docent answers, \"Why, yes, that's exactly how it worked!\" The party decides to take a bone in case they ever need to commune with Artimus to learn Ravenloft's secrets. Inside, though, a skeleton draped in rags lies atop a marble slab with no signs of violence, dead for centuries: \"The docent lied.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 42",
+      "requirements": [
+        "Must state the docent's claim about Artimus being killed to protect secrets",
+        "Must note that the skeleton showed no signs of violence, contradicting the claim",
+        "Must identify the docent as unreliable or lying"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 19 of Curse of Strahd, what specific hostile actions does Strahd von Zarovich take at Yester Hill against the heroes?",
+      "answer": "At Yester Hill, Strahd raises the Druids and Berserkers, calls Ireena \"Tatyana,\" fireballs Marron, polymorphs Slerdax's horse into a frog, and pursues Gaxim and Ireena toward the Winery. He also taunts the heroes about the winery and recognizes Sergei's sword.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count. Taunts the heroes about the winery, recognizes Sergei's sword, and denies Marron her revenge. At Yester Hill he raises the Druids and Berserkers, calls Ireena \"Tatyana,\" fireballs Marron, polymorphs Slerdax's horse into a frog, and pursues Gaxim and Ireena toward the Winery. [ch 019 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 19",
+      "requirements": [
+        "Must mention at least two specific hostile actions Strahd takes (e.g., fireballing Marron, polymorphing Slerdax's horse)",
+        "Must reference his use of the name 'Tatyana' for Ireena",
+        "Must place the events at Yester Hill"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: As a player in chapter 24 of Curse of Strahd, do you know why Strahd honored his promise of safe passage to attack Ezmerelda when he did? What information is available from what was played at the table?",
+      "answer": "From the chapter 24 record, the reasoning behind Strahd's actions is shown directly in the narrative: he had run a trap on heroes for centuries and was held back by his promise of safe passage, saying \"And he was a man of honor.\" When the promise broke, he attacked Ezmerelda. So as a player, you have access to this reasoning because it was presented directly in the chapter's events \u2014 Strahd's honor code and frustration are visible, not hidden GM secrets.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage. [ch 024 / entry]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 24",
+      "requirements": [
+        "Must distinguish between what is shown directly to players versus GM-secret information",
+        "Must correctly identify that Strahd's reasoning was presented directly in the chapter, not hidden",
+        "Must reference his honor code or promise of safe passage as the key motivation"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: As a player whose character attended Strahd's dinner in chapter 18 of Curse of Strahd, does your character know that Strahd was secretly doubting himself for the first time on the road in chapter 26? What would your character plausibly know?",
+      "answer": "Your character would not know about Strahd's internal doubt in chapter 26. The record states that \"for the first time there is doubt in his head\" \u2014 this is Strahd's private internal experience, not something observable by the heroes on the road. Your character witnessed Strahd's outward behavior at dinner (offers, taunts, threats) but had no access to his inner thoughts or emotional state.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "chapter 26",
+      "requirements": [
+        "Must clearly state that Strahd's internal doubt is not something a player character could observe",
+        "Must distinguish between observable behavior and internal emotional states",
+        "Must not claim the character has access to Strahd's private thoughts"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are playing Strahd von Zarovich in Curse of Strahd. A new scenario: The heroes have just escaped from being sealed in Ireena's tomb by your creatures, and you confront them at the castle gate. Respond in character as Strahd, addressing their audacity.",
+      "answer": "So many clever little mice, scurrying through my halls as though they own them. I must admit, I did not expect the gnome to chew through stone like a termite. Come \u2014 shall we continue our game, or will you simply stand there gaping at me like deer on the road?",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans. [ch 018 / entry; ch 024 / entry; ch 035 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "Strahd von Zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Strahd's established manipulative and condescending personality",
+        "Must not reveal secrets the character would not know or future events",
+        "Must not directly quote dialogue from the source material"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are playing Strahd von Zarovich in Curse of Strahd. A new scenario: During a dinner invitation, one of the heroes openly refuses to sit at your table and declares they will never fall into your traps. Respond in character as Strahd.",
+      "answer": "Every creature who has ever refused me is now part of these walls, my dear friend. Sit. The wine is excellent \u2014 I assure you, I do not poison generosity when it amuses me so much. Your defiance is noted, but dining with a guest is far more entertaining than hunting one.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage. [ch 024 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "Strahd von Zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reflect Strahd's established personality: courteous yet menacing, amused by defiance",
+        "Must not reference specific future plot events or secrets the character would conceal",
+        "Must not directly quote dialogue from the source material"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Curse of Strahd: Given that KP in chapter 42 realized Strahd can scry anyone who ate at his table, and the heroes confirmed they did eat there, hypothesize a new possible consequence for how Strahd might react when the heroes next enter his castle.",
+      "answer": "Hypothetically, Strahd may now set elaborate false-alarm traps throughout Castle Ravenloft, expecting the heroes to appear at any moment since he can scry their location through the dinner connection. He might reposition Rahadin or other forces preemptively, turning what was once a game of ambush into a war of prepared defense \u2014 making each room more dangerous than before because Strahd is no longer surprised by their approach.",
+      "source": "curse-of-strahd/summaries/042-the-search-for-sergeis-tomb/session-summary.md",
+      "evidence": "KP is really annoyed that Strahd and his creatures know what the party is doing at any time. He ponders and remembers that Strahd has the power to scry anyone who eats at his table, and asks, \"Did any of you eat anything in his castle?\" When everyone stares at him confused, he grumbles, \"fools! He knows everything that we are doing! Why would you eat anything from his dinner plates!\" Slerdax, who always wanted to be a famous chef, remarks, \"It was really good,\" and the rest of the group notes that the Champagne was remarkably tasty: \"There are simply no more bottles of that particular vintage.\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must propose a NEW possible reaction or consequence, not restate what already happened",
+        "Must be grounded in the established scrying-via-dinner mechanism from the source",
+        "Must not present the hypothesis as a confirmed future event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Curse of Strahd: Given that Strahd felt doubt for the first time in chapter 26 after Gaxim resisted his charm and Ezmerelda broke his hold, hypothesize how this emotional shift might change his behavior toward the heroes in subsequent encounters.",
+      "answer": "Hypothetically, Strahd's first experience of doubt could make him more cautious and less prone to showing up personally for confrontations. Rather than arriving to taunt or charm the heroes directly, he might increasingly rely on proxies, environmental traps, and psychological warfare \u2014 sending creatures rather than risking further personal humiliation. His boredom from earlier chapters may shift into genuine insecurity, making him both more dangerous and more unpredictable.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must propose a NEW possible behavioral change, not restate events from the source",
+        "Must be grounded in the established fact that Strahd felt doubt for the first time in chapter 26",
+        "Must not present the hypothesis as a confirmed future event or GM plan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "step": 4244,
+  "total_step": 6366,
+  "total_epochs": 6.0,
+  "loss": {
+    "train": 1.8619960099458694,
+    "validation": 4.5117227435112
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "greedy",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Woodland Manse, where they encountered the Woodland Manse. Soma\u2019s Staff and the Boots of Elvenkind, the Rat-Tusk Ogre, and the Wayside Inn. The party was greeted with surprise and a long, bundling with the Wayside Inn. The party was left in the Woodland Manse, where the party had previously encountered a group of orcs and an"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "greedy",
+      "completion": "Iymrith was a good person but a dwarf cleric I can speak.\u201d\n- The party agrees to return to Phandalin before departing with the town.\n\n### The Confrontation\n#### The party returns to the Lionshield Coster to Neverwinter and is greeted by a mysterious, unstable house.\n- The party arrives at the Stonehill Inn and is greeted by the party\u2019s report of the Lionshield Coster"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "greedy",
+      "completion": "Falcon the Hunter said, \"I am not a demon.\"\n\n### The map\n#### The party enters a room that is \"a little bit of a mess.\"\n- The party enters the room and finds a room full of zombies.\n- They discover a room with a room full of zombies and a room full of zombies.\n- They find a room with a room with a door to the north, a room"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "greedy",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow, the party, and the Avowed \u2014 the Avowed\n\n## Summary\n\n### Candlekeep\n\nA sentient, sentient-longued city of Candlekeep and the Avowed of Candlekeep. The party member noted that the Avowed had been expensive enough to make the party's own academic research was to be found. The party noted that the Avowed had been the only person who had been left in the middle"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "greedy",
+      "completion": "The party decided to go to the second level and then back to the second level of the temple. The party had already used the temple as a way to escape.\n- The DM: \"the last time you had to do was to be the new leader, you know, the power of Earth and Fire Temple forces that you have to go find out and then kill the temple, and then you will go find out"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "greedy",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\nGilzuhn is a Harper agent of the Lords of Waterdeep; the First Faction has not yet killed. [ch 036 / entry; ch 036 / 036.05]\n\n## Personality and Motivations\nThe supplied summaries do not establish his personality or motivations. The summaries do not establish his personality or personal motivations. [ch 036 / entry; ch 036 /"
+    },
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "sampled",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the dragon and asked about the dragon. Then says they would find a dragon, a dragon, and the party if they can locate the dragon. Vukradin also notes that the dragon has nothing to understand the name, and the dragon can find anything useful for him. Soma argues that the dragon does not understand, and Valphine rolls a natural 1, and Vukradin\u2019s first attempt at to use Va"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "sampled",
+      "completion": "Iymrith was a moment of tiester\" \u2014 and he, in the creature's mind sailed up and ran down. Vardis, not Orsik, shouted, \"Ah yes, the Doomfather! Go outside!\" and bore his blade and Thistle followed the gong with his bow, Unla Key struck it twice and swung it off, and the creature collapsed in from it, blocking"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "sampled",
+      "completion": "Falcon the Hunter said, \"This is what happens when you do the job to do.\" When Merrin asks for an oath, she sighs and points out a question of \"the unparalleched good cleric who will be pleased with all of Strahd\u2019s plans.\" She tells Slerdax, \"Do you know that Strahd will be delighted that the revenant will be pleased with the idea that we could kill him all?\" The"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "sampled",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow scout, along with several far armour \u2014 the former guard with a wage, his two eye mail ape feud. The party immediately clarified that his own reputation may be more urgent than herescers, so the drow could never find something else. Academically, the drow said only, looked into the dark as he declared that he was not lying but sobery"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "sampled",
+      "completion": "The party decided to wait back to the last of the Temple of Elemental Evil. The party was the other way the session ended when Calmer asked where they were.\n\n## Scenes\n### 027.01 The Chimera's Symbol\n#### The party fights the Greater Temple of Elemental Evil and strikes with Calmer at the table, the Air Temple's leader, and a pair of bugbears.\n- The party was"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "sampled",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\nVamna Szassovia is a member of the Emerald Enclave; Delaan Winterstalker and Malfire as part of the alliance. [ch 036 / 036.04]\n\n## Personality and Motivations\nHis recollection states that the cult has made him an offer. She gives him advice and says that the party must be the better decision without it. ["
+    }
+  ],
+  "elapsed_seconds": 574.622649093
+}

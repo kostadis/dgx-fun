@@ -1,0 +1,169 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 13 of Curse of Strahd, what did Urwin tell the heroes about Strahd's approach to St. Andral's Church in Vallaki?",
+      "answer": "Urwin told the heroes that Strahd was coming to the church and they needed to get the bones before dark. He specifically said, \"The Devil himself, Strahd, is coming. You must get there before it becomes dark.\" Urwin pleaded with Gaxim to let him bury Izek while the heroes retrieved the bones of St. Andral.",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "Urwin approaches the heroes: \"we have bad news!\" Gaxim nods, \"Izek is dead!\" Urwin stares at him, confused, and Gaxim is comforted that Urwin sees the tragedy of Izek's death. Someone answers \"Yes!\" and \"Bury him!\" Urwin agrees but has more important news: \"We know where the bones are. Milivoj has revealed everything. But we have a problem.\" He points to the setting sun. When Wukong asks, \"Vampires?\", Urwin answers, \"Vampires? No. The Devil himself, Strahd, is coming. You must get there before it becomes dark.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Identify Urwin as the speaker who delivered the warning",
+        "Reference St. Andral's Church or the bones of St. Andral as the objective",
+        "Mention the urgency tied to darkness or Strahd's arrival"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Chapter 13, what did Father Lucian say when he realized vampires were outside St. Andral's Church in Vallaki?",
+      "answer": "Father Lucian turned pale and screamed, \"Vampires! THERE ARE VAMPIRES OUTSIDE!\" He told the others, \"I have lived here my whole life. I know the sound and signs a vampire makes. There are vampires outside of my Church.\" Merrin was initially unconvinced by his warning.",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "Father Lucian turns pale: \"Vampires! THERE ARE VAMPIRES OUTSIDE!\" Merrin is unconvinced, and he screams, \"I have lived here my whole life. I know the sound and signs a vampire makes. There are vampires outside of my Church.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Identify Father Lucian as the one who recognized the vampire threat",
+        "Include his claim of lifelong familiarity with vampire signs or sounds",
+        "Note that Merrin was initially unconvinced"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 18, how did Strahd von Zarovich interact with the heroes at his dinner gathering in Curse of Strahd?",
+      "answer": "Strahd arrived late after an illusion greeted the party and scolded Rahadin. He sized up each hero: offering Slerdax employment, taunting Marron about the absent Cleric, and offering Gaxim help against the hags. He told of Knazaporium's failed rebellion, of Tatyana and Sergei, and his plan for Ireena. He nearly lost his temper at Slerdax but remembered his vow when shown the letter.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The Count, \"the devil.\" Arrives late after an illusion greets the party, and scolds Rahadin for it. Sizes up each hero: offers Slerdax employment, taunts Marron about the absent Cleric, offers Gaxim help against the hags. Tells of Knazaporium's failed rebellion, of Tatyana and Sergei, and of his plan for Ireena; threatens to burn down Vallaki. Nearly loses his temper at Slerdax but remembers his vow when shown the letter.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 18",
+      "requirements": [
+        "Mention Strahd arriving late and scolding Rahadin",
+        "Reference at least two specific interactions with individual heroes (Slerdax, Marron, or Gaxim)",
+        "Note that Strahd was constrained by his vow when shown the letter"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened during Strahd von Zarovich's dinner in Chapter 24, particularly regarding his interaction with Gaxim and Ezmerelda?",
+      "answer": "Strahd confronted a spider in the Hall of Bones and ate it in bat form before proposing an early dinner. At the table he was \"curiously delighted\" to discuss his Castle and failed to charm Gaxim. He was appalled by Gaxim's corner ruse. His centuries-old trap was held back by his promise of safe passage \u2014 \"And he was a man of honor.\" When the promise broke, he attacked Ezmerelda and ended the chapter frustrated at the doorway, howling in rage.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 24",
+      "requirements": [
+        "Reference Strahd eating the spider in bat form before dinner",
+        "Mention that he failed to charm Gaxim and was appalled by Gaxim's corner ruse",
+        "Note that his promise of safe passage constrained him until it broke, triggering his attack on Ezmerelda"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 26 of Curse of Strahd, how did Strahd von Zarovich interact with Wukong and Gaxim when he blocked the road?",
+      "answer": "Strahd blocked the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He let Wukong go, saluted him, and offered him \"a place for you in my kingdom.\" Gaxim resisted his charm, and for the first time there was doubt in Strahd's head, yet he felt alive. Ezmerelda broke his hold and his spawn was banished; he left as a bat.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 26",
+      "requirements": [
+        "State that Strahd blocked the road as punishment related to Lord Urwin and Ireena's escape",
+        "Mention his offer to Wukong of a place in his kingdom",
+        "Note that Gaxim resisted his charm, causing doubt in Strahd for the first time"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From Father Lucian's perspective in Chapter 13, what does he know about vampires and how does he react when bats swarm into St. Andral's Church in Vallaki?",
+      "answer": "Father Lucian knows from lifelong experience that a vampire cannot enter a sanctified church \u2014 the locals had forgotten this rule after a hundred years. When bats swarm inside, he recognizes the signs immediately, turns pale, and screams about vampires outside. He insists on his knowledge: \"I have lived here my whole life. I know the sound and signs a vampire makes.\" However, Merrin is initially unconvinced by his warning.",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "The silence is shattered by breaking glass as swarms of bats break into the Church. The commoners scream and flee, because they know what it means: \"The Devil is here.\" After 100 years, the locals have forgotten that a vampire cannot enter the Church; the party is confused. Father Lucian turns pale: \"Vampires! THERE ARE VAMPIRES OUTSIDE!\" Merrin is unconvinced, and he screams, \"I have lived here my whole life. I know the sound and signs a vampire makes. There are vampires outside of my Church.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Distinguish between what Father Lucian knows (vampire lore from experience) and what others in the scene know or don't know",
+        "Note that the locals had forgotten the church sanctity rule after a hundred years",
+        "Clarify that Merrin's disbelief is separate from Lucian's established knowledge"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From Strahd von Zarovich's perspective during Chapter 24, what does he know about his own code of honor regarding the promise of safe passage, and how does this constrain his actions at dinner?",
+      "answer": "Strahd knows his own centuries-old pattern of running traps on heroes, and he is bound by a personal vow of honor. The source establishes that his promise of safe passage constrains him \u2014 \"And he was a man of honor\" \u2014 until the promise breaks, at which point he attacks Ezmerelda. This is shown as his own reasoning during played events, not merely reported belief. He does not know what the heroes plan beyond what he observes at the table.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "The host. He confronts the spider in the Hall of Bones, eats it in bat form, and proposes an early dinner. At the table he is \"curiously delighted\" to talk about his Castle, fails to charm Gaxim, and is appalled by Gaxim's corner ruse. His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 24",
+      "requirements": [
+        "Distinguish between Strahd's self-known code of honor (shown directly) and any assumptions about his knowledge of the heroes' plans",
+        "Clarify that the constraint is his own vow, not an external limitation imposed by others",
+        "Note that the attack on Ezmerelda occurs only after the promise breaks"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Strahd von Zarovich in Curse of Strahd. A new hero has just arrived in Barovia and is brought before you at Castle Ravenloft. The hero defiantly refuses to kneel. Respond as Strahd in character, using only spoken dialogue.",
+      "answer": "How refreshing \u2014 defiance from a stranger. Most who come to me have already learned the futility of resistance. But perhaps you are different, or perhaps you simply have not yet discovered how much I am willing to offer those who amuse me.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans.",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be entirely in first-person spoken words with no stage directions or third-person actions",
+        "Must reflect Strahd's established manipulative personality and interest in corruption without quoting source dialogue verbatim",
+        "Must not reveal future events or secrets the scene does not establish Strahd knows"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Strahd von Zarovich in Curse of Strahd. During a tense encounter, one of the heroes asks why Strahd bothers to talk to them instead of simply killing them all. Respond as Strahd using only spoken dialogue.",
+      "answer": "Because death is so ordinary, and I have long since exhausted its novelty. What interests me is what lives might become \u2014 broken, twisted, turned against everything they hold dear. That is a far more interesting game than ending you quickly.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans.",
+      "epistemic_status": "hypothetical",
+      "actor": "strahd-von-zarovich",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response must be entirely in first-person spoken words with no stage directions or name labels",
+        "Must reflect Strahd's established desire to corrupt rather than simply destroy, consistent with his recorded motivations",
+        "Must not imitate dialogue already present in the source material"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Curse of Strahd: if the heroes had ignored Urwin's warning in Chapter 13 and stayed to fight Strahd at St. Andral's Church instead of fleeing to find the bones, what might have plausibly happened based on established events?",
+      "answer": "Hypothetically, the party would likely have been overwhelmed or killed. The source establishes that Urwin explicitly warned them: if they stayed and died, \"we will have to wait another hundred years for someone else to free Barovia.\" Strahd had already sent bats into the church and was actively attacking. Given that the heroes were already depleted \u2014 Marron was at death's door with no spells \u2014 staying would likely have resulted in a total party kill or catastrophic failure, leaving Barovia without its prophesied saviors.",
+      "source": "curse-of-strahd/summaries/013-a-dinner-invitation/session-summary.md",
+      "evidence": "With vampires outside and bats inside, Urwin shouts, \"my friends, this is not your fight. The Keepers of the Feather will defend the Church. You must go find the bones.\" He tells them that if they stay and die, \"we will have to wait another hundred years for someone else to free Barovia,\" and ends: \"You are the ones for whom the prophecy has spoken. You are the one who Madam Eva has given the signs. You must live. Go get the bones!\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 13",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' to clearly label it as a proposed consequence rather than established fact",
+        "Must ground the hypothesis in Urwin's stated warning about waiting another hundred years",
+        "Must not assert that any specific outcome definitely would have occurred \u2014 frame as plausible consequence"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for Curse of Strahd: if Gaxim had not resisted Strahd's charm in Chapter 26, what might plausibly have happened to the party based on what the source establishes about that encounter?",
+      "answer": "Hypothetically, if Gaxim had failed his resistance, Strahd would likely have maintained his hold on the group. The source establishes that Ezmerelda was the one who broke Strahd's hold and banished his spawn \u2014 suggesting that without Gaxim's resistance freeing up resources, the party might have lost Ezmerelda's intervention. Strahd had offered Wukong \"a place for you in my kingdom,\" implying he sought to turn heroes rather than destroy them. Gaxim's failure could have meant more party members succumbing to his charm.",
+      "source": "curse-of-strahd/docs/npcs/strahd-von-zarovich.md",
+      "evidence": "Bored until this chapter; he blocks the road to keep Danika dead as punishment of Lord Urwin for letting Ireena escape. He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Chapter 26",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' to clearly label it as a proposed consequence rather than established fact",
+        "Must reference the source-established fact that Ezmerelda broke Strahd's hold, not Gaxim alone",
+        "Must not assert certainty about outcomes \u2014 frame consequences as plausible possibilities grounded in the encounter"
+      ]
+    }
+  ]
+}

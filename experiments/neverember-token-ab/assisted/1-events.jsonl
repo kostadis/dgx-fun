@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a25e4a-93fe-72f3-9dc8-103b3cbaa3fd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"\\\"Neverember\\\" North goals motives strategy unify realms dragons war\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":22944,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":36,"reasoning_output_tokens":0}}

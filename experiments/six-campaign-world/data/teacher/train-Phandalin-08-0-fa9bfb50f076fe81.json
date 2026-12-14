@@ -1,0 +1,181 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Falcon the Hunter's actual role in acquiring the dragon hoard that financed his lodge in Neverwinter Wood?",
+      "answer": "Falcon did not slay a dragon. He scavenged a ring and coins from Iymrith's hoard after hearing of her death, rather than killing her himself. He admits he is \"a bit of a fake\" and \"a bit of a scavenger.\" He presents the plunder publicly as if he had slain the dragon.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20\u201321",
+      "requirements": [
+        "Must state Falcon did not slay the dragon himself",
+        "Must identify Iymrith as the dragon whose hoard was scavenged",
+        "Must note he acquired items after hearing of her death"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Falcon the Hunter's primary motivation for maintaining his lodge business in Neverwinter Wood, according to his character record?",
+      "answer": "Falcon's primary motivation is preserving his reputation and business model, which depends on guests who \"want to believe\" his dragon-slaying legend. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 21\u201325",
+      "requirements": [
+        "Must identify reputation preservation as the primary motivation",
+        "Must reference guests' willingness to believe his legend",
+        "Must mention financial or pragmatic orientation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Falcon the Hunter's temperament change after the party failed to clear the Woodland Manse in Phandalin?",
+      "answer": "After his lodge was destroyed and his girlfriend killed when the party failed to clear the Woodland Manse, Falcon adopted a nihilistic stance, claiming \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council. This despair was later broken by Valphine's counsel.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 41",
+      "requirements": [
+        "Must mention the lodge destruction and girlfriend's death as triggers",
+        "Must describe the nihilistic stance or despair",
+        "Must note Valphine's counsel as the turning point"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What business investment does Falcon the Hunter hold besides his hunting lodge in Neverwinter Wood?",
+      "answer": "Falcon the Hunter is an investor in the Mountain's Toe Gold Mine. He seeks to maintain a hospitality business based on his fabricated reputation and has offered the party a share of the mine rather than immediate cash when dealing with a poisoning issue.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry]. Falcon exhibits a volatile temperament, shifting between arrogant bravado and nihilistic despair. Initially, he dismissed threats with statements like \"If they trouble me, they'll be dead orcs\" [ch 020 / 020.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 25",
+      "requirements": [
+        "Must identify the Mountain's Toe Gold Mine as his investment",
+        "Must connect it to his broader business or reputation strategy"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Falcon the Hunter behave when given new subordinates, such as orc stewards, at his lodge?",
+      "answer": "Falcon pivots quickly to a demanding, hierarchical mindset with new subordinates. He instructs his new orc stewards to learn to \"dress properly,\" showing he adopts an authoritative posture rather than treating them as equals.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He displays a ruthless streak in combat, shooting down fleeing enemies despite protests [ch 046 / 046.06], and pivots quickly to a demanding, hierarchical mindset when given new subordinates, instructing his new orc stewards to learn to \"dress properly\" [ch 046 / 046.06]. He is also susceptible to wonder and artistic admiration, expressing great enthusiasm for the performers Rimardo and Corrin despite his confusion over their uninvited arrival [ch 048 / 048.06].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 46",
+      "requirements": [
+        "Must describe a hierarchical or demanding attitude toward subordinates",
+        "Must reference the instruction about dressing properly or equivalent detail"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Falcon the Hunter's character record say about his reaction to the performers Rimardo and Corrin at his lodge?",
+      "answer": "Falcon expresses great enthusiasm for the performers Rimardo and Corrin, showing he is susceptible to wonder and artistic admiration. He remains confused about how they arrived uninvited but still reacts with genuine delight.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He is also susceptible to wonder and artistic admiration, expressing great enthusiasm for the performers Rimardo and Corrin despite his confusion over their uninvited arrival [ch 048 / 048.06]. He displays a ruthless streak in combat, shooting down fleeing enemies despite protests [ch 046 / 046.06], and pivots quickly to a demanding, hierarchical mindset when given new subordinates, instructing his new orc stewards to learn to \"dress properly\" [ch 046 / 046.06].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 48",
+      "requirements": [
+        "Must convey Falcon's enthusiasm or admiration for the performers",
+        "Must note his confusion about their uninvited arrival"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does Ninsel at the Moonstone Mask in Neverwinter actually have mind-reading abilities, or is that just her reputation? What can a party member who has not yet visited the Mask know about her?",
+      "answer": "Per the GM notes, Ninsel wears a house amulet granting mind-reading/mind-control immunity per house canon \u2014 but this is an immunity, not mind-reading itself. A party member who has not visited the Mask knows nothing about Ninsel; the record explicitly states she has not yet been encountered and is marked [GM-ONLY]. Any knowledge of her would be GM secret information.",
+      "source": "Phandalin/notes/npcs/ninsel.md",
+      "evidence": "Sheer black gown, moonstone-trimmed mask, the house amulet at her throat (mind-reading/mind-control immunity, per house canon \u2014 see `notes/neverwinter/floating_earthmotes.md`). Never removes the mask; carries herself like she already knows what you came here to forget. ## What the party knows about them - [GM-ONLY] Not yet encountered.",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must distinguish between immunity to mind reading and actual mind-reading ability",
+        "Must state that the party has not yet encountered Ninsel",
+        "Must acknowledge this is GM-only information not available to players"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player in Phandalin asks whether Falcon the Hunter's dragon-slaying story is true. What does Falcon himself claim versus what his record reveals, and which parts are established fact versus his own boasting?",
+      "answer": "Falcon publicly boasts that his lodge was financed by a quarter-share of a slain dragon's hoard \u2014 this is his claim. His record establishes as fact that he merely scavenged items from Iymrith's hoard after her death and admits he is \"a bit of a fake.\" The boasting is self-promotion; the scavenging is the established truth.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02]. He is an investor in the Mountain's Toe Gold Mine and seeks to maintain a hospitality business based on this fabricated reputation [ch 025 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 20\u201325",
+      "requirements": [
+        "Must distinguish Falcon's public claim from the established truth",
+        "Must identify the boasting as self-promotion, not fact",
+        "Must note his own admission of being a fake or scavenger"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A guest at Falcon's Hunting Lodge in Neverwinter Wood compliments the dragon-slaying trophy on the wall and asks whether Falcon really killed such a large dragon. Respond as falcon-the-hunter, staying within what he would know and say publicly.",
+      "answer": "Ah, friend, that beast thought itself queen of these woods \u2014 until my arrow found the gap beneath her jaw. A quarter-share of her hoard bought every plank you see underfoot. Sit, drink, and let the tale grow proper with the telling.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon the Hunter is the proprietor of Falcon's Hunting Lodge in Neverwinter Wood [ch 020 / entry]. He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person spoken dialogue only with no stage directions or third-person actions",
+        "Must reflect Falcon's public persona of boasting about the dragon kill",
+        "Must not reveal his secret admission that he is a fake or scavenger to a stranger"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Falcon the Hunter has just been told by Valphine that he owes Vukradin an apology. He is alone in his lodge in Neverwinter Wood, reflecting aloud on his recent despair and this counsel. Respond as falcon-the-hunter.",
+      "answer": "I sat in that darkness so long I mistook it for wisdom \u2014 called the world cruel and myself innocent for believing in anything. Valphine sees what I refused to: that my bitterness hurt people closer than any blade ever could. Vukradin deserves better from me, and so do I.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "falcon-the-hunter",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person spoken dialogue only with no stage directions or third-person actions",
+        "Must reference his prior nihilistic stance and Valphine's counsel as known to him",
+        "Must acknowledge the debt of apology to Vukradin without fabricating new events"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, if Ninsel from the Moonstone Mask were to visit Falcon's Hunting Lodge in Neverwinter Wood, how might their interaction play out given what is established about both characters?",
+      "answer": "Hypothetically, Ninsel would arrive with her signature move \u2014 delivering a drink before being asked, establishing dominance through unspoken control. Falcon, accustomed to being the center of attention and performing hospitality himself, might initially bristle at someone upstaging his own lodge's service. However, his susceptibility to wonder and theatrical flair could make him appreciate her confidence as a performance, potentially leading to a tense but intrigued exchange rather than outright conflict.",
+      "source": "Phandalin/notes/npcs/ninsel.md",
+      "evidence": "Delivers \"Utmost Discretion\" (the house drink, per *Puncheons and Flagons*) before a guest has said a word \u2014 greeting-as-threat, courtesy-as-control. ## Anchor The drink is always already in your hand by the time you notice her approach \u2014 she never breaks stride to pour it in front of you. ## What she wants from any interaction To establish, in the first ten seconds, that she already has the upper hand.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Ninsel's established behavior of delivering a drink before being asked or establishing upper hand",
+        "Must ground Falcon's reaction in traits from his record such as hospitality focus or susceptibility to wonder"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM: Hypothetically, what might happen if the party in Phandalin discovered Falcon the Hunter's scavenged dragon hoard items and confronted him about his fabricated legend?",
+      "answer": "Hypothetically, given Falcon's volatile temperament \u2014 shifting between arrogant bravado and nihilistic despair \u2014 he might initially deflect with bluster, but under genuine pressure could spiral into the same despair that followed the Woodland Manse. However, his later capacity to accept counsel from Valphine suggests he might also eventually admit the truth if approached with empathy rather than accusation, especially since he already confides privately that he is \"a bit of a fake.\"",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "Falcon's primary motivation is the preservation of his reputation and business model, which relies on guests who, in his words, \"want to believe\" his dragon-slaying legend [ch 021 / 021.02]. He is pragmatic and financially motivated, prioritizing monetary stakes over moral obligations, as seen when he offered the party a share of the mine rather than immediate cash to solve a poisoning issue [ch 025 / moment]. Falcon exhibits a volatile temperament, shifting between arrogant bravado and nihilistic despair.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Falcon's volatile temperament or established pattern of bravado and despair",
+        "Must acknowledge his private admission about being a fake as a possible resolution path"
+      ]
+    }
+  ]
+}

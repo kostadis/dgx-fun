@@ -1,0 +1,126 @@
+{
+  "post_hoc": true,
+  "included_in_main_scores": false,
+  "rows": [
+    {
+      "arm": "baseline",
+      "id": "train-fact-001",
+      "question": "What is Aletra Sotorra's family position and relationship to Valphine?",
+      "training_answer": "Aletra is the fourth daughter of House Sotorra and is Valphine's sister.",
+      "generated": "The information provided is not available.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "baseline",
+      "id": "train-fact-003",
+      "question": "What was Aletra Sotorra's true motive for her operations at the machine, as opposed to what she told others?",
+      "training_answer": "Her stated reason was an unnamed employer's multiplanar experiments, but her true motive was a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse.",
+      "generated": "Unknown.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "baseline",
+      "id": "train-fact-019",
+      "question": "What is Iymrith's species and epithet?",
+      "training_answer": "Iymrith is an ancient blue dragon known as the \"Doom of the Desert.\"",
+      "generated": "Iymrith is a species with the epithet \"The Shadow of the East.\"",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "baseline",
+      "id": "train-fact-028",
+      "question": "What does the chapter 32 entry state about Iymrith's fate?",
+      "training_answer": "The chapter 32 entry identifies Iymrith as an ancient blue dragon who was significantly wounded by Bob and later escaped to Avernus rather than being killed.",
+      "generated": "The chapter 32 entry does not state Iymrith's fate.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "baseline",
+      "id": "train-fact-060",
+      "question": "Why did Tamsin reject the Model 1489 manual in chapter 059?",
+      "training_answer": "She rejected it because the order was specifically for a Model 1486 manual, not a Model 1489.",
+      "generated": "The question does not provide any information about why Tamsin rejected the Model 1489 manual in chapter 059. Therefore, the answer is unknown.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "sft",
+      "id": "train-fact-001",
+      "question": "What is Aletra Sotorra's family position and relationship to Valphine?",
+      "training_answer": "Aletra is the fourth daughter of House Sotorra and is Valphine's sister.",
+      "generated": "Aletra is the fourth daughter of House Sotorra and is Valphine's sister.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "sft",
+      "id": "train-fact-003",
+      "question": "What was Aletra Sotorra's true motive for her operations at the machine, as opposed to what she told others?",
+      "training_answer": "Her stated reason was an unnamed employer's multiplanar experiments, but her true motive was a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse.",
+      "generated": "Her stated reason was an unnamed employer's multiplanar experiments, but her true motive was a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "sft",
+      "id": "train-fact-019",
+      "question": "What is Iymrith's species and epithet?",
+      "training_answer": "Iymrith is an ancient blue dragon known as the \"Doom of the Desert.\"",
+      "generated": "Iymrith is an ancient blue dragon known as the \"Doom of the Desert.\"",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "sft",
+      "id": "train-fact-028",
+      "question": "What does the chapter 32 entry state about Iymrith's fate?",
+      "training_answer": "The chapter 32 entry identifies Iymrith as an ancient blue dragon who was significantly wounded by Bob and later escaped to Avernus rather than being killed.",
+      "generated": "The chapter 32 entry identifies Iymrith as an ancient blue dragon who was captured by the party after a failed attempt at assassination.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "sft",
+      "id": "train-fact-060",
+      "question": "Why did Tamsin reject the Model 1489 manual in chapter 059?",
+      "training_answer": "She rejected it because the order was specifically for a Model 1486 manual, not a Model 1489.",
+      "generated": "She rejected it because the manual was described as \"fearsome\" rather than a useful weapon.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "train-fact-001",
+      "question": "What is Aletra Sotorra's family position and relationship to Valphine?",
+      "training_answer": "Aletra is the fourth daughter of House Sotorra and is Valphine's sister.",
+      "generated": "Aletra is the fourth daughter of House Sotorra and is Valphine's sister.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "train-fact-003",
+      "question": "What was Aletra Sotorra's true motive for her operations at the machine, as opposed to what she told others?",
+      "training_answer": "Her stated reason was an unnamed employer's multiplanar experiments, but her true motive was a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse.",
+      "generated": "Her stated reason was an unnamed employer's multiplanar experiments, but her true motive was a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "train-fact-019",
+      "question": "What is Iymrith's species and epithet?",
+      "training_answer": "Iymrith is an ancient blue dragon known as the \"Doom of the Desert.\"",
+      "generated": "Iymrith is an ancient blue dragon known as the \"Doom of the Desert.\"",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "train-fact-028",
+      "question": "What does the chapter 32 entry state about Iymrith's fate?",
+      "training_answer": "The chapter 32 entry identifies Iymrith as an ancient blue dragon who was significantly wounded by Bob and later escaped to Avernus rather than being killed.",
+      "generated": "The chapter 32 entry identifies Iymrith as an ancient blue dragon who was significantly wounded by Uthor during the final battle.",
+      "finish_reason": "stop"
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "train-fact-060",
+      "question": "Why did Tamsin reject the Model 1489 manual in chapter 059?",
+      "training_answer": "She rejected it because the order was specifically for a Model 1486 manual, not a Model 1489.",
+      "generated": "She rejected it because the order was specifically for a Model 1486 manual, not a Model 1489.",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "outputs": 888,
+  "validated_grades": 888,
+  "independent_judgments": 96,
+  "independent_hash_unchanged": true,
+  "frozen_inputs_unchanged": true,
+  "report_links_valid": true,
+  "html_cases": 111,
+  "html_outputs": 888,
+  "html_javascript_syntax": "passed node --check",
+  "training_containers": "both exited 0, no OOM, restart no",
+  "clef_ready": true
+}

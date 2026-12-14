@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Aletra Sotorra's stated true motive for her operations involving the Model 1489 Spatial Rectification Calliope, beyond the ostensible reason she gave?",
+      "answer": "Aletra Sotorra's true motive for her operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse. While she ostensibly secured a deal with a king to install the Model 1489 Spatial Rectification Calliope to improve efficiency and profit margins for an unnamed employer's multiplanar experiments, her actual hidden purpose was this illicit poison trade.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer\u2019s multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch030-032",
+      "requirements": [
+        "The answer must identify the smuggling of drow poison as Aletra Sotorra's true motive.",
+        "The answer must reference 'Midnight Tears' as the specific poison involved.",
+        "The answer should distinguish between the ostensible reason (efficiency/profit for an employer) and the hidden motive."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, how did Aletra Sotorra explain her reason for keeping Brewbarry alive to the party, and what was her actual underlying motivation according to the record?",
+      "answer": "Aletra Sotorra lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates. Regarding Brewbarry specifically, she instructed Valphine to keep him alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, revealing her concern was solely for her own safety and business continuity rather than altruism.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine\u2019s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch031",
+      "requirements": [
+        "The answer must mention that Aletra kept Brewbarry alive to prevent Rift Weavers from turning on her.",
+        "The answer must identify Brewbarry as a 'disposable decoy' in Aletra's view.",
+        "The answer must clarify that her motivation was self-preservation and business continuity, not altruism."
+      ]
+    }
+  ]
+}

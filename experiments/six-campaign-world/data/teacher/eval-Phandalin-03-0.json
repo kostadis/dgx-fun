@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, what is Aletra Sotorra's stated true motive for her operations involving the Model 1489 Spatial Rectification Calliope, beyond the official reason she gave?",
+      "answer": "Aletra Sotorra's true motive for her operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse. While she ostensibly secured the deal to improve efficiency and profit margins for an unnamed employer's multiplanar experiments, her actual hidden purpose was this illicit poison trade.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "aletra-sotorra",
+      "timeline": "ch030-032",
+      "requirements": [
+        "Identifies the true motive as smuggling drow poison, specifically 'Midnight Tears'",
+        "Distinguishes this from the stated or ostensible purpose of efficiency and profit margins for an employer's experiments",
+        "Names Aletra Sotorra explicitly in connection with Phandalin campaign context"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign chapter 20, how did Harbin Wester frame the temple funds to Vukradin when he returned from his walk, and what was Vukradin's reaction upon hearing this framing?",
+      "answer": "When Vukradin returned, Harbin quickly claimed that the temple funds had been \"a donation made by the community.\" Vukradin was pleased that something good had apparently happened in his absence and even suggested Harbin might not need replacing after all. The group carefully avoided explaining the actual source of the funds.",
+      "source": "Phandalin/summaries/2025-10-18-chapter_20-blood-money-clean-gold-and-fine-wine/session-summary.md",
+      "evidence": "When Vukradin returned from his walk, Harbin quickly claimed that the temple funds had been \"a donation made by the community.\" Vukradin was pleased that something good had apparently happened in his absence and even suggested Harbin might not need replacing after all. The group carefully avoided explaining the actual source of the funds.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "ch020",
+      "requirements": [
+        "States that Harbin claimed the funds were 'a donation made by the community'",
+        "Notes Vukradin was pleased and suggested Harbin might not need replacing",
+        "Mentions the group avoided explaining the actual source of the funds"
+      ]
+    }
+  ]
+}

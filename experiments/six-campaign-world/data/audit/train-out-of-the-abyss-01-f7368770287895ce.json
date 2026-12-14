@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-01-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: names all five who failed (Daz, Eldeth, Topsy, Turvy, Shuushar), references DC 13 Charisma save, and correctly notes Thorin held on via Second Wind. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces evidence: Shape Water spell, submerged stone teeth hazard, DC 12 group Dexterity check, Thorin and Gyrgum succeeding, and the 'pretty smug' detail. All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-02",
+      "accept": true,
+      "reason": "The quartermaster analogy and Zalthir teleportation example are directly from evidence. The 'list of entities with motive to see him dead' and the inverse list about Menzoberranzan rates are referenced in the prompt and corroborated by the evidence from item 01-07 ('Someone in Menzoberranzan is paying handsomely to keep him alive'). The answer does not invent additional examples beyond what the source provides."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-03",
+      "accept": true,
+      "reason": "Both examples (Asha misreading drow, wedding illusion failure) are directly quoted from evidence. The characterization of Daz's approach\u2014extending/rebuilding fiction without pausing or apologizing\u2014is accurately drawn from the source. No fabricated examples."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-04",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: Jimjar carried Daz, Sarith argued not to abandon Eldeth, and Eldeth's value as the one keeping them hidden is noted. All three requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-05",
+      "accept": true,
+      "reason": "Both phrases ('providing motivation' for torture, 'that look of someone who thought they had all the cards') are directly quoted from evidence. Requirements fully met."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes what the party deduced (avatar not full being, beyond ordinary magic) from what they don't know (specific cause/entity). The 'fifth-level magic user' quote is from evidence. Requirements about acknowledging incomplete reasoning and not asserting a definitive cause are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-07",
+      "accept": true,
+      "reason": "Answer correctly states Daz does not know who the entity is or why, matching evidence ('He has no idea why'). Does not invent a name or motive. Acknowledges the unresolved gap. All requirements satisfied."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue using Daz's bookkeeping vocabulary ('tallied the column'), game framing, and measured tone. No future events beyond Chapter 009 referenced. No stage directions. Grounded in voice notes characterization. Ordinary in-scene invention, not a historical claim."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-09",
+      "accept": true,
+      "reason": "First-person dialogue reflecting Daz's ethical conviction about free people and the tension between pragmatic reframing ('useful') and genuine impulse to help. The 'free people' line is a natural in-scene adaptation of his private conclusion. No stage directions. Grounded in voice notes characterization."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-10",
+      "accept": true,
+      "reason": "Clearly labeled as hypothetical. Grounds proposal in Daz's established traits (auditing, information-as-currency, game framing) from evidence. Does not assert contact has already occurred. Acknowledges the benefactor's identity is unknown ('motive unknown'). All requirements met."
+    },
+    {
+      "id": "train-out-of-the-abyss-01-11",
+      "accept": true,
+      "reason": "Clearly labeled as hypothetical. References the established fact that the creatures are servants of Demogorgon and identical to those that attacked kuo-toa (from evidence). Does not assert resurfacing has already occurred. Connects plausibly to party knowledge (their theory about spreading threat) and Daz's list-keeping characterization. All requirements met."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Whistler has just been turned into a werebear by the lycanthropy gift from Delaan's friend. He is alone, reflecting on how his life has changed. Based on what Whistler himself knows and feels at this point in the campaign, describe his attitude toward the change and his current habits regarding theft.",
+      "answer": "Whistler resents the change. The lycanthropy turned him away from his evil path without his initial knowledge, and he has begun using Milo as a moral guide. However, he repeatedly searches for permissible exceptions to restrictions on theft, and his subsequent pilfering shows the habit has not been eliminated.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "established_fact",
+      "actor": "whistler",
+      "timeline": "chapters 69\u201372",
+      "requirements": [
+        "Must convey that Whistler resents or dislikes the moral change brought by lycanthropy",
+        "Must mention Milo's role as a moral guide for Whistler",
+        "Must indicate that Whistler still engages in theft or pilfering despite the change"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During the prison break at the cult camp, Leosin is captured and the First Faction stages a rescue. From Leosin's perspective at that moment \u2014 he has just been 'rescued' by Whistler \u2014 what does he think of the rescue attempt and why?",
+      "answer": "Leosin is not grateful. He deliberately let himself be imprisoned to collect information from inside the camp, so he did not want to escape. He views the rescue as having ruined his mission and calls Ezra a self-aggrandizing pompous second-rate agent.",
+      "source": "todq/summaries/030-the-first-faction-has-a-good-plan-ezra-s-is-a-terrible-one/session-summary.md",
+      "evidence": "Leosin, a half-elf, is not grateful. He whispers that he let himself be imprisoned to collect information and does not want to escape, and he calls Ezra a \"self-aggrandizing pompous second-rate agent that is a social climber\".",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 30",
+      "requirements": [
+        "Must state that Leosin was not grateful for the rescue",
+        "Must explain that Leosin intentionally allowed himself to be captured to gather intelligence",
+        "Must indicate that Leosin viewed the escape as having compromised or ruined his mission"
+      ]
+    }
+  ]
+}

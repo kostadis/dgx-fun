@@ -1,0 +1,12 @@
+{
+  "removed_from_automatic_accepts": [
+    "train-drow-empire-00-06",
+    "train-drow-empire-00-10",
+    "train-todq-00-10",
+    "train-stormgiants-00-06",
+    "train-Phandalin-00-00",
+    "train-curse-of-strahd-00-10",
+    "train-out-of-the-abyss-00-08"
+  ],
+  "remaining": 659
+}

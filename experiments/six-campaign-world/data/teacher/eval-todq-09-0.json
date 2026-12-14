@@ -1,0 +1,36 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel is known for his persistent concern about payment and expenses, yet he also commits proceeds from his work to relief efforts. Hypothetically, if a wealthy patron offered Milo a large sum to paint a propaganda portrait glorifying a faction he privately distrusts, how might Milo react given his established personality traits?",
+      "answer": "Hypothetically, Milo would almost certainly negotiate the fee upward, citing the extraordinary materials and time required. Given his tendency to favor persuasion and exploit institutional rules, he would likely accept the commission while finding creative ways to embed subtle contradictions or demand clauses that limit how the portrait could be used\u2014satisfying his financial instincts without fully betraying his principles.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05] Milo favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response reflects Milo's established concern for payment and expenses",
+        "Response incorporates his tendency toward persuasion or exploiting institutional rules rather than direct confrontation",
+        "Does not assert that Milo would refuse all paid work or act against his relief-effort values"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Milo Goodbarrel holds the Order of the Gauntlet rank of Vindicator and has shown ethical tension\u2014protecting prisoners and considering redemption for undead, yet also using coercion. Hypothetically, if Milo discovered that a close ally had secretly employed undead labor without consent, what might be a plausible consequence for their relationship?",
+      "answer": "Hypothetically, Milo's belief in possible redemption would push him toward confrontation rather than immediate condemnation. However, his history of proposing harsh treatment of captives and using coercion suggests he might demand public accountability or surrender of the undead to authorities first, creating significant friction with the ally who may view the labor as consensual or pragmatic.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02] His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre. [ch 025 / 025.02; ch 016 / 016.01; ch 040 / 040.04; ch 047 / 047.06]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Response acknowledges Milo's dual ethical tendency (redemption AND coercion/harshness)",
+        "Response does not resolve the tension into a single consistent moral stance",
+        "Does not fabricate specific undead lore or faction mechanics beyond what the source establishes"
+      ]
+    }
+  ]
+}

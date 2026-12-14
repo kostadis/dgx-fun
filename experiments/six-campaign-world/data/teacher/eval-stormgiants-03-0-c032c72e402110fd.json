@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what aliases does Iymrith use, and what role does she assume within the storm giant court under her human disguise?",
+      "answer": "Iymrith is known by the aliases Adimond Kroskas and the Doom of the Desert. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 67 onward",
+      "requirements": [
+        "Must mention at least two of the three aliases: Adimond Kroskas, the Doom of the Desert, or Adimond.",
+        "Must state that Iymrith poses as an alchemist and advisor to Queen Serissa within the storm giant court.",
+        "Must identify her disguise as a human male named Adimond Kroskas."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the journey from the Talking Troll toward Yartar in Chapter 28, what group ambushed the party on the road, and how did the encounter end according to the session summary?",
+      "answer": "A raiding party of black-haired, blue-eyed Uthgardt attempted to ambush the traveling party. The attack ended poorly for the Uthgardt; they were enraged when Unla Key tried to intimidate them, as they hated magic users. Their totem was an elk, and they possessed nothing of value.",
+      "source": "stormgiants/summaries/028-to-yartar/session-summary.md",
+      "evidence": "The journey was uneventful except for a raiding party of black-haired, blue-eyed Uthgardt who tried to ambush them, which \"ended poorly for the Uthgardt.\" Someone in this section (the line is unattributed) remarks, \"I almost had convinced them to run away,\" but these raiders hated Magic Users, so when Unla Key tried to intimidate them, it enraged them. Looking over the corpses, the narrator could see why they were so desperate: they had nothing of value. Their totem was an elk.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 28 - To Yartar",
+      "requirements": [
+        "Must identify the attackers as Uthgardt raiders (black-haired, blue-eyed).",
+        "Must state that the ambush ended poorly for the Uthgardt or that they were defeated.",
+        "Must mention at least one detail: their elk totem, their hatred of magic users, or that they had nothing of value."
+      ]
+    }
+  ]
+}

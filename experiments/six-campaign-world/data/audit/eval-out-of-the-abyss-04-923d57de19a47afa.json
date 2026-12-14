@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-04-00",
+      "accept": true,
+      "reason": "The answer's description of Daz's personal hallucination experience (elf families, peaceful coexistence, dogs, city without spiders, screaming, hiding, struggling to distinguish reality) is directly grounded in the evidence. The attribution of the rehearsal-march recognition to Gyrgum's lore combination is a reasonable inference from the requirement that distinguishes Daz's personal experience from collective party knowledge-pooling, and the answer appropriately frames it as a comparison rather than asserting it as independently evidenced fact. The answer correctly separates what Daz personally witnessed from what was contributed by others."
+    },
+    {
+      "id": "eval-out-of-the-abyss-04-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: the source explicitly states Daz hasn't said the discovery-vs-escape shift aloud to the party, that he noticed it once alone and filed it, and that it became true alongside his existing orientation. The answer correctly identifies this as a private/internal development and does not assert any party member knows about it. The mention of specific companions (Zalthir, Thorin, Gyrgum) is a reasonable contextual specification consistent with the campaign's known party members and does not contradict the evidence."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Storm Giants → Phandalin Stage 0: first-pass pilot
+
+Learn ten portable review procedures from approved/rejected Storm Giants Stage 0 records, chapters 87–91. Preserve source IDs and hashes in rules.json and storm-provenance.json. Rules are analyst abstractions, not new GM canon. Do not transfer names, plot facts, mechanics, item ownership or identities between campaigns.
+
+First target: Phandalin Chapter 62, chosen for an explicit preserved pre-review source and its hash manifest. This is one full Stage 0 document, not the whole campaign. Compare generic checking with all ten required procedure checks per passage, using identical Phandalin target and evidence packets. Use gpt-6.1-sol medium through the established Codex backend. Stage 0 outcomes are excluded from generation and used only for manual scoring. Limited Phandalin manifest examples were inspected for data availability before protocol freeze; rule provenance comes solely from Storm Giants. This is a retrospective pilot, not a preregistered blind benchmark.
+
+Use the original Stage 0 snapshot, existing transcript, campaign-local canonical spelling/party evidence and prep selected in the historical manifest. Current evidence may incorporate later edits; report that limitation. No fresh campaign-memory index, no production checks or fixes, no campaign writes. Transcript excerpts are evidence with cue IDs and surrounding context; retrieval does not use the historical answer labels. Missing relevant evidence is a separate failure from overlooking supplied evidence.
+
+Return exact target/evidence citations for proposed findings and require an explicit status for every procedure in the transfer arm. Absence of source support is insufficient evidence, not automatically an error. Audit rule accounting and quoted strings without regenerating failed responses. Score against historical decisions with exact-scope matching; unmatched findings remain unadjudicated. Preserve all candidates; deduplicate topic matches during scoring without another model call. Report target coverage, known corrections, repeated rejected topics, new unjudged concerns, and citation failures. The comparison changes prompt/output checklist and is one trial per passage per arm; it does not establish broad cross-campaign reliability.
+
+## Recorded evidence-hygiene revision
+
+Initial pilot included current party-reference text that disclosed Chapter 62 review outcomes. Preserved that 14-call run as contaminated and excluded it from scoring. Cleaned replay removes docs/party.md, known-addition notes and obvious Chapter 62/post-review markers; both arms rerun identically with unchanged procedures. Results describe the remaining retrospective-data limits.

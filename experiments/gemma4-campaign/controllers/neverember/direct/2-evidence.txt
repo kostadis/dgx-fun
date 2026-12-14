@@ -1,0 +1,138 @@
+
+============================================================
+  Results for: ""Neverwinter Expansionism" Neverember Rimardo Corrin Phandalin Leilon North territorial ambitions trade legitimacy motives"
+  Wing: prep
+============================================================
+
+  [1] prep / general
+      Source: Rimardo and Corrin Cameos for Neverwinter Expansionism.md
+      Match:  cosine_sim=0.669  bm25=8.541
+
+      Rimardo and Corrin Cameos for Neverwinter Expansionism
+      
+      Purpose  
+      Use Rimardo and Corrin as a recurring comic omen: each appearance should be funny onstage, useful to the live plot, and loaded with old-campaign fan service. They are not quest-givers. They are punchlines that reveal the next layer of the plot.
+      
+      Campaign Logic  
+      In Neverwinter Expansionism and the North, the active tensions already include Neverwinter's no-questions-asked plunder economy, Vukradin's search for honest coin, KP's Planar Distortion, Aletra's work as KP's agent, the Kraken Society's manipulation, Adabra's escalation, and the Brundar/Valphine Demonweb thread.
+
+  --------------------------------------------------------
+  [2] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.62  bm25=3.114
+
+      s actionable.
+      
+      ---
+      
+      ## The Commission Era and Hinterland Expansion [Campaign Canon]
+      
+      *~1492–1495 DR*
+      
+      **With the three wars concluded**, Neverember turns his attention to the hinterlands — Neverwinter Wood, Phandalin, Leilon, the surrounding territories. The Commission, no longer primarily a reconstruction apparatus, pivots to **territorial expansion and commercial enclosure**:
+      - Salvage rights and commercial licensing now extend into the hinterlands
+      - The adventurer policy is formalized: parties are recruited to pacify territories the Commission cannot send armies into, offered tax-free plunder, with the understanding that Commission licensing and claims will follow
+      - The Wintershield guards serve as the Commission's administrative arm for recruiting and managing adventurers
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20260901_the_ninth_crate.md
+      Match:  cosine_sim=0.615  bm25=1.852
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20260901_the_ninth_crate_v2.md
+      Match:  cosine_sim=0.615  bm25=1.852
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [5] prep / prep
+      Source: 20260623_neverwinter_vukradin_present.md
+      Match:  cosine_sim=0.616  bm25=1.328
+
+      the one thing he genuinely wants. Neverember is smooth, transactional, and not wrong about anything.
+      
+      ### What Neverember actually wants (GM-only)
+      - A visible, fundable cultural asset in the Phandalin hinterland = soft Neverwinter/Alliance presence on the same map the Orsik broadsheet drew a dotted line across. The studio is a flag.
+      - A bard who owes him a favor and circulates wealth on his terms. Solving "the Vukradin problem" and acquiring an asset are the same move.
+      - He will, at least once, make the dragon comparison Aldus Hern foreshadowed — gently, to watch Vukradin's face.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.526  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [2] prep / party
+      Source: leilon-garrison.md
+      Theme:  similarity=0.513  generated_by=unknown
+
+      built 2026|Veteran;Yorrum;Leilon;Neverwinter;Weapon|2026-11-22:L1-L5|→drawer_prep_party_9e0a1e766a71fb5564f224ed,drawer_prep_party_4dade8c1d53585304ffe8aa0,drawer_prep_party_4c25184f9c004dbd9c68d8d3
+      leilon garrison, the fishery reinforcements (full mode)|Veteran;Yorrum;Leilon;Neverwinter;Weapon|2026-11-22:L1-L5|→drawer_prep_party_9e0a1e766a71fb5564f224ed,drawer_prep_party_4dade8c1d53585304ffe8aa0,drawer_prep_party_4c25184f9c004dbd9c68d8d3
+      how to play them (read this first)|Veteran;Yorrum;Leilon;
+
+  ────────────────────────────────────────────────────────
+  [3] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.51  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [4] prep / prep
+      Source: 20260616_neverwinter_arrival.md
+      Theme:  similarity=0.504  generated_by=unknown
+
+      chapter 46: the jewel of the north has opinions about you|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      what i understood from the docs|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      the win condition|Neverw
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.503  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+

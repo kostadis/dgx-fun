@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what weapons and spells does Ezmerelda d'Avenir use when she joins the party in chapter 22?",
+      "answer": "Ezmerelda d'Avenir fights with a rapier, hand ax, firebolt, lightning bolt, and protection from evil. She carries both a rapier and a longsword and is dressed like a Vistani with a mechanical leg.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\".",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 22",
+      "requirements": [
+        "Must mention rapier, hand ax, firebolt, lightning bolt, and protection from evil as her combat options",
+        "Should reference her Vistani appearance or mechanical leg",
+        "Must not invent additional spells or weapons beyond those listed in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Ezmerelda d'Avenir's stated relationship to Rudolph van Richten according to her own words in Curse of Strahd?",
+      "answer": "Ezmerelda d'Avenir describes herself as an apprentice under Rudolph van Richten, who was once an ally. In chapter 23 she calls herself a self-described 'interplanar-vampire-killer, trained by the great van Richten.'",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\". Impatient with riddles and with Wukong, she warms to Slerdax and Wukong after the wall fight.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 22",
+      "requirements": [
+        "Must identify Ezmerelda as an apprentice or trainee of van Richten",
+        "Should note that van Richten was once an ally, not necessarily a current one",
+        "Must not claim they are currently allied without qualification"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Ezmerelda d'Avenir fight Strahd alone in chapter 24 of Curse of Strahd, and what is the outcome?",
+      "answer": "Ezmerelda fights Strahd alone using protection from evil, rapier, and handaxe, dealing 24 HP of damage. She laughs when his bite fails, uses a knock spell, and gives 'a dismissive Vistani salute.' She survives the encounter.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "The self-styled expert (\"the great Ezmerelda d'Avenir\"), irritated that no one consults her. She advises going underground, and is Strahd's chosen target once the theft is revealed. Strahd taunts her as \"runt, you spawn of van Richten\" and means to turn her. She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 24",
+      "requirements": [
+        "Must mention she fought alone and dealt 24 HP of damage",
+        "Should include that Strahd's bite failed against her",
+        "Must not claim she defeated Strahd in this encounter"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 33 of Curse of Strahd, what actions does Ezmerelda d'Avenir take during the flameskull fight in the Amber Temple?",
+      "answer": "Ezmerelda casts a magic missile at a prone flameskull without killing it, later charges into position after asking the paladin 'shall you follow me?', and finishes off a fleeing creature with another magic missile. She also opens a locked door with a knock spell.",
+      "source": "curse-of-strahd/summaries/033-the-amber-temple-b-b/session-summary.md",
+      "evidence": "A magic missile from Ezmerelda hits the prone flameskull without killing it; Wukong kills the prone creature, and Gaxim throws his hand ax and kills the injured one. Just as the heroes prepare to smash the sarcophagi, three more blurred flameskulls float in from the west through an archway in the main hall of the amber temple, near the anti-heroes. Gaxim, Merrin and Ezmerelda are nearly 60 feet away in a room full of sarcophagi.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must mention Ezmerelda's magic missile attacks during the fight",
+        "Should note she did not kill the first prone flameskull herself",
+        "Must not attribute kills to Ezmerelda that were made by other party members"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Ezmerelda d'Avenir declare about her relationship to the party in chapter 25 of Curse of Strahd?",
+      "answer": "In chapter 25, Ezmerelda declares herself a member of the 'wolf pack.' She addresses party members as 'Monsieur Gaxim' and 'Monsieur Slerdax,' identifies the coffin maker as a vampire, and mocks Strahd with a five-nothing count.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Declares herself a member of the \"wolf pack\". She identifies the coffin maker as a vampire, persuades the guardsman, fights with rapier, hand ax, lightning bolt and knock, mocks Strahd with a five-nothing count, and doubts Strahd's threat makes a good trap. She addresses the party as \"Monsieur Gaxim\" and \"Monsieur Slerdax\".",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 25",
+      "requirements": [
+        "Must reference her declaration of being part of the 'wolf pack'",
+        "Should mention her use of 'Monsieur' when addressing party members",
+        "Must not conflate chapter 25 events with other chapters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Ezmerelda d'Avenir say to Rictavio in chapter 23 of Curse of Strahd, and what does she call herself?",
+      "answer": "In chapter 23, Ezmerelda calls herself a self-described 'interplanar-vampire-killer, trained by the great van Richten.' She turns on Rictavio, declaring: 'You are a narcissistic sociopath who has attachment issues!'",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Self-described \"interplanar-vampire-killer, trained by the great van Richten\". Lectures the party on killing vampires, opens the coffin, is accused of horse theft by Arrigal, vows to kill Morgantha, and turns on Rictavio: \"You are a narcissistic sociopath who has attachment issues!\" [ch 023 / entry]",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 23",
+      "requirements": [
+        "Must include her self-description as an interplanar-vampire-killer trained by van Richten",
+        "Must quote or closely paraphrase her accusation against Rictavio about being a narcissistic sociopath",
+        "Should not attribute the horse theft accusation to Ezmerelda \u2014 it was directed at her by Arrigal"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Ezmerelda d'Avenir know that Strahd intended to turn her into a vampire during their chapter 24 fight? What can the party know about Strahd's intentions toward Ezmerelda?",
+      "answer": "The source states that Strahd 'means to turn her' and taunts her as 'runt, you spawn of van Richten.' However, this is GM-level knowledge of Strahd's internal intent. Whether Ezmerelda or the party actually knew Strahd planned to turn her is not established in the source \u2014 they witnessed his bite fail, but his private motivation may not have been communicated.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "She advises going underground, and is Strahd's chosen target once the theft is revealed. Strahd taunts her as \"runt, you spawn of van Richten\" and means to turn her. She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\"",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "chapter 24",
+      "requirements": [
+        "Must distinguish between GM knowledge of Strahd's intent and what characters actually perceived",
+        "Should note that the bite failing is observable but Strahd's private plan to turn her is not established as known by the party",
+        "Must not assert that Ezmerelda or the party definitely knew Strahd wanted to turn her"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player playing Ezmerelda d'Avenir asks: what does your character know about the purpose of the Amber Temple based on events in chapter 33?",
+      "answer": "Based on the chapter 33 session summary, Marron (not Ezmerelda) realizes that the Amber Temple was crafted to hold the dark vestiges in a permanent prison as part of an ancient ritual, with wizards guarding it forever \u2014 but they 'did not account for the power of the vestiges to corrupt.' Whether Ezmerelda herself drew this conclusion is not established; the source attributes the realization to Marron.",
+      "source": "curse-of-strahd/summaries/033-the-amber-temple-b-b/session-summary.md",
+      "evidence": "Inspecting the dead, Marron realizes the Amber temple was crafted to hold the dark vestiges in a permanent prison as part of some ancient ritual, with the wizards guarding it forever \u2014 but they \"did not account for the power of the vestiges to corrupt.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 33",
+      "requirements": [
+        "Must attribute the realization about the temple's purpose to Marron, not Ezmerelda",
+        "Should note that Ezmerelda may have heard Marron's conclusion but is not established as having independently realized it",
+        "Must not fabricate additional knowledge for Ezmerelda beyond what the scene establishes"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The party rests at Castle Ravenloft after a narrow escape. Ezmerelda d'Avenir notices that a party member has been avoiding her since chapter 24's fight with Strahd. She approaches them directly and demands to know why.",
+      "answer": "Why you keep looking at zee floor when I speak to you, Monsieur? I did not fight von Strahd alone so that my own wolf pack would treat me like a ghost. Talk to me \u2014 what is it you are afraid I will do?",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Combative, proud of her expertise and protective of her chosen wolf pack. Her hostility toward van Richten eventually gives way to reconciliation when he explains his curse. [ch 023 / entry; ch 026 / entry; ch 037 / entry; ch 045 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in Ezmerelda's combative, proud voice with characteristic speech patterns",
+        "Must reference the wolf pack or her sense of belonging to the party",
+        "Must not reveal secrets she could not know or break character into third-person narration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: Ezmerelda d'Avenir is examining a map of Barovia and spots a location she does not recognize. She asks the party if anyone knows what it is, expressing suspicion that it might be another of Strahd's traps.",
+      "answer": "Hmm. This place is not on any route I know in my training with van Richten. If von Strahd has prepared something here, we go carefully \u2014 or not at all. I have been zee target once already; I do not wish to be his prey again before we have even struck.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Combative, proud of her expertise and protective of her chosen wolf pack. Her hostility toward van Richten eventually gives way to reconciliation when he explains his curse. [ch 023 / entry; ch 026 / entry; ch 037 / entry; ch 045 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Ezmerelda's training background with van Richten without overstating what she knows about Barovia specifically",
+        "Should show her wariness toward Strahd consistent with being his chosen target in chapter 24",
+        "Must remain in first-person dialogue only with no stage directions or narration"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If Ezmerelda d'Avenir were to learn that Rudolph van Richten is alive and well after her reconciliation with him, how might she react when rejoining the party in Barovia?",
+      "answer": "Hypothetically, Ezmerelda would likely become more confident and aggressive in planning against Strahd, drawing on renewed faith in van Richten's guidance. Her hostility toward van Richten giving way to reconciliation suggests she values his mentorship deeply \u2014 knowing he survived could sharpen her tactical advice and deepen her commitment to the wolf pack's mission.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "Combative, proud of her expertise and protective of her chosen wolf pack. Her hostility toward van Richten eventually gives way to reconciliation when he explains his curse. [ch 023 / entry; ch 026 / entry; ch 037 / entry; ch 045 / entry]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the speculation in her established reconciliation with van Richten and protective nature toward the wolf pack",
+        "Must not assert this as a played event or confirmed future occurrence"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "GM hypothesis: If Ezmerelda d'Avenir were separated from the party during the flameskull fight in chapter 33 and forced to face Strahd alone again, how might her tactics differ from chapter 24?",
+      "answer": "Hypothetically, Ezmerelda might open with preemptive spells like firebolt or lightning bolt rather than waiting for Strahd to engage, knowing he can close distance quickly. Her chapter 24 fight showed she relies on protection from evil and melee \u2014 a second encounter might push her toward more ranged options and retreat planning, given what she learned about his resilience.",
+      "source": "curse-of-strahd/summaries/033-the-amber-temple-b-b/session-summary.md",
+      "evidence": "A magic missile from Ezmerelda hits the prone flameskull without killing it; Wukong kills the prone creature, and Gaxim throws his hand ax and kills the injured one. Just as the heroes prepare to smash the sarcophagi, three more blurred flameskulls float in from the west through an archway in the main hall of the amber temple, near the anti-heroes. Gaxim, Merrin and Ezmerelda are nearly 60 feet away in a room full of sarcophagi.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Should reference her established spell list including firebolt, lightning bolt, and magic missile as alternatives to pure melee",
+        "Must not claim she actually fought Strahd again or present this as a played event"
+      ]
+    }
+  ]
+}

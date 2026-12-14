@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, who are King Hekaton's children according to his character record?",
+      "answer": "Hekaton is the father of three children: Mirran, Nym, and Serissa. His wife Queen Neri is missing. These family relationships are documented in his character record under Identity.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is the husband of the missing Queen Neri and the father of Mirran, Nym, and Serissa [ch 069 / 069.07; ch 066 / 066.01]. Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 66 and 69",
+      "requirements": [
+        "Must name all three children: Mirran, Nym, and Serissa",
+        "Must identify Queen Neri as Hekaton's wife",
+        "Must not invent additional children or family members"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What stronghold did King Hekaton return to after his capture by the Kraken Society in the Storm Giants campaign?",
+      "answer": "After his capture by the Kraken Society and subsequent rescue, Hekaton returned to his stronghold called the Maelstrom to reassert his authority. This is recorded in his character record referencing chapters 82.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Following his capture by the Kraken Society and subsequent rescue, he returned to his stronghold, the Maelstrom, to reassert his authority [ch 082 / 082.03; ch 082 / 082.04].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 82",
+      "requirements": [
+        "Must name the stronghold as the Maelstrom",
+        "Must mention the Kraken Society as his captors",
+        "Must not confuse this with other locations"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "According to Hekaton's character record in the Storm Giants campaign, what motivates him politically after being rescued?",
+      "answer": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races. He prioritizes political and strategic goals over personal emotions, as shown when he dismissed Thistle's personal quests.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 82 and 85",
+      "requirements": [
+        "Must mention restoring the Ordning as a motivation",
+        "Must reference Storm Giant dominance over other giant races",
+        "Must not attribute motivations to other characters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 19 of the Storm Giants campaign, what did the Seer reveal about the giant tribes' situation?",
+      "answer": "The Seer revealed that the giants are engaged in a civil war to win favour with their gods, and that the battles between the giant tribes will not end well for anyone. This was shared during her demonstration of her organisation's reach through file snippets.",
+      "source": "stormgiants/summaries/019-all-is-revealed-and-plans-are-set-in-motion/session-summary.md",
+      "evidence": "Unla Key came through the door, so perhaps the world's end is not as close at hand as she feared, but the giants are engaged in a civil war to win favour with their gods and the battles between the giant tribes will not end well for anyone.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 19",
+      "requirements": [
+        "Must mention the civil war among giants",
+        "Must reference winning favour with their gods as a factor",
+        "Must indicate this was reported by the Seer, not confirmed independently"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did Hekaton do after the shattering of the Ordning and the death of his wife Neri, according to his character record?",
+      "answer": "Hekaton went on a rage-filled quest for revenge rather than maintaining his post as king. His daughter Serissa later condemned this as abandoning her. He struggles with guilt regarding these choices.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 69 and 85",
+      "requirements": [
+        "Must mention the rage-filled quest for revenge",
+        "Must note he abandoned his post rather than maintaining it",
+        "Must reference Serissa's condemnation of his actions"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 19 of Storm Giants, what did the Seer tell Vardis about the map's location?",
+      "answer": "The Seer told Vardis that the map's location is \"that of an isle that will appear but has not yet.\" Vardis responded by asking whether it was the most useless clue of all time.",
+      "source": "stormgiants/summaries/019-all-is-revealed-and-plans-are-set-in-motion/session-summary.md",
+      "evidence": "She tells Unla Key that the world's end may require him to take significant risks, notes \"and I heard you own a tower,\" and tells Vardis that the map's location is \"that of an isle that will appear but has not yet.\" Vardis asks whether that is \"the most useless clue of all time or what?\"",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 19",
+      "requirements": [
+        "Must describe the location as an isle that will appear but has not yet",
+        "Must attribute this to the Seer speaking to Vardis",
+        "Must not claim the isle has already been found or located"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does King Hekaton know that his daughter Serissa condemned him for abandoning her during his rage-filled quest? What can be determined from the available records?",
+      "answer": "The character record states Serissa condemned Hekaton's actions in chapter 85, and that he struggles with guilt. However, whether Hekaton is directly aware of Serissa's specific condemnation cannot be confirmed from the source alone \u2014 it may have been communicated to him or remain unspoken.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must distinguish between what the record states and what Hekaton may personally know",
+        "Must not assert Hekaton definitely knows or definitely does not know about Serissa's words",
+        "Must acknowledge the guilt as documented but leave direct awareness uncertain"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does the Seer in chapter 19 of Storm Giants definitively know that Laela is alive, or is this only a rumour she is reporting?",
+      "answer": "The source explicitly frames this as a rumour: \"the beloved Laela is rumoured to live, perhaps captured by some allies of Fire Giants.\" The Seer is reporting information from her organisation's files, not confirming it as established fact. Her confidence level on Laela's status remains uncertain.",
+      "source": "stormgiants/summaries/019-all-is-revealed-and-plans-are-set-in-motion/session-summary.md",
+      "evidence": "Uncle Joon is still in Triboar; the nemesis Adimond Kroskas has disappeared into the North; and the beloved Laela is rumoured to live, perhaps captured by some allies of Fire Giants.",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 19",
+      "requirements": [
+        "Must identify the information as a rumour rather than confirmed fact",
+        "Must note the Seer is reporting from her organisation's files",
+        "Must not assert Laela's status as definitively known"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Hekaton in the Storm Giants campaign. A young giant envoy arrives at the Maelstrom requesting that Storm Giants send reinforcements to help defend a coastal settlement from raiders. Respond in character as Hekaton, considering his priorities and personality.",
+      "answer": "The Maelstrom does not bleed for settlements it has not claimed. Tell your envoy that I will weigh this request against what serves the restoration of order \u2014 and if the raiders serve the Kraken Society's ends, perhaps our interests align after all.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "Hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Hekaton's prioritization of strategic goals over individual pleas",
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must not reference events or knowledge Hekaton would not have",
+        "Must convey his sense of royal authority"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Hekaton in the Storm Giants campaign. Your daughter Serissa has just presented a plan to negotiate peace with fire giant representatives rather than continuing conflict. Respond in character as Hekaton.",
+      "answer": "Negotiation is not weakness, child \u2014 it is patience worn like armour. But do not mistake my silence for approval; the Ordning will be restored by strength first and words second, or not at all.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "Hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Hekaton's drive to restore the Ordning and assert dominance",
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must not reveal secrets Hekaton would not share or future events not yet established",
+        "Must convey his authoritative but conflicted nature regarding family"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign, hypothesize: What might happen if King Hekaton learns that the Seer's files contain information about Neri's possible fate? Consider his documented personality and motivations.",
+      "answer": "Hypothetically, Hekaton would likely seek out the Seer's organisation immediately, driven by both grief and political calculation. His documented tendency to rely on divination for strategic decisions suggests he would view this intelligence as a tool \u2014 but his guilt over abandoning his family roles means the personal stakes could override his usual composure, potentially making him reckless or desperate rather than measured.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04]. He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the hypothesis in Hekaton's documented reliance on divination and guilt",
+        "Must not assert this as something that actually occurred in the campaign",
+        "Must acknowledge both his strategic mind and emotional vulnerabilities"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign, hypothesize: What might be a plausible consequence if Hekaton's insistence on speaking first in council causes an ally to withdraw their support for the alliance he seeks?",
+      "answer": "Hypothetically, this could force Hekaton into a moment of recalibration. His documented pattern of relying on divination when trapped by pride suggests he might turn to magical means to assess alternatives rather than immediately conceding. However, his belief that events are guided by the All-Father could lead him to interpret the withdrawal as a divine test rather than a personal failing \u2014 potentially deepening his isolation while reinforcing his conviction.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04]. He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Hekaton's documented coping mechanisms (divination, avoiding losing face)",
+        "Must not assert this consequence as a historical event in the campaign",
+        "Must connect to his belief in divine guidance or the All-Father"
+      ]
+    }
+  ]
+}

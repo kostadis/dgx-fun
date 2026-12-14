@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-08-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0038",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,' but invents traits not in evidence: 'rationalization before emotional response,' 'moral expanse perspective,' and nonsensical terms ('contrario,' 'atrophy'). Does not reference the documented tendency to question the faction's moral purpose or object to exploitation of tragedy. Fabricated history/traits undermine grounding and character fidelity."
+    },
+    {
+      "sample_id": "answer-0044",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Frames Stroud as approaching the mission as an 'academic exercise,' which is not supported by his documented mercenary/pragmatic traits. Does not reference his established tendency to question the faction's moral purpose or object to exploitation of tragedy. Invents an academic dimension not in evidence."
+    },
+    {
+      "sample_id": "answer-0197",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. References questioning the faction's purpose and practical support, which aligns with evidence. However, characterizes him as someone whose role is 'not to question the mission itself,' which somewhat contradicts his documented tendency to question moral purpose. Cut off mid-sentence (length limit). Mixed character fidelity."
+    },
+    {
+      "sample_id": "answer-0214",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,' references his tendency to pursue economic incentives (mercenary outlook) and cites his documented generosity to Cassyt and Janshai Chaucer. Proposes renegotiation/abandonment as plausible reaction without asserting it as completed history. Acknowledges limits on his mercenary behavior by noting possible genuine alarm. Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0277",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,' but invents traits not in evidence: 'defer to authority,' 'self-contract,' 'growing awareness of the trap,' 'uneasy alliance with another faction.' These are fabricated details not supported by the source. Does not reference his documented tendency to question the faction's moral purpose or object to exploitation of tragedy. Character fidelity is poor due to invented traits."
+    },
+    {
+      "sample_id": "answer-0313",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Attributes 'dread, guilt, and frustration' and describes him as driven by 'self-preservation'\u2014these emotional framings are not supported by the evidence. Does not reference his documented tendency to question the faction's moral purpose or object to exploitation of tragedy. Invents psychological profile not in source."
+    },
+    {
+      "sample_id": "answer-0328",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1,
+      "reason": "Does not begin with 'Hypothetically,' violating the requirement. Attributes 'self-criticism' and frames the faction as prioritizing 'power and control over individual integrity'\u2014not supported by evidence. Does not reference his documented tendency to question the faction's moral purpose or object to exploitation of tragedy. Cut off mid-sentence. Invents character traits."
+    },
+    {
+      "sample_id": "answer-0541",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,' but claims he 'accepts morally troubling arrangements when pursuing larger objectives' and has an 'active conscience during execution'\u2014neither is in the evidence. Does not reference his documented tendency to question the faction's moral purpose or object to exploitation of tragedy. Invents behavioral patterns not supported by source."
+    }
+  ]
+}

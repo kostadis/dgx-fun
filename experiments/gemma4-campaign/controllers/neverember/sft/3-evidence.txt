@@ -1,0 +1,109 @@
+
+============================================================
+  Results for: "the_commission.md Neverember decided to establish the law of Neverwinter in the North Leilon Phandalin High Road adventurers why regional plans"
+  Wing: prep
+============================================================
+
+  [1] prep / party
+      Source: halia_thornton_strategy.md
+      Match:  cosine_sim=0.623  bm25=8.643
+
+      eriors want to control Leilon's trade.** That is the order, and it is why the letters became urgent.
+      
+      **Why Leilon and why now:** Leilon sits on the **High Road** at the midpoint of the overland route, and Neverember is rebuilding it because Margaster took his port (Ruling 13). Whoever holds Leilon's commerce holds the middle of the only lane into the North.
+      
+      **But the real prize is the one Halia personally understands better than anyone in the Zhentarim, because she built it once already:**
+
+  --------------------------------------------------------
+  [2] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.641  bm25=7.044
+
+      ershield guards serve as the Commission's administrative arm for recruiting and managing adventurers
+      
+      > *"Lord Neverember has decided to establish the law of Neverwinter in the hinterland. But to do that, those opposing him must be dealt with. He's decided to use adventurers because he can't bring a real army. Once the adventurers have pacified the area, we will arrive and establish order and the proper laws."* — Wintershield guard to Vukradin, ~1495 DR
+
+  --------------------------------------------------------
+  [3] prep / party
+      Source: the_commission.md
+      Match:  cosine_sim=0.631  bm25=6.811
+
+      rshield guards are the administrative arm that recruits and manages them. Said out loud to Vukradin:
+      
+      > *"Lord Neverember has decided to establish the law of Neverwinter in the hinterland. But to do that, those opposing him must be dealt with. He's decided to use adventurers because he can't bring a real army. Once the adventurers have pacified the area, we will arrive and establish order and the proper laws."* — Wintershield guard, ~1495 DR
+
+  --------------------------------------------------------
+  [4] prep / arcs
+      Source: illithid_leilon_incorporation.md
+      Match:  cosine_sim=0.639  bm25=5.319
+
+      e GM (cited) · `[PREP]` brainstorm-era material, used with its caveat · `[OPEN]` needs a GM ruling.*
+      
+      **Why this exists.** The GM ruled (2026-11-05, network doc item 6) that the illithid thread explains why Neverwinter has gone wrong, and that Leilon events must advance the Commission, the mind flayers and Neverember. This document places the two brainstorm files (`docs/Kraken society.md`, `docs/campaign arc.md`) into the canon arcs and says what each one does for the Commission's push to get Leilon running.
+
+  --------------------------------------------------------
+  [5] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.636  bm25=0.912
+
+      finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+      
+      > **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+      
+      ---
+      
+      ## Current State (~1495 DR)
+      
+      - **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+      - **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.741  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [2] prep / prep
+      Source: README.md
+      Theme:  similarity=0.6  generated_by=unknown
+
+      deferred: the phandalin homecoming|Phandalin;Kythorn;Ch;Leilon;Lionshield|2026-11-05:L1-L5|→drawer_prep_prep_4468b74aae6903ff58e930eb,drawer_prep_prep_aeee18394d59429470be14d5,drawer_prep_prep_516e7385f996904f7f5bcca2
+      scene 5p — the short ride east (21 kythorn)|Phandalin;Kythorn;Ch;Leilon;Lionshield|2026-11-05:L1-L5|→drawer_prep_prep_4468b74aae6903ff58e930eb,drawer_prep_prep_aeee18394d59429470be14d5,drawer_prep_prep_516e7385f996904f7f5bcca2
+      scene 6p — welcome home, pending confirmation (the inci
+
+  ────────────────────────────────────────────────────────
+  [3] prep / prep
+      Source: scene-01m-the-eastern-quay.md
+      Theme:  similarity=0.533  generated_by=unknown
+
+      "any night in Neverwinter and Leilon falls"|Leilon;Margaster;Kythorn;Neverwinter;Ch|2026-11-04:L1-L3|→drawer_prep_prep_7ea90c6d4706a9c1698bf6d5,drawer_prep_prep_e76570fb2ba995234bcaf3be,drawer_prep_prep_6c409a7b75296c72b924c6b0
+
+  ────────────────────────────────────────────────────────
+  [4] prep / npcs
+      Source: neverwinter-inventory.md
+      Theme:  similarity=0.516  generated_by=unknown
+
+      built the docks as top priority|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      neverwinter — proper-noun inventory|Neverwinter;Neverember;Lord;Tiamat;Commission|2026-11-11:L1-L16|→drawer_prep_npcs_1ea204847445eca4a95badca,drawer_prep_npcs_52f9659601a766e3b0eed858,drawer_prep_npcs_ad8643d2593c99354a79ecac
+      principals|Neverwinter;Neverember;Lord;Tiamat;Comm
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: protectors_enclave.md
+      Theme:  similarity=0.49  generated_by=unknown
+
+      built from stone|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      protector's enclave — reference|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9|→drawer_prep_general_9f75b1ecbe2d2f912814d83d,drawer_prep_general_edef45ab6b17f83900fd0582,drawer_prep_general_c8cb6d6525e2e1552353bd13
+      overview|Neverwinter;Hall;Tyr;Neverember;Enclave|2026-08-31:L1-L9
+
+  ────────────────────────────────────────────────────────
+

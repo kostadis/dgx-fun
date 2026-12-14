@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Stroud has recently adopted the title \"Stroud of the Four Dragons!\" and celebrates it publicly. From Stroud's own perspective, can he confirm that he has actually slain four distinct dragons? What does the campaign record establish about this claim?",
+      "answer": "The campaign record explicitly states that Stroud's self-proclaimed title \"Stroud of the Four Dragons!\" alone does not establish four distinct dragon kills. The source frames this as a cultivated public identity around dragon slaying, not verified fact. From Stroud's perspective, he may believe his own hype, but the record does not confirm any specific dragon kills.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills.",
+      "epistemic_status": "established_fact",
+      "actor": "stroud",
+      "timeline": "chapters 1-73 (title appears by ch 062)",
+      "requirements": [
+        "Answer must state that the source does not confirm four actual dragon kills from the title alone",
+        "Answer must distinguish Stroud's self-proclaimed identity from verified events",
+        "Answer must not assert that Stroud has or has not killed exactly four dragons as confirmed fact"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During the caravan events in Chapter 37, Whistler discovers Valeria Severin has a stolen stone. If Malfire asks Stroud whether there is another thief operating among them, what can Stroud actually know at that moment based on what was shared?",
+      "answer": "Stroud was present when Whistler, still disguised as Ezra, warned Malfire, Cassyt and Stroud about Valeria. Whistler also muttered \"Damnit, there is another thief\" after noticing Valeria's happiness for Milo. Stroud would know what Whistler told the group about Valeria having the stone, but whether Stroud heard or was included in the specific 'another thief' remark depends on timing and proximity.",
+      "source": "todq/summaries/037-the-hoper-and-the-first-faction/session-summary.md",
+      "evidence": "Still disguised as Ezra, Whistler the Kenku tells Malfire, Cassyt and Stroud about Valeria, then flies in doing his best Ezra imitation: \"it's a good thing that I am here! You'd lose your eyes if they weren't attached to you!\" Milo looks annoyed, shouts \"YOU ARE SO RIGHT! WHAT WOULD I DO WITHOUT YOU!\" and apologizes to Longnose. Malfire, Cassyt and Stroud notice that Valeria is very happy for Milo, and Whistler muses, \"Damnit, there is another thief.\"",
+      "epistemic_status": "played_event",
+      "actor": "stroud",
+      "timeline": "Chapter 37 - The Hoper and the First Faction",
+      "requirements": [
+        "Answer must acknowledge Stroud was directly told about Valeria by Whistler",
+        "Answer must note uncertainty about whether Stroud heard the 'another thief' comment or only observed what the source explicitly attributes to him (noticing Valeria's happiness)",
+        "Answer must not assert Stroud definitively knows about another thief unless the source places him as recipient of that specific remark"
+      ]
+    }
+  ]
+}

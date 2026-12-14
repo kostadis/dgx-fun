@@ -1,0 +1,134 @@
+
+============================================================
+  Results for: "KP motivation goals wants"
+============================================================
+
+  [1] prep / party
+      Source: player_calendar.html
+      Match:  cosine_sim=0.559  bm25=0.0
+
+      4px 16px}
+      .unkblock .q{font-family:var(--display);font-size:2.2rem;line-height:1;color:var(--muted)}
+      .unkblock h2{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0}
+      .unkblock p{margin:0;color:var(--muted)}
+      .later{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:12px}
+      .later h2{font-family:var(--display);font-weight:400;font-size:1.6rem;margin:0}
+      .later .events li{grid-template-columns:1fr}
+      .realm{grid-column:1 / -1;display:flex;flex-direction:column;gap:2px;border-bottom:2px solid var(--rule);padding:8px 2px 6px;margin-top:6px}
+      .realm h2{font-family:var(--display);font-weight:400;font-size:1.9rem;margin:0}
+      .realm p{margin:0;color:var(--muted)}
+
+  --------------------------------------------------------
+  [2] prep / party
+      Source: player_calendar.html
+      Match:  cosine_sim=0.538  bm25=0.0
+
+      d.now::after{content:"";position:absolute;inset:-3px;border:2px dashed var(--ink);border-radius:5px}
+      .events{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule);padding-top:12px}
+      .events li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+      .events li.sel .what{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+      .num{font-family:var(--label);font-weight:700;font-size:.8rem;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--on-band)}
+      .what{font-weight:600;margin:0}
+      .when{font-family:var(--label);font-size:.85rem;color:var(--muted);letter-spacing:.03em;margin:0}
+      .desc{margin:2px 0 0;max-width:62ch}
+
+  --------------------------------------------------------
+  [3] prep / party
+      Source: player_calendar.html
+      Match:  cosine_sim=0.534  bm25=0.0
+
+      t-size:.85rem;color:var(--muted);letter-spacing:.03em;margin:0}
+      .desc{margin:2px 0 0;max-width:62ch}
+      .fest{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:12px 16px}
+      .fest .d{width:46px;flex:none}
+      .fest h2{font-family:var(--display);font-weight:400;font-size:1.3rem;margin:0}
+      .fest p{margin:0;color:var(--muted);font-size:.95rem}
+      .d.unk{background:repeating-linear-gradient(45deg,var(--empty) 0 4px,var(--rule) 4px 8px);font-weight:700}
+      .unkblock{grid-column:1 / -1;display:flex;gap:16px;align-items:flex-start;background:var(--paper);border:1px dashed var(--muted);border-radius:6px;padding:14px 16px}
+      .unkblock .q{font-family:var(--display);font-size:2.2rem;line-height:1;color:var(--muted)}
+
+  --------------------------------------------------------
+  [4] prep / party
+      Source: player_calendar.json
+      Match:  cosine_sim=0.531  bm25=0.0
+
+      {
+        "_notes": [
+          "Origin for the players' calendar (gm-player-calendar skill). GM-reviewed; player-facing only.",
+          "Dates come from docs/arcs/calendar.md (GM-ruled). Rebuild: python3 ../gm-assistant/skills/gm-player-calendar/build_calendar.py notes/handouts/player_calendar.json",
+          "Open wording flags (Claude's, not yet ruled 2026-11-02): 'The City of Blades' (event 6), 'svirfneblin' (event 10), the bare 'the altar' (event 4).",
+          "Ch. 75 event added 2026-11-09, GM-approved as drafted (title and 'Daz's flash' are Claude's wording, approved).",
+          "Ch. 76 events added 2026-11-16, GM-approved as drafted (two events, 'The Black Road' group, Today at the fungal cavern)."
+        ],
+        "artifact_url": "https://claude.ai/artifact/U8FoJVNJBmZ2CRwLRtsZLa",
+        "title": "The Road So Far",
+
+  --------------------------------------------------------
+  [5] prep / party
+      Source: player_calendar.html
+      Match:  cosine_sim=0.527  bm25=0.0
+
+      rsakh:["Greengrass"],Flamerule:["Midsummer"],Eleint:["Highharvestide"],Uktar:["Feast of the Moon"]};
+      const GH_UNITS=[["Needfest",7],["Fireseek",28],["Readying",28],["Coldeven",28],["Growfest",7],["Planting",28],["Flocktime",28],["Wealsun",28],["Richfest",7],["Reaping",28],["Goodmonth",28],["Harvester",28],["Brewfest",7],["Patchwall",28],["Ready'reat",28],["Sunsebb",28]];
+      const GH_FEST=new Set(["Needfest","Growfest","Richfest","Brewfest"]);
+      const GH_WEEK=["Starday","Sunday","Moonday","Godsday","Waterday","Earthday","Freeday"];
+      function render(DATA,root){
+      // Range: whole months from DATA.from_month to DATA.to_month ("Eleasis 1491").
+      const days=[];
+      const COUNT=DATA.system==="days";
+      const REALMS=DATA.system==="realms";
+      const GH=DATA.system==="greyhawk";
+      if(GH)(function build(){
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / prep
+      Source: zalthir_power_prompts.md
+      Theme:  similarity=0.675  generated_by=unknown
+
+      zalthir power prompt system|Signature;Zalthir;Prompt;At;Token|2026-09-06:L1-L19|→drawer_prep_prep_48979bee6d8f55a46c4dd629,drawer_prep_prep_7c8ef0c7d11ff11a7a053ab0,drawer_prep_prep_7f45ccf280de3aea1a94e8fa
+      core principle|Signature;Zalthir;Prompt;At;Token|2026-09-06:L1-L19|→drawer_prep_prep_48979bee6d8f55a46c4dd629,drawer_prep_prep_7c8ef0c7d11ff11a7a053ab0,drawer_prep_prep_7f45ccf280de3aea1a94e8fa
+      session start prompt (pick 1)|Signature;Zalthir;Prompt;At;Token|2026-09-06:L1-L19|→drawer_prep_prep
+
+  ────────────────────────────────────────────────────────
+  [2] prep / prep
+      Source: 20261116_tuva_token_prompt.md
+      Theme:  similarity=0.535  generated_by=unknown
+
+      built 2026|Token|2026-11-16:L1-L7|→drawer_prep_prep_6d2b911844d064b1524a19a4,drawer_prep_prep_0ea4d17003d21d07a7d9ecad,drawer_prep_prep_fceef0ec63ed7c52e7051bb4
+      token prompt: tuva proudlager the stealer|Token|2026-11-16:L1-L7|→drawer_prep_prep_6d2b911844d064b1524a19a4,drawer_prep_prep_0ea4d17003d21d07a7d9ecad,drawer_prep_prep_fceef0ec63ed7c52e7051bb4
+      prompt|Token|2026-11-16:L1-L7|→drawer_prep_prep_6d2b911844d064b1524a19a4,drawer_prep_prep_0ea4d17003d21d07a7d9ecad,drawer_prep_prep_fceef0ec63ed7c5
+
+  ────────────────────────────────────────────────────────
+  [3] npcs / npcs
+      Source: kazook-pickshine.md
+      Theme:  similarity=0.51  generated_by=unknown
+
+      built enough potion to cover the weapons for t|Kazook;Bimble;Pickshine;He;Grove|2026-10-12:L1-L16|→drawer_npcs_npcs_e5aceec845fe57fb595ff590,drawer_npcs_npcs_a19a6325af3ee339ba8da68f,drawer_npcs_npcs_295a4e87e9eec6fd8aca7b5e
+      built enough of the potion|Kazook;Bimble;Pickshine;He;Grove|2026-10-12:L1-L16|→drawer_npcs_npcs_e5aceec845fe57fb595ff590,drawer_npcs_npcs_a19a6325af3ee339ba8da68f,drawer_npcs_npcs_295a4e87e9eec6fd8aca7b5e
+      identity|Kazook;Bimble;Pickshine;He;Grove|2026-10-12:L1-L16|→drawer_np
+
+  ────────────────────────────────────────────────────────
+  [4] prep / prep
+      Source: 20261018_gauntlgrym_progress_engine_gm_companion.md
+      Theme:  similarity=0.504  generated_by=unknown
+
+      gauntlgrym — running expedition readiness|Bruenor;Mantol;Derith;Readiness;Spore|2026-10-27:L1-L9|→drawer_prep_prep_98e410818713aaa4ebee706e,drawer_prep_prep_d9b6fe0c4d80741543a0d4bd,drawer_prep_prep_7079171946b28a55a0d7d984
+      keep this beside you|Bruenor;Mantol;Derith;Readiness;Spore|2026-10-27:L1-L9|→drawer_prep_prep_98e410818713aaa4ebee706e,drawer_prep_prep_d9b6fe0c4d80741543a0d4bd,drawer_prep_prep_7079171946b28a55a0d7d984
+      when to introduce it|Bruenor;Mantol;Derith;Readiness;Spore|2026-10-27:L1-
+
+  ────────────────────────────────────────────────────────
+  [5] prep / summary
+      Source: 20261026-glabbagool-log-v2.voice_critique.md
+      Theme:  similarity=0.489  generated_by=unknown
+
+      updated handout|Glabbagool;Installed|2026-10-28:L1-L9|→drawer_prep_summary_57310ebef56ca3c4d91ff24e,drawer_prep_summary_ac1f9d3db2b46dd68c03ecb5,drawer_prep_summary_74f6baff5d787038415817c4
+      glabbagool quest log — voice critique|Glabbagool;Installed|2026-10-28:L1-L9|→drawer_prep_summary_57310ebef56ca3c4d91ff24e,drawer_prep_summary_ac1f9d3db2b46dd68c03ecb5,drawer_prep_summary_74f6baff5d787038415817c4
+      identity and verdict|Glabbagool;Installed|2026-10-28:L1-L9|→drawer_prep_summary_57310ebef56ca3c4d9
+
+  ────────────────────────────────────────────────────────
+

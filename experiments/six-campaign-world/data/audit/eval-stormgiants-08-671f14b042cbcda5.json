@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-08-00",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical and grounded in the evidence: Hekaton's insistence on supreme authority and refusal to share decision-making power are directly supported by the cited quotes ('I am King, and I make the decisions!') and his drive to restore the Ordning. The reference to guilt over Neri's death and use of divination are plausible in-scene inventions consistent with a Storm Giant NPC's known motivations and capabilities. The requirements are reasonable and do not contradict the evidence."
+    },
+    {
+      "id": "eval-stormgiants-08-01",
+      "accept": false,
+      "reason": "The answer introduces several elements not grounded in the provided evidence. It references 'Alustriel Silverhand's court' and 'Iymrith' as entities the party will confront, but neither appears in the stated evidence. The requirement explicitly states the answer 'must not fabricate new NPCs, locations, or plot threads beyond those referenced in the provided sources,' yet the answer names Alustriel Silverhand and Iymrith without evidentiary support. Additionally, the answer asserts Methrammar's relationship with the party 'has already soured into political liability' as established fact rather than speculation, which goes beyond the evidence that merely states he 'would consider further aid if Silverymoon's involvement stays secret.' The answer also likely exceeds 75 words, violating the stated requirement."
+    }
+  ]
+}

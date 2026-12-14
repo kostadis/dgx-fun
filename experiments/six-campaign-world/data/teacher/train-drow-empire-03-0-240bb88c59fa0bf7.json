@@ -1,0 +1,177 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what is Bayard's background and role among the party?",
+      "answer": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and serves as the party's leader. His upbringing is described as part of the Wild Coast's anti-intellectual, libertarian tradition.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and the party's leader; the summaries describe his upbringing as part of the Wild Coast's anti-intellectual, libertarian tradition.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "identity record spanning chapters 1\u201352",
+      "requirements": [
+        "Identifies Bayard as a paladin",
+        "Mentions Fairhaven or Juste-Havre as his origin",
+        "States he is the party's leader"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What abilities does Bayard possess according to the drow-empire campaign records?",
+      "answer": "Bayard's abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "identity record spanning chapters 1\u201352",
+      "requirements": [
+        "Lists at least three of Bayard's abilities from the source",
+        "Does not invent additional abilities beyond those stated"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Bayard ultimately do with the dagger in the drow-empire campaign?",
+      "answer": "Bayard takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "identity record, chapter 52",
+      "requirements": [
+        "States Bayard takes guardianship of the dagger",
+        "Mentions The Knights of the Dagger as the group he establishes"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did the battle outside Vallaki in chapter 16 of drow-empire turn against the Alliance forces?",
+      "answer": "The Drow found a cleric who could cast control weather, turning conditions freezing. The Alliance forces were unprepared for the cold and exhaustion, causing them to break and run.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "The Drow had found a cleric who could cast control weather. The weather turned freezing, the Alliance forces were unprepared, and, facing exhaustion and death, they broke and ran.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 16",
+      "requirements": [
+        "Identifies a Drow cleric casting control weather as the turning point",
+        "Mentions the Alliance forces being unprepared or breaking"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Who was the actual general in charge of the Drow assault at Vallaki, according to what Jaezton revealed in chapter 16?",
+      "answer": "Jaezton revealed that the general in charge was Namyn of House Illal, not Nimh who had led the initial assault on Vallaki. Jaezton also disclosed Namyn's current location.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "Threatened, he \"spilled a small number of beans\": the general in charge was Namyn of House Illal, not Nimh, who had led the initial assault on Vallaki; the full power of the Drow Empire is still hidden; and he gave up Namyn's current location.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 16",
+      "requirements": [
+        "Names Namyn of House Illal as the general in charge",
+        "Distinguishes Namyn from Nimh who led the initial assault"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened to Bayard and Corrin during the fight against Namyn's Initiates in chapter 16?",
+      "answer": "The Initiates targeted Corrin, downing him. Bayard burst in to kill an Initiate but was also killed from a fusillade of magic missiles. Rimardo had to heal both, making it clear this was a courtesy and necessary for Corrin's survival.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "In the battle the Initiates targeted Corrin, \"downing him,\" and Bayard, bursting in to kill an Initiate, \"too was killed from a fusillade of magic missiles.\" Rimardo had to heal both; after recovering Bayard he made it clear that this was a courtesy and a necessary step to ensure Corrin's survival.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 16",
+      "requirements": [
+        "States both Bayard and Corrin were downed or killed in the fight",
+        "Mentions Rimardo healing them"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: As of chapter 16, what does the party actually know about the full strength and capabilities of the Drow Empire?",
+      "answer": "The party knows Jaezton claimed the full power of the Drow Empire is still hidden. They witnessed superweapons in the form of white dragons approaching the battlefield. However, they have no comprehensive knowledge of the Drow Empire's total military capacity beyond what they encountered at Vallaki.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "the full power of the Drow Empire is still hidden; and he gave up Namyn's current location. His warnings of superweapons at first sounded like idle boasts, but as the party sneaked towards Namyn they saw white dragons approaching the battlefield from a distance.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 16",
+      "requirements": [
+        "Distinguishes between what the party witnessed versus what was claimed by Jaezton",
+        "Acknowledges the party's knowledge is limited to their direct experience at Vallaki"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "Bayard has just arrived in the drow-empire campaign. What does he know about Lord Virmaer's predictions regarding the Drow, and what can a player reasonably assume Bayard is aware of?",
+      "answer": "Lord Virmaer of the Elves predicted the Drow were 'push-overs easily crushed,' and events initially seemed to confirm this before the battle turned. A player should not assume Bayard knows more than what he experienced on the battlefield; Virmaer's confidence was Alliance-wide knowledge, but Bayard would only know outcomes he personally witnessed.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "Primus and Sir Ryton had agreed with the Independent Contractors to wait until morning and split their forces to surround the Drow encampment. The Alliance forces advanced confident of victory, because according to Lord Virmaer of the Elves the Drow were \"push-overs easily crushed,\" and until now events had unfolded exactly as he had foretold: the Drow forces melted before the Alliance.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 16",
+      "requirements": [
+        "Attributes the prediction to Lord Virmaer of the Elves",
+        "Clarifies that player knowledge should not exceed what Bayard personally experienced"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard, your party has just survived a brutal battle and you're recovering. A companion asks if you regret charging headfirst at Jaezton during the fight. Respond in character.",
+      "answer": "Regret? I charged because that commander was a threat and someone had to draw his attention. If my armour held and my friends' arrows found their marks, then boldness served its purpose. We live or we don't, but we do not cower.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise.",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response reflects Bayard's preference for conspicuous courage and open confrontation",
+        "Does not express cowardice or regret inconsistent with his glory-seeking personality",
+        "Contains only first-person spoken dialogue"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard, the party is debating whether to show mercy to a surrendered Drow soldier. Some argue all Drow are irredeemable. Respond in character.",
+      "answer": "I have stood beside those who claimed redemption was impossible for certain people, and I will not make that mistake again. Not every Drow is beyond saving, and if we slaughter a surrendered soldier we become no better than the worst of them.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed.",
+      "epistemic_status": "hypothetical",
+      "actor": "bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Reflects Bayard's belief that even Drow can be redeemed",
+        "Does not advocate indiscriminate killing of surrendered enemies",
+        "Contains only first-person spoken dialogue"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Bayard had been killed permanently during the fight with Namyn's Initiates in chapter 16 and not revived by Rimardo, what might have happened to the party's mission?",
+      "answer": "Hypothetically, without Bayard's leadership and aura of courage protecting against fear, the party might have been more vulnerable to Namyn's darkness tactics and Initiates' coordinated attacks. As the party leader from Juste-Havre who took eventual guardianship of the dagger, his absence could have prevented the formation of The Knights of the Dagger entirely.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and the party's leader; the summaries describe his upbringing as part of the Wild Coast's anti-intellectual, libertarian tradition. He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "References Bayard's role as party leader or his unique contributions",
+        "Does not assert the hypothetical outcome as a historical fact"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Lord Virmaer had been present on the battlefield when the Drow cleric cast control weather in chapter 16, how might his confidence in predicting the Drow as 'push-overs' have affected Alliance morale differently?",
+      "answer": "Hypothetically, if Virmaer's failed prediction became publicly known mid-battle, it could have deepened the rout rather than mitigating it, since soldiers who trusted his assurances would feel doubly betrayed. Alternatively, his elven authority might have helped organize a retreat that otherwise collapsed into chaos.",
+      "source": "drow-empire/summaries/016-victory-and-defeat/session-summary.md",
+      "evidence": "The Alliance forces advanced confident of victory, because according to Lord Virmaer of the Elves the Drow were \"push-overs easily crushed,\" and until now events had unfolded exactly as he had foretold: the Drow forces melted before the Alliance. Then the battle with the main forces outside the destroyed Vallaki began, and \"the pushovers turned out to be a lot more deadly.\"",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "References Virmaer's prediction and its role in Alliance confidence",
+        "Does not assert the hypothetical outcome as a historical fact"
+      ]
+    }
+  ]
+}

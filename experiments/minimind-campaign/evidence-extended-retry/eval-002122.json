@@ -1,0 +1,72 @@
+{
+  "step": 2122,
+  "total_step": 4244,
+  "total_epochs": 4.0,
+  "loss": {
+    "train": 2.318663254380226,
+    "validation": 4.266705751419067
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "greedy",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn with a group of orcs, orcs, orcs, orcs, and orcs. They were present to the town green dragon, the orcs\u2019 leader, and the orcs. They were the orcs\u2019 leader, the orcs, and the orcs.\n\n### Phandalin\n\nA town that was once the party\u2019s agents, and where the party was ambushed by orcs. Harbin Wester\u2019s"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "greedy",
+      "completion": "Iymrith was a good person who was a cleric who had been a cleric of Lolth.\"\n- The party decides to use the cleric's map \"to the southwest.\"\n\n### The Central Room\n#### The party enters the temple's chamber and finds a secret door.\n- The party enters the room where the giant lords are held.\n- The party enters the room where the giant lords"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "greedy",
+      "completion": "Falcon the Hunter said, \"I am not a member of the cult.\"\n\nThe party then heads back to the Laughing Goblin Inn. They are \"the local tavern,\" a group of heroes who are \"the local librarian\" who \"might not be trusted of them.\" They are \"the only one who can be trusted of the cult.\" They are \"the only one who can be found,\""
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "greedy",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow, the party's first inanimate gear. The party had previously encountered a group of four who had been waiting for the Ember Vanguard. They had been waiting for the Ember Vanguard to find the Ember Vanguard, and the party had not yet to tell the Ember Vanguard. They had already told them about the Ember Vanguard, the Ember Vanguard, and the Ember Vanguard. They had already told them about"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "greedy",
+      "completion": "The party decided to be a group of the temple, and that the party had been sent to find him. The party then asked for help, and the DM said, \"I'm not going to go back to the temple. I just want to go to the temple.\" The DM noted that the party had not yet seen the party.\n\nThe party then turned to the temple. They had been told the party"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "greedy",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe Lord Sage of Waterdeep, also called the Lord Sage of Waterdeep, is a \"purple-dragon\" and a \"purple-dragon\" of the Harpers, \"a great Lord of Waterdeep\" and a \"purple of the city of Waterdeep.\" He also calls the Lord Sage of Waterdeep, \"a great Lord of Waterdeep,\" and \"a"
+    },
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "sampled",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the temple of Neverwinter, the party arrived at the Shrine of Savras and recovered its base. The party had previously discovered the letter from Bimble, who had been able to take it as proof he had been working for his own dinner. Bimble had already been working in Neverwinter, and the party had left him sitting outside a world as a way to make.\n\n### The Tower District"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "sampled",
+      "completion": "Iymrith was a member of the wizard's history in this war, and I must listen to Orsik, who has none of them in the North.*\n\n---\n\n*Enhanced summary derived from `docs/chapters/chapter_64_into_the_hero.md`, the GM's hand-written recap in The Hero's Journey bible. No recording of this chapter's events exists in"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "sampled",
+      "completion": "Falcon the Hunter said, \"You need to kill him in the house.\" He then asked how to go. The heroes agreed, and Whistler had to explain how to defeat the Cult and give the Cult the Dragon a dragon to kill Tiamat. [ch 054 / 054.03]\n- Ezra warned the party that the cult had been sent to the Teleportation in the Arcane Brotherhood; Ezra was mentioned in this"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "sampled",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow scout that had been killed by Velkynvelve and was already dead. In the first chamber of the library fight the party, while the prisoners had not yet collected a fight. As the session opened, one of the mercenaries, the prisoners he had tried to kill a demon who had tried to escape, and the other three are now moving in the cavern. The party also discussed letting the mercenaries leave the trail of"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "sampled",
+      "completion": "The party decided to find him and be killed. He tells the party to keep him alive and the giant lords to talk to their deaths.\n\n### The Zhentarim leader\nPrivens and says that the First Faction killed the First Faction, and that the First Faction killed the cult.\n\n### Ezra\nParnast's old friend, which Whistler had asked about the Cult of the Dragon and offered revenge."
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "sampled",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n- **King Melandrach:** A fellow Mask's faction in Castle Naerytar; his contact and the council of the Dragon Queen. [ch 062 / 062.02]\n- **The First Faction:** He describes Neronvain as his old friend and orders his help to revert to the King's defeat. [ch 062 / 062.06]\n-"
+    }
+  ],
+  "elapsed_seconds": 289.615472036
+}

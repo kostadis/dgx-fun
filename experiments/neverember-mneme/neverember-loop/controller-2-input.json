@@ -1,0 +1,28 @@
+{
+  "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+  "mode": "First action MUST ask_subagent with no evidence. Then search a campaign before finishing. You may ask the sub-agent again with retrieved evidence. Remaining search calls: 3; remaining sub-agent calls: 1.",
+  "history": [
+    {
+      "role": "controller",
+      "action": {
+        "action": "ask_subagent",
+        "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+        "query": "",
+        "evidence_ids": [],
+        "answer": "",
+        "campaign": "",
+        "wing": ""
+      }
+    },
+    {
+      "tool": "ask_subagent",
+      "result": {
+        "answer": "Lord Neverember wants to unify the divided realms of the North into a single, ordered state governed by a single authority. He believes that the divisions are a result of the dragons' war and that only through this war can the realms be reconciled.",
+        "finish_reason": "stop",
+        "input_tokens": 86,
+        "output_tokens": 51
+      }
+    }
+  ],
+  "remaining_actions": 6
+}

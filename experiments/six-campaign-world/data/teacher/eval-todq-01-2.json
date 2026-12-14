@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what factions is Whistler associated with, and what is his latest confirmed rank?",
+      "answer": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim. His latest confirmed rank within those organizations is Ardragon.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Whistler is a Kenku rogue associated with the First Faction and the Zhentarim, whose latest confirmed rank is Ardragon. [ch 040 / moment; ch 065 / 065.05; ch 073 / 073.03]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 40 onward (confirmed through Chapter 73)",
+      "requirements": [
+        "Must identify Whistler as associated with the First Faction and the Zhentarim",
+        "Must state his latest confirmed rank is Ardragon",
+        "Must not conflate these affiliations with other factions or invent additional ones"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Valhingen Graveyard quest in Chapter 8 of todq, what agreement did the heroes make before entering the crypts, and how did Whistler react once inside?",
+      "answer": "The heroes agreed not to steal anything and agreed to take novice Cassyt along as a guide. Once deeper in the crypts, Whistler ponders theft despite that agreement.",
+      "source": "todq/summaries/008-dues-for-the-dead-3-may-2021/session-summary.md",
+      "evidence": "They accept the quest, agree not to steal anything, and agree to take novice Cassyt as a guide. They proceed into the crypts.\n\nDeeper in, they find where the wealthy are \"staged in macabre settings.\" Whistler ponders theft. A side passage leads down a hallway, and further down are ghouls.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 8 \u2014 Dues for the Dead",
+      "requirements": [
+        "Must mention the agreement not to steal anything",
+        "Must note that Whistler ponders theft after entering the crypts",
+        "Must reference novice Cassyt as part of the party or guide arrangement"
+      ]
+    }
+  ]
+}

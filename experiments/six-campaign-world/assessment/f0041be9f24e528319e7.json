@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-01-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0093",
+      "reason": "Captures Donavich's horror and Slerdax's reaction, but critically misstates the realization: says Donavich 'set them up to survive' when the evidence says he set them up as food for his son. Omits the key 'supposed to die' quote. Gaxim's fury is mentioned but conflated with the setup realization rather than being about treasure discovery specifically.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0136",
+      "reason": "Completely fabricated. References 'Curse of the Hags,' a hag's ritual, Donavich killing the hag, and becoming ruler of Vallaki \u2014 none of which appear in the evidence. No requirement is met.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0305",
+      "reason": "Correctly quotes 'My son is dead, and you live!' but misses the crucial 'supposed to die' statement. Party reaction is fabricated (laughing, calling him hero/monster, expecting Strahd to turn on them) rather than the realization that Donavich set them up as food. Omits Gaxim's fury about treasure entirely.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0350",
+      "reason": "Captures all three requirements: Donavich's horror and 'supposed to die' quote, the party realizing Donavich set them up as food for his son, and Gaxim's fury about no treasure. Minor issue: calls it 'Curse of the Hags' in the title but then says 'Campaign: Curse of Strahd.' Content is substantively correct and complete.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0496",
+      "reason": "Vague and incorrect. Says Donavich 'calls for a reevaluation of their mission' and party reacts with 'confusion and confusion' \u2014 neither matches the evidence. Misses all three requirements: no mention of supposed to die, no realization about being set up as food, no Gaxim fury.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0512",
+      "reason": "Completely fabricated. Describes Donavich feeling 'guilt and pride,' turning on a record, and discussing heroes being killed in a fight against Strahd. None of this matches the evidence. Misses all three requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0632",
+      "reason": "Fabricated scenario. Claims Donavich says the party 'has killed their beloved father Donavich' and quotes dialogue about Marron and killing vampires. None of this matches the evidence. Misses all three requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0789",
+      "reason": "Partially correct: mentions Gaxim being furious about treasure (though says 'treasure was not lost' rather than 'no treasure') and Slerdax. But mischaracterizes the scenario (son killed in fight against Strahd), fabricates party offering Donavich a place in their family, and misses the core 'supposed to die' statement and the realization about being set up as food.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

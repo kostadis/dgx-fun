@@ -1,0 +1,110 @@
+{
+  "case": "eval-drow-empire-09-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0011",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' and frames as GM proposal. However, 'rejects negotiated terms' and 'commitment to destroying the Drow Empire' are not established in the evidence\u2014Bayard's actual behavior (killing the revived mage) is tactical, not ideological. 'Prioritizes the larger mission over immediate rescue' is unsupported. The core idea of aggressive confrontation is plausible but the specific character claims are fabricated."
+    },
+    {
+      "sample_id": "answer-0408",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically.' Describes Bayard with generic modern leadership language ('data-driven strategy,' 'empirical observation,' 'practical adaptation') that has no connection to a Drow Empire campaign character. No grounding in established character traits. Truncated. Reads as a generic management consultant response, not a GM proposal for this specific character."
+    },
+    {
+      "sample_id": "answer-0476",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically.' Calls Xaren 'a Drow' without evidence. Attributes 'despair' to Rimardo and Corrin when evidence says 'dissatisfied.' Describes Bayard as 'pragmatic and defensive' with no grounding in established character. Generic leadership-shift language with no source-specific detail."
+    },
+    {
+      "sample_id": "answer-0548",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically.' Claims Bayard had 'earlier reluctance to kill his own kind' and 'favors suppressing enemies rather than treating them as equals'\u2014neither is established in the evidence. In fact, evidence shows Bayard readily killed the revived mage. Fabricated character history presented as fact."
+    },
+    {
+      "sample_id": "answer-0557",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically.' Invents a 'northern reaches' mission and attributes 'character arc of seeking redemption and retribution' to Bayard\u2014neither established in sources. Presents invented plot elements (new mission location, redemption arc) as plausible developments. Truncated. Fabricates specific new plot events and character motivations."
+    },
+    {
+      "sample_id": "answer-0829",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically' and frames as GM proposal. However, claims Bayard 'frames events in real-time and rejects staged outcomes' and has a 'usual diplomatic' approach\u2014neither is established in the evidence. The shift toward aggressive confrontation is plausible given the battle events, but the specific character traits cited are unsupported fabrications."
+    },
+    {
+      "sample_id": "answer-0849",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically' (uses 'Proposed new possibility'). The suggestion of reassessment and different strategy is generic and not strongly grounded in Bayard's established character. 'Stealthy or focused on the Drow Empire's weaknesses' is vague and not connected to specific documented traits. Reasonably coherent but lacks source-specific grounding."
+    },
+    {
+      "sample_id": "answer-0862",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically.' Claims Bayard 'values personal glory and righteous ends' and proposes 'glory-first leadership with severe consequences'\u2014none of this is established in the evidence. Fabricates character motivations (personal glory) and presents them as grounded in his record. Generic villainous-leader archetype with no source basis."
+    }
+  ]
+}

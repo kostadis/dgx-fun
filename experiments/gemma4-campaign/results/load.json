@@ -1,0 +1,11 @@
+{
+  "seconds": 102.8533560190117,
+  "torch": "2.14.0+cu132",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "parameters": 7941100832,
+  "input_hashes": {
+    "questions.json": "f5b19719ca5ada1593482c1511be383faf73c74669835da59b92621a9a948310",
+    "train.json": "baca55703109d5e405c7ad18975bfcf00a6e12260a813ea8d221d199773cd920"
+  }
+}

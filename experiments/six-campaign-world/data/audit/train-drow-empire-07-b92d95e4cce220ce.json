@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-drow-empire-07-00",
+      "accept": true,
+      "reason": "The evidence describes Rimardo's familiar manner with divine power and specific behaviors (approaching Istus before courtesies, shrugging at a withdrawn boon). The answer's addition of 'cleric of Istus' is a reasonable inference from the evidence (he interacts with a deity, responds to boons, prays) and is consistent with the roleplay example in 07-08 which explicitly calls him a cleric. All requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-drow-empire-07-01",
+      "accept": true,
+      "reason": "The evidence directly supports Rimardo being acquisitive, payment-conscious, protective of his share, objecting to unpaid commitments, and pursuing additional compensation even when Bayard declines. The answer's characterization of 'independent contracting' and 'treasure as an explicit condition of service' is a reasonable synthesis of the documented payment-conscious behavior across chapters 15, 25, and 40. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-07-02",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Tathdax's tower ten miles into the Feywild, disruption of the Unseelie-Seelie balance, carving out an empire, war breaking out, and the unclear nature of Tathdax's power source. All three requirements are satisfied by the evidence."
+    },
+    {
+      "id": "train-drow-empire-07-03",
+      "accept": true,
+      "reason": "The answer accurately describes the Feywild air being toxic, the constitution loss and weakness, KP's recall of Ronbar Dorhik's writings, the mutual assumption about remove curse, and Rimardo's remark about bestow curse. All details are directly supported by the evidence. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-07-04",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Drow armor grants immunity to piercing attacks, slashing damage remains effective, and the griffon inflicts 11 points of damage. The requirement to not claim immunity to all physical or magical damage is satisfied. All details match the evidence."
+    },
+    {
+      "id": "train-drow-empire-07-05",
+      "accept": true,
+      "reason": "The answer synthesizes the evidence about Rimardo's evolution: initial acquisitive nature, treasure as condition of service, uneven compassion development, grief over slave deaths, sacrificing treasure for the greater good, glory outweighing money, and persistent financial motives. All three requirements are directly supported by the evidence passages."
+    },
+    {
+      "id": "train-drow-empire-07-06",
+      "accept": true,
+      "reason": "The answer correctly distinguishes between Rimardo's private consideration of accommodation with the Drow (documented as a thought/pragmatic calculation) and a completed action. It appropriately notes the absence of evidence that this was acted upon, preserving the boundary between private thought and confirmed event. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-07-07",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence about what Selzyt reveals (tower location, Feywild magical effects, disruption of balance, war) and what remains unclear (Tathdax's power source). The distinction between known information and unclear information is properly maintained. All requirements are satisfied."
+    },
+    {
+      "id": "train-drow-empire-07-08",
+      "accept": true,
+      "reason": "The dialogue reflects Rimardo's established payment-conscious and acquisitive nature. The reference to 'tolling the dead' is plausible in-scene invention for a cleric character in a dungeon context. The dialogue contains only first-person spoken words without stage directions. No events, secrets, or future plot points beyond the established scene are referenced. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-07-09",
+      "accept": true,
+      "reason": "The dialogue references the shared spell-preparation assumption from Chapter 37 (the remove curse/bestow curse mix-up) and KP's expectation that Rimardo handles curative magic. The reference to 'nearly dissolved in Feywild air' is a plausible in-scene characterization of the poisoning event. Only first-person spoken words are used. No future events or secrets beyond Chapter 37 are revealed. All requirements are met."
+    },
+    {
+      "id": "train-drow-empire-07-10",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' grounds the hypothesis in Rimardo's established pragmatism and prior consideration of Drow accommodation, acknowledges his compassion development as a countervailing factor, and does not assert the outcome as confirmed. All requirements are satisfied and the hypothesis is well-grounded in the evidence."
+    },
+    {
+      "id": "train-drow-empire-07-11",
+      "accept": true,
+      "reason": "The answer begins with 'Hypothetically,' builds on Selzyt's report about Tathdax disrupting the Unseelie-Seelie balance, proposes plausible new consequences (temporary alliances, displaced forces lashing out), and does not assert certainty about Tathdax's unknown power source. The reference to Rimardo's practical assessment of danger is grounded in his documented character traits. All requirements are met."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "method": "Primary agent reviewed candidate questions and answers; exact-source validator enforced evidence membership. Synthetic roleplay judged for persona consistency, not historical truth.",
+  "removed": {
+    "train-role-073": "Invented previous deal with an unsupported named guild.",
+    "train-role-074": "Unintroduced photography technology.",
+    "train-role-081": "Teaches an unsupported principled rejection of bribery.",
+    "train-role-092": "Invented brother-in-law relationship.",
+    "train-role-097": "Response does not coherently address the city official.",
+    "train-fact-035": "Near-duplicate ring-ownership question."
+  },
+  "edited": [
+    "train-fact-012: remove implication of a final death",
+    "train-role-093: grammar only"
+  ],
+  "counts": {
+    "fact": 68,
+    "roleplay": 20
+  },
+  "train_sha256": "c667f897acfc49dc595aecff28c1a738af28019c36fd1d8b9f6b520a0d3b7fb8"
+}

@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "unit_id": 21,
+      "status": "unresolved",
+      "claim_summary": "Sources support the descent, shield breach, dragon agreement, defeated simulacrum, and robe recovery and attunement. Six elapsed minutes, the newer robe rules, and several added details are not established by the supplied evidence.",
+      "quote": "Six of those minutes had already passed."
+    },
+    {
+      "unit_id": 22,
+      "status": "nonfactual",
+      "claim_summary": "Scene title.",
+      "quote": ""
+    },
+    {
+      "unit_id": 23,
+      "status": "supported",
+      "claim_summary": "The party encounters a second Manshoon simulacrum offering access negotiations involving prophecy gems and a locked door.",
+      "quote": "The party confronts a second Manshoon simulacrum in the depths of Candlekeep, who offers a deal involving ancient prophecies and a locked door."
+    },
+    {
+      "unit_id": 24,
+      "status": "unresolved",
+      "claim_summary": "The second simulacrum, six remaining gems, and threat to destroy them are supported. His clothing, the door's attack marks, demeanor, and Gyrgum's attributed joke are not established.",
+      "quote": "The second simulacrum looks identical to the first but wears shabbier clothes."
+    },
+    {
+      "unit_id": 25,
+      "status": "supported",
+      "claim_summary": "The quoted prophecy matches the supplied prophecy in substance, including the returning dwarf, companions, and ancient forge.",
+      "quote": "They will summon them to a forge that has not lit in an age."
+    },
+    {
+      "unit_id": 26,
+      "status": "unresolved",
+      "claim_summary": "Eldeth and the companion mappings are supported. The claim that Alaundo's prophecies tend to cluster together is not established.",
+      "quote": "Because Alaundo's prophecies tend to cluster together, the remaining stones may contain additional prophecies about the party or the crisis they are facing."
+    },
+    {
+      "unit_id": 27,
+      "status": "supported",
+      "claim_summary": "The inscription matches Alaundo's supplied last-door instruction.",
+      "quote": "To the last door, I gave no lock, for a lock is a promise that a thing can be stolen. I gave it a question instead."
+    },
+    {
+      "unit_id": 28,
+      "status": "unresolved",
+      "claim_summary": "The riddle, freely offered Reader answer, sincerity requirement, and candle note are supported. Manshoon's stated reason for writing, the characters' reactions, and the Staff of Power and Alkrist explanation are not established.",
+      "quote": "Manshoon explains that he used staggering amounts of magic and a Staff of Power to breach Candlekeep after the party disrupted his plans with Alkrist:"
+    }
+  ],
+  "issues": []
+}

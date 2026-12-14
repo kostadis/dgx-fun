@@ -1,0 +1,25 @@
+{
+  "kind": "retrieval feasibility only",
+  "cases": 14,
+  "memory_records": 21,
+  "sessions": 1,
+  "metrics": {
+    "tfidf": {
+      "hits_at_1": 13,
+      "hits_at_3": 13
+    },
+    "mem0": {
+      "hits_at_1": 11,
+      "hits_at_3": 13
+    }
+  },
+  "all_same_session": {
+    "hits": 14,
+    "records": 21
+  },
+  "limitations": [
+    "Queries are retrospective Stage 1 retention summaries containing correct outcomes; favorable retrieval test, not blinded error detection.",
+    "Session dates are not verified review timestamps; older rulings are distractors, not a historically reconstructed context.",
+    "No checker or summarizer was run; no error-detection or prevention claim is supported."
+  ]
+}

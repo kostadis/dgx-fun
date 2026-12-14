@@ -1,0 +1,148 @@
+{
+  "verified_artifacts": true,
+  "sessions": [
+    {
+      "true": 0,
+      "false_positive": 0,
+      "session": "2025-11-12-chapter_36-not-an-ooze-just-a-cube",
+      "raw_findings": 2,
+      "final_findings": 1,
+      "expected_units": 123,
+      "checked_units": 123,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 0,
+      "false_positive": 1,
+      "session": "2025-11-18-chapter_37-slime-spirits-and-svirfneblin-squabbles",
+      "raw_findings": 3,
+      "final_findings": 2,
+      "expected_units": 83,
+      "checked_units": 83,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 0,
+      "false_positive": 1,
+      "session": "2025-11-24-chapter_38-wererats-wisdom-and-the-war-on-ooze",
+      "raw_findings": 9,
+      "final_findings": 6,
+      "expected_units": 105,
+      "checked_units": 105,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 0,
+      "false_positive": 0,
+      "session": "2025-12-02-chapter_39-from-exasperation-to-expedition-blingdenstones-new-hope",
+      "raw_findings": 7,
+      "final_findings": 5,
+      "expected_units": 160,
+      "checked_units": 160,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 0,
+      "false_positive": 1,
+      "session": "2025-12-08-chapter_40-crystals-ghosts-and-crazed-earth",
+      "raw_findings": 8,
+      "final_findings": 6,
+      "expected_units": 236,
+      "checked_units": 236,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 1,
+      "false_positive": 0,
+      "session": "2026-09-28-chapter_70-candle",
+      "raw_findings": 4,
+      "final_findings": 4,
+      "expected_units": 161,
+      "checked_units": 161,
+      "audit_errors": {},
+      "changes": [
+        {
+          "label_id": "true-2",
+          "kind": "true",
+          "baseline": false,
+          "treatment": true
+        },
+        {
+          "label_id": "false_positive-8",
+          "kind": "false_positive",
+          "baseline": true,
+          "treatment": false
+        }
+      ]
+    },
+    {
+      "true": 1,
+      "false_positive": 2,
+      "session": "2026-10-12-chapter_72",
+      "raw_findings": 20,
+      "final_findings": 13,
+      "expected_units": 228,
+      "checked_units": 228,
+      "audit_errors": {
+        "inexact_issue_evidence": 8
+      },
+      "changes": [
+        {
+          "label_id": "true-2",
+          "kind": "true",
+          "baseline": true,
+          "treatment": false
+        }
+      ]
+    },
+    {
+      "true": 0,
+      "false_positive": 0,
+      "session": "2026-10-19-chapter_73",
+      "raw_findings": 2,
+      "final_findings": 2,
+      "expected_units": 90,
+      "checked_units": 90,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 2,
+      "false_positive": 0,
+      "session": "2026-10-26-chapter_74",
+      "raw_findings": 6,
+      "final_findings": 6,
+      "expected_units": 127,
+      "checked_units": 127,
+      "audit_errors": {},
+      "changes": []
+    },
+    {
+      "true": 1,
+      "false_positive": 0,
+      "session": "chapter_76",
+      "raw_findings": 8,
+      "final_findings": 9,
+      "expected_units": 155,
+      "checked_units": 155,
+      "audit_errors": {},
+      "changes": []
+    }
+  ],
+  "totals": {
+    "true": 5,
+    "false_positive": 5,
+    "raw_findings": 69,
+    "final_findings": 54,
+    "expected_units": 1468,
+    "checked_units": 1468
+  },
+  "audit_errors": {
+    "inexact_issue_evidence": 8
+  }
+}

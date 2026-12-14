@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0021",
+      "reason": "Directly contradicts the evidence: Falcon did NOT slay the dragon; he scavenged after her death. The answer claims the opposite.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0090",
+      "reason": "Correctly states Falcon is a fake/scavenger who scavenged from Iymrith's hoard after her death rather than slaying her. Mentions the lodge boast. Covers all requirements.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0240",
+      "reason": "Correctly identifies Falcon as a fake/scavenger who obtained items from Iymrith's hoard rather than slaying her. Covers core requirements concisely.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0278",
+      "reason": "Correctly states Falcon is a fake/scavenger who scavenged from Iymrith's hoard after her death. However, the claim that he 'denies that his lodge was financed by any slain dragon's hoard' contradicts the evidence, which says he boasts about it and seeks to maintain his hospitality business based on this fabricated reputation.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0433",
+      "reason": "Correctly states Falcon is a scavenger/fake who scavenged from Iymrith's hoard rather than slaying her. Covers core requirements.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0465",
+      "reason": "Fabricates details about coins being stolen from his lodge in Phandalin and being willing to explain to the party. Does not mention scavenging after death or that his reputation is fabricated. Misses core requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0565",
+      "reason": "Correctly states Falcon obtained items through scavenging, not by slaying the dragon. Identifies Iymrith. Conveys the fabricated nature of his reputation.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0768",
+      "reason": "Correctly identifies Falcon as a fake/scavenger who scavenged from Iymrith's hoard after her death. However, the claim that he 'denies that he is self-aggrandizing and self-promoting' is unsupported by the evidence and contradicts the spirit of the source (he actively maintains his fabricated reputation). Also redundantly repeats the same admission twice.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

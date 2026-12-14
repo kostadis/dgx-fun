@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-05-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0018",
+      "reason": "Misses Wukong's recall about Vallaki origin and Strahd alliance. Claims 'the chronicle states' (meta-reference). Says party 'cannot establish his ties to Rictavio' contradicting the evidence that Wukong recalled the connection. Adds unsupported detail about 'drunk ale at his wagon.'",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0309",
+      "reason": "Fabricates 'other vampires at the camp' and 'Rictavio is cursed and will not join the party' \u2014 none of which appear in the source. Misses all key evidence: Wukong's recall, Vallaki origin, Strahd alliance, coffin name read by sword. Introduces 'ghostly presence' with no basis.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0362",
+      "reason": "Correctly notes drunk Vistani with coffin but misses Wukong's recall about Vallaki, Strahd alliance, and Rictavio's revenge desire. Claims party doesn't know the relationship to Rictavio, contradicting evidence that Wukong recalled it. Very thin on substance.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0477",
+      "reason": "Fabricates 'unsettling composure' (source says drunk), 'possibly a vampire,' and 'remembering his true identity' \u2014 none supported. Claims party 'did not encounter... any evidence connecting the Vistani to Castle Ravenloft' which is nonsensical since they are at the castle. Misses all key evidence points.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0504",
+      "reason": "Fabricates 'former Rictavio prisoner' and 'prophecy' \u2014 neither appears in the source. Misses Wukong's recall, Vallaki origin, Strahd alliance, and the sword/Gaxim detail. Presents invented connections as fact.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0600",
+      "reason": "Correctly identifies the Vistani as from a group allied to Strahd and that Rictavio seeks revenge, matching Wukong's recall. However, misattributes the alliance: the source says the Vistani was from Vallaki and part of the group allied to Strahd (i.e., the Vistani group is allied to Strahd), not that Vallaki allied with Strahd. Omits coffin, sword, and Gaxim details but captures the core connection.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0633",
+      "reason": "Captures most key elements: drunk Vistani, coffin with mysterious name, Vallaki origin, Rictavio wanting revenge. Misattributes the Strahd alliance to Vallaki rather than the Vistani group (source says the Vistani was 'part of the group allied to Strahd'). Omits Wukong's recall and the sword/Gaxim distinction but covers the core ground well.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0779",
+      "reason": "Correctly notes distinctive clothing and coffin. Misses Wukong's recall entirely. Fabricates 'via Fax' (likely meant Gaxim but introduces confusion). Claims 'no source confirmed that the Vistani connects to Rictavio' contradicting the evidence. Adds unsupported 'killer or someone with motive' speculation.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "records": 152,
+  "source": "/home/kostadis/data/decision-eval/phandalin-mem0-paragraph-v1",
+  "records_sha256": "15c10896953f426abd928420bea54411978cd8ba13456c6822838957bf65f2e9",
+  "mem0": "2.2.1",
+  "qdrant": "1.20.0",
+  "config": {
+    "vector_store": {
+      "provider": "qdrant",
+      "config": {
+        "collection_name": "historical_production",
+        "path": "/home/kostadis/src/dgx-fun/experiments/kp-claude-mem0/qdrant",
+        "embedding_model_dims": 1024
+      }
+    },
+    "embedder": {
+      "provider": "ollama",
+      "config": {
+        "model": "qwen3-embedding:0.6b",
+        "ollama_base_url": "http://192.168.56.1:11434",
+        "embedding_dims": 1024
+      }
+    },
+    "llm": {
+      "provider": "ollama",
+      "config": {
+        "model": "unused",
+        "ollama_base_url": "http://192.168.56.1:11434"
+      }
+    },
+    "history_db_path": "/home/kostadis/src/dgx-fun/experiments/kp-claude-mem0/history.db"
+  },
+  "question": "What is KP's motivation?",
+  "controller": "Claude sonnet alias, medium effort",
+  "subagent": "six-campaign SFT Qwen3-0.6B",
+  "max_searches": 3,
+  "top_k": 4,
+  "max_subagent_calls": 2,
+  "max_actions": 7
+}

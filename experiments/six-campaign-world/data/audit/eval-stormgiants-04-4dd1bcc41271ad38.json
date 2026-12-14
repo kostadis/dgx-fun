@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-04-00",
+      "accept": true,
+      "reason": "The answer correctly distinguishes the control-room giant's reported belief from Harshnag's own confirmed actions, notes Harshnag was not present when the claim was made, and does not assert the hiding-items claim as fact. The additional detail about Harshnag's test behavior (refusing to shield the party, treating the fight as a test) is attributed to his own actions and is consistent with the timeline referencing chapters 041\u2013042. All requirements are met and grounded in the evidence."
+    },
+    {
+      "id": "eval-stormgiants-04-01",
+      "accept": true,
+      "reason": "The answer correctly identifies Harshnag's self-statements (roof is stars, walls are trees, bed is ground; denies being old) as character claims rather than narrator assertions, and references the source record's separate statement that he was old, contradicting his denial. The proposed evidence directly supports both the denial and the narrator's contradicting statement. The distinction between character self-description and authoritative narration is well-grounded in the evidence."
+    }
+  ]
+}

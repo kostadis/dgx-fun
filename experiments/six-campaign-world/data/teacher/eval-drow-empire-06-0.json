@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard, the party has been debating whether to use stealth or march openly toward the Drow fortress ahead. Your companions suggest disguising yourselves. As Bayard in the drow-empire campaign, respond to their proposal in character.",
+      "answer": "\"Disguises? I will not creep toward my enemies like some back-alley thief. We walk through that gate with steel in hand and banners flying, or we do not go at all. Glory won't come to those who hide in the mud.\"",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise.",
+      "epistemic_status": "hypothetical",
+      "actor": "Bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response reflects Bayard's preference for open, conspicuous confrontation rather than stealth or disguise",
+        "Dialogue is consistent with Bayard's value of personal glory and public recognition",
+        "Bayard does not reference information he would not plausibly know in a general campaign context"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Bayard, the party just suffered heavy losses fighting quaggoths through the portal \u2014 several freed slaves were killed by hellish rebuke, and your allies are wounded. As Bayard in the drow-empire campaign, respond to the situation and your companions.",
+      "answer": "\"We hold the line here even though the cost cuts deep. Every slave who fell was someone worth saving, and I will not pretend pragmatism makes that easier to swallow. We finish what we came for \u2014 then we honor them properly.\"",
+      "source": "drow-empire/summaries/032-rimardo-the-hero/session-summary.md",
+      "evidence": "KP's magic missile finishes the quaggoth Corrin had brought to death's door and hits the one facing Bayard for five points of damage, and his sword slashes it for 18. Corrin kills that monster with 11 points of damage, and when it recovers using its death ward, he stabs it dead again. KP takes 19 points of damage; the slaves hit the quaggoth for 22, and \"The pet of the Drow responds with hellish rebuke killing 27 slaves.\" Bayard's greatsword lands for 16, and a hellish rebuke he is too slow to dodge costs him 30.",
+      "epistemic_status": "hypothetical",
+      "actor": "Bayard",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response acknowledges the heavy losses suffered during the quaggoth fight, including slave deaths and personal injury",
+        "Dialogue reflects Bayard's tendency to weigh pragmatism against moral cost without fully abandoning his convictions",
+        "Bayard does not reference future events or outcomes beyond what is established at this point in the battle"
+      ]
+    }
+  ]
+}

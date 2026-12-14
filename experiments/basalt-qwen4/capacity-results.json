@@ -1,0 +1,26 @@
+{
+  "integrity_passed": true,
+  "configured_context_limit": 1048576,
+  "prompt_count_preflight": 1033596,
+  "seconds": 344.54680394299794,
+  "first_token_seconds": 343.5717728350428,
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 1033596,
+    "completion_tokens": 86,
+    "total_tokens": 1033682,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "correct_facts": 5,
+  "total_facts": 5,
+  "returned": {
+    "birch": "AZURE-6814",
+    "cedar": "COPPER-2973",
+    "maple": "IVORY-5408",
+    "oak": "VIOLET-1639",
+    "willow": "AMBER-8250"
+  },
+  "payload_sha256": "279131041fd38abd77cc6f2fde6765d36f7f49c9a34d9f8283d49042a85fa666"
+}

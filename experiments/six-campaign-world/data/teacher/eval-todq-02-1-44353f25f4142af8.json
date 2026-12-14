@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what self-proclaimed title has Stroud adopted related to dragons, and what does the source say about whether that title reflects actual dragon kills?",
+      "answer": "Stroud's latest self-proclaimed title is \"Stroud of the Four Dragons!\" The source explicitly notes that the title alone does not establish four distinct dragon kills. He cultivates a public identity around dragon slaying alongside his chess victory over Protanther.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills.",
+      "epistemic_status": "established_fact",
+      "actor": "stroud",
+      "timeline": "chapters 062, 065, and 073",
+      "requirements": [
+        "Identify Stroud's self-proclaimed title as 'Stroud of the Four Dragons!'",
+        "State that the source notes the title does not confirm four distinct dragon kills",
+        "Do not assert that Stroud has definitively killed four dragons"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 15 of todq, what information did Spernik reveal about the Cult of the Dragon's objectives after Milo intimidated him, and what happened to Spernik afterward?",
+      "answer": "After Milo broke Spernik's composure, Spernik revealed that the Cult of the Dragon sent him to recover a relic rumored to possess the ability to enslave dragons, which the Cult wished to use to unwillingly recruit dragons into their service. Spernik then handed over the green and black pieces of the key, and Milo kept him tied up.",
+      "source": "todq/summaries/015-the-courting-of-fire-5-jul-2021/session-summary.md",
+      "evidence": "He reveals the Cult sent him to recover a relic said to enslave dragons. \"Spernik hands over the green and black pieces of the key\" \"Milo keeps him tied up.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 15 (The Courting of Fire)",
+      "requirements": [
+        "State that Spernik revealed the Cult sought a relic rumored to enslave dragons",
+        "Include that the purpose was to unwillingly recruit dragons into the Cult's service",
+        "Mention that Spernik handed over two key pieces and was kept tied up by Milo"
+      ]
+    }
+  ]
+}

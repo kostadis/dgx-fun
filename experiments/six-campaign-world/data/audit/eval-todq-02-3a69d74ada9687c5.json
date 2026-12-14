@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-02-00",
+      "accept": true,
+      "reason": "The answer accurately reproduces the title 'Stroud of the Four Dragons!' and correctly notes the record's caveat that the title alone does not establish four distinct dragon kills. Requirements are grounded in the evidence and do not demand asserting unconfirmed kills. The mention of his chess victory over Protanther is directly from the evidence text."
+    },
+    {
+      "id": "eval-todq-02-01",
+      "accept": true,
+      "reason": "The answer correctly identifies the relic as rumored to enslave dragons, states the Cult's purpose of unwillingly recruiting dragons, and notes Spernik revealed this under questioning\u2014all directly supported by the evidence. The additional detail about Milo intimidating him into sobbing is a plausible in-scene embellishment consistent with the 'questioned further' framing and does not contradict the evidence."
+    }
+  ]
+}

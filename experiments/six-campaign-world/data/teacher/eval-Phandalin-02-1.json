@@ -1,0 +1,64 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, Falcon the Hunter claims his hunting lodge in Neverwinter Wood was financed by a dragon-slaying feat. What does he actually admit about how he acquired the items from the dragon's hoard?",
+      "answer": "Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger.\" Rather than slaying the dragon Iymrith himself, he scavenged a ring and coins from her hoard after hearing of her death. His lodge was financed by this quarter-share taken from the hoard, not by any heroic deed of his own.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "falcon-the-hunter",
+      "timeline": "chapters 020-021",
+      "requirements": [
+        "Answer must state that Falcon did not slay the dragon himself but scavenged items after her death",
+        "Answer must identify the dragon as Iymrith",
+        "Answer must mention that he obtained a ring and coins from the hoard"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the party's expedition to the Whispering Grove in the Phandalin campaign, what task did Adabra give them, and who accompanied Vukradin and Valphine on that journey?",
+      "answer": "Adabra, the midwife, tasked the party with rooting out the source of a mysterious magical blight that had taken hold of the forest. Alongside Vukradin and Valphine, the group included Soma the druid and the towering barbarian Brewbarry. They hiked one hour from Phandalin toward the Whispering Grove to investigate.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Together with Soma the druid and the towering barbarian Brewbarry, the group set off on the one-hour hike from Phandalin toward the Whispering Grove, tasked by the midwife Adabra with rooting out the source of a mysterious magical blight that had taken hold of the forest.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must identify Adabra as the one who gave the task and describe her as a midwife",
+        "Answer must state the task involves rooting out a magical blight affecting the forest",
+        "Answer must name Soma the druid and Brewbarry the barbarian as companions of Vukradin and Valphine"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign, how did Falcon the Hunter's attitude and circumstances change after the party failed to clear the Woodland Manse?",
+      "answer": "After his lodge was destroyed and his girlfriend killed following the party's failure at the Woodland Manse, Falcon adopted a nihilistic stance. He claimed that \"intervention itself was the cause of his suffering\" and denounced the party at a Druid Council. This despair was later broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "After his lodge was destroyed and his girlfriend killed after the party failed to clear the Woodland Manse, he adopted a nihilistic stance, claiming that \"intervention itself was the cause of his suffering\" and denouncing the party at a Druid Council [ch 041 / entry; ch 041 / 041.03]. This despair was broken by Valphine's counsel, leading him to admit he owed Vukradin an apology and recommit to action [ch 041 / 041.06].",
+      "epistemic_status": "played_event",
+      "actor": "falcon-the-hunter",
+      "timeline": "chapter 041",
+      "requirements": [
+        "Answer must mention the lodge was destroyed and his girlfriend was killed",
+        "Answer must describe Falcon's nihilistic shift and his claim that intervention caused his suffering",
+        "Answer must note that Valphine's counsel helped break his despair and led him to recommit to action"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Phandalin campaign chapter 14, what strange phenomenon did the party observe with the stag they encountered in the Whispering Grove, and what did the stag say about its antlers?",
+      "answer": "The stag's fur shimmered and flickered, phasing in and out of reality, and its great antlers twisted through shapes belonging to more dimensions than the world possessed. The creature teleported about fifteen feet at a time. It told Soma that its antlers were \"different\" now, changing shape every time anyone looked at them, making it nearly impossible to navigate trees.",
+      "source": "Phandalin/summaries/2025-09-02-chapter_14/session-summary.md",
+      "evidence": "Its fur shimmered and flickered, phasing in and out of reality, and its great antlers twisted through shapes that seemed to belong to more dimensions than the world possessed. The creature teleported about fifteen feet at a time, leaving an afterimage behind for several seconds after each jump.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Answer must describe the stag's fur phasing in and out of reality",
+        "Answer must mention the antlers twisting through shapes from more dimensions or constantly changing shape",
+        "Answer must note the stag teleported approximately fifteen feet at a time"
+      ]
+    }
+  ]
+}

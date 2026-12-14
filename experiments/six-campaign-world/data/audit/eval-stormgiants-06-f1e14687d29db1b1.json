@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-stormgiants-06-00",
+      "accept": true,
+      "reason": "The response is grounded in evidence: Iymrith's infiltration as Adimond Kroskas posing as an alchemist/advisor to Queen Serissa is directly supported. The 'site of study' framing is plausible in-character invention consistent with her established hybridization experiments. No future events or secret knowledge beyond what Iymrith would possess is revealed. Requirements are all grounded in the excerpt."
+    },
+    {
+      "id": "eval-stormgiants-06-01",
+      "accept": true,
+      "reason": "The response correctly reflects the established trait that Iymrith refuses to spend her own hoard on experiments. The dramatic phrasing ('agony') is plausible in-character invention for a dragon's attachment to treasure, not a contradiction of evidence. The patron is unnamed and generic, so the requirement not to confirm deception of the patron is reasonable. All requirements are grounded in the stated evidence about refusing to use her hoard and cultivating/deceiving other entities for funding."
+    }
+  ]
+}

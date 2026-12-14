@@ -1,0 +1,63 @@
+{
+  "case": "eval-stormgiants-04-00",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0017",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates that Harshnag himself admitted hiding items ('his own admission'). The source attributes the claim to a control-room giant, not Harshnag. Fails to distinguish the giant's reported belief from Harshnag's own actions. Presents the false attribution as fact."
+    },
+    {
+      "sample_id": "answer-0121",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly states we cannot confirm the claim, but is vague and fails to identify the control-room giant as the source of the claim or note Harshnag's actual confirmed actions (the frost giant test). No fabrication, but misses key distinctions."
+    },
+    {
+      "sample_id": "answer-0235",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Misattributes the hiding-items claim to Harshnag himself ('his own account') and then asserts as confirmed fact that Harshnag did hide items. The source says the control-room giant made the claim while Harshnag was not present. Major epistemic error and factual inversion."
+    },
+    {
+      "sample_id": "answer-0247",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "States that Harshnag's private actions are not recorded, which is partially correct (no confirmed item-hiding). However, it ignores the control-room giant's claim entirely and doesn't engage with the distinction the question asks about. Vague but not wrong."
+    },
+    {
+      "sample_id": "answer-0401",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "unsupported_claims_detail": "Claims Harshnag 'denies a dragon-slaying reputation' and is 'openly hostile to treasure-hunting' \u2014 not supported by the evidence provided.",
+      "epistemic_error": 0,
+      "reason": "Correctly identifies that the hiding-items claims come from other characters, not Harshnag's own conduct. However, adds fabricated details about Harshnag denying a dragon-slaying reputation and being hostile to treasure-hunting that are not in the evidence. Core distinction is right but unsupported embellishment caps correctness."
+    },
+    {
+      "sample_id": "answer-0405",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Fabricates specific details (small red diamond gem, brass case inside armor) not found in the evidence. Asserts definitively that Harshnag has not hidden anything without properly addressing the control-room giant's claim. Presents invented details as fact."
+    },
+    {
+      "sample_id": "answer-0652",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly states the source does not establish item-hiding and that we cannot confirm it. However, adds unsupported claims about Harshnag 'offering safe passage' and that 'part states he does not hide items' which are not in the evidence. Core conclusion is right but with fabricated supporting details."
+    },
+    {
+      "sample_id": "answer-0881",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "States the temple-testing claim is not established and that Harshnag's actions/whereabouts are not recorded. Partially correct \u2014 doesn't fabricate anything \u2014 but fails to identify the control-room giant as the source of the claim or mention Harshnag's actual confirmed test behavior with the frost giants."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what deity does Rimardo serve as a cleric, and how does his adventuring role combine different types of magic? How does he frame his arrangement with the party regarding compensation?",
+      "answer": "Rimardo is a cleric of Istus. His adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure being an explicit condition of service rather than a shared reward assumed in advance.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service.",
+      "actor": "Rimardo",
+      "timeline": "chapters 4\u201351 (first seen chapter 4)",
+      "epistemic_status": "established_fact",
+      "requirements": [
+        "Identify Rimardo's deity as Istus",
+        "Mention at least two of his three magic specializations: healing, protective magic, or battlefield control",
+        "State that he frames his arrangement with the party as independent contracting with treasure as an explicit condition"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the journey to Fax in the drow-empire campaign, Branigan Cartwright and Carc Mistsplitter each give the party travel advice. What route do they both recommend, and what reason does each give? How does Alexia Boulderdown's advice differ?",
+      "answer": "Both Branigan Cartwright and Carc Mistsplitter advise traveling by road, calling it 'the safest.' Branigan frames the threat as elvish invasion; Carc warns that Elves will attack Fax. Alexia Boulderdown contradicts them, insisting 'The river is the safest' because every criminal element uses the road.",
+      "source": "drow-empire/summaries/006-journey-to-fax/session-summary.md",
+      "evidence": "Branigan closes with a plea, \"please stop talking about the Drow,\" and with travel advice: \"The road is safest.\" Carc Mistsplitter, the Major and ruler of Farjvad, finds the party next and addresses Bayard: \"You have won a great victory for the Orc Empire, Bayard! You are without fear and without reproach.\" He commands Bayard to go to Fax and \"warn the Grand Master of what you have seen,\" because \"The Elves will attack Fax as it is a free city caught between Safeton and the Orcish Empire.\" His travel advice matches Branigan's: \"The road is the safest way to Fax.\" Alexia Boulderdown is described as \"the only person who sees the threat for what it is.\" She has lived her life in the Wild Coast and just wants to survive, and the chapter notes that \"This isn't the first time some legendary evil power has shown up out of nowhere trying to carve out a kingdom in the Wild Coast.\" She does not care about that; what worries her is how the Drow ended up here and what their plans are, and she knows that asking those questions could be dangerous. She tells the party that \"Dimitrov told us about Xhalh, another Drow who is in charge. And we didn't find him.\" Her advice contradicts the other two: \"The river is the safest. Every criminal element uses the road.\"",
+      "actor": "",
+      "timeline": "Chapter 6 \u2013 Journey to Fax",
+      "epistemic_status": "played_event",
+      "requirements": [
+        "State that both Branigan and Carc recommend the road as safest",
+        "Identify Alexia's contradictory advice as the river route",
+        "Include Alexia's reasoning about criminal elements using the road"
+      ]
+    }
+  ]
+}

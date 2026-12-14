@@ -1,0 +1,63 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Stormgiants campaign, what aliases does Iymrith use, and what role does she assume in the Storm Giant court under one of those identities?",
+      "answer": "Iymrith is known by the aliases Adimond Kroskas, Adimond, and the Doom of the Desert. Under the identity of Adimond Kroskas, she disguises herself as a human male alchemist and infiltrates the Storm Giant court, posing as an advisor to Queen Serissa.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067\u2013081",
+      "requirements": [
+        "Must mention at least two of the three aliases: Adimond Kroskas, Adimond, or Doom of the Desert",
+        "Must state that she poses as an alchemist and/or advisor to Queen Serissa in the Storm Giant court"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Based on what is established in Chapter 01, do the party members know anything about Iymrith's true identity or her infiltration of the Storm Giant court? What information about giant activity has been reported to them so far?",
+      "answer": "Chapter 01 establishes no knowledge of Iymrith by name or her infiltration plans. The only giant-related report is Vardis mentioning rumors of giant activity \u2014 rune-covered boulders, huge footprints, and missing livestock \u2014 which Unla Key dismisses as unheard of this far south. Nothing in Chapter 01 connects these rumors to Iymrith.",
+      "source": "stormgiants/summaries/001-there-are-no-magic-traps-in-that-cave/session-summary.md",
+      "evidence": "Vardis reported, \"our travels were uneventful, but there were rumors of Giant activity \u2013 rune-covered boulders, huge footprints, and missing livestock.\" Unla Key dismissed it: \"Giants this far south is unheard of.\"",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 01",
+      "requirements": [
+        "Must clarify that the party has no established knowledge of Iymrith's identity or infiltration at this point",
+        "Must reference the giant activity rumors (rune-covered boulders, footprints, missing livestock) as the only giant-related information reported",
+        "Must not assert that the party can connect those rumors to Iymrith"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new scene: A young blue dragon wyrmling, newly created through one of Iymrith's hybridization experiments, asks Iymrith in the Stormgiants campaign whether she is proud of them. Respond only as Iymrith.",
+      "answer": "Proud is such a pedestrian emotion for something so far beyond pedestrian. You are not my pet or my weapon \u2014 you are proof that art and science can fuse into something the world has never breathed. Do try to grow into that potential rather than merely exist.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is a manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain [ch 084 / 084.03; ch 084 / 084.05]. Her primary motivation is conducting hybridization experiments to combine the innocence of fairies with the power of dragons, claiming Queen Titania's approval for experiments on Seelie subjects [ch 067 / 067.04; ch 084 / 084.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "Iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Iymrith's self-image as a creator or artist rather than a villain or slavedriver",
+        "Must be entirely in first-person spoken dialogue with no stage directions, narration, or third-person actions",
+        "Must not reference specific events or secrets the scene does not establish Iymrith knows about"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Stormgiants campaign: If Queen Serissa were to discover that her trusted advisor Adimond Kroskas is actually the ancient blue dragon Iymrith, what might be a plausible consequence for the Storm Giant court's political position?",
+      "answer": "Hypothetically, discovering that their advisor was an infiltrating dragon could fracture the Storm Giants' diplomatic standing. Iymrith cultivated relationships with Szass Tam, the Red Wizards, and both the Seelie and Unseelie Courts through deception; if Serissa's betrayal became known, those external powers might distrust or retaliate against the giants, leaving the court isolated precisely when hybridization threats are escalating.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,' to clearly label the answer as a GM proposal",
+        "Must ground the proposed consequence in Iymrith's established pattern of deceiving allied entities to fund her experiments",
+        "Must not present the hypothetical outcome as a confirmed or played event"
+      ]
+    }
+  ]
+}

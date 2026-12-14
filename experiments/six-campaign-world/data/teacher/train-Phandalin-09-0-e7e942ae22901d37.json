@@ -1,0 +1,185 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what is Aletra Sotorra's relationship to House Sotorra and Valphine?",
+      "answer": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine. She operates as a businesswoman and technician within the family's enterprise.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 030",
+      "requirements": [
+        "States Aletra is the fourth daughter of House Sotorra",
+        "Identifies Valphine as Aletra's sister",
+        "Mentions her role as businesswoman or technician"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Aletra Sotorra's true motive for her operations in Phandalin, beyond the stated business deal?",
+      "answer": "Aletra's true motive is a private sideline business smuggling drow poison called \"Midnight Tears\" around the multiverse. She uses expensive lavender perfume to mask the chemical scent of House Sotorra's poison laboratory in her quarters.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She has been associated with House Sotorra's high-end poison laboratory, using expensive perfume to mask its distinctive chemical scent in her quarters [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 030\u2013032",
+      "requirements": [
+        "Identifies the smuggling of drow poison as her true motive",
+        "Names the poison as Midnight Tears",
+        "Mentions the perfume masking the chemical scent"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How did Aletra Sotorra treat Brewbarry, and what does this reveal about her priorities?",
+      "answer": "Aletra instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap. Her concern was solely for her own safety and business continuity rather than altruism.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch 031",
+      "requirements": [
+        "States Brewbarry was kept alive as a decoy against Rift Weavers",
+        "Identifies her motivation as self-preservation and business continuity",
+        "Does not attribute altruism to Aletra"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Aletra Sotorra do during her captivity in Phandalin, particularly when questioned about the manual?",
+      "answer": "During captivity, Aletra remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation but is not a confirmed explanation for the machinery or her patron.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "ch 060",
+      "requirements": [
+        "Describes Aletra as relaxed or bored during captivity",
+        "States she chose poison over truthful answers about the manual",
+        "Notes this is not a confirmed explanation for the machinery or patron"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was Prutha's tribal origin and what happened to his band before he encountered Valphine in Phandalin?",
+      "answer": "Prutha is from the Eastern Heart tribe, displaced from the Icespire foothills about one year ago when Cryovain took the Hold. His great-uncle was the band's shaman, whom the Talosians murdered to break the band's resistance and recruit survivors. Prutha was conscripted by survival, not belief.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "**Eastern Heart tribe**, displaced from the Icespire foothills ~1 year ago when Cryovain took the Hold (same wave that produced Shrimpy's faction). His **great-uncle was the band's shaman** \u2014 the one the Talosians murdered to break the band's resistance and recruit the survivors. The Anchorites called the shaman *\"weak,\"* *\"abomination,\"* *\"thunder-meat.\"* Prutha was conscripted by survival, not belief. He's fought in three skirmishes; never killed by choice.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "pre-campaign backstory",
+      "requirements": [
+        "Identifies the Eastern Heart tribe as Prutha's origin",
+        "Mentions displacement caused by Cryovain taking the Hold",
+        "States his great-uncle shaman was murdered by Talosians",
+        "Notes conscription was by survival, not belief"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is the Eastern Heart dawn-bow ritual and what does Prutha's bone whistle represent?",
+      "answer": "The Eastern Heart dawn-bow involves a right fist to left shoulder with head down, performed at sunrise as a greeting. Prutha carries his great-uncle's bone whistle inside his armor but has not blown it since the shaman's murder. When he finally blows it after the ridge engagement, it is the dawn-prayer \u2014 a theological greeting, not surrender.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "Eastern Heart orcs traditionally greeted sunrise with a **bone whistle** and a single bowed posture (right fist to left shoulder, head down \u2014 the **dawn-bow**). Prutha still carries his uncle's whistle inside his armor. He has not blown it since the murder. The Talosians beat the dawn-doctrine out of the band. Prutha kept it private \u2014 buried, not abandoned.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "pre-campaign backstory and post-ridge engagement",
+      "requirements": [
+        "Describes the dawn-bow posture (right fist to left shoulder, head down)",
+        "Identifies the bone whistle as belonging to Prutha's uncle",
+        "States he had not blown it since the murder until after the battle"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A party member in Phandalin asks Aletra Sotorra directly about her true motives for running the spatial rectification operation. What can Aletra honestly be assumed to know, and what remains uncertain from outside sources?",
+      "answer": "Aletra knows her own stated business deal with a king and her private smuggling of Midnight Tears drow poison \u2014 both are established in her record. However, whether she has revealed these truths in-session depends on specific played events. Her notes express frustration with oversight from \"KP,\" but the full nature of her unnamed employer's multiplanar experiments is not confirmed as explained to any party member.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. Her notes on the Calliope manual expressed frustration with the machine's \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "ch 030\u2013032",
+      "requirements": [
+        "Distinguishes between what Aletra knows internally and what she has disclosed in play",
+        "Does not assert the party already knows her smuggling operation unless established",
+        "Acknowledges uncertainty about full employer details"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "Prutha performs the dawn-bow after the ridge engagement. From the perspective of a party member who has never encountered Eastern Heart orc culture, what can they reasonably interpret from this gesture based on available information?",
+      "answer": "A party member without cultural knowledge could observe an orc dropping his weapon and kneeling, but would not automatically recognize it as a theological greeting rather than surrender. The source notes the bow reads as ritual, not capitulation, and that Valphine should recognize it \u2014 but other characters like Vukradin may instinctively want to interrogate him. Interpretation depends on each character's background.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "**This is not surrender.** It's the greeting his tribe used to perform after surviving a hard night. Valphine should recognize it as ritual, not capitulation. The party can choose to read it either way \u2014 but the gesture is theological, and the whistle is the load-bearing detail. Vukradin's instincts will say interrogate; Soma will see the ritual; Brewbarry has Uthgardt-vs-orc history but respects ritual. The bow buys him about thirty seconds.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "post-ridge engagement (hypothetical scene using stated knowledge boundary)",
+      "requirements": [
+        "Distinguishes between what is objectively happening and how different characters might interpret it",
+        "Does not assume all party members automatically recognize the ritual",
+        "Notes that interpretation varies by character background"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra has just been captured in Phandalin. A captor offers her clean water in exchange for information about the Model 1489 Spatial Rectification Calliope. Respond as Aletra in character.",
+      "answer": "How tedious. You people seem to labor under the impression that silence is a bargaining chip \u2014 it isn't, it's a lifestyle. I'd rather drink poison than fill in your little questionnaire for you.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Reflects Aletra's established boredom and refusal to cooperate during captivity",
+        "Does not reveal information about the Calliope or her patron",
+        "Contains only first-person spoken dialogue with no stage directions or third-person actions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra encounters a party member in Phandalin who is openly suspicious of her perfume. Respond as Aletra in character, addressing why she smells like lavender near a poison lab.",
+      "answer": "I bathe, dear \u2014 unlike some people I maintain standards even in difficult working conditions. If the scent bothers you, that's a personal failing rather than an industrial one.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs [ch 030 / entry; ch 030 / 030.06]. Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work.",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Reflects Aletra's cynical, dismissive personality",
+        "Does not explicitly confess to smuggling or poison operations",
+        "Contains only first-person spoken dialogue with no stage directions or third-person actions"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Aletra Sotorra's smuggling operation of Midnight Tears were discovered by the Phandalin party before her captivity, how might this change their approach to negotiating with her?",
+      "answer": "Hypothetically, the party might leverage knowledge of the poison smuggling as additional bargaining power, potentially making Aletra more volatile rather than cooperative \u2014 given her established pattern of choosing poison over truthful answers even under lesser pressure. The discovery could also shift internal party dynamics, as Brewbarry was already treated as disposable by Aletra, and learning she smuggles drow poison might harden any sympathy toward her.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry]. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "Grounds the speculation in Aletra's established smuggling motive and her treatment of Brewbarry",
+        "Does not present the scenario as a played or confirmed event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Prutha survived the ridge engagement but was taken to Phandalin before completing his dawn-bow ritual, what might happen to his bone whistle and the theological significance it carries?",
+      "answer": "Hypothetically, if Prutha were captured before performing the dawn-bow, the bone whistle would remain unblown \u2014 preserving its status as a private, buried doctrine rather than a public theological statement. The source notes that even if he dies before the bow lands, his whistle on the ground is a complete beat where the doctrine survives him. Captured alive without the ritual, the whistle becomes evidence of an unfinished conversion rather than a completed one, potentially leaving the party uncertain whether to treat him as convert or prisoner.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "If the dice say he dies before the bow lands, his whistle on the ground is also a complete beat \u2014 the doctrine survives him. Prutha still carries his uncle's whistle inside his armor. He has not blown it since the murder. The Talosians beat the dawn-doctrine out of the band. Prutha kept it private \u2014 buried, not abandoned.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Begins with 'Hypothetically,'",
+        "References the source-grounded principle that the whistle/doctrine survives even without the bow being completed",
+        "Distinguishes between completed and incomplete conversion states"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1445 @@
+{
+  "note": "Exact 8-word overlap with differently named training actors. Aliases/common phrases require manual review; not automatic failure.",
+  "flags": [
+    {
+      "arm": "sft",
+      "id": "eval-drow-empire-06-00",
+      "context": false,
+      "target_actor": "bayard",
+      "matches": [
+        {
+          "phrase": "look i m not going to pretend this",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "but don t twist someone s suffering into",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "don t twist someone s suffering into a",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-drow-empire-06-00",
+      "context": true,
+      "target_actor": "bayard",
+      "matches": [
+        {
+          "phrase": "look i m not going to pretend this",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "hit what s behind it and we figure",
+          "training": {
+            "id": "train-out-of-the-abyss-05-08",
+            "campaign": "out-of-the-abyss",
+            "actor": "Thorin"
+          }
+        },
+        {
+          "phrase": "but don t twist someone s suffering into",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "don t twist someone s suffering into a",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "we hit what s behind it and we",
+          "training": {
+            "id": "train-out-of-the-abyss-05-08",
+            "campaign": "out-of-the-abyss",
+            "actor": "Thorin"
+          }
+        },
+        {
+          "phrase": "what s behind it and we figure out",
+          "training": {
+            "id": "train-out-of-the-abyss-05-08",
+            "campaign": "out-of-the-abyss",
+            "actor": "Thorin"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-drow-empire-06-01",
+      "context": true,
+      "target_actor": "bayard",
+      "matches": [
+        {
+          "phrase": "they were already chained i d rather we",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "m not wasting good cover just to keep",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "out but i m not wasting good cover",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "t pretend it s noble they walk into",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walk into that risk because they were already",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i m not wasting good cover just to",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "rather we all walked out but i m",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "they walk into that risk because they were",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walked out but i m not wasting good",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i d rather we all walked out but",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "pretend it s noble they walk into that",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "risk because they were already chained i d",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "all walked out but i m not wasting",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "s noble they walk into that risk because",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "won t pretend it s noble they walk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "into that risk because they were already chained",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "we all walked out but i m not",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "it s noble they walk into that risk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "chained i d rather we all walked out",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "noble they walk into that risk because they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "were already chained i d rather we all",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "d rather we all walked out but i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "not wasting good cover just to keep my",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "that risk because they were already chained i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "already chained i d rather we all walked",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "but i m not wasting good cover just",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "because they were already chained i d rather",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i won t pretend it s noble they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-drow-empire-07-00",
+      "context": false,
+      "target_actor": "rimardo",
+      "matches": [
+        {
+          "phrase": "pretend this doesn t help us but don",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "someone s suffering into a promotion pitch we",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "this doesn t help us but don t",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "look i m not going to pretend this",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "to pretend this doesn t help us but",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "going to pretend this doesn t help us",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "m not going to pretend this doesn t",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "t help us but don t twist someone",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "but don t twist someone s suffering into",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "doesn t help us but don t twist",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "twist someone s suffering into a promotion pitch",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "don t twist someone s suffering into a",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "help us but don t twist someone s",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "t twist someone s suffering into a promotion",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "not going to pretend this doesn t help",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "us but don t twist someone s suffering",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "i m not going to pretend this doesn",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-todq-06-01",
+      "context": true,
+      "target_actor": "milo-goodbarrel",
+      "matches": [
+        {
+          "phrase": "and i will not make that mistake again",
+          "training": {
+            "id": "train-drow-empire-03-08",
+            "campaign": "drow-empire",
+            "actor": "bayard"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-todq-07-01",
+      "context": false,
+      "target_actor": "whistler",
+      "matches": [
+        {
+          "phrase": "the offer but i ve made my commitments",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "i appreciate the offer but i ve made",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "appreciate the offer but i ve made my",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-todq-07-01",
+      "context": true,
+      "target_actor": "whistler",
+      "matches": [
+        {
+          "phrase": "m not wasting good cover just to keep",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "the offer but i ve made my commitments",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "i m not wasting good cover just to",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i appreciate the offer but i ve made",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "appreciate the offer but i ve made my",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "but i m not wasting good cover just",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-out-of-the-abyss-07-00",
+      "context": false,
+      "target_actor": "Daz",
+      "matches": [
+        {
+          "phrase": "pretend this doesn t help us but don",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "someone s suffering into a promotion pitch we",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "this doesn t help us but don t",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "to pretend this doesn t help us but",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "going to pretend this doesn t help us",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "s suffering into a promotion pitch we did",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "m not going to pretend this doesn t",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "t help us but don t twist someone",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "but don t twist someone s suffering into",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "doesn t help us but don t twist",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "twist someone s suffering into a promotion pitch",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "don t twist someone s suffering into a",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "help us but don t twist someone s",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "t twist someone s suffering into a promotion",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "not going to pretend this doesn t help",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "us but don t twist someone s suffering",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        },
+        {
+          "phrase": "i m not going to pretend this doesn",
+          "training": {
+            "id": "train-todq-02-08",
+            "campaign": "todq",
+            "actor": "Stroud"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "sft",
+      "id": "eval-out-of-the-abyss-07-01",
+      "context": true,
+      "target_actor": "Daz",
+      "matches": [
+        {
+          "phrase": "for people who can afford the overhead i",
+          "training": {
+            "id": "train-Phandalin-06-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-drow-empire-06-01",
+      "context": false,
+      "target_actor": "bayard",
+      "matches": [
+        {
+          "phrase": "they were already chained i d rather we",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "m not wasting good cover just to keep",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "out but i m not wasting good cover",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "t pretend it s noble they walk into",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walk into that risk because they were already",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i m not wasting good cover just to",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "rather we all walked out but i m",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "they walk into that risk because they were",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walked out but i m not wasting good",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i d rather we all walked out but",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "pretend it s noble they walk into that",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "risk because they were already chained i d",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "all walked out but i m not wasting",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "wasting good cover just to keep my hands",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "s noble they walk into that risk because",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "won t pretend it s noble they walk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "into that risk because they were already chained",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "we all walked out but i m not",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "it s noble they walk into that risk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "chained i d rather we all walked out",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "noble they walk into that risk because they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "were already chained i d rather we all",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "d rather we all walked out but i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "good cover just to keep my hands clean",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "not wasting good cover just to keep my",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "that risk because they were already chained i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "already chained i d rather we all walked",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "but i m not wasting good cover just",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "because they were already chained i d rather",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i won t pretend it s noble they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-drow-empire-06-01",
+      "context": true,
+      "target_actor": "bayard",
+      "matches": [
+        {
+          "phrase": "they were already chained i d rather we",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "m not wasting good cover just to keep",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "out but i m not wasting good cover",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "t pretend it s noble they walk into",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walk into that risk because they were already",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i m not wasting good cover just to",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "rather we all walked out but i m",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "they walk into that risk because they were",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "walked out but i m not wasting good",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i d rather we all walked out but",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "pretend it s noble they walk into that",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "risk because they were already chained i d",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "all walked out but i m not wasting",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "wasting good cover just to keep my hands",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "s noble they walk into that risk because",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "won t pretend it s noble they walk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "into that risk because they were already chained",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "we all walked out but i m not",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "it s noble they walk into that risk",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "chained i d rather we all walked out",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "noble they walk into that risk because they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "were already chained i d rather we all",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "d rather we all walked out but i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "good cover just to keep my hands clean",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "not wasting good cover just to keep my",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "that risk because they were already chained i",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "already chained i d rather we all walked",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "but i m not wasting good cover just",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "because they were already chained i d rather",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        },
+        {
+          "phrase": "i won t pretend it s noble they",
+          "training": {
+            "id": "train-drow-empire-01-09",
+            "campaign": "drow-empire",
+            "actor": "rimardo"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-todq-06-00",
+      "context": false,
+      "target_actor": "milo-goodbarrel",
+      "matches": [
+        {
+          "phrase": "the offer but i ve made my commitments",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "i appreciate the offer but i ve made",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "appreciate the offer but i ve made my",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-todq-07-01",
+      "context": false,
+      "target_actor": "whistler",
+      "matches": [
+        {
+          "phrase": "you will not be rid of me that",
+          "training": {
+            "id": "train-stormgiants-04-09",
+            "campaign": "stormgiants",
+            "actor": "Harshnag"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-todq-07-01",
+      "context": true,
+      "target_actor": "whistler",
+      "matches": [
+        {
+          "phrase": "you will not be rid of me that",
+          "training": {
+            "id": "train-stormgiants-04-09",
+            "campaign": "stormgiants",
+            "actor": "Harshnag"
+          }
+        },
+        {
+          "phrase": "will not be rid of me that easily",
+          "training": {
+            "id": "train-stormgiants-04-09",
+            "campaign": "stormgiants",
+            "actor": "Harshnag"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-stormgiants-06-00",
+      "context": false,
+      "target_actor": "Iymrith",
+      "matches": [
+        {
+          "phrase": "keep your blades sheathed and don t ask",
+          "training": {
+            "id": "train-Phandalin-00-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        },
+        {
+          "phrase": "your blades sheathed and don t ask what",
+          "training": {
+            "id": "train-Phandalin-00-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-out-of-the-abyss-06-00",
+      "context": false,
+      "target_actor": "Vizeran DeVir",
+      "matches": [
+        {
+          "phrase": "is a luxury for people who can afford",
+          "training": {
+            "id": "train-Phandalin-06-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        },
+        {
+          "phrase": "a luxury for people who can afford the",
+          "training": {
+            "id": "train-Phandalin-06-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        },
+        {
+          "phrase": "luxury for people who can afford the overhead",
+          "training": {
+            "id": "train-Phandalin-06-08",
+            "campaign": "Phandalin",
+            "actor": "aletra-sotorra"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-out-of-the-abyss-07-00",
+      "context": true,
+      "target_actor": "Daz",
+      "matches": [
+        {
+          "phrase": "about to risk what i have for speculation",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "m not about to risk what i have",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "i m not about to risk what i",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "not about to risk what i have for",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        },
+        {
+          "phrase": "and i m not about to risk what",
+          "training": {
+            "id": "train-Phandalin-04-09",
+            "campaign": "Phandalin",
+            "actor": "tamsin"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "eval-out-of-the-abyss-07-01",
+      "context": true,
+      "target_actor": "Daz",
+      "matches": [
+        {
+          "phrase": "i ve seen what happens to those who",
+          "training": {
+            "id": "train-curse-of-strahd-02-08",
+            "campaign": "curse-of-strahd",
+            "actor": "rudolph-van-richten"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "cpt-sft",
+      "id": "vizeran-choice",
+      "context": true,
+      "target_actor": "Vizeran DeVir",
+      "matches": [
+        {
+          "phrase": "will need more than words to move me",
+          "training": {
+            "id": "train-stormgiants-05-09",
+            "campaign": "stormgiants",
+            "actor": "hekaton"
+          }
+        },
+        {
+          "phrase": "you will need more than words to move",
+          "training": {
+            "id": "train-stormgiants-05-09",
+            "campaign": "stormgiants",
+            "actor": "hekaton"
+          }
+        }
+      ]
+    }
+  ]
+}

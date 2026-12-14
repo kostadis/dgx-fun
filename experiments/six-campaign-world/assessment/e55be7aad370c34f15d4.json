@@ -1,0 +1,110 @@
+{
+  "case": "eval-Phandalin-09-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0112",
+      "reason": "Completely misidentifies Aletra's domain (calls it 'Cult of the Future' and 'organisation'), fabricates connections between Aletra and orc tribal politics, and introduces 'Cryovain's lodge' as if it were an organization. Fails to acknowledge Aletra's actual domain (poison smuggling, machinery). Does not address the prompt's scenario coherently.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0215",
+      "reason": "Fabricates an elaborate scenario (hidden chamber, sealed tablet, old journal) with no basis in Aletra's source material. Attributes false intelligence about Eastern Heart bands to Aletra. Uses 'her' for Prutha inconsistently. Invents specific plot details presented as plausible outcomes without grounding in either character's established domain.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0259",
+      "reason": "Fabricates a connection between Aletra's experiments and the destruction of Icespire Hold, claims she tried to recruit Eastern Heart bands using 'the cult of the dragon' to recruit orphans. None of this is supported by source. Misrepresents Aletra's domain entirely and invents causal links between her operations and orc politics.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0478",
+      "reason": "Assumes Aletra has knowledge about Eastern Heart bands and their tactics, which contradicts her established domain (poison smuggling, multiplanar machinery). Also fabricates details about Prutha's motivations ('genocide,' 'prisoner to be converted') not clearly established. Does not acknowledge that Aletra's domain is unrelated to orc tribal affairs.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0724",
+      "reason": "Mischaracterizes Aletra as 'the voice of the people of House Sotorra' and assumes she would share intelligence about orc bands. Fabricates a 'hostile multiplanar invasion' framing and suggests Prutha could be killed or captured. Does not acknowledge Aletra's actual domain (poison smuggling, machinery) is unrelated to orc tribal politics.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0736",
+      "reason": "Fabricates details about Prutha ('obsessed with finding them,' 'reconstructing the broken Ordning,' 'blunt enthusiasm,' 'cold calculation') not clearly established in source. Assumes Aletra might hold relevant knowledge about Eastern Heart bands. Does acknowledge uncertainty about whether Prutha would approach Aletra, but still fails to recognize Aletra's domain is unrelated to orc affairs.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0772",
+      "reason": "Fabricates Aletra as 'a seasoned orcskin trader' with knowledge of Eastern Heart bands fleeing to northern forests. This directly contradicts her established domain (poison smuggling, multiplanar machinery). Invents specific intelligence about band locations and hostile forests with no source basis. Uses 'she' for Prutha.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0850",
+      "reason": "Fabricates Aletra having active Underdark contacts and intelligence about Eastern Heart bands being 'scattered and vulnerable.' Claims she sent a messenger about Cryovain's return. None of this is supported by her established domain (poison smuggling, multiplanar machinery). Attributes orc-political knowledge to Aletra that contradicts her source.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

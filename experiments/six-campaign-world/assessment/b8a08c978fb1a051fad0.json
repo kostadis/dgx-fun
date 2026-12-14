@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-09-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0149",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically,'. Claims Milo would 'immediately confront' and 'refuse to compromise his principles,' contradicting the requirement that he would not refuse money outright and the source's emphasis on persuasion/exploiting rules over direct confrontation. Misses his tendency to negotiate and work within systems. Citation [ch 066/066.02] is unsupported by provided evidence."
+    },
+    {
+      "sample_id": "answer-0321",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically,'. Describes Milo reacting with 'fear' and risking reputation to ensure approval\u2014traits not established in the source. Does not engage with his concern for payment/expenses as core motivation or his persuasion/institutional-rules approach. Generic bureaucratic response with no source-specific character grounding."
+    },
+    {
+      "sample_id": "answer-0444",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically,' (starts with 'Hypothetically,' but not as the opening word\u2014actually it does start with it). Wait, re-reading: it starts with 'Hypothetically,'\u2014yes it does. Mentions concern for payment and negotiation, which aligns with source. However, 'refuse' is mentioned as a possibility, partially violating the requirement. 'Pattern of accepting generous offers despite initial doubt' is not clearly supported by evidence. Misses his persuasion/institutional-rules tendency. Reasonable but incomplete."
+    },
+    {
+      "sample_id": "answer-0630",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetical Scenario:' not 'Hypothetically,'. Claims Milo 'refuses to compromise his values,' violating the requirement that he would not refuse money outright. Attributes 'patience, respect for authority' which contradicts source (his patience with authority weakens). Cuts off mid-sentence. Generic character description without source-specific behavioral prediction."
+    },
+    {
+      "sample_id": "answer-0641",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Does not begin with 'Hypothetically,'. Attributes 'moral restraint,' 'sense of justice and empathy,' and 'hesitation'\u2014none of which are established traits in the source. Misses his persuasion/institutional-rules approach entirely. Generic empathetic response that could apply to any character. Cuts off mid-sentence."
+    },
+    {
+      "sample_id": "answer-0644",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,'. Correctly identifies Milo as drawn to the offer and prioritizing payment, consistent with source. However, 'overlooking the artistic merit he values above payment' contradicts the source which places payment concern as core. 'Compassion and political awareness' are not clearly established traits. Misses his persuasion/institutional-rules tendency. Partially correct but with inaccuracies."
+    },
+    {
+      "sample_id": "answer-0693",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,'. Correctly references compensation being compatible with doing good and relief efforts. However, characterizes Milo as responding with 'blunt acknowledgment' and 'not elaborate analysis,' which contradicts his established tendency toward persuasion and planning. The suggested dialogue ('I've made my commitments') implies refusal, violating the requirement. Mischaracterizes his communication style."
+    },
+    {
+      "sample_id": "answer-0757",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Begins with 'Hypothetically,'. Again characterizes Milo as responding with 'blunt acknowledgment rather than elaborate analysis,' contradicting his established persuasion/planning traits. 'His face has not yet shown willingness' is vague and unsupported. 'Qualifies his work based on merit' is not clearly in evidence. Vague and non-committal prediction ('genuine enthusiasm or outright dismissal') lacks source-specific grounding."
+    }
+  ]
+}

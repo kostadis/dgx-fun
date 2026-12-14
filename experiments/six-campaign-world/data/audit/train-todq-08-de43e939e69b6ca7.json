@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-08-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: dwarf, sword-using rogue, First Faction. All three requirements are met by the stated facts."
+    },
+    {
+      "id": "train-todq-08-01",
+      "accept": true,
+      "reason": "Title and the caveat about unconfirmed kills are both directly stated in the evidence. Requirements align with source."
+    },
+    {
+      "id": "train-todq-08-02",
+      "accept": true,
+      "reason": "Ortho as claimed ancestor and 'Protanther's old friend' are both explicitly in the evidence. Requirements match."
+    },
+    {
+      "id": "train-todq-08-03",
+      "accept": true,
+      "reason": "Frustration with Whistler and desire for recognition are both stated in the evidence. Answer faithfully reflects the source."
+    },
+    {
+      "id": "train-todq-08-04",
+      "accept": true,
+      "reason": "All examples (questioning First Faction, objecting to Ezra, generosity to Jansy, reassurance to Cassyt) are directly present in the evidence."
+    },
+    {
+      "id": "train-todq-08-05",
+      "accept": true,
+      "reason": "Chapter range 1\u201373 and 128 scenes are explicitly stated in the evidence metadata. Answer is accurate."
+    },
+    {
+      "id": "train-todq-08-06",
+      "accept": true,
+      "reason": "Correctly distinguishes public identity cultivation from internal belief, acknowledges the source does not establish Stroud's inner conviction, and preserves uncertainty as required."
+    },
+    {
+      "id": "train-todq-08-07",
+      "accept": true,
+      "reason": "Planning document evidence shows only placeholder headers. Answer correctly identifies this and does not fabricate GM intentions."
+    },
+    {
+      "id": "train-todq-08-08",
+      "accept": true,
+      "reason": "Plausible in-character dialogue grounded in Stroud's established pilfering tendency during investigations. No invented historical claims or secret knowledge. First-person dialogue as required."
+    },
+    {
+      "id": "train-todq-08-09",
+      "accept": true,
+      "reason": "Dialogue reflects pride and competitive personality, references the chess victory without fabricating match details. The 'out-thought a dragon' line is consistent with Stroud's self-promotion style and the established chess victory over Protanther (a dragon)."
+    },
+    {
+      "id": "train-todq-08-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, acknowledges unconfirmed kills, and proposes reactions grounded in established traits (self-promotion, treasure-hunting, impulsiveness). Does not assert as canon."
+    },
+    {
+      "id": "train-todq-08-11",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, references motivation to prove himself without Whistler, and incorporates investigative persistence and impulsive behavior from the evidence. Grounded in stated traits."
+    }
+  ]
+}

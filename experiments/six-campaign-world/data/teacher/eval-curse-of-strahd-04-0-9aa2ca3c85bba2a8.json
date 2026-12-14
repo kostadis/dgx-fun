@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "A player asks you, acting as GM, whether Ezmerelda d'Avenir already knows that Strahd taunted her as \"runt, you spawn of van Richten\" and intended to turn her into a vampire during the solo fight in chapter 24. Based on what Ezmerelda herself experienced and said afterward, does she know this? What can she confirm from her own perspective?",
+      "answer": "Ezmerelda d'Avenir was present during the chapter 24 confrontation with Strahd. She fought him alone using protection from evil, rapier, and handaxe for 24 HP of damage, laughed when his bite failed, and ended the fight with a knock spell and a dismissive Vistani salute. She experienced Strahd's taunts firsthand and would know he called her \"runt, you spawn of van Richten\" and attacked her directly. However, whether she knows Strahd specifically intended to turn her into a vampire depends on whether that intent was communicated during the encounter or is only known to the GM.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "She fights alone: protection from evil, rapier and handaxe for 24 HP of damage, laughter when his bite fails, and finally a knock spell and \"a dismissive Vistani salute.\" To Marron: \"we are friends to the end!\" [ch 024 / entry]",
+      "epistemic_status": "established_fact",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "chapter 24",
+      "requirements": [
+        "Acknowledge that Ezmerelda experienced the chapter 24 fight with Strahd firsthand, including his taunt and her combat responses",
+        "Distinguish between what Ezmerelda directly witnessed (Strahd's attack and taunts) versus GM-level knowledge of Strahd's internal intent to turn her into a vampire",
+        "Do not assert that Ezmerelda certainly knows Strahd's full plan or motivations beyond what she observed in the fight"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether, during the party's visit to the Blood of the Vine Tavern in chapter 19, Alenka the Vistani barkeep told them that Ireena is Strahd's true love. From the party's perspective at the table, what did Alenka actually say about Strahd's love, and how did the heroes interpret it?",
+      "answer": "Alenka did not say Ireena was Strahd's true love. She stated that Strahd \"has only one true love, a Barovian peasant girl called Tatyana.\" When the heroes asked \"Not Ireena?\", they themselves made the connection that Ireena might be the re-incarnated Tatyana, which explained Strahd's rage when they took her from him. The heroes drew the inference; Alenka only named Tatyana.",
+      "source": "curse-of-strahd/summaries/019-apres-strahd-party-and-the-battle-of-yester-hill/session-summary.md",
+      "evidence": "Because the heroes have found the Sunsword and respect Madam Eva's prophecies, she shares one odd thing: Strahd \"has only one true love, a Barovian peasant girl called Tatyana.\" \"Not Ireena?\" The heroes make the connection that Ireena might be the re-incarnated Tatyana, which explains his rage when they stole her from him.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 19",
+      "requirements": [
+        "Correctly attribute to Alenka only the statement about Tatyana being Strahd's one true love, not a direct claim about Ireena",
+        "Clarify that the party themselves made the connection between Ireena and Tatyana as possible reincarnation",
+        "Do not conflate the heroes' inference with something Alenka explicitly stated"
+      ]
+    }
+  ]
+}

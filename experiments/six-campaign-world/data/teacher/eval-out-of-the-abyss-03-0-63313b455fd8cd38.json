@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Out of the Abyss campaign, what is Vizeran DeVir's stated motivation for wanting to destroy Menzoberranzan? Is it vengeance against House Baenre or something else?",
+      "answer": "Vizeran DeVir's motivation is not vengeance but nihilistic architectural certainty. He believes both demonic contagion and clerical-political tyranny in Menzoberranzan are coupled systems, and suppressing either alone lets the cycle return. His plan is a coordinated collapse that breaks both at once\u2014aiming demons at the city, welding it shut with his own life, and letting Abyss's lords and Lolth's houses destroy each other until nothing remains to rule.",
+      "source": "out-of-the-abyss/voice/vizeran_voice.md",
+      "evidence": "Vizeran is not a sadist.\n- Vizeran is a nihilistic architect: he believes the current system is irredeemable and must be ended at the structural level.\n- Demonic madness does not invent his worldview; it radicalizes his certainty and shrinks his tolerance for alternatives.\n- He frames atrocity as necessity, and necessity as mathematics.\n- He does not seek random chaos; he seeks synchronized systemic collapse.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "character_guidance (canonical motivation doctrine)",
+      "requirements": [
+        "Answer must identify Vizeran's motivation as nihilistic/systemic rather than vengeance or chaos for its own sake.",
+        "Answer must reference the coupling of demonic contagion and clerical-political tyranny as his reasoning.",
+        "Answer must not attribute his plan to simple revenge against a specific house."
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Out of the Abyss, what was Vizeran DeVir's only direct operation touching Daz so far as of Chapter 79, and what happened to it?",
+      "answer": "Vizeran DeVir's only operation touching Daz was a Duskryn shadow-protection contract placed blind through cutouts. It expired when Nym and Kaelira escorted Daz to the exit in Chapter 73 (offstage). Vizeran ended it on purpose, before two mercs on one nobody became a beacon that could reveal his involvement.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "His only operation touching Daz so far: the Duskryn shadow-protection contract, placed blind through cutouts; it **expired** when Nym and Kaelira escorted Daz to the exit (Ch. 73, offstage). He ended it on purpose, before two mercs on one nobody became a beacon.",
+      "epistemic_status": "established_fact",
+      "actor": "Vizeran DeVir",
+      "timeline": "Chapter 79 status as documented in GM strategy notes",
+      "requirements": [
+        "Answer must identify the operation as a Duskryn shadow-protection contract placed through cutouts.",
+        "Answer must state that it expired when Nym and Kaelira escorted Daz to the exit (Chapter 73).",
+        "Answer must note Vizeran ended it deliberately to avoid becoming a beacon."
+      ]
+    }
+  ]
+}

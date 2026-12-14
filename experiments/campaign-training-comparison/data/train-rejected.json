@@ -1,0 +1,41 @@
+[
+  {
+    "row": {
+      "id": "train-fact-002",
+      "kind": "fact",
+      "prompt": "How is Aletra Sotorra physically described in terms of appearance and scent?",
+      "answer": "She has sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs.",
+      "source": "Phandalin/npcs/aletra-sotorra.md",
+      "evidence": "She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family's poison labs",
+      "synthetic": true,
+      "campaign": "Phandalin"
+    },
+    "error": "Evidence is absent from immutable source"
+  },
+  {
+    "row": {
+      "id": "train-fact-006",
+      "kind": "fact",
+      "prompt": "What was found in Aletra's quarters at Axeholm regarding ledger tampering?",
+      "answer": "She was caught forging ledger entries by replacing \"iron for 500 pounds\" with \"Midnight Tears Crate 4, do not drop\" in Undercommon, disguising illicit poison shipments as ordinary material purchases.",
+      "source": "Phandalin/npcs/aletra-sotorra.md",
+      "evidence": "She was caught forging ledger entries by replacing \"iron for 500 pounds\" with \"Midnight Tears Crate 4, do not drop\" in Undercommon, disguising illicit poison shipments as ordinary material purchases",
+      "synthetic": true,
+      "campaign": "Phandalin"
+    },
+    "error": "Evidence is absent from immutable source"
+  },
+  {
+    "row": {
+      "id": "train-fact-044",
+      "kind": "fact",
+      "prompt": "What happened after Falcon the Hunter accepted honorary membership in the orc tribe?",
+      "answer": "He immediately shifted to a demanding employer demeanor, instructing his three new orcish stewards that the first order of business was learning to dress properly.",
+      "source": "Phandalin/npcs/falcon-the-hunter.md",
+      "evidence": "Following the battle, Falcon accepted honorary membership in the orc tribe and immediately asserted authority over his new orcish employees, focusing on their attire and discipline [ch 046 / 046.06].",
+      "synthetic": true,
+      "campaign": "Phandalin"
+    },
+    "error": "Evidence is absent from immutable source"
+  }
+]

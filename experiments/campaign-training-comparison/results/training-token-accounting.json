@@ -1,0 +1,1249 @@
+{
+  "cpt": {
+    "tokens": 4319591,
+    "used_tokens": 4319232,
+    "discarded_tail": 359,
+    "blocks": 8436,
+    "supervised_next_tokens": 4310796
+  },
+  "sft_per_epoch": {
+    "examples": 176,
+    "input_tokens": 36784,
+    "supervised_tokens": 5080
+  },
+  "sft_epochs": 3,
+  "items": [
+    {
+      "id": "train-fact-001",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 92,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-001",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 118,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-003",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 119,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-003",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 150,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-004",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 111,
+      "supervised_tokens": 37
+    },
+    {
+      "id": "train-fact-004",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 151,
+      "supervised_tokens": 37
+    },
+    {
+      "id": "train-fact-005",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 119,
+      "supervised_tokens": 43
+    },
+    {
+      "id": "train-fact-005",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 164,
+      "supervised_tokens": 43
+    },
+    {
+      "id": "train-fact-007",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 107,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-007",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 158,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-008",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 95,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-fact-008",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 127,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-fact-009",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 118,
+      "supervised_tokens": 36
+    },
+    {
+      "id": "train-fact-009",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 158,
+      "supervised_tokens": 36
+    },
+    {
+      "id": "train-fact-010",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 102,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-010",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 131,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-011",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 128,
+      "supervised_tokens": 47
+    },
+    {
+      "id": "train-fact-011",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 179,
+      "supervised_tokens": 47
+    },
+    {
+      "id": "train-fact-012",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 107,
+      "supervised_tokens": 36
+    },
+    {
+      "id": "train-fact-012",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 154,
+      "supervised_tokens": 36
+    },
+    {
+      "id": "train-fact-013",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 126,
+      "supervised_tokens": 50
+    },
+    {
+      "id": "train-fact-013",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 174,
+      "supervised_tokens": 50
+    },
+    {
+      "id": "train-fact-014",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 112,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-014",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 138,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-015",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 117,
+      "supervised_tokens": 44
+    },
+    {
+      "id": "train-fact-015",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 164,
+      "supervised_tokens": 44
+    },
+    {
+      "id": "train-fact-016",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 121,
+      "supervised_tokens": 46
+    },
+    {
+      "id": "train-fact-016",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 175,
+      "supervised_tokens": 46
+    },
+    {
+      "id": "train-fact-017",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 125,
+      "supervised_tokens": 52
+    },
+    {
+      "id": "train-fact-017",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 179,
+      "supervised_tokens": 52
+    },
+    {
+      "id": "train-fact-018",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 101,
+      "supervised_tokens": 25
+    },
+    {
+      "id": "train-fact-018",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 129,
+      "supervised_tokens": 25
+    },
+    {
+      "id": "train-fact-019",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 87,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-019",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 135,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-020",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 98,
+      "supervised_tokens": 22
+    },
+    {
+      "id": "train-fact-020",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 150,
+      "supervised_tokens": 22
+    },
+    {
+      "id": "train-fact-021",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 100,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-fact-021",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 169,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-fact-022",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 99,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-022",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 147,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-023",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-fact-023",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 160,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-fact-024",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 106,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-024",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 188,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-025",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-025",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 159,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-026",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 119,
+      "supervised_tokens": 40
+    },
+    {
+      "id": "train-fact-026",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 176,
+      "supervised_tokens": 40
+    },
+    {
+      "id": "train-fact-027",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-fact-027",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 162,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-fact-028",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 107,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-028",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 149,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-029",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 99,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-029",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 186,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-030",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 91,
+      "supervised_tokens": 17
+    },
+    {
+      "id": "train-fact-030",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 133,
+      "supervised_tokens": 17
+    },
+    {
+      "id": "train-fact-031",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 111,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-031",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 175,
+      "supervised_tokens": 35
+    },
+    {
+      "id": "train-fact-032",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 77,
+      "supervised_tokens": 7
+    },
+    {
+      "id": "train-fact-032",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 87,
+      "supervised_tokens": 7
+    },
+    {
+      "id": "train-fact-033",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 79,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-033",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 110,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-034",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 87,
+      "supervised_tokens": 16
+    },
+    {
+      "id": "train-fact-034",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 100,
+      "supervised_tokens": 16
+    },
+    {
+      "id": "train-fact-036",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 103,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-fact-036",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 185,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-fact-037",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 98,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-037",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 140,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-038",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 122,
+      "supervised_tokens": 49
+    },
+    {
+      "id": "train-fact-038",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 199,
+      "supervised_tokens": 49
+    },
+    {
+      "id": "train-fact-039",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 93,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-039",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 129,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-040",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 101,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-040",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 150,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-041",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 109,
+      "supervised_tokens": 40
+    },
+    {
+      "id": "train-fact-041",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 186,
+      "supervised_tokens": 40
+    },
+    {
+      "id": "train-fact-042",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 114,
+      "supervised_tokens": 47
+    },
+    {
+      "id": "train-fact-042",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 161,
+      "supervised_tokens": 47
+    },
+    {
+      "id": "train-fact-043",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 93,
+      "supervised_tokens": 24
+    },
+    {
+      "id": "train-fact-043",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 143,
+      "supervised_tokens": 24
+    },
+    {
+      "id": "train-fact-045",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 38
+    },
+    {
+      "id": "train-fact-045",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 159,
+      "supervised_tokens": 38
+    },
+    {
+      "id": "train-fact-046",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-fact-046",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 162,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-fact-047",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 98,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-047",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 154,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-048",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 114,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-048",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 171,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-049",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 93,
+      "supervised_tokens": 18
+    },
+    {
+      "id": "train-fact-049",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 156,
+      "supervised_tokens": 18
+    },
+    {
+      "id": "train-fact-050",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 97,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-050",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 153,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-051",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 98,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-051",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 162,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-052",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 93,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-052",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 163,
+      "supervised_tokens": 20
+    },
+    {
+      "id": "train-fact-053",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 95,
+      "supervised_tokens": 24
+    },
+    {
+      "id": "train-fact-053",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 134,
+      "supervised_tokens": 24
+    },
+    {
+      "id": "train-fact-054",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 110,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-054",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 170,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-fact-055",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 79,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-055",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 117,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-056",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 101,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-056",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 132,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-fact-057",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 84,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-057",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 122,
+      "supervised_tokens": 13
+    },
+    {
+      "id": "train-fact-058",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 95,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-058",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 140,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-059",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 91,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-059",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 113,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-060",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 104,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-060",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 130,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-fact-061",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 100,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-061",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 125,
+      "supervised_tokens": 26
+    },
+    {
+      "id": "train-fact-062",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 89,
+      "supervised_tokens": 21
+    },
+    {
+      "id": "train-fact-062",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 113,
+      "supervised_tokens": 21
+    },
+    {
+      "id": "train-fact-063",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 84,
+      "supervised_tokens": 12
+    },
+    {
+      "id": "train-fact-063",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 106,
+      "supervised_tokens": 12
+    },
+    {
+      "id": "train-fact-064",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 79,
+      "supervised_tokens": 10
+    },
+    {
+      "id": "train-fact-064",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 102,
+      "supervised_tokens": 10
+    },
+    {
+      "id": "train-fact-065",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 82,
+      "supervised_tokens": 14
+    },
+    {
+      "id": "train-fact-065",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 97,
+      "supervised_tokens": 14
+    },
+    {
+      "id": "train-fact-066",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 90,
+      "supervised_tokens": 18
+    },
+    {
+      "id": "train-fact-066",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 104,
+      "supervised_tokens": 18
+    },
+    {
+      "id": "train-fact-067",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 106,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-067",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 143,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-fact-068",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 88,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-068",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 113,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-069",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 81,
+      "supervised_tokens": 9
+    },
+    {
+      "id": "train-fact-069",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 93,
+      "supervised_tokens": 9
+    },
+    {
+      "id": "train-fact-070",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 96,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-070",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 118,
+      "supervised_tokens": 19
+    },
+    {
+      "id": "train-fact-071",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 75,
+      "supervised_tokens": 10
+    },
+    {
+      "id": "train-fact-071",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 88,
+      "supervised_tokens": 10
+    },
+    {
+      "id": "train-fact-072",
+      "kind": "fact",
+      "context": false,
+      "input_tokens": 97,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-fact-072",
+      "kind": "fact",
+      "context": true,
+      "input_tokens": 120,
+      "supervised_tokens": 23
+    },
+    {
+      "id": "train-role-075",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 139,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-075",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 875,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-076",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 137,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-076",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 873,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-077",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 137,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-role-077",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 873,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-role-078",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 150,
+      "supervised_tokens": 41
+    },
+    {
+      "id": "train-role-078",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 886,
+      "supervised_tokens": 41
+    },
+    {
+      "id": "train-role-079",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 135,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-role-079",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 871,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-role-080",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 136,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-080",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 872,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-082",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 131,
+      "supervised_tokens": 27
+    },
+    {
+      "id": "train-role-082",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 867,
+      "supervised_tokens": 27
+    },
+    {
+      "id": "train-role-083",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 130,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-083",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 866,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-084",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 146,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-role-084",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 882,
+      "supervised_tokens": 39
+    },
+    {
+      "id": "train-role-085",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 134,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-085",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 870,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-086",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 130,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-role-086",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 866,
+      "supervised_tokens": 28
+    },
+    {
+      "id": "train-role-087",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 136,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-role-087",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 872,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-role-088",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 130,
+      "supervised_tokens": 25
+    },
+    {
+      "id": "train-role-088",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 866,
+      "supervised_tokens": 25
+    },
+    {
+      "id": "train-role-089",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 134,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-089",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 870,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-090",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 134,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-090",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 870,
+      "supervised_tokens": 30
+    },
+    {
+      "id": "train-role-091",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 140,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-role-091",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 876,
+      "supervised_tokens": 31
+    },
+    {
+      "id": "train-role-093",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 139,
+      "supervised_tokens": 34
+    },
+    {
+      "id": "train-role-093",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 875,
+      "supervised_tokens": 34
+    },
+    {
+      "id": "train-role-094",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 134,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-094",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 870,
+      "supervised_tokens": 32
+    },
+    {
+      "id": "train-role-095",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 137,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-095",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 873,
+      "supervised_tokens": 33
+    },
+    {
+      "id": "train-role-096",
+      "kind": "roleplay",
+      "context": false,
+      "input_tokens": 133,
+      "supervised_tokens": 29
+    },
+    {
+      "id": "train-role-096",
+      "kind": "roleplay",
+      "context": true,
+      "input_tokens": 869,
+      "supervised_tokens": 29
+    }
+  ]
+}

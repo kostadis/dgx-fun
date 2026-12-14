@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-curse-of-strahd-09-00",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical, correctly references Strahd's established manipulation tactics (invitations, threats, proxies, selective promises) directly from the evidence, and proposes a plausible new consequence (sending Rahadin, escalating taunts) without asserting it as canon. The mention of Rahadin is reasonable in-scene invention for a GM-planned consequence. All requirements are met."
+    },
+    {
+      "id": "eval-curse-of-strahd-09-01",
+      "accept": true,
+      "reason": "The answer is properly framed as hypothetical, correctly connects to the established scrying-through-dining mechanism from the evidence (Strahd can scry anyone who eats at his table), and proposes plausible consequences (exploiting compromised agents, turning the feast into misdirection). The reference to 'leaving notes and having the party followed' is a minor extrapolation beyond the exact evidence excerpt but is consistent with the broader campaign context of Strahd's surveillance and is framed as a plausible scenario rather than a specific historical claim. All requirements are met."
+    }
+  ]
+}

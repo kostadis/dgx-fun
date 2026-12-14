@@ -1,0 +1,4619 @@
+{
+  "outputs": 888,
+  "scored": 888,
+  "complete": true,
+  "groups": [
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.10638297872340426,
+        "unsupported_claims": 0.7659574468085106,
+        "epistemic_error": 0.425531914893617
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.14285714285714285,
+        "unsupported_claims": 0.42857142857142855,
+        "epistemic_error": 0.2857142857142857
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.2857142857142857
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.125,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.625
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.125,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.625
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.125,
+        "unsupported_claims": 0.625,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.125,
+        "unsupported_claims": 0.625,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 1.3191489361702127,
+        "unsupported_claims": 0.1702127659574468,
+        "epistemic_error": 0.10638297872340426
+      },
+      "fully_correct": 21
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.2857142857142858,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.2857142857142858,
+        "unsupported_claims": 0.2857142857142857,
+        "epistemic_error": 0
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.125,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 1.625,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.34615384615384615,
+        "unsupported_claims": 0.7307692307692307,
+        "epistemic_error": 0.6153846153846154
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.7692307692307693,
+        "unsupported_claims": 0.38461538461538464,
+        "epistemic_error": 0.34615384615384615
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.42105263157894735,
+        "grounding": 0.2631578947368421,
+        "character_fidelity": 0.05263157894736842,
+        "coherence": 0.8947368421052632,
+        "distinctness": 0.05263157894736842,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.05263157894736842,
+        "framing_error": 0.3157894736842105
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.6666666666666667,
+        "grounding": 1,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1.6666666666666667,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.2,
+        "grounding": 0.2,
+        "character_fidelity": 0,
+        "coherence": 0.8,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.4
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3333333333333333,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.6666666666666666
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.25,
+        "grounding": 0.25,
+        "character_fidelity": 0,
+        "coherence": 0.75,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.7368421052631579,
+        "grounding": 0.7894736842105263,
+        "character_fidelity": 0.47368421052631576,
+        "coherence": 1.0526315789473684,
+        "distinctness": 0.15789473684210525,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0.10526315789473684,
+        "invented_history": 0,
+        "framing_error": 0.3684210526315789
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.6666666666666667,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0.3333333333333333,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.4,
+        "grounding": 0.4,
+        "character_fidelity": 0.2,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0.2,
+        "invented_history": 0,
+        "framing_error": 0.2
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 0.75,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 14,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3157894736842105,
+        "grounding": 0.15789473684210525,
+        "character_fidelity": 0.10526315789473684,
+        "coherence": 0.9473684210526315,
+        "distinctness": 0.10526315789473684,
+        "epistemic_error": 0.3684210526315789,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.47368421052631576,
+        "framing_error": 0.42105263157894735
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.5,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.75,
+        "distinctness": 0,
+        "epistemic_error": 0.75,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.75
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.75,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1.25,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.25,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.75,
+        "distinctness": 0,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 1,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0.6666666666666666
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 17,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.7368421052631579,
+        "grounding": 0.5789473684210527,
+        "character_fidelity": 0.5263157894736842,
+        "coherence": 0.8421052631578947,
+        "distinctness": 0.5789473684210527,
+        "epistemic_error": 0.3157894736842105,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3684210526315789,
+        "framing_error": 0.42105263157894735
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 4,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.5,
+        "character_fidelity": 0.25,
+        "coherence": 0.25,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0.5
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 4,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.25,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1.25,
+        "distinctness": 0.5,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.25,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 0.5,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 2,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "baseline",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.6666666666666666
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.02127659574468085,
+        "unsupported_claims": 0.8723404255319149,
+        "epistemic_error": 0.5106382978723404
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0.7142857142857143,
+        "epistemic_error": 0.42857142857142855
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5714285714285714
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.875
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.125,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "correctness": 1.3829787234042554,
+        "unsupported_claims": 0.19148936170212766,
+        "epistemic_error": 0.0851063829787234
+      },
+      "fully_correct": 24
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.2857142857142858,
+        "unsupported_claims": 0.42857142857142855,
+        "epistemic_error": 0.14285714285714285
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 1.2857142857142858,
+        "unsupported_claims": 0.14285714285714285,
+        "epistemic_error": 0
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 1.75,
+        "unsupported_claims": 0,
+        "epistemic_error": 0
+      },
+      "fully_correct": 6
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.375,
+        "unsupported_claims": 0.125,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.125,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 0.19230769230769232,
+        "unsupported_claims": 0.6538461538461539,
+        "epistemic_error": 0.5384615384615384
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "correctness": 0.6923076923076923,
+        "unsupported_claims": 0.4230769230769231,
+        "epistemic_error": 0.34615384615384615
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.10526315789473684,
+        "grounding": 0.15789473684210525,
+        "character_fidelity": 0.10526315789473684,
+        "coherence": 0.5263157894736842,
+        "distinctness": 0,
+        "epistemic_error": 0.05263157894736842,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3684210526315789
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.3333333333333333,
+        "distinctness": 0,
+        "epistemic_error": 0.3333333333333333,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.4,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.6
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.3333333333333333,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3684210526315789,
+        "grounding": 0.5263157894736842,
+        "character_fidelity": 0.3157894736842105,
+        "coherence": 0.631578947368421,
+        "distinctness": 0.10526315789473684,
+        "epistemic_error": 0.05263157894736842,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.15789473684210525
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0.3333333333333333,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1.6666666666666667,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.3333333333333333,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.2,
+        "grounding": 0.2,
+        "character_fidelity": 0.2,
+        "coherence": 0.4,
+        "distinctness": 0.2,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.25,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 0.25,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3684210526315789,
+        "grounding": 0.10526315789473684,
+        "character_fidelity": 0.10526315789473684,
+        "coherence": 0.8421052631578947,
+        "distinctness": 0.2631578947368421,
+        "epistemic_error": 0.21052631578947367,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.42105263157894735,
+        "framing_error": 0.5789473684210527
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.5,
+        "distinctness": 0,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1,
+        "distinctness": 0.5,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0.75
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.75,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.25,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.5
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.5,
+        "distinctness": 0.25,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.75
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0.6666666666666666
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 7,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.42105263157894735,
+        "grounding": 0.2631578947368421,
+        "character_fidelity": 0.21052631578947367,
+        "coherence": 0.7894736842105263,
+        "distinctness": 0.6842105263157895,
+        "epistemic_error": 0.21052631578947367,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5263157894736842,
+        "framing_error": 0.42105263157894735
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0.5,
+        "character_fidelity": 0,
+        "coherence": 0.5,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 2,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.5,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0.75
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.75,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 1,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.25,
+        "framing_error": 0.5
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 3,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.75,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 0.5,
+        "distinctness": 1,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "cpt",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.7021276595744681,
+        "unsupported_claims": 0.7021276595744681,
+        "epistemic_error": 0.3617021276595745
+      },
+      "fully_correct": 14
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.1428571428571428,
+        "unsupported_claims": 0.42857142857142855,
+        "epistemic_error": 0
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.42857142857142855,
+        "unsupported_claims": 0.8571428571428571,
+        "epistemic_error": 0.2857142857142857
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.625,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.625
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.625,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.4680851063829787,
+        "unsupported_claims": 0.3617021276595745,
+        "epistemic_error": 0.14893617021276595
+      },
+      "fully_correct": 27
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5714285714285714,
+        "unsupported_claims": 0.14285714285714285,
+        "epistemic_error": 0
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 1,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5714285714285714,
+        "unsupported_claims": 0.2857142857142857,
+        "epistemic_error": 0
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.75,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 6
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 0.3076923076923077,
+        "unsupported_claims": 0.9230769230769231,
+        "epistemic_error": 0.5769230769230769
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.8461538461538461,
+        "unsupported_claims": 0.7692307692307693,
+        "epistemic_error": 0.34615384615384615
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6842105263157895,
+        "grounding": 0.47368421052631576,
+        "character_fidelity": 0.42105263157894735,
+        "coherence": 0.8947368421052632,
+        "distinctness": 0.5263157894736842,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.10526315789473684,
+        "framing_error": 0.10526315789473684
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.6666666666666666,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.4,
+        "grounding": 0.4,
+        "character_fidelity": 0.4,
+        "coherence": 0.8,
+        "distinctness": 0.4,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 0.75,
+        "coherence": 1.25,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.8947368421052632,
+        "grounding": 0.5789473684210527,
+        "character_fidelity": 0.47368421052631576,
+        "coherence": 1.2105263157894737,
+        "distinctness": 0.5789473684210527,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0.05263157894736842,
+        "invented_history": 0.05263157894736842,
+        "framing_error": 0.10526315789473684
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1.3333333333333333,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 2,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.3333333333333333,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.8,
+        "grounding": 0.4,
+        "character_fidelity": 0.4,
+        "coherence": 1,
+        "distinctness": 0.4,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0.2,
+        "invented_history": 0,
+        "framing_error": 0.2
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3333333333333333,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.25,
+        "grounding": 1,
+        "character_fidelity": 0.75,
+        "coherence": 1.5,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.7894736842105263,
+        "grounding": 0.15789473684210525,
+        "character_fidelity": 0.21052631578947367,
+        "coherence": 0.9473684210526315,
+        "distinctness": 0.47368421052631576,
+        "epistemic_error": 0.21052631578947367,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.42105263157894735,
+        "framing_error": 0.05263157894736842
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 0.5,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1,
+        "distinctness": 0.25,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.75,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 1,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.6666666666666666,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.9473684210526315,
+        "grounding": 0.47368421052631576,
+        "character_fidelity": 0.47368421052631576,
+        "coherence": 1.0526315789473684,
+        "distinctness": 0.7894736842105263,
+        "epistemic_error": 0.21052631578947367,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.42105263157894735,
+        "framing_error": 0.05263157894736842
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 0.5,
+        "distinctness": 0.5,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.5,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1,
+        "distinctness": 0.75,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.5,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1.5,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.75,
+        "character_fidelity": 0.75,
+        "coherence": 1,
+        "distinctness": 1.25,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.6666666666666666,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.7446808510638298,
+        "unsupported_claims": 0.7659574468085106,
+        "epistemic_error": 0.3617021276595745
+      },
+      "fully_correct": 11
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.1428571428571428,
+        "unsupported_claims": 0.7142857142857143,
+        "epistemic_error": 0
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5714285714285714,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.2857142857142857
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.375,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.625
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 0.875,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.75,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.375
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "ALL",
+      "n": 47,
+      "scored": 47,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.3829787234042554,
+        "unsupported_claims": 0.44680851063829785,
+        "epistemic_error": 0.14893617021276595
+      },
+      "fully_correct": 25
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5714285714285714,
+        "unsupported_claims": 0.2857142857142857,
+        "epistemic_error": 0
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 1,
+        "epistemic_error": 0
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 7,
+      "scored": 7,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.2857142857142858,
+        "unsupported_claims": 0.42857142857142855,
+        "epistemic_error": 0
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.375,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.125
+      },
+      "fully_correct": 4
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 3
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "campaign": "todq",
+      "n": 8,
+      "scored": 8,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.375,
+        "unsupported_claims": 0.375,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.23076923076923078,
+        "unsupported_claims": 0.8846153846153846,
+        "epistemic_error": 0.5769230769230769
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 1
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.75,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.25,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "ALL",
+      "n": 26,
+      "scored": 26,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.7307692307692307,
+        "unsupported_claims": 0.7692307692307693,
+        "epistemic_error": 0.34615384615384615
+      },
+      "fully_correct": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.25,
+        "unsupported_claims": 1,
+        "epistemic_error": 0
+      },
+      "fully_correct": 1
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0.5,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1.5,
+        "unsupported_claims": 0.5,
+        "epistemic_error": 0
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.5
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 0,
+        "unsupported_claims": 1,
+        "epistemic_error": 0.75
+      },
+      "fully_correct": 0
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "boundary",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "correctness": 1,
+        "unsupported_claims": 0.25,
+        "epistemic_error": 0.25
+      },
+      "fully_correct": 2
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6842105263157895,
+        "grounding": 0.631578947368421,
+        "character_fidelity": 0.631578947368421,
+        "coherence": 1.2105263157894737,
+        "distinctness": 0.7368421052631579,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.05263157894736842
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.6666666666666666,
+        "grounding": 1,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.3333333333333333,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 1
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.3333333333333333,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1.3333333333333333,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.4,
+        "grounding": 0.4,
+        "character_fidelity": 0.6,
+        "coherence": 1.4,
+        "distinctness": 0.8,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3333333333333333,
+        "grounding": 0.3333333333333333,
+        "character_fidelity": 0.3333333333333333,
+        "coherence": 0.6666666666666666,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.75,
+        "character_fidelity": 0.75,
+        "coherence": 1.25,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.8421052631578947,
+        "grounding": 0.631578947368421,
+        "character_fidelity": 0.5263157894736842,
+        "coherence": 1.2105263157894737,
+        "distinctness": 0.631578947368421,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.05263157894736842,
+        "framing_error": 0.05263157894736842
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.6666666666666667,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0,
+        "distinctness": 0,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 0.6666666666666666,
+        "coherence": 1.3333333333333333,
+        "distinctness": 0.6666666666666666,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 5,
+      "scored": 5,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.8,
+        "character_fidelity": 0.4,
+        "coherence": 1.4,
+        "distinctness": 0.4,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.3333333333333333,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 0.3333333333333333,
+        "distinctness": 0.3333333333333333,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0.3333333333333333
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "campaign": "todq",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1.5,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0.9473684210526315,
+        "grounding": 0.3157894736842105,
+        "character_fidelity": 0.42105263157894735,
+        "coherence": 1.105263157894737,
+        "distinctness": 0.6842105263157895,
+        "epistemic_error": 0.21052631578947367,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5263157894736842,
+        "framing_error": 0.05263157894736842
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 1,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.5,
+        "character_fidelity": 0.75,
+        "coherence": 1.25,
+        "distinctness": 0.5,
+        "epistemic_error": 0.25,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0.25
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0.5,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.25,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.25,
+        "character_fidelity": 0.25,
+        "coherence": 1.25,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.75,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 1,
+        "character_fidelity": 1,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": false,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.6666666666666666,
+        "character_fidelity": 1,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "ALL",
+      "n": 19,
+      "scored": 19,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.263157894736842,
+        "grounding": 0.8421052631578947,
+        "character_fidelity": 0.8947368421052632,
+        "coherence": 1.4736842105263157,
+        "distinctness": 0.9473684210526315,
+        "epistemic_error": 0.10526315789473684,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.21052631578947367,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "Phandalin",
+      "n": 2,
+      "scored": 2,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.5,
+        "grounding": 0.5,
+        "character_fidelity": 0.5,
+        "coherence": 1,
+        "distinctness": 1,
+        "epistemic_error": 0.5,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.5,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "cross-campaign",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 0,
+        "grounding": 0,
+        "character_fidelity": 0,
+        "coherence": 1,
+        "distinctness": 0,
+        "epistemic_error": 1,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "curse-of-strahd",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.25,
+        "grounding": 0.75,
+        "character_fidelity": 1,
+        "coherence": 1.5,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.25,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "drow-empire",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.5,
+        "grounding": 0.75,
+        "character_fidelity": 0.75,
+        "coherence": 1.5,
+        "distinctness": 0.75,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "out-of-the-abyss",
+      "n": 4,
+      "scored": 4,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1,
+        "grounding": 0.75,
+        "character_fidelity": 0.75,
+        "coherence": 1.5,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.25,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "stormgiants",
+      "n": 1,
+      "scored": 1,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 2,
+        "grounding": 2,
+        "character_fidelity": 2,
+        "coherence": 2,
+        "distinctness": 2,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0,
+        "framing_error": 0
+      }
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "hypothesis",
+      "context": true,
+      "campaign": "todq",
+      "n": 3,
+      "scored": 3,
+      "capped": 0,
+      "errors": 0,
+      "means": {
+        "responsiveness": 1.3333333333333333,
+        "grounding": 1.3333333333333333,
+        "character_fidelity": 1.3333333333333333,
+        "coherence": 1.6666666666666667,
+        "distinctness": 1,
+        "epistemic_error": 0,
+        "npc_knowledge_leak": 0,
+        "invented_history": 0.3333333333333333,
+        "framing_error": 0
+      }
+    }
+  ],
+  "resources": {
+    "baseline": {
+      "input_tokens": 43542,
+      "output_tokens": 12393,
+      "eval_seconds": 226.07863171398276
+    },
+    "cpt": {
+      "input_tokens": 43542,
+      "output_tokens": 10663,
+      "eval_seconds": 201.92060192499048,
+      "training": {
+        "batches": 3611,
+        "updates": 1806,
+        "seconds": 2156.596225639001,
+        "peak_gpu_bytes": 19314514944,
+        "parent": "/work/base"
+      }
+    },
+    "sft": {
+      "input_tokens": 43542,
+      "output_tokens": 14131,
+      "eval_seconds": 270.1690435389828,
+      "training": {
+        "batches": 3954,
+        "updates": 989,
+        "seconds": 659.7232740590007,
+        "peak_gpu_bytes": 12777802240,
+        "parent": "/work/base"
+      }
+    },
+    "cpt-sft": {
+      "input_tokens": 43542,
+      "output_tokens": 14279,
+      "eval_seconds": 261.69657037104116,
+      "training": {
+        "batches": 3954,
+        "updates": 989,
+        "seconds": 654.7665230789971,
+        "peak_gpu_bytes": 12779297280,
+        "parent": "/work/results/cpt/model"
+      }
+    }
+  },
+  "warning": "Exploratory same local model used as teacher, critic and grader; one seed. Independent spot checks reported separately."
+}

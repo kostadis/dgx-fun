@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/embeddings/ollama.py", line 7, in <module>
+    from ollama import Client
+ModuleNotFoundError: No module named 'ollama'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kostadis/src/dgx-fun/experiments/kp-claude-mem0/run.py", line 13, in <module>
+    m=Memory.from_config(config)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/memory/main.py", line 737, in from_config
+    return cls(config)
+           ^^^^^^^^^^^
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/memory/main.py", line 491, in __init__
+    self.embedding_model = EmbedderFactory.create(
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/utils/factory.py", line 173, in create
+    embedder_instance = load_class(class_type)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/utils/factory.py", line 31, in load_class
+    module = importlib.import_module(module_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kostadis/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/tmp/kp-claude-mem0-venv/lib/python3.12/site-packages/mem0/embeddings/ollama.py", line 9, in <module>
+    raise ImportError("The 'ollama' library is required. Please install it using 'pip install ollama'.")
+ImportError: The 'ollama' library is required. Please install it using 'pip install ollama'.

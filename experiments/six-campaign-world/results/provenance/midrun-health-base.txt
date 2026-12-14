@@ -1,0 +1,2 @@
+f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b  /home/kostadis/campaign-training-comparison-v1/base/model.safetensors
+{"ready":true,"loaded":["clef","clef-card-tuned"]}

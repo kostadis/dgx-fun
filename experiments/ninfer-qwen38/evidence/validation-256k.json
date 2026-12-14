@@ -1,0 +1,781 @@
+{
+  "started": 1796199201.8285549,
+  "checks": [
+    {
+      "name": "json_schema",
+      "seconds": 0.4067097366787493,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "  {\"answer\": 323}",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "constraint": {
+          "branch": "content",
+          "cache": "hit",
+          "complete": true,
+          "mask_positions": 11,
+          "mask_upload_bytes": 682264,
+          "terminated": true,
+          "timings_seconds": {
+            "mask": 0.000125647,
+            "matcher": 2.9695999999999995e-05,
+            "prepare": 5.6384e-05
+          }
+        },
+        "created": 1796199201,
+        "id": "chatcmpl-ab66238ed5d047fe",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 15,
+          "draft_n_accepted": 5,
+          "predicted_ms": 314.459683,
+          "predicted_n": 11,
+          "predicted_per_second": 31.800579026850958,
+          "predicted_per_token_ms": 31.445968299999997,
+          "prompt_ms": 88.42913700000001,
+          "prompt_n": 25,
+          "prompt_per_second": 282.7122467564056,
+          "prompt_per_token_ms": 3.5371654800000005
+        },
+        "usage": {
+          "completion_tokens": 11,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 36
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "tool_call",
+      "seconds": 0.6887906021438539,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "tool_calls",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": null,
+              "refusal": null,
+              "role": "assistant",
+              "tool_calls": [
+                {
+                  "function": {
+                    "arguments": "{\"city\":\"Paris\"}",
+                    "name": "lookup_temperature"
+                  },
+                  "id": "call_48df4092b6e0ac28",
+                  "type": "function"
+                }
+              ]
+            }
+          }
+        ],
+        "constraint": {
+          "branch": "tools",
+          "cache": "hit",
+          "complete": true,
+          "mask_positions": 27,
+          "mask_upload_bytes": 899348,
+          "terminated": true,
+          "timings_seconds": {
+            "mask": 0.00018198400000000002,
+            "matcher": 2.5792000000000006e-05,
+            "prepare": 2.4352e-05
+          }
+        },
+        "created": 1796199202,
+        "id": "chatcmpl-ec0939df294758c3",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 21,
+          "draft_n_accepted": 20,
+          "predicted_ms": 405.331245,
+          "predicted_n": 27,
+          "predicted_per_second": 64.14506732635427,
+          "predicted_per_token_ms": 15.58966326923077,
+          "prompt_ms": 279.53008800000003,
+          "prompt_n": 292,
+          "prompt_per_second": 1044.6102675000766,
+          "prompt_per_token_ms": 0.9572948219178083
+        },
+        "usage": {
+          "completion_tokens": 27,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 292,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 319
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "tool_result_round_trip",
+      "seconds": 0.46731604309752584,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "The current temperature in Paris is 15\u00b0C.",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "constraint": {
+          "branch": "content",
+          "cache": "hit",
+          "complete": true,
+          "mask_positions": 12,
+          "mask_upload_bytes": 403156,
+          "terminated": true,
+          "timings_seconds": {
+            "mask": 9.575999999999999e-05,
+            "matcher": 1.7504e-05,
+            "prepare": 2.2815e-05
+          }
+        },
+        "created": 1796199202,
+        "id": "chatcmpl-18a5ca08e54c9a9d",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 9,
+          "draft_n_accepted": 9,
+          "predicted_ms": 176.938561,
+          "predicted_n": 12,
+          "predicted_per_second": 62.16847213988589,
+          "predicted_per_token_ms": 16.085323727272726,
+          "prompt_ms": 287.078819,
+          "prompt_n": 347,
+          "prompt_per_second": 1208.7272798764022,
+          "prompt_per_token_ms": 0.8273164812680116
+        },
+        "usage": {
+          "completion_tokens": 12,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 347,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 359
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "thinking_enabled",
+      "seconds": 1.3296521450392902,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "**37 \u00d7 41 = 1,517**",
+              "reasoning_content": "I need to calculate 37 \u00d7 41.\n\nLet me work this out:\n37 \u00d7 41 = 37 \u00d7 40 + 37 \u00d7 1 = 1480 + 37 = 1517\n",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199203,
+        "id": "chatcmpl-ffe5ce0d4c01a086",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 63,
+          "draft_n_accepted": 54,
+          "predicted_ms": 1189.342646,
+          "predicted_n": 76,
+          "predicted_per_second": 63.06004434654738,
+          "predicted_per_token_ms": 15.857901946666667,
+          "prompt_ms": 137.370292,
+          "prompt_n": 59,
+          "prompt_per_second": 429.49606600530484,
+          "prompt_per_token_ms": 2.328310033898305
+        },
+        "usage": {
+          "completion_tokens": 76,
+          "completion_tokens_details": {
+            "reasoning_tokens": 59
+          },
+          "prompt_tokens": 59,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 135
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "sampled_arithmetic",
+      "seconds": 0.15512337582185864,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "323",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199204,
+        "id": "chatcmpl-7293ebfb5858d6c8",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 3,
+          "draft_n_accepted": 3,
+          "predicted_ms": 56.990908,
+          "predicted_n": 4,
+          "predicted_per_second": 52.63997548521249,
+          "predicted_per_token_ms": 18.996969333333332,
+          "prompt_ms": 95.514012,
+          "prompt_n": 27,
+          "prompt_per_second": 282.68103741679283,
+          "prompt_per_token_ms": 3.537556
+        },
+        "usage": {
+          "completion_tokens": 4,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 27,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 31
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "vision_red_square",
+      "seconds": 0.22588910814374685,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "Red",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199204,
+        "id": "chatcmpl-50a2bcdd154fa743",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 3,
+          "draft_n_accepted": 3,
+          "predicted_ms": 58.318711,
+          "predicted_n": 2,
+          "predicted_per_second": 17.147155395804273,
+          "predicted_per_token_ms": 58.318711,
+          "prompt_ms": 165.04581199999998,
+          "prompt_n": 90,
+          "prompt_per_second": 545.3031428631465,
+          "prompt_per_token_ms": 1.8338423555555554
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 90,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 92
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "eight_parallel_arithmetic",
+      "seconds": 0.2251770463772118,
+      "response": [
+        {
+          "index": 0,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "140",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-4f0183d8e580eb80",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.361769,
+              "predicted_n": 4,
+              "predicted_per_second": 40.34331135936264,
+              "predicted_per_token_ms": 24.787256333333332,
+              "prompt_ms": 137.766114,
+              "prompt_n": 26,
+              "prompt_per_second": 188.72565426357312,
+              "prompt_per_token_ms": 5.298696692307692
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 1,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "147",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-3beaf4ccdbaf6671",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.381657,
+              "predicted_n": 4,
+              "predicted_per_second": 40.33252445559259,
+              "predicted_per_token_ms": 24.793885666666668,
+              "prompt_ms": 137.053332,
+              "prompt_n": 26,
+              "prompt_per_second": 189.70717180374714,
+              "prompt_per_token_ms": 5.271282
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 2,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "154",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-dc7677570bf4c9a6",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.37727299999999,
+              "predicted_n": 4,
+              "predicted_per_second": 40.33490176495178,
+              "predicted_per_token_ms": 24.79242433333333,
+              "prompt_ms": 136.435206,
+              "prompt_n": 26,
+              "prompt_per_second": 190.5666489043891,
+              "prompt_per_token_ms": 5.247507923076923
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 3,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "161",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-e48454df54543bbf",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.375001,
+              "predicted_n": 4,
+              "predicted_per_second": 40.33613391144694,
+              "predicted_per_token_ms": 24.791667,
+              "prompt_ms": 135.77293600000002,
+              "prompt_n": 26,
+              "prompt_per_second": 191.49619037478865,
+              "prompt_per_token_ms": 5.222036000000001
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 4,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "168",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-c16ca94dda2fdb7c",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.373369,
+              "predicted_n": 4,
+              "predicted_per_second": 40.33701902088099,
+              "predicted_per_token_ms": 24.791123,
+              "prompt_ms": 135.14665,
+              "prompt_n": 26,
+              "prompt_per_second": 192.38360699284814,
+              "prompt_per_token_ms": 5.197948076923077
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 5,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "175",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-e0fa68329a39f181",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.36933699999999,
+              "predicted_n": 4,
+              "predicted_per_second": 40.339205928378796,
+              "predicted_per_token_ms": 24.789778999999996,
+              "prompt_ms": 133.692414,
+              "prompt_n": 26,
+              "prompt_per_second": 194.47625502521032,
+              "prompt_per_token_ms": 5.142015923076924
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 6,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "182",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-15ea49da1874b39a",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.372201,
+              "predicted_n": 4,
+              "predicted_per_second": 40.33765250540319,
+              "predicted_per_token_ms": 24.790733666666668,
+              "prompt_ms": 134.515884,
+              "prompt_n": 26,
+              "prompt_per_second": 193.28572378857504,
+              "prompt_per_token_ms": 5.173687846153846
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        },
+        {
+          "index": 7,
+          "response": {
+            "choices": [
+              {
+                "finish_reason": "stop",
+                "index": 0,
+                "logprobs": null,
+                "message": {
+                  "content": "189",
+                  "refusal": null,
+                  "role": "assistant"
+                }
+              }
+            ],
+            "created": 1796199205,
+            "id": "chatcmpl-6896fc16742a4621",
+            "model": "qwen3.8-flash-next-ninfer",
+            "object": "chat.completion",
+            "timings": {
+              "cache_n": 0,
+              "draft_n": 3,
+              "draft_n_accepted": 3,
+              "predicted_ms": 74.367609,
+              "predicted_n": 4,
+              "predicted_per_second": 40.340143247041865,
+              "predicted_per_token_ms": 24.789203,
+              "prompt_ms": 132.89171199999998,
+              "prompt_n": 26,
+              "prompt_per_second": 195.6480175377679,
+              "prompt_per_token_ms": 5.111219692307691
+            },
+            "usage": {
+              "completion_tokens": 4,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 26,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "total_tokens": 30
+            }
+          },
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "long_retrieval",
+      "seconds": 84.95665259705856,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "logprobs": null,
+            "message": {
+              "content": "```json\n{\n  \"NEEDLE_0\": \"7a24cb28a894cea9\",\n  \"NEEDLE_1\": \"bbc308666c69c190\",\n  \"NEEDLE_2\": \"431d077d20339765\",\n  \"NEEDLE_3\": \"9e8e025678c1a2fa\",\n  \"NEEDLE_4\": \"3ae3a4202efd8ed7\"\n}\n```",
+              "refusal": null,
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1796199205,
+        "id": "chatcmpl-8096ed64260047d5",
+        "model": "qwen3.8-flash-next-ninfer",
+        "object": "chat.completion",
+        "timings": {
+          "cache_n": 0,
+          "draft_n": 102,
+          "draft_n_accepted": 101,
+          "predicted_ms": 2023.940288,
+          "predicted_n": 134,
+          "predicted_per_second": 65.71340112579448,
+          "predicted_per_token_ms": 15.21759615037594,
+          "prompt_ms": 82895.197345,
+          "prompt_n": 251416,
+          "prompt_per_second": 3032.9380718358916,
+          "prompt_per_token_ms": 0.3297132932868234
+        },
+        "usage": {
+          "completion_tokens": 134,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "prompt_tokens": 251416,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 251550
+        }
+      },
+      "passed": true
+    }
+  ],
+  "models": {
+    "data": [
+      {
+        "created": 1796199201,
+        "id": "qwen3.8-flash-next-ninfer",
+        "max_model_len": 262144,
+        "object": "model",
+        "owned_by": "ninfer"
+      }
+    ],
+    "object": "list"
+  },
+  "long_prompt_chars": 762954,
+  "long_expected": {
+    "NEEDLE_0": "7a24cb28a894cea9",
+    "NEEDLE_1": "bbc308666c69c190",
+    "NEEDLE_2": "431d077d20339765",
+    "NEEDLE_3": "9e8e025678c1a2fa",
+    "NEEDLE_4": "3ae3a4202efd8ed7"
+  },
+  "finished": 1796199290.306135,
+  "passed": true
+}

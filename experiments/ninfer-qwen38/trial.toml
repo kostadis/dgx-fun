@@ -1,0 +1,37 @@
+# Single GB10 trial. Paths are inside the isolated ninfer-trial container.
+[model]
+path = "/trial/models/qwen3_8_flash_next.ninfer"
+vision = true
+
+[engine]
+max_context = 262144
+max_concurrency = 8
+kv_dtype = "fp8"
+context_capacity = "8GiB"
+memory_headroom = "12GiB"
+prefill_chunk = 4096
+cuda_graph = true
+
+[context_cache]
+prefix_reuse = true
+
+[speculative]
+backend = "mtp"
+draft_tokens = 3
+proposal_head = "optimized"
+
+[vision]
+memory_budget = "1GiB"
+
+[generation]
+thinking = false
+max_tokens = 32000
+
+[server]
+host = "0.0.0.0"
+port = 8001
+model_id = "qwen3.8-flash-next-ninfer"
+
+[logging]
+request_jsonl = "/trial/evidence/requests.jsonl"
+stats_interval = "5s"

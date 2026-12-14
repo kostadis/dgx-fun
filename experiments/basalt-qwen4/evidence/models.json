@@ -1,0 +1,53 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "qwen4-basalt-trial",
+      "object": "model",
+      "created": 1796628602,
+      "owned_by": "basalt",
+      "status": {
+        "value": "loaded"
+      },
+      "asleep": false,
+      "meta": {
+        "n_ctx": 1048576
+      },
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "qwen4-basalt-trial",
+      "object": "model",
+      "created": 1796628602,
+      "owned_by": "basalt",
+      "status": {
+        "value": "loaded"
+      },
+      "asleep": false,
+      "meta": {
+        "n_ctx": 1048576
+      },
+      "architecture": {
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "duration_api_ms": 4428,
+  "stop_reason": "tool_use",
+  "session_id": "19b1a255-5709-40b6-952d-57d021e50cba",
+  "total_cost_usd": 0.0481747,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10432,
+    "cache_read_input_tokens": 1127,
+    "output_tokens": 633,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 10432,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 633,
+        "cache_read_input_tokens": 1127,
+        "cache_creation_input_tokens": 10432,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10432
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 633,
+      "cacheReadInputTokens": 1127,
+      "cacheCreationInputTokens": 10432,
+      "webSearchRequests": 0,
+      "costUSD": 0.0481747,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 10432,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"action\":\"finish\",\"question\":\"\",\"query\":\"\",\"evidence_ids\":[1,2],\"answer\":\"In the out-of-the-abyss campaign sources, the retrieved notes do not state a clear cause for the War of the Giants. The sub-agent's claim that giants wanted to rule the world is unsupported, so I discarded it.\\n\\nWhat the sources do say about effects:\\n- The war restored the Ordning, the giant hierarchy. Storm Giants are at the top, then Cloud, Stone, Fire and Frost, with Hill Giants at the bottom [1][2].\\n- A summary note's canon timeline dates the war to 1491 DR, restoring the Ordning under King Hekaton. It followed the War of the Dragons [2].\\n- Uthgardt barbarian raids followed the war and devastated the Silver Marches. A local at a wayhouse says adventurers stole Uthgardt religious artifacts, which triggered a crusade against civilized areas. The summary calls the raids a knock-on consequence of the war's disruption [1][2].\\n- The party saw burned hamlets, a broken standing stone, a defiled Tempus shrine and refugees [2].\\n\\nUncertainty: these come from session summaries (chapter 55) with some generated canon-timeline commentary, not an explicit GM ruling. The cause of the war itself was not retrieved. The only hint is that it restored the Ordning, which suggests the Ordning had been broken, but the sources don't say that.\",\"campaign\":\"\",\"wing\":\"\"}",
+  "structured_output": {
+    "action": "finish",
+    "question": "",
+    "query": "",
+    "evidence_ids": [
+      1,
+      2
+    ],
+    "answer": "In the out-of-the-abyss campaign sources, the retrieved notes do not state a clear cause for the War of the Giants. The sub-agent's claim that giants wanted to rule the world is unsupported, so I discarded it.\n\nWhat the sources do say about effects:\n- The war restored the Ordning, the giant hierarchy. Storm Giants are at the top, then Cloud, Stone, Fire and Frost, with Hill Giants at the bottom [1][2].\n- A summary note's canon timeline dates the war to 1491 DR, restoring the Ordning under King Hekaton. It followed the War of the Dragons [2].\n- Uthgardt barbarian raids followed the war and devastated the Silver Marches. A local at a wayhouse says adventurers stole Uthgardt religious artifacts, which triggered a crusade against civilized areas. The summary calls the raids a knock-on consequence of the war's disruption [1][2].\n- The party saw burned hamlets, a broken standing stone, a defiled Tempus shrine and refugees [2].\n\nUncertainty: these come from session summaries (chapter 55) with some generated canon-timeline commentary, not an explicit GM ruling. The cause of the war itself was not retrieved. The only hint is that it restored the Ordning, which suggests the Ordning had been broken, but the sources don't say that.",
+    "campaign": "",
+    "wing": ""
+  },
+  "ttft_ms": 4617,
+  "type": "result",
+  "duration_ms": 4627,
+  "uuid": "ff57ff6e-9cc7-46d7-9f55-c0cabadf5d4e",
+  "ttft_stream_ms": 882,
+  "time_to_request_ms": 200,
+  "first_content_frame_ms": 882,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

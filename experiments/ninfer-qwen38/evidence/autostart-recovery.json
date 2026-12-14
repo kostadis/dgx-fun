@@ -1,0 +1,87 @@
+{
+  "before": {
+    "MainPID": "438552",
+    "NRestarts": "0",
+    "ActiveState": "active",
+    "UnitFileState": "enabled"
+  },
+  "model_before": {
+    "data": [
+      {
+        "created": 1796225210,
+        "id": "qwen3.8-flash-next-ninfer",
+        "max_model_len": 262144,
+        "object": "model",
+        "owned_by": "ninfer"
+      }
+    ],
+    "object": "list"
+  },
+  "started": 1796225210.2441835,
+  "test": "SIGKILL ninfer-serve inside its container",
+  "after": {
+    "MainPID": "439684",
+    "NRestarts": "1",
+    "ActiveState": "active",
+    "UnitFileState": "enabled"
+  },
+  "health": {
+    "status": "ok"
+  },
+  "models": {
+    "data": [
+      {
+        "created": 1796225270,
+        "id": "qwen3.8-flash-next-ninfer",
+        "max_model_len": 262144,
+        "object": "model",
+        "owned_by": "ninfer"
+      }
+    ],
+    "object": "list"
+  },
+  "arithmetic": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "323",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1796225270,
+    "id": "chatcmpl-c08b70644a5431d4",
+    "model": "qwen3.8-flash-next-ninfer",
+    "object": "chat.completion",
+    "timings": {
+      "cache_n": 0,
+      "draft_n": 3,
+      "draft_n_accepted": 3,
+      "predicted_ms": 55.642583,
+      "predicted_n": 4,
+      "predicted_per_second": 53.91554162753371,
+      "predicted_per_token_ms": 18.547527666666667,
+      "prompt_ms": 133.63736,
+      "prompt_n": 27,
+      "prompt_per_second": 202.03930996541686,
+      "prompt_per_token_ms": 4.949531851851852
+    },
+    "usage": {
+      "completion_tokens": 4,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 31
+    }
+  },
+  "recovery_seconds": 60.194182803854346,
+  "passed": true
+}

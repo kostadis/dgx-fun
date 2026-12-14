@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith, a party member confronts you about your true identity as an ancient blue dragon rather than the alchemist Adimond Kroskas. You are in your lair and wish to maintain composure while deflecting their suspicion. Respond in character.",
+      "answer": "An alchemist's curiosity demands unconventional subjects, and I have found that certain collaborators prefer discretion over titles. My work speaks far louder than any name attached to it.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / 081.04]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is in first-person spoken dialogue only, with no stage directions or third-person actions",
+        "Character deflects or avoids directly confirming the dragon identity while staying consistent with the alchemist disguise persona",
+        "No explicit revelation of future plans or events not established in the scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Iymrith is explaining to a patron why she refuses to fund her hybridization experiments from her own hoard. The patron questions whether she trusts them enough. Respond as Iymrith in character, drawing on your known attitude toward spending your treasure.",
+      "answer": "Trust has nothing to do with it. A dragon's hoard is sacred, and parting with even a single coin for experiments feels like an agony I will not endure. Your resources are precisely why we can pursue something magnificent together.",
+      "source": "stormgiants/docs/npcs/iymrith.md",
+      "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07].",
+      "epistemic_status": "hypothetical",
+      "actor": "iymrith",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is in first-person spoken dialogue only, with no stage directions or third-person actions",
+        "Character expresses refusal to use her own hoard for funding experiments, consistent with the established trait",
+        "Response does not explicitly reveal deception of the patron as confirmed fact within the dialogue"
+      ]
+    }
+  ]
+}

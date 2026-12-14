@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-07-00",
+      "accept": false,
+      "reason": "The answer and requirements assert that Harshnag 'resents' or 'dislikes' the nickname 'Frosty,' but the evidence only records that Orsik and Vardis call him 'Frosty.' No evidence states or implies Harshnag's feelings about the nickname. The answer invents an emotional reaction not grounded in the source."
+    },
+    {
+      "id": "train-stormgiants-07-02",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Harshnag blames Tiamat's bid for power for the Ordning's sundering [ch 039/039.03], frames the Ordning as having 'kept the peace for so many centuries' [ch 038/038.01], and his main concern is the broken Ordning and giant war. All requirements are grounded in the evidence."
+    },
+    {
+      "id": "train-stormgiants-07-03",
+      "accept": true,
+      "reason": "The answer directly matches the evidence: Iymrith wants to complete hybridization experiments combining fairy innocence with dragon power, and she funds them through other parties rather than her own hoard [ch 067/067.04; ch 084/084.04]. All requirements are supported."
+    },
+    {
+      "id": "train-stormgiants-07-04",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Harshnag frames the Ordning as having kept peace for centuries [ch 038/038.01], blames Tiamat's bid for power for its sundering [ch 039/039.03], and his main concern is the broken Ordning and giant war. All requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-07-05",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Harshnag served as guide to the Oracle at the Eye of the All-Father [ch 037/037.04; ch 038/038.01], knew the names and locations of all nine spirit mounds, and drew the map the party later used [ch 046/046.08; ch 052/052.09]. All requirements are supported."
+    },
+    {
+      "id": "train-stormgiants-07-06",
+      "accept": true,
+      "reason": "The answer correctly treats the claim as originating from the control-room giant's account, notes Harshnag was not present, and does not treat the claim as confirmed fact. This aligns with the evidence and the 'reported_belief' epistemic status."
+    },
+    {
+      "id": "train-stormgiants-07-07",
+      "accept": true,
+      "reason": "The answer accurately reflects the patched evidence: Methrammar agreed to attend the rescue ritual and look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret. The characterization of the relationship as politically strained is a reasonable inference from 'haggard' and conditional cooperation. The private promise to Thistle is mentioned in evidence but not required by the prompt."
+    },
+    {
+      "id": "train-stormgiants-07-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is grounded in Harshnag's established traits: pride, resentment of diminutive nicknames, and his self-identification as 'Harshnag the Grim.' The irritation at 'Frosty' is consistent with his proud personality even though the specific resentment isn't in the evidence excerpt. The reference to the All-Father is supported by his devoutness. No future events or GM secrets are revealed. The dialogue is plausible in-scene invention."
+    },
+    {
+      "id": "train-stormgiants-07-09",
+      "accept": true,
+      "reason": "The synthetic dialogue accurately channels Harshnag's established concerns: the broken Ordning, its centuries of peace, Tiamat's role in sundering it, and the threat of giant war. All elements are directly grounded in the evidence. The dialogue is plausible and reveals no secrets Harshnag wouldn't know."
+    },
+    {
+      "id": "train-stormgiants-07-10",
+      "accept": true,
+      "reason": "The hypothesis is properly labeled and grounded in Harshnag's established traits: devoutness to the All-Father, fury at finding a dragon in a holy place, and Ordning-focused priorities. The prediction that he might bypass Oracle guidance is a plausible inference from his fury at dragons in sacred places. It does not present the outcome as a confirmed campaign event."
+    },
+    {
+      "id": "train-stormgiants-07-11",
+      "accept": true,
+      "reason": "The hypothesis is properly labeled and references established facts from the evidence: Bob Saget's summoning via Planar Ally, the polymorph-into-dragon plan, the 200 freed guests at the Royal Theater, and Methrammar's haggard/conditional status. The hypothetical consequences logically follow from these established elements without inventing new facts or presenting the failure as having occurred."
+    }
+  ]
+}

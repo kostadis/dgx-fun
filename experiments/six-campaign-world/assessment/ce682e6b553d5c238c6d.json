@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-00-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0227",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Gets one conviction right (Drow can be redeemed) and both compromises correct, but 'believing in his own judgment' and 'innocence' are not the stated convictions (risking for civilians, demanding proper trial). Those fabricated conviction details warrant unsupported_claims=1 and cap correctness at 1."
+    },
+    {
+      "sample_id": "answer-0311",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly lists all three protective convictions and both compromises. Omits 'despite warnings of slaughter' but the core content is accurate and meets all requirements."
+    },
+    {
+      "sample_id": "answer-0502",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong on convictions (claims Drow Empire is evil, must destroy Drow\u2014contradicts 'Drow can be redeemed'). Compromises are fabricated ('brutal sacrifices of allies'). Presents invented content as established fact."
+    },
+    {
+      "sample_id": "answer-0605",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Accurately lists all three protective convictions and both compromises including the detail about warnings of slaughter. Fully correct."
+    },
+    {
+      "sample_id": "answer-0661",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Convictions are entirely fabricated (divine intervention, holy war, slave-free economy). Compromises are partially wrong (slaves as weapons vs. diversion; abandoning family is invented). Quotes appear fabricated. Presents all as fact."
+    },
+    {
+      "sample_id": "answer-0742",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Convictions are fabricated (divine intervention, holy war, righteous empire). Gets one compromise partially right (slaves as diversion) but the second 'compromise' is actually a character trait, not a compromise. Presents invented content as fact."
+    },
+    {
+      "sample_id": "answer-0750",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies two of three convictions (Drow can be redeemed, demanding proper trial) and both compromises accurately. Meets all requirements with at least two convictions and both compromises."
+    },
+    {
+      "sample_id": "answer-0815",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Vague but not wrong\u2014acknowledges protective convictions about safety of his people and that compromises exist. However, provides no specific convictions or compromises, falling short of a full answer. Partly correct but insufficiently detailed."
+    }
+  ]
+}

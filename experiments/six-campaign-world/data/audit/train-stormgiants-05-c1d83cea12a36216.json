@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-05-00",
+      "accept": true,
+      "reason": "Answer accurately names all three children (Mirran, Nym, Serissa), states Neri is missing, and identifies Hekaton as king. All three requirements are met and all claims are directly supported by the evidence."
+    },
+    {
+      "id": "train-stormgiants-05-01",
+      "accept": true,
+      "reason": "Answer correctly names the Maelstrom as his stronghold, mentions capture by the Kraken Society, and references his rescue and return. All claims are directly grounded in the evidence."
+    },
+    {
+      "id": "train-stormgiants-05-02",
+      "accept": true,
+      "reason": "Answer accurately describes the pre-shattering court with representatives of every giant race, Hekaton's bullying/strength method, and references the Ordning. All three requirements are satisfied and match the evidence."
+    },
+    {
+      "id": "train-stormgiants-05-03",
+      "accept": false,
+      "reason": "The answer invents specific combat details not present in the evidence: 'Unla Key trapped it in binding ice,' 'Harshnag and Orsik struck its carapace,' and 'Vardis delivered the finishing blow with his summoned sword.' The evidence only shows the remorhaz erupting, Harshnag suggesting retreat, Orsik refusing, and the creature swallowing Thuul. No killing blow or specific combat actions by named characters are recorded."
+    },
+    {
+      "id": "train-stormgiants-05-04",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Hekaton believes he is guided by the All-Father, sees the party's involvement as a sign, and insists on their help to secure the Lords' Alliance. All three requirements are met."
+    },
+    {
+      "id": "train-stormgiants-05-06",
+      "accept": true,
+      "reason": "Answer correctly acknowledges Serissa's condemnation is recorded, avoids asserting with certainty that Hekaton knows about her specific words, and distinguishes between his general guilt and direct knowledge. All three requirements are satisfied."
+    },
+    {
+      "id": "train-stormgiants-05-07",
+      "accept": true,
+      "reason": "Answer correctly states that chapter 46 characters would not know about chapter 82 events, identifies the Maelstrom return and Kraken Society capture as later events, and does not suggest the party had any established connection to Hekaton's imprisonment. All requirements are met."
+    },
+    {
+      "id": "train-stormgiants-05-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is in first person as Hekaton, reflects his authoritative and commanding personality, does not reference events he would not know, and is within 1-3 sentences. The dismissive tone toward fire giants is consistent with his drive to reassert Storm Giant dominance."
+    },
+    {
+      "id": "train-stormgiants-05-09",
+      "accept": true,
+      "reason": "The synthetic dialogue is in first person, reflects Hekaton's sense of ordained authority and dominance, does not verbatim quote his exact source lines, and is within 1-3 sentences. The reference to the Ordning and his authority is grounded in the evidence."
+    },
+    {
+      "id": "train-stormgiants-05-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' proposes a plausible reaction grounded in his established pattern of reasserting authority, does not present the action as having actually happened, and connects to his known motivations. All requirements are met."
+    },
+    {
+      "id": "train-stormgiants-05-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the consequence in Hekaton's established motivations (Ordning restoration, dominance, authority), does not assert the consequence as confirmed, and offers a plausible strategic outcome. All requirements are satisfied."
+    }
+  ]
+}

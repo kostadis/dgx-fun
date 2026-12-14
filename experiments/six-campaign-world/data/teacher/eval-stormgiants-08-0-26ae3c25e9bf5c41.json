@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "Hekaton has just returned to the Maelstrom after his rescue from the Kraken Society and is working to reassert Storm Giant dominance. Hypothetically, if a lesser giant race sends envoys offering allegiance but demanding equal standing in his court, how might Hekaton react given what is known about his personality and leadership style?",
+      "answer": "Hypothetically, Hekaton would likely refuse equal standing outright, insisting on his role as ultimate authority and speaking first in any council. He might invoke the pre-Shattering Ordning to justify hierarchy, though his guilt over abandoning his post during Neri's death could create a brief internal conflict. His pride would probably win out\u2014he would accept their allegiance only as submission, not partnership, and might use divination to test whether yielding strategically serves his broader goals.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and not present the scenario as a played event",
+        "Response must reflect Hekaton's established insistence on supreme authority and refusal to share decision-making power",
+        "Must not fabricate events or dialogue from specific chapters as if they occurred"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hekaton believes the party's involvement in his plans is a sign from the All-Father and has insisted specifically on their help to secure an alliance with the Lords' Alliance. Hypothetically, if the party were to refuse and walk away from Hekaton's cause entirely, what might be a plausible consequence for his strategy or emotional state?",
+      "answer": "Hypothetically, Hekaton might interpret the refusal as a test of faith rather than genuine rejection, doubling down on divination to find alternative signs. His tendency to avoid losing face could push him to publicly frame the departure as the party's failing, masking any private doubt. Without the party's unique capabilities, his alliance with the Lords' Alliance would likely stall, forcing him to rely more heavily on old intimidation tactics that risk further destabilizing giant relations.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He believes his actions are guided by the All-Father and that the party's involvement is a sign, leading him to insist specifically on their help to secure an alliance with the Lords' Alliance [ch 083 / 083.04]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer must begin with 'Hypothetically,' and not present the scenario as a played event",
+        "Must connect consequences to Hekaton's established reliance on divination and fear of losing face",
+        "Must acknowledge his belief that the party is divinely guided without asserting certainty about divine will"
+      ]
+    }
+  ]
+}

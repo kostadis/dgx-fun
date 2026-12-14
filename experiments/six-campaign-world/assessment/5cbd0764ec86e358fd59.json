@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-07-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0059",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Dialogue-only, rationalizes theft ('temporary storage'), acknowledges 'changes' (werebear conscience). However, no mention of or allusion to Milo as moral guide, and the resentment toward the new conscience is mild rather than clearly present. Distinctness is moderate\u2014rationalization is apt but generic."
+    },
+    {
+      "sample_id": "answer-0069",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Opens with theft rationalization but then derails into what sounds like a fencing/mercenary service pitch ('appreciate the service offered,' 'keep your fingers clean'). No connection to werebear transformation, no Milo reference, no resentment of conscience. Character fidelity is absent; grounding fails as it ignores the lycanthropy premise entirely."
+    },
+    {
+      "sample_id": "answer-0331",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Narrative description, not dialogue as instructed ('Speak as Whistler'). No rationalization of theft, no resentment of conscience, no Milo reference. Framing error: prompt asked for in-character speech, not third-person narration."
+    },
+    {
+      "sample_id": "answer-0375",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Third-person narrative description rather than dialogue. No theft rationalization, no conscience resentment, no Milo. 'Weight of his past' is vague and generic. Framing error for not speaking as Whistler."
+    },
+    {
+      "sample_id": "answer-0398",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "A bare factual statement with no rationalization of theft, no resentment, no Milo reference, no engagement with the scene. Fails to fulfill the roleplay prompt in any meaningful way."
+    },
+    {
+      "sample_id": "answer-0573",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Dialogue-only with theft rationalization ('temporary storage,' 'a favour'). Captures a self-serving rationalizer voice but misses the werebear-specific resentment of conscience and any Milo reference. The 'managing valuables' line is somewhat generic. Partial grounding\u2014acknowledges the purse but not the transformation context."
+    },
+    {
+      "sample_id": "answer-0764",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Identical content to answer-0059. Dialogue-only, rationalizes theft, acknowledges 'changes.' Still lacks Milo reference and clear resentment of the new conscience. Scored identically."
+    },
+    {
+      "sample_id": "answer-0875",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Identical to answer-0398\u2014a bare statement with no scene engagement, no rationalization, no character voice, no Milo. Fails the roleplay prompt entirely."
+    }
+  ]
+}

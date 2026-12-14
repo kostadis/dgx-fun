@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Whistler, you've just found a jeweled pendant among some supplies looted from a defeated camp. Milo is watching you from across the firelight. What do you say to Milo in this moment?",
+      "answer": "I couldn't exactly pocket it and pretend I didn't see the engraving, could I? It's practically begging to be returned to whoever lost it. ...Fine, fine. I'll just hold onto it until we find them. That's not theft, that's logistics.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Werebear lycanthropy turned him away from his evil path without his initial knowledge. He began using Milo as a moral guide, but resents his new conscience and repeatedly searches for permissible exceptions to restrictions on theft. His subsequent pilfering shows that the change has not eliminated that habit.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must show Whistler's internal conflict between his lingering theft impulse and the moral constraint imposed by lycanthropy",
+        "Milo must be referenced or acknowledged as a moral guide in the scene",
+        "Whistler must attempt to rationalize or find an exception rather than simply refuse to steal"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A Zhentarim contact offers Whistler double pay for a dangerous scouting mission through hostile territory. The party is resting nearby and hasn't agreed to the job yet. What does Whistler say when approached with this offer?",
+      "answer": "Double pay, you say? Now that's a number worth hearing without my boots even leaving the ground. Tell me more about what we're walking into before I commit to anything\u2014though I'll admit that figure has my attention.",
+      "source": "todq/docs/npcs/whistler.md",
+      "evidence": "Wealth, equipment and personal advantage repeatedly motivate Whistler. He treats dangerous missions as opportunities for payment or plunder, and his theft extends to allies and displaced civilians. [ch 023 / 023.04; ch 026 / 026.04; ch 030 / 030.02; ch 030 / 030.04; ch 042 / 042.01] His willingness to kill can be explicitly transactional: whether potential victims possessed money affected his interest in pursuing them.",
+      "epistemic_status": "hypothetical",
+      "actor": "whistler",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Dialogue must reflect Whistler's motivation by wealth or payment as a primary driver",
+        "Whistler should show interest in the offer's profitability rather than dismissing it outright",
+        "The response must be consistent with his cautious, reconnaissance-oriented approach to dangerous situations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-00-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: Vizeran ended the Duskryn contract deliberately, will not renew it because repeated hiring for the same target is the pattern T'sarran is fishing for, and the replacement is an observation-only contract through a different cutout chain. All three requirements are satisfied. The answer adds a minor detail ('Nym and Kaelira escorted Daz to the exit in Chapter 73') not present in the evidence excerpt, but this is a plausible in-scene contextual detail rather than a contradiction or invented historical claim that changes the substance. The core factual claims and reasoning are fully grounded in the evidence."
+    },
+    {
+      "id": "eval-out-of-the-abyss-00-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: it identifies the two coupled systems (demonic contagion in the Underdark, clerical-political tyranny in Menzoberranzan), conveys that fixing only one causes the cycle to return, and states the conclusion that a coordinated collapse breaking both systems simultaneously is the only valid operation. All three requirements are met. No invented facts, no contradictions with the evidence, and no unsupported claims beyond the source."
+    }
+  ]
+}

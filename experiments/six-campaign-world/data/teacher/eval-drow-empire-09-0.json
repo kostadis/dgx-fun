@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "The party is regrouping after Chapter 47, where Xaren escaped through a sewer once again. As GM, propose a hypothetical new consequence or reaction for Bayard regarding his leadership style and his preference for open confrontation versus stealth in the Underdark.",
+      "answer": "Hypothetical: Bayard might experience significant friction with Corrin's hit-and-run tactics on the rooftops. Given his established rejection of bows and preference for entering castles openly, he would likely insist on a frontal assault against House Do'ty at the Perverted Inn to maintain 'Juste-Havre's honour,' refusing to use the urchin's secret route or stealth despite the tactical disadvantage.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "Bayard values personal glory, public recognition, and Juste-Havre\u2019s honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise.",
+      "epistemic_status": "hypothetical",
+      "actor": "Bayard",
+      "timeline": "Chapter 47",
+      "requirements": [
+        "Must propose a reaction consistent with Bayard's rejection of stealth or ranged weapons (bows)",
+        "Must explicitly label the scenario as hypothetical or GM speculation",
+        "Must reference his specific motivation regarding honour or glory"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Bayard has historically accepted severe compromises like using slaves as a diversion. As GM, propose a hypothetical future scenario where this pragmatism clashes with his 'protective convictions' regarding civilians in the Drow city. How might he react to a threat that requires sacrificing a few innocents?",
+      "answer": "Hypothetical: If faced with a choice to sacrifice civilians to save the party, Bayard would likely hesitate or attempt a risky alternative rather than immediately accepting the trade. While his history shows flexibility (using slaves as diversion), his core convictions involve risking himself for civilians; he might demand a 'proper trial' or solution that avoids immediate slaughter, causing tension with more ruthless allies.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl\u2019s conquest in exchange for protecting his own plane.",
+      "epistemic_status": "hypothetical",
+      "actor": "Bayard",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must acknowledge the tension between his history of compromises and his protective convictions",
+        "Must explicitly label the scenario as hypothetical or GM speculation",
+        "Must avoid asserting that he will definitely commit a specific future act without qualification"
+      ]
+    }
+  ]
+}

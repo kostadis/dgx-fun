@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-03-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0048",
+      "reason": "Correctly attributes all key details to Urwin's account: Strahd entered the church, killed Lucian and Ismark, was about to take Ireena, and was named 'The Devil himself.' Properly framed as Urwin's report.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0379",
+      "reason": "Completely wrong. Describes Strahd as having a 'boring conversation' and leaving, which contradicts the source. No mention of killing Lucian/Ismark or targeting Ireena.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0443",
+      "reason": "Core facts about Urwin's report are correct (Strahd killed Lucian and Ismark, was about to take Ireena). However, adds fabricated details about Strahd having a 'girlfriend' and heroes bullying 'Danika' into opening the church door, which are not in the source.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0474",
+      "reason": "Correctly attributes all key details to Urwin's account: Strahd killed Lucian and Ismark, was about to take Ireena, named 'The Devil himself,' and instructed heroes to get the bones before dark. Properly framed as Urwin's report.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0534",
+      "reason": "Completely wrong. Claims Strahd was 'hiding' and 'had not committed any crime,' contradicting the source which states he killed Lucian and Ismark and was about to take Ireena.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0631",
+      "reason": "Correctly reports the core facts: Strahd killed Lucian and Ismark inside the church and was about to take Ireena. Properly framed as Urwin's report. Does not mention 'The Devil himself' or the bones, but these are not strictly required by the requirements.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0653",
+      "reason": "Correctly reports the core facts: Strahd entered the church, killed Lucian and Ismark, and was about to take Ireena. Properly framed as Urwin's report.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0845",
+      "reason": "Correctly reports all key details: Strahd killed Lucian and Ismark, was about to take Ireena, and was named 'The Devil himself.' Properly framed as Urwin's report.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    }
+  ]
+}

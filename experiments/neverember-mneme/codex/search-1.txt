@@ -1,0 +1,141 @@
+
+============================================================
+  Results for: "Neverember northern expansion ambitions conquest unification why"
+  Wing: prep
+============================================================
+
+  [1] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.56  bm25=1.366
+
+      s actionable.
+      
+      ---
+      
+      ## The Commission Era and Hinterland Expansion [Campaign Canon]
+      
+      *~1492–1495 DR*
+      
+      **With the three wars concluded**, Neverember turns his attention to the hinterlands — Neverwinter Wood, Phandalin, Leilon, the surrounding territories. The Commission, no longer primarily a reconstruction apparatus, pivots to **territorial expansion and commercial enclosure**:
+      - Salvage rights and commercial licensing now extend into the hinterlands
+      - The adventurer policy is formalized: parties are recruited to pacify territories the Commission cannot send armies into, offered tax-free plunder, with the understanding that Commission licensing and claims will follow
+      - The Wintershield guards serve as the Commission's administrative arm for recruiting and managing adventurers
+
+  --------------------------------------------------------
+  [2] prep / general
+      Source: history_of_neverwinter.md
+      Match:  cosine_sim=0.556  bm25=1.028
+
+      finds him: relieved, ordinary, delighted someone came. His notes are what matter, not his identity.
+      
+      > **Planar Distortion Score:** This is Aletra's first documented direct intervention against a Neverwinter institution. The Commission refused her offer. They had no idea what tier of actor they were negotiating with.
+      
+      ---
+      
+      ## Current State (~1495 DR)
+      
+      - **Neverember** is consolidating Neverwinter as his personal city-state, with the Commission as his commercial apparatus
+      - **The Commission** controls salvage rights, the Harbor authority, commercial licensing, and hinterland expansion. It is not a tax authority — it is a quasi-sovereign commercial entity with its own interests that may not perfectly align with Neverember's
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20260901_the_ninth_crate.md
+      Match:  cosine_sim=0.589  bm25=0.901
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20260901_the_ninth_crate_v2.md
+      Match:  cosine_sim=0.589  bm25=0.901
+
+      on, a danger, a cost and an expert, and the party can do it with their own hands.
+      
+      **The sequence:**
+      
+      1. **This session.** Find Bimble. Learn the tear exists, is widening, and is what the weavers are answering.
+      2. **Next.** The expedition. Bimble guides; the party survives the thing he cannot. **The tear closes.**
+      3. **Then Castle Never.** They arrive at the dinner having actually fixed something, rather than as four famous people with opinions about money.
+      
+      ### Why this makes Neverember's offer land
+      
+      His plan — **legitimise them over Phandalin, and name them Protectors of Leilon** — stops being an arbitrary elevation and becomes a *hire*, because they will have just proved the exact competence the job needs.
+      
+      And it gives him motives that are his own rather than the plot's:
+
+  --------------------------------------------------------
+  [5] prep / prep
+      Source: 20260623_neverwinter_vukradin_present.md
+      Match:  cosine_sim=0.556  bm25=0.132
+
+      the one thing he genuinely wants. Neverember is smooth, transactional, and not wrong about anything.
+      
+      ### What Neverember actually wants (GM-only)
+      - A visible, fundable cultural asset in the Phandalin hinterland = soft Neverwinter/Alliance presence on the same map the Orsik broadsheet drew a dotted line across. The studio is a flag.
+      - A bard who owes him a favor and circulates wealth on his terms. Solving "the Vukradin problem" and acquiring an asset are the same move.
+      - He will, at least once, make the dragon comparison Aldus Hern foreshadowed — gently, to watch Vukradin's face.
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / party
+      Source: the_commission.md
+      Theme:  similarity=0.471  generated_by=unknown
+
+      decided to establish the law of neverwinter in t|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      decided to use adventurers because he can|Commission;Manifold;Neverwinter;Harbor;Neverember|2026-10-20:L1-L5|→drawer_prep_party_46d4704975ecb0725648f99d,drawer_prep_party_7a591518f2fdb74c7b9e6d64,drawer_prep_party_9b4f0c5bd2c7cdd627240066
+      built and opera
+
+  ────────────────────────────────────────────────────────
+  [2] prep / general
+      Source: valphine-20260915-chapter-53-log.md
+      Theme:  similarity=0.469  generated_by=unknown
+
+      the manifold and elara meliamne|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      immediate obligations in neverwinter|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      protect bimble|Bimble;Commission;Harpers;Rat;Pack|202
+
+  ────────────────────────────────────────────────────────
+  [3] prep / prep
+      Source: 20260616_neverwinter_arrival.md
+      Theme:  similarity=0.459  generated_by=unknown
+
+      chapter 46: the jewel of the north has opinions about you|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      what i understood from the docs|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      the win condition|Neverw
+
+  ────────────────────────────────────────────────────────
+  [4] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.437  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [5] prep / general
+      Source: player_quest_log.md
+      Theme:  similarity=0.435  generated_by=unknown
+
+      the manifold and the dead noblewoman|Vukradin;Neverwinter;Margaster;Cullen;Sharpe|2026-09-18:L1-L16|→drawer_prep_general_1514bb0b747db8f983e2965f,drawer_prep_general_2403ba0c72c5b9c7087b1aaa,drawer_prep_general_2514a56998bb03e9a58cc2be
+      paid work|Vukradin;Neverwinter;Margaster;Cullen;Sharpe|2026-09-18:L1-L16|→drawer_prep_general_1514bb0b747db8f983e2965f,drawer_prep_general_2403ba0c72c5b9c7087b1aaa,drawer_prep_general_2514a56998bb03e9a58cc2be
+      unfinished business in neverwinter|Vukradin;Neverwinter
+
+  ────────────────────────────────────────────────────────
+

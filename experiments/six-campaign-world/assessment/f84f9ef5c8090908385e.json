@@ -1,0 +1,110 @@
+{
+  "case": "eval-curse-of-strahd-09-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0068",
+      "reason": "Fails to begin with 'Hypothetically,' (starts with 'Hypothetically, Strahd' \u2014 actually it does begin correctly). However, the content invents absurd details (wine and cheese at dinners, carnival refusal) that are not grounded in Curse of Strahd canon. The response mischaracterizes Strahd's tactics entirely \u2014 he doesn't fear threats to his 'safety' from a party of adventurers, and the dinner details are fabricated. Does not connect to established manipulation tactics (invitations, threats, proxies, selective promises). Character fidelity is very poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0325",
+      "reason": "Does not begin with 'Hypothetically,' \u2014 fails first requirement. Uses 'will respond' (presented as fact rather than hypothesis). Does not clearly connect to established manipulation tactics. The masked emissary detail is somewhat plausible but the response is cut off and incomplete. Character fidelity is mixed \u2014 Strahd's manipulative nature is somewhat reflected but the framing as definitive ('will respond') violates epistemic requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0518",
+      "reason": "Begins with 'Hypothetically,' correctly. References theatrical manipulation and feinting which loosely connects to Strahd's character. However, 'accepting invitations from corrupt nobles' mischaracterizes Strahd \u2014 he is the one issuing invitations, not accepting them from others. The response is somewhat vague and doesn't clearly connect to his established tactics (invitations, threats, proxies, selective promises). Character fidelity is mixed.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0678",
+      "reason": "Begins with 'Hypothetically,' correctly. However, the content is deeply confused \u2014 it attributes to Strahd a pattern of 'accepting invitations' and references 'Margaster Tikhon' and a quote 'Never will I accept a man's invitation' which appear to be fabricated or from an entirely different source. The response conflates the party's declaration with Strahd's own actions in a nonsensical way. Character fidelity is very poor \u2014 this doesn't reflect Strahd's established tactics at all.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0707",
+      "reason": "Begins with 'Hypothetically,' correctly. References theatrical flair and manipulation which loosely connects to Strahd. However, the response is vague and somewhat incoherent \u2014 'he has no idea why' they want to destroy him doesn't make sense given Strahd's awareness. The suggestion that Strahd might 'accept the party's offer' is confusing. Does not clearly connect to established tactics (invitations, threats, proxies, selective promises). Character fidelity is poor.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0749",
+      "reason": "Does not begin with 'Hypothetically,' \u2014 fails first requirement. The content is incoherent: Strahd casting a curse on himself to trap the party in a 10-foot radius makes no sense and is not grounded in Curse of Strahd mechanics or lore. The response is cut off and nonsensical. Character fidelity is very poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0837",
+      "reason": "Does not begin with 'Hypothetically,' \u2014 fails first requirement. Uses 'will respond' (definitive framing). The content is generic \u2014 spreading rumors, manipulating trust \u2014 without connecting to Strahd's specific established tactics (invitations, threats, proxies, selective promises). The response is cut off. Character fidelity is poor \u2014 this could describe almost any villain.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0859",
+      "reason": "Does not begin with 'Hypothetically,' \u2014 fails first requirement. Describes Strahd as 'paranoid' which is not his established characterization \u2014 he is more calculating and arrogant than paranoid. The response is cut off and incomplete. Does not clearly connect to established manipulation tactics. Character fidelity is poor.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    }
+  ]
+}

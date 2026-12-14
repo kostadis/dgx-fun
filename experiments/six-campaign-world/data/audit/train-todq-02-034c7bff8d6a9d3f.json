@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-02-00",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Stroud is a dwarf, sword-using rogue of the First Faction, descendant of Ortho. All three requirements are met and grounded in the source."
+    },
+    {
+      "id": "train-todq-02-01",
+      "accept": true,
+      "reason": "Answer correctly states the self-proclaimed title and accurately notes the source's caveat that the title alone does not confirm four distinct dragon kills. Both requirements satisfied."
+    },
+    {
+      "id": "train-todq-02-02",
+      "accept": true,
+      "reason": "Answer correctly connects frustration with Whistler to proving scouting ability and references pride/competitive nature, matching the evidence verbatim. Requirements met."
+    },
+    {
+      "id": "train-todq-02-03",
+      "accept": true,
+      "reason": "Answer covers both required elements: questioning First Faction's moral purpose / objecting to Ezra's exploitation of Altand's tragedy, and generosity toward Cassyt and Jansy. All grounded in evidence."
+    },
+    {
+      "id": "train-todq-02-04",
+      "accept": true,
+      "reason": "Answer accurately reports Spernik's revelation about the dragon-enslaving relic and the Cult's goal of unwillingly recruiting dragons. Both requirements met and match evidence."
+    },
+    {
+      "id": "train-todq-02-05",
+      "accept": true,
+      "reason": "Answer correctly states the four-part key requirement, that each shrine contains one part, that all shrines are trapped, and that Spernik bypassed only two. Requirements satisfied."
+    },
+    {
+      "id": "train-todq-02-06",
+      "accept": true,
+      "reason": "Answer properly distinguishes self-proclamation from verified fact and explicitly notes the source's caveat. Both requirements met; appropriately preserves uncertainty."
+    },
+    {
+      "id": "train-todq-02-07",
+      "accept": true,
+      "reason": "Answer correctly notes Spernik refused to reveal more about the Cult and does not assert knowledge of full leadership as fact. Both requirements met. Appropriate uncertainty preserved."
+    },
+    {
+      "id": "train-todq-02-08",
+      "accept": true,
+      "reason": "First-person dialogue only, reflects Stroud's established objection to Ezra exploiting tragedy for career advancement, no future-event references. All three requirements satisfied. Plausible in-scene invention grounded in evidence."
+    },
+    {
+      "id": "train-todq-02-09",
+      "accept": true,
+      "reason": "In-character first-person dialogue, references dragon-slaying reputation and title, reflects proud/competitive personality, and uses conditional language ('if that thing really can') preserving uncertainty about the relic's power. All four requirements met."
+    },
+    {
+      "id": "train-todq-02-10",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds consequence in established dragon-slaying identity cultivation without confirmed kills, and does not assert outcome as actual event. All requirements met."
+    },
+    {
+      "id": "train-todq-02-11",
+      "accept": true,
+      "reason": "Begins with 'Hypothetically,' grounds consequence in Stroud's established theft habit and treasure-driven motivations from the evidence, and does not assert outcome as actual campaign event. All requirements met."
+    }
+  ]
+}

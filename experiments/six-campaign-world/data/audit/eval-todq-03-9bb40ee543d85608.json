@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-todq-03-00",
+      "accept": true,
+      "reason": "Answer accurately lists the four practical abilities (magical invention, restorative medicine, Draconic, impersonation) and correctly identifies 'auditor' as the recurring cover identity, all directly supported by the evidence. Requirements are grounded in the source and do not demand invented facts."
+    },
+    {
+      "id": "eval-todq-03-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the key events from the evidence: Fat Mar kills one hobgoblin with a butcher knife, is characterized as a better talker than fighter, and is killed by the remaining hobgoblin. All three requirements are grounded in the source text. No invented facts or contradictions."
+    }
+  ]
+}

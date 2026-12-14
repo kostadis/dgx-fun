@@ -1,0 +1,110 @@
+{
+  "case": "eval-Phandalin-07-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0031",
+      "reason": "Tamsin is a courier, not someone bound by a company's non-disclosure policy. The response invents a corporate courier framework and a refusal-to-disclose protocol that doesn't match Tamsin's character or situation. She's a freelance courier in Phandalin who has observed competition and heard Aletra speak. The 'I cannot disclose that company to any courier' framing is fabricated.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0272",
+      "reason": "Tamsin says she doesn't know who the Collector is, which is correct. However, claiming they 'operate in the shadows of the city' is unsupported\u2014Phandalin is a small town, not a city, and the evidence doesn't support this characterization. This is a fabricated detail beyond what Tamsin would know.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0297",
+      "reason": "Correctly conveys Tamsin's lack of knowledge about the Collector's identity and operation. Pure dialogue, no fabricated details. Minimal but accurate to the evidence that she doesn't know beyond what she's observed and been told.",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0554",
+      "reason": "Correctly conveys Tamsin doesn't know the Collector or their operation. Pure dialogue, no fabricated details. Minimal but accurate to the evidence.",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0564",
+      "reason": "Correctly states she doesn't know the Collector's identity or operation. However, the second half ('I'll simply drop everything and start over') is incoherent and doesn't match Tamsin's character or the evidence. It reads as a non-sequitur that doesn't connect to the courier context or Aletra's situation.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0615",
+      "reason": "Correctly conveys lack of knowledge about the Collector's identities/objectives. The 'gaping hole in my armour' metaphor is somewhat characterful. However, the final clause ('I am still standing behind it') is confusing and doesn't clearly match Tamsin's role or the evidence. The framing of being 'responsible for delivering parcels' is reasonable for a courier.",
+      "responsiveness": 2,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0733",
+      "reason": "Correctly conveys Tamsin doesn't know who the Collector is or what operation they run. Pure dialogue, no fabricated details. Minimal but accurate to the evidence.",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0822",
+      "reason": "Tamsin is described as a courier, not someone whose job is to 'keep people informed and document events accurately.' This mischaracterizes her role. The request for 'more context' and the professional documentation framing don't fit Tamsin's character as a Phandalin courier. The core claim of not knowing is correct but the role description is fabricated.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    }
+  ]
+}

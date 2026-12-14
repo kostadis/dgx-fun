@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "In Phandalin, what does Falcon the Hunter actually know about his own dragon-slaying reputation? Specifically, can he distinguish between what he has told guests publicly and what he privately admits to himself or others about how he obtained his wealth?",
+      "answer": "Falcon knows both versions. Publicly he boasts that his lodge was financed by a quarter-share of a slain dragon's hoard. Privately he admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having only scavenged a ring and coins from Iymrith's hoard after hearing of her death rather than slaying her himself. He also recognizes that his guests \"want to believe\" the legend.",
+      "source": "Phandalin/docs/npcs/falcon-the-hunter.md",
+      "evidence": "He presents himself as a retired adventurer and high-level ranger, boasting that his lodge was financed by a quarter-share of a slain dragon's hoard [ch 020 / entry]. However, Falcon admits he is \"a bit of a fake\" and \"a bit of a scavenger,\" having scavenged a ring and coins from the dragon Iymrith's hoard after hearing of her death rather than slaying her [ch 021 / entry; ch 021 / 021.02].",
+      "epistemic_status": "established_fact",
+      "actor": "falcon-the-hunter",
+      "timeline": "chapters 020\u2013021",
+      "requirements": [
+        "Must distinguish between Falcon's public persona (boasting of slaying a dragon) and his private admission of scavenging after the dragon's death",
+        "Must identify that Falcon knows both versions \u2014 he is not deceived about his own fraud",
+        "Must reference Iymrith or the specific nature of his admission as documented in the source"
+      ]
+    }
+  ]
+}

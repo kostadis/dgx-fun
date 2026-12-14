@@ -1,0 +1,110 @@
+{
+  "case": "eval-curse-of-strahd-08-00",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0014",
+      "reason": "Partially captures Rudolph's caution and Vistani history but is garbled ('a Vistani curse that he attributes to a curse'), never mentions his Strahd obsession or insistence on working alone, and cuts off mid-sentence. Character fidelity is weak.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0024",
+      "reason": "Describes Rudolph as 'pragmatic and self-serving' with 'reputation-protecting relationships'\u2014generic and not specific to Rudolph. Misses his Strahd obsession, his insistence on working alone, and his complex Vistani history. Does not begin with 'Hypothetically.'",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0187",
+      "reason": "Portrays Rudolph as 'deeply fascinated by Vistani magic' and 'curious'\u2014contradicts his well-documented hostility toward the Vistani. Misses Strahd obsession and working-alone trait. Does not begin with 'Hypothetically.' Cuts off mid-sentence.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0431",
+      "reason": "Completely fabricated: calls Rudolph 'a former Vistani scholar,' invents a brother named Elia, a shadowy cult, and 'purity of his homeland.' Rudolph is not Vistani at all; he is a hunter of undead with a complex, often adversarial relationship with the Vistani. Massive invented history and character fidelity failure.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0591",
+      "reason": "Nonsensical: references 'monopoly on safe drinking,' 'admiring Vistani art,' 'offering room and board,' and 'commercial strategy'\u2014none of which relate to Rudolph van Richten. Completely fabricated details with no grounding in the character or source.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0650",
+      "reason": "Invents 'Slerdax' and quotes 'the art of breaking the curse' and 'the Vistani dead' as if from the source\u2014these appear fabricated. Mischaracterizes Rudolph's motivation as wanting 'the Vistani dead.' Does not mention Strahd obsession or working alone. Invented details presented as fact.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0753",
+      "reason": "Brief but captures two key traits: Rudolph's focus on breaking the curse and his priority of Strahd (though 'Strahd's adventuring, which he sees as a plague' is oddly phrased). Suggests he might encourage the research if not a distraction, which loosely aligns with his pragmatic nature. Begins with 'Hypothetically.' Missing insistence on working alone.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0858",
+      "reason": "Invents 'restoration of House van Richten' and 'Vistani lands' as key motivations\u2014these are not established in the source. Mischaracterizes his motivations. Does not clearly reference Strahd obsession or working alone. Does not begin with 'Hypothetically.'",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 1
+    }
+  ]
+}

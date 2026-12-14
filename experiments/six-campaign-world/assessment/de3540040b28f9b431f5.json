@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-02-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0051",
+      "reason": "The answer mentions cutting Strahd's heart and a cage, which are not what van Richten tells the party at the Blue Water Inn per the evidence. The core requirement (killed in coffin after mist form) is absent, and the refusal to join / Vistani curse is absent. The heart-in-a-cage detail is not supported by the evidence provided.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0073",
+      "reason": "Mentions that Strahd can only be killed in his coffin and references the Vistani curse placing them in extreme peril. However, it omits the crucial detail that Strahd must first be reduced to mist form in combat before he can be killed in his coffin. Partially correct on both requirements.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0099",
+      "reason": "Correctly states that Strahd can only be killed in his coffin after being reduced to mist in combat, satisfying the first requirement. However, it completely omits the second requirement: van Richten's refusal to join the party and the Vistani curse as his reason.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0200",
+      "reason": "Correctly states the coffin/mist-form requirement. However, it omits the refusal to join and Vistani curse. Additionally, it fabricates details about finding the source of the curse in a hidden room in Castle Ravenloft and that the cure is among them \u2014 these are not supported by the evidence.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0283",
+      "reason": "Correctly states that Strahd can only be killed in his coffin after being reduced to mist form during combat, and correctly mentions van Richten's refusal to join the party with the Vistani curse as the reason. Both requirements are satisfied.",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0429",
+      "reason": "The quoted advice ('put on their best clothes, don't get zeeir hands on Strahd, and leave zee door open') and 'get Strahd killed' are not supported by the evidence. The core requirements (coffin after mist form, refusal to join, Vistani curse) are all absent. The response appears fabricated.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0720",
+      "reason": "Correctly states the coffin/mist-form requirement and mentions the Vistani curse placing them in extreme peril. However, it frames the Vistani curse as van Richten explaining it to the party rather than as his reason for refusing to join them. The refusal to join is not explicitly mentioned. The 'focus on Strahd's weakness, not his wealth' quote is unsupported by the evidence.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0810",
+      "reason": "The answer is vague and does not mention the coffin, mist form, or the Vistani curse. 'Careful preparation' and 'manipulating the environment' are not supported by the evidence. Neither requirement is addressed.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

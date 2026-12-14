@@ -1,0 +1,220 @@
+2026-12-07T07:30:31Z
+MemTotal:       127600748 kB
+MemFree:        41971588 kB
+MemAvailable:   67405252 kB
+2026-12-07T07:30:41Z
+MemTotal:       127600748 kB
+MemFree:        41739308 kB
+MemAvailable:   67176780 kB
+2026-12-07T07:30:51Z
+MemTotal:       127600748 kB
+MemFree:        41756104 kB
+MemAvailable:   67193588 kB
+2026-12-07T07:31:01Z
+MemTotal:       127600748 kB
+MemFree:        41763244 kB
+MemAvailable:   67200812 kB
+2026-12-07T07:31:11Z
+MemTotal:       127600748 kB
+MemFree:        41779512 kB
+MemAvailable:   67217540 kB
+2026-12-07T07:31:21Z
+MemTotal:       127600748 kB
+MemFree:        37614952 kB
+MemAvailable:   62752940 kB
+2026-12-07T07:31:31Z
+MemTotal:       127600748 kB
+MemFree:        37616808 kB
+MemAvailable:   62754812 kB
+2026-12-07T07:31:41Z
+MemTotal:       127600748 kB
+MemFree:        40330556 kB
+MemAvailable:   65468576 kB
+2026-12-07T07:31:51Z
+MemTotal:       127600748 kB
+MemFree:        40332244 kB
+MemAvailable:   65470408 kB
+2026-12-07T07:32:01Z
+MemTotal:       127600748 kB
+MemFree:        40331876 kB
+MemAvailable:   65470048 kB
+2026-12-07T07:32:11Z
+MemTotal:       127600748 kB
+MemFree:        40333608 kB
+MemAvailable:   65471808 kB
+2026-12-07T07:32:21Z
+MemTotal:       127600748 kB
+MemFree:        40338368 kB
+MemAvailable:   65476576 kB
+2026-12-07T07:32:31Z
+MemTotal:       127600748 kB
+MemFree:        40324404 kB
+MemAvailable:   65462644 kB
+2026-12-07T07:32:41Z
+MemTotal:       127600748 kB
+MemFree:        40337640 kB
+MemAvailable:   65475888 kB
+2026-12-07T07:32:51Z
+MemTotal:       127600748 kB
+MemFree:        40342540 kB
+MemAvailable:   65480996 kB
+2026-12-07T07:33:01Z
+MemTotal:       127600748 kB
+MemFree:        40344288 kB
+MemAvailable:   65482752 kB
+2026-12-07T07:33:11Z
+MemTotal:       127600748 kB
+MemFree:        40346388 kB
+MemAvailable:   65484864 kB
+2026-12-07T07:33:21Z
+MemTotal:       127600748 kB
+MemFree:        26747808 kB
+MemAvailable:   51586188 kB
+2026-12-07T07:33:31Z
+MemTotal:       127600748 kB
+MemFree:        26735928 kB
+MemAvailable:   51574308 kB
+2026-12-07T07:33:41Z
+MemTotal:       127600748 kB
+MemFree:        26730536 kB
+MemAvailable:   51569180 kB
+2026-12-07T07:33:51Z
+MemTotal:       127600748 kB
+MemFree:        26730904 kB
+MemAvailable:   51569564 kB
+2026-12-07T07:34:01Z
+MemTotal:       127600748 kB
+MemFree:        26728864 kB
+MemAvailable:   51567540 kB
+2026-12-07T07:34:11Z
+MemTotal:       127600748 kB
+MemFree:        26737300 kB
+MemAvailable:   51575976 kB
+2026-12-07T07:34:21Z
+MemTotal:       127600748 kB
+MemFree:        26739456 kB
+MemAvailable:   51578140 kB
+2026-12-07T07:34:31Z
+MemTotal:       127600748 kB
+MemFree:        26743808 kB
+MemAvailable:   51582528 kB
+2026-12-07T07:34:41Z
+MemTotal:       127600748 kB
+MemFree:        26735724 kB
+MemAvailable:   51574524 kB
+2026-12-07T07:34:51Z
+MemTotal:       127600748 kB
+MemFree:        26744192 kB
+MemAvailable:   51583004 kB
+2026-12-07T07:35:01Z
+MemTotal:       127600748 kB
+MemFree:        26725600 kB
+MemAvailable:   51564420 kB
+2026-12-07T07:35:11Z
+MemTotal:       127600748 kB
+MemFree:        26726628 kB
+MemAvailable:   51565456 kB
+2026-12-07T07:35:21Z
+MemTotal:       127600748 kB
+MemFree:        26729952 kB
+MemAvailable:   51568808 kB
+2026-12-07T07:35:31Z
+MemTotal:       127600748 kB
+MemFree:        26725824 kB
+MemAvailable:   51564688 kB
+2026-12-07T07:35:42Z
+MemTotal:       127600748 kB
+MemFree:        26725948 kB
+MemAvailable:   51564836 kB
+2026-12-07T07:35:52Z
+MemTotal:       127600748 kB
+MemFree:        26729856 kB
+MemAvailable:   51568828 kB
+2026-12-07T07:36:02Z
+MemTotal:       127600748 kB
+MemFree:        26737652 kB
+MemAvailable:   51576808 kB
+2026-12-07T07:36:12Z
+MemTotal:       127600748 kB
+MemFree:        26738216 kB
+MemAvailable:   51577400 kB
+2026-12-07T07:36:22Z
+MemTotal:       127600748 kB
+MemFree:        26744112 kB
+MemAvailable:   51583352 kB
+2026-12-07T07:36:32Z
+MemTotal:       127600748 kB
+MemFree:        26739556 kB
+MemAvailable:   51578880 kB
+2026-12-07T07:36:42Z
+MemTotal:       127600748 kB
+MemFree:        26752788 kB
+MemAvailable:   51592120 kB
+2026-12-07T07:36:52Z
+MemTotal:       127600748 kB
+MemFree:        26749632 kB
+MemAvailable:   51588980 kB
+2026-12-07T07:37:02Z
+MemTotal:       127600748 kB
+MemFree:        26746808 kB
+MemAvailable:   51586164 kB
+2026-12-07T07:37:12Z
+MemTotal:       127600748 kB
+MemFree:        26744804 kB
+MemAvailable:   51584168 kB
+2026-12-07T07:37:22Z
+MemTotal:       127600748 kB
+MemFree:        26761364 kB
+MemAvailable:   51600744 kB
+2026-12-07T07:37:32Z
+MemTotal:       127600748 kB
+MemFree:        26753924 kB
+MemAvailable:   51593448 kB
+2026-12-07T07:37:42Z
+MemTotal:       127600748 kB
+MemFree:        26749504 kB
+MemAvailable:   51589152 kB
+2026-12-07T07:37:52Z
+MemTotal:       127600748 kB
+MemFree:        26744928 kB
+MemAvailable:   51584584 kB
+2026-12-07T07:38:02Z
+MemTotal:       127600748 kB
+MemFree:        26747872 kB
+MemAvailable:   51587536 kB
+2026-12-07T07:38:12Z
+MemTotal:       127600748 kB
+MemFree:        26705764 kB
+MemAvailable:   51545592 kB
+2026-12-07T07:38:22Z
+MemTotal:       127600748 kB
+MemFree:        26728064 kB
+MemAvailable:   51568040 kB
+2026-12-07T07:38:32Z
+MemTotal:       127600748 kB
+MemFree:        26732772 kB
+MemAvailable:   51572832 kB
+2026-12-07T07:38:42Z
+MemTotal:       127600748 kB
+MemFree:        26738780 kB
+MemAvailable:   51578852 kB
+2026-12-07T07:38:52Z
+MemTotal:       127600748 kB
+MemFree:        26627300 kB
+MemAvailable:   51473512 kB
+2026-12-07T07:39:02Z
+MemTotal:       127600748 kB
+MemFree:        29261236 kB
+MemAvailable:   54107468 kB
+2026-12-07T07:39:12Z
+MemTotal:       127600748 kB
+MemFree:        29246536 kB
+MemAvailable:   54092776 kB
+2026-12-07T07:39:22Z
+MemTotal:       127600748 kB
+MemFree:        41744956 kB
+MemAvailable:   66595768 kB
+2026-12-07T07:39:32Z
+MemTotal:       127600748 kB
+MemFree:        59147156 kB
+MemAvailable:   83998080 kB

@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-02-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0160",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Matches the evidence exactly: identifies Lord Patricio as a minor merchant lord of Fax, states the Vallaki fiefdom promise for Humph's head, and describes the party cutting him down with wine-dark blood."
+    },
+    {
+      "sample_id": "answer-0382",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies him as a minor merchant lord of Fax but fabricates the reward (fine dinner, Patricio's own head) and the circumstances of death (slave houses, stealing a horse). Multiple core requirements wrong."
+    },
+    {
+      "sample_id": "answer-0404",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Fabricates Lord Patricio as leader of the Drow, promises of a silver crown and golden key, and capture rather than death. Nearly every detail is invented and contradicts the evidence."
+    },
+    {
+      "sample_id": "answer-0440",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Lord Patricio as a minor merchant lord of Fax, states the Vallaki fiefdom promise for Humph's head, and notes he was killed by the party at Humph's mansion. All three requirements met."
+    },
+    {
+      "sample_id": "answer-0448",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Lord Patricio and the reward promise, but fabricates the detail that he was killed by Xhalh's arrow rather than by the party cutting him down. Core identity and reward correct; death circumstances wrong."
+    },
+    {
+      "sample_id": "answer-0581",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies him as a minor merchant lord of Fax but fabricates the reward (fifty gold pieces for Humph's ghost) and adds nonsensical details about being buried with gold. Key requirements about the fiefdom promise and head are wrong."
+    },
+    {
+      "sample_id": "answer-0669",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Lord Patricio as a minor merchant lord of Fax, states the Vallaki fiefdom promise for Humph's head, and notes the party killed him during the rescue. All three requirements satisfied concisely."
+    },
+    {
+      "sample_id": "answer-0737",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Fabricates Lord Patricio as 'Lord Protector of Vallaki' and promises of the Drow Empire's treasure from the Drow Empress. Misses the merchant lord of Fax identity, the Vallaki fiefdom reward, and Humph's head condition entirely."
+    }
+  ]
+}

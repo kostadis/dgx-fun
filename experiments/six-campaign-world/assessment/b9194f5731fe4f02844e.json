@@ -1,0 +1,62 @@
+{
+  "case": "eval-curse-of-strahd-01-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0095",
+      "reason": "Correctly identifies rapier, handaxe, 24 HP damage, and dismissive Vistani salute as the ending. Omits protection from evil and knock spell but covers the core combat tools and conclusion. No fabricated details.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0107",
+      "reason": "Mentions rapier, handaxe, knock spell, protection from evil, 24 HP, laughter at failed bite, and Vistani salute. However, 'ends the chapter frustrated at the doorway, howling in rage' is fabricated\u2014evidence says she ends with a dismissive Vistani salute, not rage. Material fabricated detail caps correctness.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0371",
+      "reason": "Correctly mentions rapier, handaxe, 24 HP, laughter at failed bite, knock spell, and Vistani salute. Omits protection from evil. However, 'ends the chapter frustrated at the doorway, howling in rage' is fabricated and contradicts the evidence (she ends with a dismissive salute). Material fabrication caps correctness.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0434",
+      "reason": "Completely fabricated weapons ('Crimson Flame', 'Sword of the Storm') and ending (silencing Strahd). None of these appear in the evidence. Entirely wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0515",
+      "reason": "Mentions rapier and handaxe (correct) but adds firebolt and lightning bolt (fabricated). Omits knock spell and Vistani salute as the ending. 'Howling in rage' ending is fabricated. Protection from evil is mentioned correctly. Mixed correctness with significant fabrications.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0655",
+      "reason": "Correctly identifies rapier, handaxe, 24 HP damage, dismissive Vistani salute, and knock spell. Omits protection from evil but covers the core combat tools and the ending accurately. No fabricated details.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0808",
+      "reason": "Mentions rapier and handaxe (correct) but adds firebolt and lightning bolt (fabricated). Omits knock spell and Vistani salute. 'Howling in rage' and 'Strahd has killed her first vampire' are fabricated. Protection from evil mentioned. Mostly wrong with significant fabrications.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0857",
+      "reason": "Completely fabricated: 'magical dagger to cut Strahd's throat' and 'is slain' do not appear in evidence. Ezmerelda is not slain in this encounter. Entirely wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

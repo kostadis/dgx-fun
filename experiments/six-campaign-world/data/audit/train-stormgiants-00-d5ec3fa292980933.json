@@ -1,0 +1,59 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-00-00",
+      "accept": true,
+      "reason": "Answer matches evidence exactly: aliases (Adimond Kroskas, Doom of the Desert), true identity (ancient blue dragon), infiltration as human male alchemist, and relationship to Queen Serissa are all directly supported by the cited evidence. Requirements are reasonable and grounded."
+    },
+    {
+      "id": "train-stormgiants-00-01",
+      "accept": true,
+      "reason": "Answer faithfully reproduces the evidence: motivation (combine fairies with dragons, claiming Titania's approval), refusal to spend own hoard, and cultivation of relationships with Szass Tam, Red Wizards, Seelie/Unseelie Courts, and giant lords through deception. All requirements are grounded in the cited evidence."
+    },
+    {
+      "id": "train-stormgiants-00-02",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: Vardis reported rune-covered boulders, huge footprints, and missing livestock; Unla Key dismissed it as unheard of this far south. Requirements are reasonable and directly supported."
+    },
+    {
+      "id": "train-stormgiants-00-03",
+      "accept": true,
+      "reason": "Answer accurately synthesizes the evidence: Tiamat defeated at Well of Dragons, factional unity not lasting, divisions reemerging among named factions, towns rebuilding, and realms at peace with the Cult destroyed. All requirements are grounded in the cited evidence."
+    },
+    {
+      "id": "train-stormgiants-00-04",
+      "accept": true,
+      "reason": "Answer matches evidence precisely: political ambition beyond alchemist cover, attempt to recruit Hekaton, manipulation of Serissa via hybridization weapons, and the contrast between claimed identity and actual ambitions. Requirements are well-grounded."
+    },
+    {
+      "id": "train-stormgiants-00-06",
+      "accept": true,
+      "reason": "Answer correctly acknowledges Thistle's established motivations (vengeance against the Cult, searching for someone) from the evidence, and explicitly states that the source does not establish whether Thistle knows Iymrith's true identity. It avoids fabricating knowledge. Requirements are appropriate for a boundary question."
+    },
+    {
+      "id": "train-stormgiants-00-07",
+      "accept": true,
+      "reason": "Answer correctly states that Chapter 01 establishes no knowledge of Iymrith by name or infiltration plans, references the giant activity rumors as the only giant-related information, and does not connect rumors to Iymrith. All grounded in the cited evidence."
+    },
+    {
+      "id": "train-stormgiants-00-08",
+      "accept": true,
+      "reason": "The synthetic dialogue is plausible in-character invention. Iymrith/Adimond Kroskas maintains the alchemist disguise, references Queen Serissa (established relationship), and does not reveal dragon nature or cult leadership. The mention of 'strengthening our people's arsenal' is a plausible in-scene deflection consistent with the alchemist persona. No invented historical claims or inappropriate knowledge."
+    },
+    {
+      "id": "train-stormgiants-00-09",
+      "accept": true,
+      "reason": "The synthetic dialogue reflects Iymrith's established self-image as a creator/artist (evidence: 'manipulative scientist and artist who views herself as a creator rather than a slave keeper or villain'). The tone is consistent with her character. No invented historical claims or unsupported secret knowledge. The reference to hybridization is grounded in established facts."
+    },
+    {
+      "id": "train-stormgiants-00-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references specific entities from the established list (Szass Tam, Red Wizards), grounds the hypothesized reaction in the established fact of deception for funding, and does not present the outcome as a historical event. Requirements are met."
+    },
+    {
+      "id": "train-stormgiants-00-11",
+      "accept": false,
+      "reason": "The answer begins with 'Hypothetically,' but the hypothesized consequence\u2014that external powers (Szass Tam, Red Wizards, Seelie/Unseelie Courts) might distrust or retaliate against the Storm Giants if Serissa discovers Iymrith's identity\u2014misapplies the evidence. The evidence states Iymrith deceives those entities for funding; it does not establish that those entities have relationships with or knowledge of the Storm Giant court, or that they would direct retaliation at the giants rather than at Iymrith. The answer also introduces 'hybridization threats are escalating' as a contextual factor not established in the cited evidence. The logical chain from Iymrith's deception of funders to consequences for the Storm Giants' diplomatic standing is unsupported by the source."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what weapons and abilities does Bayard use as a paladin, and what is his stated stance on using bows versus entering an enemy castle openly?",
+      "answer": "Bayard's abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. He rejects bows on principle and prefers entering an enemy castle openly rather than adopting a disguise, favouring conspicuous courage in all his combat choices.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His abilities include divine smiting, healing, curing poison, and an aura of courage that protects nearby companions from fear. [ch 003 / 003.09; ch 036 / 036.04; ch 038 / 038.02] He ultimately takes guardianship of the dagger and establishes The Knights of the Dagger around it as their central relic. [ch 052 / 052.05; ch 052 / 052.06]\n\n## Personality and Motivations\nBayard values personal glory, public recognition, and Juste-Havre's honour. His early pursuit of fame remains visible in his expectation that confronting Lolth will cement his glory. [ch 003 / 003.01; ch 014 / 014.04; ch 050 / 050.01] He favours conspicuous courage: he rejects bows on principle and prefers entering an enemy castle openly to adopting a disguise. [ch 046 / 046.05; ch 046 / 046.07]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 3, 36, 38, 46 (abilities and combat preferences)",
+      "requirements": [
+        "Answer must list at least three of Bayard's abilities: divine smiting, healing, curing poison, or aura of courage",
+        "Answer must state that Bayard rejects bows on principle",
+        "Answer must mention his preference for entering an enemy castle openly rather than using disguise"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what protective convictions does Bayard hold according to his character record, and what severe compromises has he accepted that seem to contradict those values?",
+      "answer": "Bayard's protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. However, he has accepted severe compromises: using slaves as a diversion despite warnings of slaughter, and supporting Freedahl's conquest in exchange for protecting his own plane.",
+      "source": "drow-empire/docs/npcs/bayard.md",
+      "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter and supporting Freedahl's conquest in exchange for protecting his own plane. [ch 026 / 026.04; ch 027 / 027.04]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 12, 13, 26, 27, 31 (convictions and compromises)",
+      "requirements": [
+        "Answer must include at least two of Bayard's protective convictions: risking himself for civilians, demanding a proper trial, or believing even the Drow can be redeemed",
+        "Answer must mention using slaves as a diversion despite warnings of slaughter as one compromise",
+        "Answer must mention supporting Freedahl's conquest in exchange for protecting his own plane as another compromise"
+      ]
+    }
+  ]
+}

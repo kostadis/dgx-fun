@@ -1,0 +1,3 @@
+ddd8f9b63e9070013a6bcb976fadbd0e68bdd40e7c2b07d29d16cb4051bdc9a9  /home/kostadis/six-campaign-world-v1/results/cpt/model/model.safetensors
+72837f31673f7d491793ddfc18577f3f303e4b565c139c5e2422fc80536ae2d2  /home/kostadis/six-campaign-world-v1/results/sft/model/model.safetensors
+c38d3ced2a85fddb10d27f30dd9e82e1d2e69952263e69ffdf26b68bfa2414b9  /home/kostadis/six-campaign-world-v1/results/cpt-sft/model/model.safetensors

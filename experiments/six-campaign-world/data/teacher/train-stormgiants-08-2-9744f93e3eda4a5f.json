@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "King Hekaton of the Storm Giants convenes a war council at the Maelstrom. A young giant envoy reports that Iymrith's forces have been spotted massing near the stronghold's outer defenses. Hekaton must address the council and decide how to respond.",
+      "answer": "Let every giant here remember what is at stake \u2014 Iymrith would see our kingdom shattered as surely as the Ordning was broken. I will not sit idle while she gathers her strength. Muster the guards along the eastern wall and send scouts to confirm her numbers before we commit our full force.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "Hekaton is driven by a desire to restore the Ordning and reassert Storm Giant dominance over other giant races [ch 082 / 082.05]. He views himself as the ultimate authority, insisting on speaking first in council and asserting, \"I am King, and I make the decisions!\" [ch 085 / 085.01; ch 085 / 085.02]. He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "hypothetical",
+      "actor": "hekaton",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is spoken only in first person as Hekaton, with no stage directions or third-person narration",
+        "Reflects Hekaton's authoritative command style and self-perception as ultimate authority",
+        "References a strategic or military concern consistent with his role defending the Storm Giant realm",
+        "Does not reveal secrets about future events or knowledge Hekaton could not possess in the scene"
+      ]
+    }
+  ]
+}

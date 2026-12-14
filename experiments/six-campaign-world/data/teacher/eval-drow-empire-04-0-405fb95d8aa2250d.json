@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "During the assault on the fort, Rimardo begs Bayard and Gruneel to wait for KP's signal before charging. From Rimardo's perspective at that moment in Chapter 21, what does he know about the plan, and could he have predicted that their premature charge would actually split the castle's defenders?",
+      "answer": "Rimardo knows the agreed plan: KP and Corrin enter first, a signal (lightning bolt and hole in the wall) will follow, then Rimardo, Bayard, and Gruneel charge. He begged them not to go early, so he understood the timing mattered. However, nothing establishes that Rimardo foresaw their premature charge would split the defenders' attention between KP/Corrin and the charging trio \u2014 that outcome is described as a surprise result of Bayard's decision.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "KP tells Bayard and Gruneel that KP and Corrin will enter the fortress and that Rimardo, Bayard, and Gruneel will charge later. \"KP is quite clear; there will be a signal.\"\n\nAt 9:00 AM KP and Corrin go in. Corrin, \"like an avenging angel of death,\" hides, sneaks, and assassinates guard after guard, while KP uses the chaos to move to the wall closest to the beach. At 9:10 AM Corrin is finally spotted. KP casts a lightning bolt that kills a pair of clerics, ducks into a room, and is barricaded in by the guards; he smiles and casts a passwall, confident that the party will have seen and heard the lightning bolt and will see the hole in the castle wall. The lightning bolt and the hole are the signal for Bayard, Gruneel, and Rimardo to attack.\n\n\"But, no.\" At 9:05, while Corrin and KP were still sneaking, Gruneel and Bayard had grown bored \u2014 \"Very bored. Very, very, very bored. And worried. Very worried.\" Rimardo begged them not to go, but Gruneel was anxious to fight and Bayard was miserable just hiding.",
+      "epistemic_status": "played_event",
+      "actor": "rimardo",
+      "timeline": "Chapter 21 \u2013 Assault on the Fort",
+      "requirements": [
+        "Answer acknowledges Rimardo knew the agreed plan (signal-based timing) and opposed going early",
+        "Answer distinguishes between what Rimardo planned to know versus the unintended tactical outcome of splitting defenders",
+        "Answer does not assert Rimardo predicted or foresaw the split-defender advantage"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "After Tolub reveals that Xhalh holds his daughter captive and that his wife Lundbeams enforces Drow compliance, Rimardo smirks at this news. From Rimardo's perspective in Chapter 21, what does he know about the leverage Tolub has against the Drow, and could Rimardo have known beforehand that Tolub's wife was coercing him into inaction?",
+      "answer": "Rimardo learns during this parley that Tolub's daughter is held by Xhalh and that Lundbeams \u2014 an immensely powerful cleric \u2014 forces Tolub's compliance through threats. Nothing in the source establishes Rimardo knew about Lundbeams or the hostage situation before Tolub revealed it himself. Gruneel is explicitly confused because he has no idea who Lundbeams is, suggesting this is new information to at least some party members.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "The man is Tolub, Captain of Fax. He rants that he has spent too much time cowering in his castle \u2014 once \"a feared pirate king, a lord mayor, the vanquisher of the temple of elemental evil, and the scourge of the Nyr Dyv\" whose name the Wild Coast feared \u2014 and that he will not watch more men die because his wife forbids action. Asked by Bayard why he waited so long, Tolub explains that \"the Drow leader Xhalh has my daughter, and my wife Lundbeams has demanded we take no action and serve the Drow. She is an immensely powerful cleric, and her wrath is, well, not fun.\" Rimardo smirks, KP laughs, Bayard sighs, Gruneel is confused because he has no idea who Lundbeams is, and Corrin sharpens his knives.",
+      "epistemic_status": "played_event",
+      "actor": "rimardo",
+      "timeline": "Chapter 21 \u2013 Assault on the Fort",
+      "requirements": [
+        "Answer identifies that the information about Lundbeams and the hostage situation comes from Tolub's own revelation during the parley",
+        "Answer does not claim Rimardo had prior knowledge of Lundbeams or the daughter's captivity before Tolub spoke",
+        "Answer notes Gruneel's explicit confusion as evidence this was new information to at least some party members"
+      ]
+    }
+  ]
+}

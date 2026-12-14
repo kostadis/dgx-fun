@@ -1,0 +1,111 @@
+{
+  "duration_api_ms": 3582,
+  "stop_reason": "tool_use",
+  "session_id": "ffb8d509-88ba-4f00-b221-79bed0c7921f",
+  "total_cost_usd": 0.0596576,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13725,
+    "cache_read_input_tokens": 1036,
+    "output_tokens": 465,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 13725,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 465,
+        "cache_read_input_tokens": 1036,
+        "cache_creation_input_tokens": 13725,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 13725
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 2,
+      "outputTokens": 465,
+      "cacheReadInputTokens": 1036,
+      "cacheCreationInputTokens": 13725,
+      "webSearchRequests": 0,
+      "costUSD": 0.0596576,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 0,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 13725,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 2,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "{\"action\":\"finish\",\"question\":\"\",\"query\":\"\",\"evidence_ids\":[65,137],\"answer\":\"The retrieved evidence doesn't establish KP's motivation. The sub-agent's claim that KP wants to be an \\\"interplanar-vampire-killer, trained by the great van Richten\\\" has no support in the records, so I'm discarding it. What the records do show:\\n- KP appears as the \\\"Coordinating Force\\\" in a GM prep note. That note describes KP using the Kraken Society's psionic noise as a \\\"localized friction point to test the party's psychological resilience\\\" [65]. This is a GM planning idea, not played history. The record also marks it NOT FOUND in the chapters, so it was not confirmed in play.\\n- A Neverember scene prep note lists KP among the \\\"bigger things\\\" that NPC must never name, because he doesn't know them [137]. That note says nothing about KP's motives.\\nUncertainty: the records give no explicit GM ruling on KP's goals. The most the evidence supports is a tentative reading of KP as a testing or pressuring force, and that reading is unconfirmed.\"}",
+  "structured_output": {
+    "action": "finish",
+    "question": "",
+    "query": "",
+    "evidence_ids": [
+      65,
+      137
+    ],
+    "answer": "The retrieved evidence doesn't establish KP's motivation. The sub-agent's claim that KP wants to be an \"interplanar-vampire-killer, trained by the great van Richten\" has no support in the records, so I'm discarding it. What the records do show:\n- KP appears as the \"Coordinating Force\" in a GM prep note. That note describes KP using the Kraken Society's psionic noise as a \"localized friction point to test the party's psychological resilience\" [65]. This is a GM planning idea, not played history. The record also marks it NOT FOUND in the chapters, so it was not confirmed in play.\n- A Neverember scene prep note lists KP among the \"bigger things\" that NPC must never name, because he doesn't know them [137]. That note says nothing about KP's motives.\nUncertainty: the records give no explicit GM ruling on KP's goals. The most the evidence supports is a tentative reading of KP as a testing or pressuring force, and that reading is unconfirmed."
+  },
+  "ttft_ms": 3771,
+  "type": "result",
+  "duration_ms": 3781,
+  "uuid": "34b7217e-5920-4344-a212-dd9e91d40fb3",
+  "ttft_stream_ms": 683,
+  "time_to_request_ms": 200,
+  "first_content_frame_ms": 683,
+  "queued_turn_count": 0,
+  "result_index": 0
+}

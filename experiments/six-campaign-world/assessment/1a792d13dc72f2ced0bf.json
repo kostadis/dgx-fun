@@ -1,0 +1,62 @@
+{
+  "case": "eval-todq-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0074",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin is 'thrilled or proud' and 'not disappointed' \u2014 directly contradicts the evidence that he is not grateful and views the rescue as ruining his mission. Fabricates details about a wife being trapped and priorities about capturing a cult leader. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0086",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Partially correct: captures that Leosin is critical of the rescue and mentions information-gathering as his purpose. However, frames it as 'betrayal of principles' rather than mission compromise, and fabricates 'protect his people' and 'pursuit of truth and justice' not in evidence. Does not clearly state he intentionally allowed capture or that the mission was ruined."
+    },
+    {
+      "sample_id": "answer-0269",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin 'feels relieved' and views it as 'a positive step' \u2014 contradicts evidence that he is not grateful and sees the rescue as having ruined his mission. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0417",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin is 'pleased and enthusiastic' \u2014 directly contradicts evidence. Fabricates details about cult being trapped by darkness, awaiting dawn, and party killing the cult. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0531",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin is 'pleased and enthusiastic' \u2014 contradicts evidence. Fabricates details about Tatyana being trapped, expecting to become party leader, and awaiting reward. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0684",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin is 'pleased and enthusiastic' \u2014 contradicts evidence. Fabricates a formal apology speech and pride details. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0735",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 1,
+      "reason": "Claims the rescue was 'a brilliant tactical maneuver' \u2014 contradicts evidence that Leosin is not grateful and sees the rescue as ruining his mission. Fails all three requirements."
+    },
+    {
+      "sample_id": "answer-0886",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 1,
+      "reason": "Claims Leosin is 'relieved to be rescued' \u2014 contradicts evidence that he is not grateful and did not want to escape. Fails all three requirements."
+    }
+  ]
+}

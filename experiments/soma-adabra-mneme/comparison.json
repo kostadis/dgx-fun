@@ -1,0 +1,34 @@
+{
+  "direct": {
+    "seconds": 21.624598311995214,
+    "usage": {
+      "input_tokens": 76738,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 341,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 1,
+    "reads": 1,
+    "steps": 3
+  },
+  "assisted": {
+    "seconds": 18.51314975999412,
+    "usage": {
+      "input_tokens": 79356,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 316,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 1,
+    "reads": 1,
+    "steps": 3
+  },
+  "direct_total_tokens": 77079,
+  "assisted_total_tokens": 79672,
+  "assisted_token_increase_percent": 3.364081007797195,
+  "same_read_evidence": true,
+  "assisted_cold_total_seconds": 36.818420376992435,
+  "local_model_tokens": 117
+}

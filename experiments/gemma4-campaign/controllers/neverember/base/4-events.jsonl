@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c2-0ff1-7182-9aeb-a3f5b1c0db43"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"read\",\"query\":\"\",\"source\":\"campaign_spine.md\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":39533,"cached_input_tokens":13952,"cache_write_input_tokens":0,"output_tokens":99,"reasoning_output_tokens":69}}

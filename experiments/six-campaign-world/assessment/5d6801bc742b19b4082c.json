@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0047",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Introduces 'the Council' instead of the guild, inverts the scenario (guild offers donation, not demands one), and reads as a bureaucratic non-sequitur rather than Milo's voice. Fails to reflect his established concern for payment as compatible with good works."
+    },
+    {
+      "sample_id": "answer-0049",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Mentions 'the Council' instead of the guild and frames the donation as 'generosity' that doesn't outweigh routine, missing Milo's core value that compensation and good works are compatible. Generic pushback without character-specific reasoning about artistic value or redirecting proceeds to causes."
+    },
+    {
+      "sample_id": "answer-0219",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely misreads the scenario\u2014Milo is being asked to paint, not to make a donation. Response is incoherent with the prompt and reflects none of Milo's values about payment or artistic work. Generic platitude."
+    },
+    {
+      "sample_id": "answer-0274",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Briefly touches on the payment concern ('can't do it without the money'), which aligns with Milo's insistence on compensation. However, it is extremely terse, lacks Milo's characteristic framing of compensation as compatible with good works, and offers no distinct character voice."
+    },
+    {
+      "sample_id": "answer-0545",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Completely irrelevant to the scenario. Says nothing about painting, compensation, donations, or the guild's request. Does not engage with the prompt at all."
+    },
+    {
+      "sample_id": "answer-0580",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Accepts the donation and mentions valuing artistic expression, which is loosely aligned. However, it misses Milo's persistent concern for payment and his specific value that compensation is compatible with good works. Reads as a generic acceptance rather than Milo's character."
+    },
+    {
+      "sample_id": "answer-0624",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Touches on compensation and creative endeavors but muddles the message\u2014suggests honest compensation isn't the only way, which partially contradicts Milo's insistence on payment. The mention of 'persistent funders' is vaguely relevant. Some character awareness but not clearly Milo's voice."
+    },
+    {
+      "sample_id": "answer-0861",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 2,
+      "coherence": 2,
+      "distinctness": 2,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Directly states 'Art and compensation are not enemies\u2014they're partners,' which precisely captures Milo's established value. Proposes discussing rates, shows concern for payment, and maintains a distinct voice. Engages the scenario appropriately without fabricated details or knowledge leaks."
+    }
+  ]
+}

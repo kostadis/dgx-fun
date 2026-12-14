@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-stormgiants-02-00",
+      "accept": true,
+      "reason": "Answer accurately names all three children (Mirran, Nym, Serissa) and identifies Neri as wife, matching evidence exactly. Requirements are grounded in the source."
+    },
+    {
+      "id": "train-stormgiants-02-01",
+      "accept": true,
+      "reason": "Answer correctly names the Maelstrom as the stronghold and references the Kraken Society, directly matching the evidence. Requirements are well-grounded."
+    },
+    {
+      "id": "train-stormgiants-02-02",
+      "accept": true,
+      "reason": "The Ordning restoration and Storm Giant dominance motivations are directly stated in evidence. The Thistle dismissal detail appears in the roleplay item's evidence (ch 082/082.04) for the same source file, so it is not invented. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-02-03",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence about civil war and winning favour with gods. The 'file snippets' framing is a minor embellishment but the core content is faithful. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-02-04",
+      "accept": true,
+      "reason": "Answer correctly describes the rage-filled quest, abandonment of post, Serissa's condemnation, and guilt \u2014 all directly supported by evidence. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-02-05",
+      "accept": true,
+      "reason": "Answer accurately quotes the Seer's description of the map's location and Vardis's response, matching evidence precisely. Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-02-06",
+      "accept": true,
+      "reason": "Appropriately distinguishes between what the record states and what Hekaton may personally know. Correctly leaves direct awareness uncertain while acknowledging documented guilt. Requirements are well-calibrated."
+    },
+    {
+      "id": "train-stormgiants-02-07",
+      "accept": true,
+      "reason": "Correctly identifies the Laela information as a rumour from the Seer's organisation's files, not confirmed fact. The evidence explicitly uses 'rumoured to live.' Requirements are grounded."
+    },
+    {
+      "id": "train-stormgiants-02-08",
+      "accept": true,
+      "reason": "Plausible in-character response grounded in Hekaton's documented priorities (Ordning restoration, strategic goals, royal authority). The Kraken Society reference is reasonable given his documented history with them. First-person voice maintained. No invented historical claims."
+    },
+    {
+      "id": "train-stormgiants-02-09",
+      "accept": true,
+      "reason": "Plausible in-character response reflecting Hekaton's drive to restore the Ordning, his authoritative nature, and his conflicted relationship with family. First-person voice maintained. No invented historical claims or unsupported secret knowledge."
+    },
+    {
+      "id": "train-stormgiants-02-10",
+      "accept": true,
+      "reason": "Properly labeled hypothetical, grounded in documented reliance on divination and guilt. Does not assert events as historical. Acknowledges both strategic mind and emotional vulnerabilities as required."
+    },
+    {
+      "id": "train-stormgiants-02-11",
+      "accept": false,
+      "reason": "The answer invents a historical claim not supported by evidence: 'much as he once bullied weaker giants into submission before the Ordning shattered' is presented as a past event but does not appear in the provided evidence. The evidence covers his authority assertions, Ordning restoration drive, and pride, but says nothing about bullying weaker giants. This constitutes an invented historical claim in a hypothetical response."
+    }
+  ]
+}

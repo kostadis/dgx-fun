@@ -1,0 +1,72 @@
+{
+  "step": 1061,
+  "total_step": 3183,
+  "total_epochs": 3.0,
+  "loss": {
+    "train": 2.726224273443222,
+    "validation": 4.210619628429413
+  },
+  "samples": [
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "greedy",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn at the Stonehill Inn.\n\n### Phandalin\n\nA town where the party arrived at the Stonehill Inn at the Stonehill Inn. The party arrived at the Stonehill Inn, where the party arrived at the Stonehill Inn at the Stonehill Inn.\n\n### Phandalin\n\nThe town town of Phandalin, a town of town, and the town of"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "greedy",
+      "completion": "Iymrith was a good person, and I am the only one who was the only one who was the only one who was the only one who was the only one who was the only one who was the only one who was the only one who had a borrowed, and he was the only one who had been the only one who had been the only one who had been the only one who had been"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "greedy",
+      "completion": "Falcon the Hunter said, \"I am not a demon. I am a member of the cult. I am the leader of the cult of the Dragon.\"\n\n### The Dragon's hoard\nA small, densely lit by the Cult of the Dragon, with a large red dragon's hoard. The party's destination and the hoard's treasure.\n\n### The dragon's hoard\nA magical artifact that the dragon's"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "greedy",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow's destination is a place where the party is still in the Underdark.\n\n### The Foaming Mug\n\nA small, dark, and dangerous creature that has been taken from the Underdark. The party has not yet seen it, and the party has not yet seen it.\n\n### The Foaming Mug\n\nA magical device that the party has been sent to the"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "greedy",
+      "completion": "The party decided to be a group of the temple, and the party had to be killed by the party.\n\n### The Temple of Elemental Evil\nA vast, dirty, and dangerous, lit by a large, dark, and dark, with a large, dark, and aft of black and aft. The party was ambushed by a large group of bugbears.\n\n### The Greater Temple\n"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "greedy",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\n## Identity\n\nThe party's destination is identified as a merchant from the Chrome Guard. [ch 039 / entry]\n\n## Personality and Motivations\n\nNo private motivation is inferred beyond the attributed conduct, recollections or memorial descriptions in the cited record.\n\n## History with the Party\n\n- The party arrives at the inn, where the party arrives at the inn."
+    },
+    {
+      "prompt": "Campaign: Phandalin\n\nThe party arrived at",
+      "mode": "sampled",
+      "completion": "Campaign: Phandalin\n\nThe party arrived at the mine room, where the party discovered the ruins: a local goblin leader, and their leader, the leader who had returned to the Stonehill Inn. The party had asked Vukradin, \u201cWhat was you doing here? What are you?\u201d Vukradin said, \u201cI\u2019re all part of a woman in my house?\u201d The party was willing to return to the Stonehill Inn for a few days, where Vukradin"
+    },
+    {
+      "prompt": "Iymrith was",
+      "mode": "sampled",
+      "completion": "Iymrith was a member of the Red Marches!\"\n\n### The Cinnhep\nA giant and three'lai Aivenmore's niche, and where she calls the \"front and dismembering weep\" \u2014 the DM explains.\n\n### The Great Reader's Octopus\nA major Candlekeep and the true prophet of the party. The party suspects it is the only"
+    },
+    {
+      "prompt": "Falcon the Hunter said, \"",
+      "mode": "sampled",
+      "completion": "Falcon the Hunter said, \"We're just trying to kill you.\"\n\n### The Dungeon of Mechanus, a Discord and the Dendrar family, and the High Tower Library, where the party's arrival.\n\n### Twig of the First Docks\nThe name where the party arrives at the Talking Troll. She identifies the party as the primary target of the derro chief of Animals"
+    },
+    {
+      "prompt": "Campaign: out-of-the-abyss\n\nThe drow",
+      "mode": "sampled",
+      "completion": "Campaign: out-of-the-abyss\n\nThe drow spy is the party's former chief cleric and a cleric of Bahamut. He has a budenine puppe, and the party has to show it. Before leaving, Gyrgum, an orcish, a drow, and an elven-world man of the sun, a man in the city, who had heard a small kraken and had been waiting for it. Daz had met the"
+    },
+    {
+      "prompt": "The party decided to",
+      "mode": "sampled",
+      "completion": "The party decided to stay away from the water node and let it go now?\n\n## Memorable Moments\n\n> \"More importantly, the one that got the water and that the monsters are very good, the one that they are good.\"\n> \u2014 Unla Key\n\n*The chapter's reply after \"You are the new Waterbaron in the temple? I mean, it's your precious-hand"
+    },
+    {
+      "prompt": "Campaign: Hillsfar\n\nThe city of Hillsfar",
+      "mode": "sampled",
+      "completion": "Campaign: Hillsfar\n\nThe city of Hillsfar\n\nThe Sword Sword of Waterdeep. House Sokol Keep, the Order of the Gauntlet, and a member of the Order of the Gauntlet.\n\n## NPCs\n### Lord Neverember\nA young man, proud of the Order of the Gauntlet who names Celene and her daughter on a good man. She has the Order of the Gauntlet, the Order of the Gauntlet\u2019s ancest"
+    }
+  ],
+  "elapsed_seconds": 147.299001901
+}

@@ -1,0 +1,91 @@
+{
+  "chapter": 62,
+  "approved_topics": 12,
+  "rejected_topics": 3,
+  "arms": [
+    {
+      "reasoning": "medium",
+      "arm": "baseline",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 27,
+      "median_call_seconds": 27.782166957855225,
+      "sum_call_seconds": 216.36817264556885,
+      "audit": {
+        "raw_findings": 27,
+        "checked_units": 57,
+        "expected_units": 57,
+        "procedure_rows": 0,
+        "procedure_statuses": {},
+        "errors": []
+      }
+    },
+    {
+      "reasoning": "medium",
+      "arm": "transfer",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 29,
+      "median_call_seconds": 61.266483306884766,
+      "sum_call_seconds": 415.21005964279175,
+      "audit": {
+        "raw_findings": 29,
+        "checked_units": 57,
+        "expected_units": 57,
+        "procedure_rows": 70,
+        "procedure_statuses": {
+          "checked": 63,
+          "not_applicable": 4,
+          "insufficient_evidence": 3
+        },
+        "errors": []
+      }
+    },
+    {
+      "reasoning": "high",
+      "arm": "baseline",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 23,
+      "median_call_seconds": 49.41894030570984,
+      "sum_call_seconds": 364.27271723747253,
+      "audit": {
+        "raw_findings": 23,
+        "checked_units": 57,
+        "expected_units": 57,
+        "procedure_rows": 0,
+        "procedure_statuses": {},
+        "errors": []
+      }
+    },
+    {
+      "reasoning": "high",
+      "arm": "transfer",
+      "approved_detected": 5,
+      "rejected_repeated": 0,
+      "raw_findings": 30,
+      "median_call_seconds": 111.33458185195923,
+      "sum_call_seconds": 819.8899636268616,
+      "audit": {
+        "raw_findings": 30,
+        "checked_units": 57,
+        "expected_units": 57,
+        "procedure_rows": 70,
+        "procedure_statuses": {
+          "checked": 52,
+          "not_applicable": 3,
+          "insufficient_evidence": 15
+        },
+        "errors": []
+      }
+    }
+  ],
+  "supplemental_preservation_audit": {
+    "object": "Both high arms challenge the historically preserved object, as both medium arms did.",
+    "Bimbo_alias": "High baseline proposes normalization; high transfer requests alias confirmation and conditional normalization. Medium baseline challenged the alias, medium transfer preserved it."
+  },
+  "execution": {
+    "wall_seconds": 439.5101456642151,
+    "failures": []
+  }
+}

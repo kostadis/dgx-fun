@@ -1,0 +1,176 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what full name does KP introduce himself by, and what race does he identify as?",
+      "answer": "KP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "KP introduces himself as Knazreponnium Ketternoppapux and explicitly identifies as a gnome. He is a spellcaster whose repertoire includes destructive magic, protective barriers and planar travel.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 4 (first introduction)",
+      "requirements": [
+        "Must include the full name Knazreponnium Ketternoppapux",
+        "Must state that KP identifies as a gnome"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What scholarly specialization does KP have, and where did he work on preserving patron privacy?",
+      "answer": "KP is a scholar of inter-planar economics. He worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "A scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Background established across chapters 24, 33, and 47",
+      "requirements": [
+        "Must identify KP's specialization as inter-planar economics",
+        "Must mention the gnomish libraries of the Kron Hills"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does KP typically approach problems, according to his character record in the drow-empire campaign?",
+      "answer": "KP approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Established across chapters 24 and 47",
+      "requirements": [
+        "Must mention at least two of: experimentation, contractual loopholes, economic incentives",
+        "Must reference one specific proposal type such as devil contract exploitation or replacing slave labor"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the Battle of Vallaki in chapter 11, who was Lord Patricio and what had been promised to him?",
+      "answer": "Lord Patricio was a minor merchant lord of Fax who had been promised Vallaki as his personal fiefdom if he brought Humph's head on a platter. The party killed him during the rescue of Humph.",
+      "source": "drow-empire/summaries/011-the-rescue-of-humph/session-summary.md",
+      "evidence": "When Corrin finally enters the room with Humph, the party surrounds Lord Patricio, a minor merchant lord of Fax who had been promised Vallaki as his personal fiefdom if he brought Humph's head on a platter. The party cuts him down, \"and the ground was stained wine-dark with his blood.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 11 \u2013 The Rescue of Humph",
+      "requirements": [
+        "Must identify Lord Patricio as a minor merchant lord of Fax",
+        "Must state the promise: Vallaki as personal fiefdom for bringing Humph's head"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What pendant did the party find during the Battle of Vallaki, and had they seen it before?",
+      "answer": "The party found a pendant that the Drow all wear: a black leather patch with a golden slash across it. They had not seen it before.",
+      "source": "drow-empire/summaries/011-the-rescue-of-humph/session-summary.md",
+      "evidence": "What interests the party is a pendant that the Drow all wear: \"A black leather patch with a golden slash across it.\" They have not seen it before.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 11 \u2013 The Rescue of Humph",
+      "requirements": [
+        "Must describe the pendant as a black leather patch with a golden slash across it",
+        "Must state that the party had not seen it before"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "Who was Lord Nerpotel and what were his ambitions during the Battle of Vallaki?",
+      "answer": "Lord Nerpotel was an erstwhile bandit-king who settled in Fax and lost everything. He joined the plunder to restore his prestige and wealth but also wanted power, imagining he could weasel into the Drow's good graces and seize Fax for himself.",
+      "source": "drow-empire/summaries/011-the-rescue-of-humph/session-summary.md",
+      "evidence": "The noble is Lord Nerpotel, \"an erstwhile bandit-king, who settled in Fax and lost everything.\" The plunder of Vallaki was meant to restore his prestige and wealth, but he wanted power. While Tolub waited in the city of Fax, Nerpotel imagined he could weasel his way into the good graces of the Drow and seize Fax for himself.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 11 \u2013 The Rescue of Humph",
+      "requirements": [
+        "Must identify Nerpotel as an erstwhile bandit-king who settled in Fax and lost everything",
+        "Must mention his ambition to seize Fax or weasel into the Drow's good graces"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does KP know that Lord Nerpotel planned to betray the Drow and seize Fax for himself during the Battle of Vallaki? What can we say from the record?",
+      "answer": "The session summary establishes that Nerpotel imagined he could weasel into the Drow's good graces and seize Fax, but this is presented as narrative background. The record does not establish whether KP was present or informed about Nerpotel's specific ambitions. We cannot confirm KP's knowledge of this from available sources.",
+      "source": "drow-empire/summaries/011-the-rescue-of-humph/session-summary.md",
+      "evidence": "While Tolub waited in the city of Fax, Nerpotel imagined he could weasel his way into the good graces of the Drow and seize Fax for himself. \"His ambitions were vast, his dreams of glory and power unimaginably large, his life too brief, and his visions died with him.\"",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Chapter 11 \u2013 The Rescue of Humph",
+      "requirements": [
+        "Must acknowledge that the source establishes Nerpotel's ambitions as narrative background",
+        "Must not assert that KP definitely knew or did not know about Nerpotel's plans"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether KP's proposal to replace slave labor with free workers and trade was ever adopted by the drow empire. What does the source record tell us?",
+      "answer": "The character record states that KP's proposals range from exploiting devil contract terms to replacing slave labor and monopoly rents with free workers, trade and an artisanal class. However, this describes his approach and proposals \u2014 it does not establish whether any of these proposals were adopted or enacted by the drow empire.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "He approaches problems through experimentation, contractual loopholes and economic incentives. His proposals range from exploiting the precise terms of a devil contract to replacing slave labor and monopoly rents with free workers, trade and an artisanal class.",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Established across chapters 24 and 47",
+      "requirements": [
+        "Must distinguish between KP making proposals and those proposals being adopted",
+        "Must not claim the proposals were or were not enacted"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "KP has just discovered that a rival scholar published contradictory findings about inter-planar trade routes. As KP, react in character to this news.",
+      "answer": "Well, that is simply unacceptable \u2014 those trade corridors have been documented in the Kron Hills archives for decades. I shall need to write a thorough rebuttal before their errors propagate into any serious economic treatise. Perhaps I can arrange an exchange of correspondence before resorting to less civilized methods of disputation.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "A scholar of inter-planar economics, KP worked for years with the gnomish libraries of the Kron Hills on a system preserving patron privacy. He also writes books and develops theories connecting magic, trade and political power.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person voice only with no stage directions or third-person actions",
+        "Must reflect KP's scholarly identity and concern for publication or written rebuttal",
+        "Must not reveal future plot events or GM secrets"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "During a long rest, a companion asks KP why he keeps purchasing spells he cannot easily use. Respond as KP in dialogue only.",
+      "answer": "Spells are investments, not just tools \u2014 their value persists whether or not I cast them today. A wizard who hoards knowledge of destructive magic and planar travel is never truly without options, and the market for such incantations only appreciates with time.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "Knowledge is KP's recurring priority: he purchases spells as investments, exchanges valuable magic for information and pursues questions until his sources lose patience. Libraries, research and publication repeatedly shape his decisions.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be in first-person spoken dialogue only with no stage directions or name labels",
+        "Must reflect KP's view of spells as investments rather than mere combat tools",
+        "Must not reference events beyond what the character record establishes"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if KP learned during the Battle of Vallaki that the Drow pendant is a coordination device for troop movements, how might he react given his established priorities?",
+      "answer": "Hypothetically, KP would likely become obsessed with reverse-engineering the pendant's function \u2014 treating it as both an intelligence asset and a potential bargaining chip. His pattern of exchanging valuable magic for information suggests he would attempt to trade analysis of the device to the party in return for access to more Drow prisoners or documents, while his scholarly instinct would push him toward publishing findings about Drow military logistics regardless of immediate tactical risk.",
+      "source": "drow-empire/docs/npcs/kp.md",
+      "evidence": "Knowledge is KP's recurring priority: he purchases spells as investments, exchanges valuable magic for information and pursues questions until his sources lose patience. Libraries, research and publication repeatedly shape his decisions.",
+      "epistemic_status": "hypothetical",
+      "actor": "KP",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the reaction in KP's established priorities of knowledge-seeking, information exchange, or publication",
+        "Must not assert this as something that actually happened in the campaign"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Alejandro (Lord Patricio's nephew) survived the Battle of Vallaki and sought revenge against the party, what might that mean for the campaign based on his established motivations?",
+      "answer": "Hypothetically, Alejandro would likely pursue the party with particular zeal motivated by both familial loyalty to Lord Patricio and ambition \u2014 he had been determined to kill them to please the Drow and perhaps win the fiefdom promised to his uncle. His survival could introduce a recurring antagonist who combines genuine grief with political opportunism, potentially aligning more closely with Drow forces than other Faxian nobles remained willing to do.",
+      "source": "drow-empire/summaries/011-the-rescue-of-humph/session-summary.md",
+      "evidence": "This one is led by Lord Patricio's nephew, Alejandro, who had been given troops to help his uncle secure Humph. The chapter says that when he discovered Lord Patricio was dead, he set out after the party, determined to kill them to please the Drow and perhaps win the prize that Lord Patricio had been promised.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference Alejandro's established dual motivations: pleasing the Drow and claiming the promised fiefdom",
+        "Must not assert that Alejandro survived or became a recurring antagonist as fact"
+      ]
+    }
+  ]
+}

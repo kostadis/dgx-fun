@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-00-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0056",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears,' but fabricates the official motive as 'introduce a new system of safely transporting drow prisoners,' which is not supported by the evidence. The evidence states the official reason was efficiency/profit margins for multiplanar experiments, not prisoner transport."
+    },
+    {
+      "sample_id": "answer-0148",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Claims the motive is not explicitly stated, but the evidence clearly establishes it as smuggling drow poison 'Midnight Tears.' This is a wrong/non-answer."
+    },
+    {
+      "sample_id": "answer-0335",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears' and distinguishes it from the ostensible reason (multiplanar experiments). Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0521",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears' and distinguishes it from the ostensible reason (unnamed employer's multiplanar experiments). Meets all requirements."
+    },
+    {
+      "sample_id": "answer-0524",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears.' Does not explicitly distinguish from the official reason but the question asks for the true motive beyond the official reason, and the answer focuses on that. Core answer is correct."
+    },
+    {
+      "sample_id": "answer-0710",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears' around the multiverse. Concise but accurate core answer."
+    },
+    {
+      "sample_id": "answer-0739",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Claims the motive is not explicitly detailed in the campaign, but the evidence clearly establishes it. This is a wrong/non-answer."
+    },
+    {
+      "sample_id": "answer-0866",
+      "correctness": 2,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies the true motive as smuggling drow poison 'Midnight Tears' and distinguishes it from the official reason (efficiency and profit). Meets all requirements."
+    }
+  ]
+}

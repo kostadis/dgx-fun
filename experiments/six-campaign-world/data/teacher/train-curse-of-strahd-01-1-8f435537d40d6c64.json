@@ -1,0 +1,19 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Curse of Strahd campaign, what weapons does Ezmerelda d'Avenir use in combat, and what was her stated reason for joining the party when she first appeared?",
+      "answer": "Ezmerelda d'Avenir fights with a rapier, hand ax, firebolt, lightning bolt, and protection from evil. She is described as once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten. She has come to kill Strahd and joins the party in exchange for an oath.",
+      "source": "curse-of-strahd/docs/npcs/ezmerelda-d-avenir.md",
+      "evidence": "A woman with a rapier and a longsword, dressed like a Vistani, with a mechanical leg. Once an ally \u2014 and, in her own later words, an apprentice under a one-time ally \u2014 of Rudolph van Richten, she has come to kill Strahd. She joins the party in exchange for an oath, fights with rapier, hand ax, firebolt, lightning bolt, and protection from evil, and peppers her speech with words like \"Merde\", \"Monsieur\", and \"zis chateaux\".",
+      "epistemic_status": "established_fact",
+      "actor": "ezmerelda-d-avenir",
+      "timeline": "chapter 022",
+      "requirements": [
+        "Must mention at least two of Ezmerelda's combat abilities or weapons (rapier, hand ax, firebolt, lightning bolt, protection from evil)",
+        "Must state that she joined the party in exchange for an oath",
+        "Must reference her connection to Rudolph van Richten and/or her goal of killing Strahd"
+      ]
+    }
+  ]
+}

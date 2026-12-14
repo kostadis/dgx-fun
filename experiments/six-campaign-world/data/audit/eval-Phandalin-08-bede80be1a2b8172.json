@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-Phandalin-08-00",
+      "accept": false,
+      "reason": "The answer asserts Falcon has an 'established pattern' of 'shifting into nihilistic despair when confronted about losses,' which is not supported by the evidence. The evidence only establishes that Falcon is a fake/scavenger who fabricated his reputation and admits it to himself. No behavioral pattern of 'nihilistic despair' upon confrontation is documented. The answer also claims guests 'want to believe' his legend as an established pattern, which is not in the evidence. These invented behavioral traits are presented as known facts about Falcon rather than hypothetical speculation, blurring the line between grounded inference and fabricated history."
+    },
+    {
+      "id": "eval-Phandalin-08-01",
+      "accept": false,
+      "reason": "The answer and requirements reference 'the house's anonymity convention' as an established rule, but the evidence only describes Ninsel's appearance (black gown, moonstone-trimmed mask, house amulet) and her demeanor ('carries herself like she already knows what you came here to forget'). No explicit 'anonymity convention' or 'house rules' about not revealing patron information is stated in the evidence. The answer treats this as an established policy rather than a plausible inference from her mysterious, guarded characterization. The requirement that the response 'acknowledges that Ninsel would not break the house's anonymity convention' demands knowledge not grounded in the excerpt."
+    }
+  ]
+}

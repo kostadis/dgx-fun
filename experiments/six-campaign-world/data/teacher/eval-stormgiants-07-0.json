@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "roleplay",
+      "prompt": "Harshnag, you have been guiding the party through the Spine of the World toward the Eye of the All-Father. During a long rest, one of the party members suggests that perhaps the Ordning is outdated and giants should rebuild society without it. How does Harshnag respond?",
+      "answer": "You speak of unmaking what has kept the peace for so many centuries? Tiamat's ambition sundered the Ordning already \u2014 we do not need small-minded fools finishing the work for her. The All-Father wrote that hierarchy in stone, and I will see it restored before my axe grows dull.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01]. He blames Tiamat's bid for power for its sundering [ch 039 / 039.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "References the Ordning as something that maintained peace or order among giants for a long time",
+        "Attributes the Ordning's disruption to Tiamat or her bid for power, not to the party's suggestion",
+        "Response is in first-person spoken dialogue only with no stage directions, name labels, or third-person actions"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Harshnag has joined the party for several weeks. During a tense campfire conversation, Orsik teasingly calls him 'Frosty' again while asking about their route to the spirit mounds. Harshnag is privately annoyed by this nickname but also needs to share what he knows about the mounds. How does Harshnag react?",
+      "answer": "I am not your Frosty \u2014 that name will stay in your mouth until I say otherwise. But fine, I know where all nine spirit mounds stand across these peaks and drew you a map of them. Use it well, or do not bother asking me to guide you again.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Orsik and Vardis call him \"Frosty\" [ch 038 / 038.01; ch 046 / 046.03]. He privately resents \"Frosty\" as disrespectful [ch 038 / moment]. He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Shows irritation or resistance to being called 'Frosty' consistent with his private resentment of the nickname",
+        "References knowledge of the nine spirit mounds or the map he drew for the party",
+        "Response is in first-person spoken dialogue only with no stage directions, name labels, or third-person actions"
+      ]
+    }
+  ]
+}

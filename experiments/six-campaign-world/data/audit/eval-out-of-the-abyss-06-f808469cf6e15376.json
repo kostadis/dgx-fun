@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-06-00",
+      "accept": true,
+      "reason": "The answer faithfully conveys Vizeran's fear of his plan failing (anchor spent with no payload, the boy destroyed before the window, the city falling uselessly) rather than fear of death, and acknowledges he has already scheduled his own end. It avoids naming Daz, revealing the boy's identity, or referencing House T'sarran, as required. All claims are grounded in the evidence text."
+    },
+    {
+      "id": "eval-out-of-the-abyss-06-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence's characterization of the Orthodoxy as having stolen drow free will and sold it back as obedience, and frames it as structurally irredeemable. It avoids referencing demons, the Abyss, or specific future destruction plans, as required. The reasoning about reform being impossible is a plausible in-character extension of the evidence's framing of the Orthodoxy as a cage that cannot be reformed."
+    }
+  ]
+}

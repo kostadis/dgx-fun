@@ -1,0 +1,29 @@
+[
+  {
+    "id": "neverember",
+    "question": "In the Phandalin campaign, what is Lord Neverember trying to accomplish in the North, and why?",
+    "answer": "Lord Neverember is trying to **establish and solidify his control and authority in the North** (specifically in the region around Phandalin and beyond).\n\nHis motivation is to **restore order and stability** to the region, which he believes has been undermined by chaos, banditry, and the influence of forces he opposes. He views himself as a necessary strong hand to bring civilization and security back to the area.",
+    "input_tokens": 73,
+    "output_tokens": 84,
+    "seconds": 5.051750091006397,
+    "finish_reason": "stop"
+  },
+  {
+    "id": "soma",
+    "question": "In the Phandalin campaign, why did Soma turn against Adabra?",
+    "answer": "The provided context does not contain information about a character named Soma turning against Adabra in the Phandalin campaign.",
+    "input_tokens": 66,
+    "output_tokens": 24,
+    "seconds": 1.276772084995173,
+    "finish_reason": "stop"
+  },
+  {
+    "id": "kp",
+    "question": "In the Phandalin campaign, what is KP's motivation?",
+    "answer": "KP's motivation is **unknown**.",
+    "input_tokens": 65,
+    "output_tokens": 9,
+    "seconds": 0.4818900440004654,
+    "finish_reason": "stop"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "campaign": "drow-empire",
+  "path": "/home/kostadis/drow-empire/drow-empire",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "drow-empire",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/drow-empire/drow-empire",
+    "--results",
+    "5"
+  ],
+  "exit_code": 0,
+  "seconds": 1.6920300190031412
+}

@@ -1,0 +1,125 @@
+
+============================================================
+  Results for: "Lord Dagult Neverember North goals motives Phandalin Neverwinter strategy why"
+  Wing: prep
+============================================================
+
+  [1] prep / npcs
+      Source: dagult-neverember.md
+      Match:  cosine_sim=0.68  bm25=2.636
+
+      ---
+      statblock: inline
+      ---
+      # Lord Dagult Neverember: stat block
+      
+      *Quick-mode block (gm-statblock, 2026-11-11) for the summons in [Scene 1M](../session_prep/20261102_chapter_60_all_roads_lead_to_leilon/scene-01m-the-eastern-quay.md#if-they-stay-in-neverwinter-neverembers-summons-morning-20-kythorn-ruled-2026-11-05) (only if the party is still in Neverwinter on the morning of 20 Kythorn). Dossier: [docs/npcs/dagult-neverember.md](../../docs/npcs/dagult-neverember.md).*
+
+  --------------------------------------------------------
+  [2] prep / npcs
+      Source: dagult-neverember.md
+      Match:  cosine_sim=0.653  bm25=1.764
+
+      h as the swords `[GM 2026-11-11]`. Stubs: [notes/npcs/brazen-falcons.md](../npcs/brazen-falcons.md).
+      
+      **The encounter, if it ever comes to it:** CR 12 (8,400 XP) + two CR 9s (10,000 XP) + two CR 3s (1,400 XP) = 19,800, × 2 for five creatures = **39,600 adjusted XP, about thirteen times the deadly threshold** for four level-7 PCs (3,000). This isn't a fight the party wins. That's the point: he summons them because he can.
+      
+      ---
+      
+      ## Lord Dagult Neverember
+      *Medium humanoid (human), Lord Protector of Neverwinter*
+
+  --------------------------------------------------------
+  [3] prep / prep
+      Source: 20260915_chapter_52_combat_at_last.md
+      Match:  cosine_sim=0.648  bm25=1.755
+
+      eachable the moment combat ends, if the party pushes that way (Path B) | [TABLE, ruled 2026-09-15] |
+      | **Lord Dagult Neverember** | Lord Protector | Dinner host — **Path A only** | [TABLE] |
+      | **Aldus** | Neverember's steward, secret Vukradin fan | Arranged the dinner; friendly inside channel — **Path A only** | [TABLE] |
+      | **Ilsbeth Marrow** (proposed) | Small independent shipping factor, squeezed by Margaster's post-Manifold dominance | Approaches Valphine believing the drow-advisor rumor, asks a favor — the "leak" | [OVERLAY] |
+      | **Boney** | Skeletal horse, GM-run | With the party in the streets | [TABLE] |
+
+  --------------------------------------------------------
+  [4] prep / prep
+      Source: 20260818_neverwinter_consolidated_live_state.md
+      Match:  cosine_sim=0.688  bm25=0.865
+
+      # Neverwinter Notes — Consolidated Live/Dead State (as of end of ch47)
+      
+      *Synthesized 2026-08-18 from a full audit of notes/neverwinter/, notes/session_prep/ (Neverwinter-dated files), notes/npcs/aurelan-vance.md, notes/npcs/linene-graywind-motivation.md, notes/Lord Verres - Neverwinter scandal.md, notes/KP/Rimardo and Corrin Cameos for Neverwinter Expansionism.md, and notes/handouts/player_quest_log.md — cross-checked against docs/campaign_state.md, docs/world_state.md, docs/planning.md, docs/party.md at ch47.*
+
+  --------------------------------------------------------
+  [5] prep / prep
+      Source: player_calendar.json
+      Match:  cosine_sim=0.643  bm25=0.251
+
+      ,
+            "to": "20 Kythorn 1495",
+            "what": "South on the High Road",
+            "chapters": "Ch. 63",
+            "desc": "Out of Neverwinter the evening of the Eastern Quay visit. On the first day, the Tome of the Morning; the second day, quiet; at nightfall on the third, the Wayside Inn, and a fight still going when we stopped."
+          },
+          {
+            "group": "city",
+            "from": "20 Kythorn 1495",
+            "to": "21 Kythorn 1495",
+            "what": "The Wayside Inn and the road to Leilon",
+            "chapters": "Ch. 64",
+            "desc": "The fight at the Wayside Inn ends in the night. A long rest; at dawn the Tome of the Morning opens to a new page. After breakfast, the last miles to Leilon."
+          }
+        ],
+        "artifact_url": "https://claude.ai/artifact/63or6Lf2ZYX5DGZrbHZvJP"
+      }
+
+  --------------------------------------------------------
+
+============================================================
+  Related (LLM-tagged themes — review before drilling in)
+============================================================
+
+  [1] prep / prep
+      Source: 20260616_neverwinter_arrival.md
+      Theme:  similarity=0.597  generated_by=unknown
+
+      chapter 46: the jewel of the north has opinions about you|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      what i understood from the docs|Neverwinter;Vukradin;Neverember;Elara;Margaster|2026-08-31:L1-L10|→drawer_prep_prep_3acba63c097b49b7c459b193,drawer_prep_prep_9bce557cbd686ac8d07947e6,drawer_prep_prep_4848e0c56a8721b511fad578
+      the win condition|Neverw
+
+  ────────────────────────────────────────────────────────
+  [2] prep / general
+      Source: valphine-20260915-chapter-53-log.md
+      Theme:  similarity=0.588  generated_by=unknown
+
+      the manifold and elara meliamne|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      immediate obligations in neverwinter|Bimble;Commission;Harpers;Rat;Pack|2026-09-23:L1-L12|→drawer_prep_general_26fc5638134dadb3ab133f1d,drawer_prep_general_9f7a422e40f76c4d39f97df4,drawer_prep_general_c7db45fbbc87bc5c3a570e4a
+      protect bimble|Bimble;Commission;Harpers;Rat;Pack|202
+
+  ────────────────────────────────────────────────────────
+  [3] prep / general
+      Source: 20261027-machine-room-roll20-handouts.html
+      Theme:  similarity=0.588  generated_by=unknown
+
+      "claude:viewport-fit-sides"|Players;Neverwinter;Atkinson;Hyperlegible;In|2026-10-30:L1-L13|→drawer_prep_general_0bab795a919d9e73bef0366a,drawer_prep_general_2d9a4109fffa680cfe73edb8,drawer_prep_general_2f52c1e426db5b99f81d8a3c
+      "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap"|Players;Neverwinter;Atkinson;Hyperlegible;In|2026-10-30:L1-L13|→drawer_prep_general_0bab795a919d9e73bef0366a,drawer_prep_general_2d9a41
+
+  ────────────────────────────────────────────────────────
+  [4] prep / general
+      Source: castle_never.md
+      Theme:  similarity=0.583  generated_by=unknown
+
+      neverneath (the endless maze)|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      vault of the nine|Neverwinter;Castle;Nine;Vault;Bridge|2026-08-31:L1-L14|→drawer_prep_general_abc1d26bf9b6aec032722986,drawer_prep_general_2a0f9b0b0d25f4aa0b3650ea,drawer_prep_general_72058ae38e2913ba6f760118
+      active factions (current situation)|Neverwinter;Castle;Nine;Vault;Brid
+
+  ────────────────────────────────────────────────────────
+  [5] prep / npcs
+      Source: aurelan-vance.md
+      Theme:  similarity=0.576  generated_by=unknown
+
+      anchor|Counting;Aurelan;Vance;Mask;Moonstone|2026-08-18:L1-L9|→drawer_prep_npcs_6cce46220246143b37b88ee8,drawer_prep_npcs_9fbf0bf3c024326b4fd86dfb,drawer_prep_npcs_a9dc272136efbc71e984b22e
+      what he wants from any interaction|Counting;Aurelan;Vance;Mask;Moonstone|2026-08-18:L1-L9|→drawer_prep_npcs_6cce46220246143b37b88ee8,drawer_prep_npcs_9fbf0bf3c024326b4fd86dfb,drawer_prep_npcs_a9dc272136efbc71e984b22e
+      what he would never do|Counting;Aurelan;Vance;Mask;Moonstone|2026-08-18:L1-L9|→drawer_prep_npc
+
+  ────────────────────────────────────────────────────────
+

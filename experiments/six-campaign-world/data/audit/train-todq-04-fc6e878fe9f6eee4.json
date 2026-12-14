@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-todq-04-00",
+      "accept": true,
+      "reason": "Answer correctly states Kenku, rogue, and Ardragon rank, all directly supported by evidence. Requirements match the evidence."
+    },
+    {
+      "id": "train-todq-04-01",
+      "accept": true,
+      "reason": "Answer lists capabilities (psychic blades, telepathy, voice mimicry, forgery, aerial scouting) and boots of flying, all directly stated in evidence. Requirements are reasonable."
+    },
+    {
+      "id": "train-todq-04-02",
+      "accept": true,
+      "reason": "Answer accurately reflects the evidence: werebear lycanthropy caused the shift, Milo serves as moral guide, Whistler resents it, and pilfering persists. All three requirements are grounded in evidence."
+    },
+    {
+      "id": "train-todq-04-03",
+      "accept": true,
+      "reason": "Answer accurately describes the distraction (Milo's firebolts, Stroud/Malfire arrows, Cassyt's magic shout) and Whistler flying to Leosin, all directly from evidence. Requirements match."
+    },
+    {
+      "id": "train-todq-04-04",
+      "accept": true,
+      "reason": "Answer correctly states the final amount (7500 + 600 GP), mentions Whistler relaying Ezra's deal, and includes Leosin's reasoning. All grounded in evidence."
+    },
+    {
+      "id": "train-todq-04-05",
+      "accept": true,
+      "reason": "Answer accurately reflects evidence on wealth as motivation and transactional killing based on victims' money. Both requirements are grounded in evidence."
+    },
+    {
+      "id": "train-todq-04-06",
+      "accept": true,
+      "reason": "Answer correctly distinguishes initial lack of knowledge from uncertain current awareness, notes the mixed record type, and references chapter 69. All requirements are well-grounded in the evidence and source metadata."
+    },
+    {
+      "id": "train-todq-04-07",
+      "accept": true,
+      "reason": "Answer correctly identifies what Whistler directly heard (Leosin's stated reason, the insult to Ezra) and appropriately limits Whistler's knowledge to the whispered statement. Requirements are well-calibrated to the evidence."
+    },
+    {
+      "id": "train-todq-04-08",
+      "accept": true,
+      "reason": "Synthetic dialogue is plausible and grounded in Whistler's established wealth/plunder motivation. First-person only, no direct quotes from source, no anachronistic knowledge. Requirements are reasonable."
+    },
+    {
+      "id": "train-todq-04-09",
+      "accept": true,
+      "reason": "Synthetic dialogue plausibly reflects Whistler justifying theft, acknowledging Milo's moral influence without full acceptance, and seeking exceptions. First-person only, no source quotes. Requirements are grounded in evidence."
+    },
+    {
+      "id": "train-todq-04-10",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' grounds the hypothesis in the established theft fact, does not assert the confrontation as real, and considers plausible consequences for party dynamics. Requirements are met."
+    },
+    {
+      "id": "train-todq-04-11",
+      "accept": true,
+      "reason": "Answer begins with 'Hypothetically,' references post-ch69 lycanthropy change, contrasts with Chapter 30 pilfering without claiming the contrast is explicitly documented, and acknowledges the habit persisted. All requirements are grounded in evidence."
+    }
+  ]
+}

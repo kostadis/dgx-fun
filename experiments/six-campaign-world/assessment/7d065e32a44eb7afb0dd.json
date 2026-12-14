@@ -1,0 +1,62 @@
+{
+  "case": "eval-out-of-the-abyss-00-00",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0067",
+      "reason": "Correctly states the contract is spent and won't be renewed, describes the replacement as a different-shaped contract through a different cutout chain (observation-only, Sharran-aligned broker). However, it never explains WHY it won't be renewed (the T'sarran pattern-detection reason), which is a required element. Largely reproduces evidence text verbatim.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0129",
+      "reason": "States the contract hasn't been renewed but fails to explain the T'sarran pattern reason, fails to mention the observation-only replacement through a different cutout chain. Claims 'the source explicitly states there is no ongoing job offering for replacement' which contradicts evidence (a replacement IS planned). Presents uncertain claims as if sourced.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0139",
+      "reason": "States the contract hasn't been renewed but fabricates conditions ('only if Zalthir and Daz agree') not in evidence. Claims the matter 'remains undetermined by the available evidence' which contradicts the clear evidence that Vizeran has a specific plan. Misses all three requirements.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0159",
+      "reason": "States Vizeran has not renewed the contract but then contradicts itself by saying he 'intends to continue using it.' Misses the T'sarran reason, the observation-only replacement, and the different cutout chain. Fundamentally confused about the plan.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0376",
+      "reason": "Correctly states the contract hasn't been renewed and mentions the observation aim (learning if Daz is alive and moving toward the city). However, mischaracterizes the contract as 'bait specifically to trigger Daz into opening the door' which is not supported by evidence. Does not mention the different cutout chain or the T'sarran pattern reason. Quotes 'an observer who never acts is not a beacon' correctly.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0480",
+      "reason": "Only states the contract hasn't been renewed. Misses the T'sarran reason, the observation-only replacement, and the different cutout chain. Barely addresses the question.",
+      "correctness": 0,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0520",
+      "reason": "Correctly states the contract hasn't been renewed, mentions the different-shaped contract through a different cutout chain (Sharran-aligned broker in the Braeryn), and the observation purpose (determine if alive and moving toward the city). Does not explicitly explain the T'sarran pattern-detection reason for non-renewal, which is a required element.",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0831",
+      "reason": "Correctly states Vizeran does not renew the contract and describes the observation-only replacement with correct details (dead drops, no protection/contact/name, drow male mage with dwarves and halfling). However, adds unsupported claim that replacement is conditional on 'Daz remains alive' and that Vizeran 'has already placed' the new job and 'intends to follow him rather than protect him' \u2014 the evidence says the aim is to learn if he's alive, not that Daz must be alive as a condition. Misses the T'sarran pattern reason.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    }
+  ]
+}

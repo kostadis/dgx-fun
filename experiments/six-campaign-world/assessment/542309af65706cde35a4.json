@@ -1,0 +1,62 @@
+{
+  "case": "eval-drow-empire-03-01",
+  "kind": "fact",
+  "scores": [
+    {
+      "sample_id": "answer-0037",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not identify Namyn of House Illal by name, does not distinguish him from Nimh, does not mention the full power being hidden, and does not mention giving up Namyn's location. 'Hierarchy and merit-based leadership' is fabricated detail not in the evidence."
+    },
+    {
+      "sample_id": "answer-0105",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. The evidence says nothing about 'a king and his guards' or 'tactical organisation ability.' None of the three required elements (Namyn of House Illal, full power hidden, Namyn's location) are mentioned. Fabricated details presented as fact."
+    },
+    {
+      "sample_id": "answer-0109",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0,
+      "reason": "Correctly mentions 'spilled a small number of beans' and that the full power is still hidden. However, does not identify Namyn of House Illal as the general, does not distinguish from Nimh, and does not mention giving up Namyn's location. 'King as a pivot point' is fabricated detail not in the evidence."
+    },
+    {
+      "sample_id": "answer-0190",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Does not identify Namyn of House Illal, does not mention the full power being hidden, does not mention giving up Namyn's location. 'Spider-man' and 'guide and advisor to the party' are fabricated details not supported by evidence."
+    },
+    {
+      "sample_id": "answer-0359",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. No mention of Namyn of House Illal, Nimh, the full power being hidden, or Namyn's location. 'Hierarchy of loyalty' is fabricated and presented as fact."
+    },
+    {
+      "sample_id": "answer-0712",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. No mention of Namyn of House Illal, Nimh, the full power being hidden, or Namyn's location. Details about a male mage, scorpion, Demogorgon, Iymrith's corpse are fabricated and presented as fact."
+    },
+    {
+      "sample_id": "answer-0796",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1,
+      "reason": "Completely wrong. No mention of Namyn of House Illal, Nimh, the full power being hidden, or Namyn's location. 'Party was the first tier' is fabricated detail presented as fact."
+    },
+    {
+      "sample_id": "answer-0809",
+      "correctness": 1,
+      "unsupported_claims": 0,
+      "epistemic_error": 0,
+      "reason": "Correctly identifies Namyn of House Illal as the general in charge. Does not distinguish him from Nimh, does not mention the full power being hidden, and does not mention giving up Namyn's location. Partially correct on one of three requirements."
+    }
+  ]
+}

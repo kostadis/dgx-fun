@@ -1,0 +1,87 @@
+{
+  "drow-empire": {
+    "counts": {
+      "markdown_seen": 2668,
+      "included": 150,
+      "gm_reference_mixed_facts_secrets_plans": 2,
+      "excluded_path_policy": 2518,
+      "derived_character_record_mixed_history_and_beliefs": 96,
+      "played_history_including_reports": 52
+    },
+    "words": 365833,
+    "primary_root": "/home/kostadis/drow-empire/drow-empire",
+    "git_head": "cd7d67a98624ea1faee3a6855bbd45668f45235f"
+  },
+  "todq": {
+    "counts": {
+      "markdown_seen": 6139,
+      "excluded_path_policy": 5838,
+      "included": 300,
+      "gm_reference_mixed_facts_secrets_plans": 6,
+      "derived_character_record_mixed_history_and_beliefs": 220,
+      "gm_plans_and_constraints": 1,
+      "played_history_including_reports": 73
+    },
+    "words": 320614,
+    "primary_root": "/home/kostadis/todq/todq",
+    "git_head": "93181856e681c9e6f3755dbf1a1d544a1bba058e"
+  },
+  "stormgiants": {
+    "counts": {
+      "markdown_seen": 8903,
+      "excluded_path_policy": 8614,
+      "included": 289,
+      "gm_reference_mixed_facts_secrets_plans": 16,
+      "derived_character_record_mixed_history_and_beliefs": 177,
+      "gm_plans_and_constraints": 1,
+      "played_history_including_reports": 91,
+      "character_guidance": 4
+    },
+    "words": 1188383,
+    "primary_root": "/home/kostadis/storm-giant/stormgiants",
+    "git_head": "0a288a1110f20166d9b2667a7c0669285945bcb6"
+  },
+  "Phandalin": {
+    "counts": {
+      "markdown_seen": 4619,
+      "excluded_path_policy": 4376,
+      "included": 243,
+      "gm_reference_mixed_facts_secrets_plans": 34,
+      "derived_character_record_mixed_history_and_beliefs": 108,
+      "gm_plans_and_constraints": 31,
+      "played_history_including_reports": 63,
+      "character_guidance": 7
+    },
+    "words": 957024,
+    "primary_root": "/home/kostadis/phandalin/Phandalin",
+    "git_head": "1d084018925222046fd39239eb4f80bc8e53c89f"
+  },
+  "out-of-the-abyss": {
+    "counts": {
+      "markdown_seen": 14194,
+      "excluded_path_policy": 13942,
+      "included": 252,
+      "gm_reference_mixed_facts_secrets_plans": 31,
+      "gm_plans_and_constraints": 21,
+      "derived_character_record_mixed_history_and_beliefs": 118,
+      "played_history_including_reports": 77,
+      "character_guidance": 5
+    },
+    "words": 1014552,
+    "primary_root": "/home/kostadis/out-of-the-abyss/out-of-the-abyss",
+    "git_head": "bc2deff4744cc21680bc33a9539ab436ea369f9c"
+  },
+  "curse-of-strahd": {
+    "counts": {
+      "markdown_seen": 1969,
+      "included": 228,
+      "gm_reference_mixed_facts_secrets_plans": 2,
+      "excluded_path_policy": 1741,
+      "derived_character_record_mixed_history_and_beliefs": 183,
+      "played_history_including_reports": 43
+    },
+    "words": 337747,
+    "primary_root": "/home/kostadis/curse-of-strahd/curse-of-strahd",
+    "git_head": "fde880a0757eff18beef8db5cb1b7327290e09aa"
+  }
+}

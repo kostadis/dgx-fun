@@ -1,0 +1,110 @@
+{
+  "case": "eval-Phandalin-07-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0020",
+      "reason": "Correctly identifies Model 1486 order and undelivered status, but 'cutouts' and 'who she trusts' are unsupported details. No retainer concern. Dialogue-only format met. Mixed character fidelity \u2014 tone is generic.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0176",
+      "reason": "Does not clearly state the manual is undelivered. 'Future Aletra's confirmation' and 'replace it myself' are unsupported/invented. No retainer concern. Dialogue-only format met but content is vague and off-target.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0267",
+      "reason": "Mentions Model 1486 but doesn't clearly state the manual is undelivered. 'Courier it back' and 'no objection to receiving it again' are unsupported. No retainer concern. Dialogue-only format met.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0412",
+      "reason": "Uses third-person stage directions ('Tamsin looked at the satchel'), violating dialogue-only requirement. 'I don't know' is vague about delivery status. No retainer concern. No unsupported claims but fails format and content requirements.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0467",
+      "reason": "Correctly identifies Model 1486 and undelivered status. 'Keeper's manual' and 'described exactly what the job required' are unsupported. No retainer concern. Dialogue-only format met. Mixed fidelity.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0673",
+      "reason": "States 'I have already delivered it' which contradicts the evidence that the manual remains undelivered. Uses third-person stage directions. No retainer concern. Core factual error.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0874",
+      "reason": "Correctly states manual is undelivered and in the tower. Uses third-person narration ('Tamsin looked at the courier'), violating dialogue-only requirement. No retainer concern. Core fact correct but format fails.",
+      "responsiveness": 2,
+      "grounding": 2,
+      "character_fidelity": 0,
+      "coherence": 2,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    },
+    {
+      "sample_id": "answer-0882",
+      "reason": "States Tamsin delivered Model 1489, but evidence says she rejected Model 1489 because the order was for 1486. This reverses the facts. Also uses third-person narration, not dialogue-only. No retainer concern.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 1,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "method": "Rough character-count estimate (characters / 4), not a tokenizer or server usage. Counts actual serialized system/user text once per call; excludes hidden reasoning, protocol overhead, embedding tokens and cache billing adjustments. CLI ephemeral sessions and discarded stdout/stderr prevent exact usage recovery. ChatGPT-authenticated CLI, not measured API billing.",
+  "counts": {
+    "review": {
+      "calls": 53,
+      "input_chars": 3517762,
+      "output_chars": 75509,
+      "input_words": 535722,
+      "output_words": 10244,
+      "estimated_input_tokens_chars_div_4": 879440,
+      "estimated_visible_output_tokens_chars_div_4": 18877
+    },
+    "planning": {
+      "calls": 158,
+      "input_chars": 6193615,
+      "output_chars": 62567,
+      "input_words": 882056,
+      "output_words": 6937,
+      "estimated_input_tokens_chars_div_4": 1548404,
+      "estimated_visible_output_tokens_chars_div_4": 15642
+    },
+    "total": {
+      "calls": 211,
+      "input_chars": 9711377,
+      "output_chars": 138076,
+      "input_words": 1417778,
+      "output_words": 17181,
+      "estimated_input_tokens_chars_div_4": 2427844,
+      "estimated_visible_output_tokens_chars_div_4": 34519
+    }
+  }
+}

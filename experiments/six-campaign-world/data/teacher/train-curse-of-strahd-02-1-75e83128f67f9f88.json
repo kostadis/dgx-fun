@@ -1,0 +1,32 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Curse of Strahd, what does Rudolph van Richten tell the heroes about how to kill Strahd when he speaks with them at the Blue Water Inn in chapter 45?",
+      "answer": "Rudolph van Richten tells the heroes that Strahd can only be killed in his coffin after being reduced to mist form during combat. He refuses to join them personally, admitting that a Vistani curse would place them in extreme peril.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "Called \"the great vampire-hunter himself, van Richten.\" At the Blue Water Inn he asks where the heroes have been, tells them Strahd can only be killed in his coffin after being reduced to mist in combat, and refuses to join them, admitting that a Vistani curse would place them in extreme peril. He reconciles with Ezmerelda.",
+      "epistemic_status": "played_event",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 45",
+      "requirements": [
+        "Must state that Strahd can only be killed in his coffin after being reduced to mist form in combat.",
+        "Must mention that Rudolph van Richten refuses to join the heroes, citing a Vistani curse as the reason."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does Rudolph van Richten know that 'Rictavio' is his own alias used in chapter 14 of Curse of Strahd, or is that only something the GM knows? What can be determined from the source about what Rudolph van Richten himself is aware of regarding this identity connection?",
+      "answer": "The source explicitly distinguishes these: a GM identity ruling states that in chapter 14, 'Rictavio' belongs to Rudolph van Richten, but it clarifies this establishes identity for the GM dossier and does not establish that the party knew the name. The source provides no evidence about what Rudolph van Richten himself knows or doesn't know about the alias connection.",
+      "source": "curse-of-strahd/docs/npcs/rudolph-van-richten.md",
+      "evidence": "GM identity ruling 2026-11-07 (q128, docs/identity/identity_rulings.yaml): chapter 14, heading 'Rictavio' belongs to Rudolph van Richten. This establishes identity for the GM dossier; it does not establish that the party knew the name. Keep the original summary wording unchanged.",
+      "epistemic_status": "gm_secret",
+      "actor": "rudolph-van-richten",
+      "timeline": "chapter 14",
+      "requirements": [
+        "Must distinguish GM identity knowledge from what in-game characters know.",
+        "Must acknowledge the source does not establish Rudolph van Richten's own awareness of the alias connection."
+      ]
+    }
+  ]
+}

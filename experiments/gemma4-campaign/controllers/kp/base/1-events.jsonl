@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a262c2-a040-7281-bf36-57080a28559b"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"action\":\"search\",\"query\":\"Phandalin KP motivation goals wants why character\",\"source\":\"\",\"answer\":\"\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":22893,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":33,"reasoning_output_tokens":0}}

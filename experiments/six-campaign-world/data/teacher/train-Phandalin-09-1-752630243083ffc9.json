@@ -1,0 +1,82 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "A player asks what Aletra Sotorra's genuine reason is for wanting to install the Model 1489 Spatial Rectification Calliope in Phandalin. What can be stated as established fact from her record, and what remains uncertain or mixed?",
+      "answer": "Aletra Sotorra publicly secured a deal with a king to install the Calliope ostensibly for an unnamed employer's multiplanar experiments. Her record also establishes that her true motive includes a private sideline business smuggling drow poison called Midnight Tears around the multiverse. However, the record is explicitly mixed history and beliefs\u2014plans and reports are not completed events\u2014so the full scope of her patron's plans and whether all stated motives were acted upon remains uncertain.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "Aletra operates as a businesswoman and technician, having secured a deal with a king to install a \"Model 1489 Spatial Rectification Calliope\" to improve efficiency and profit margins, ostensibly for an unnamed employer's multiplanar experiments [ch 030 / entry; ch 030 / 030.05]. Her true motive for these operations is a private sideline business smuggling drow poison, specifically \"Midnight Tears,\" around the multiverse [ch 030 / entry; ch 030 / 030.06; ch 031 / entry; ch 032 / entry].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "ch030-032",
+      "requirements": [
+        "Distinguish between the stated/ostensible purpose and the true motive as recorded",
+        "Acknowledge that the record is mixed history and beliefs, not purely confirmed events",
+        "Name Midnight Tears as the smuggled substance"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Prutha's conversion to Lathanderism has already happened in the campaign or is still a planned encounter. What can be confirmed from available records, and what is GM planning versus played event?",
+      "answer": "The record for Prutha is explicitly labeled as a draft under 'gm_plans_and_constraints,' meaning his conversion scene\u2014including the dawn-bow, blowing the bone whistle, and his broken-Common dialogue\u2014is planned material, not a confirmed played event. The source states plans and reports are not completed events. We cannot confirm from this record alone that the ridge engagement or Prutha's surrender has occurred at the table.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "Record type: gm_plans_and_constraints\nStatus: Mixed documents must be interpreted section by section. Plans and reports are not completed events.\n\n# Prutha \u2014 orc convert to Lathander (DRAFT)\n\n**One-line hook:** A conscripted Talosian who was waiting, without knowing it, for someone to make sense of his shaman's last teaching.",
+      "epistemic_status": "future_plan",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Identify the record type as GM plans and constraints, not played history",
+        "State that the conversion is planned material rather than confirmed played event",
+        "Reference the draft status or equivalent language from the source"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Aletra Sotorra has just learned that a shipment of Midnight Tears was confiscated by rivals. She is alone in her quarters, speaking to herself. Give Aletra's in-character response.",
+      "answer": "Lost cargo again, and now my boss will want answers I cannot give without drawing attention to the warehouse. Valphine would have made this interesting at least\u2014she tried. This one was just sloppy arithmetic on someone else's part.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "She lied to the party about the machine's \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]. Her notes on the Calliope manual expressed frustration with the machine's \"moral compass\" and a desire to operate without oversight from a figure named \"KP\" [ch 032 / entry; ch 032 / 032.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "aletra-sotorra",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely first-person spoken dialogue with no stage directions or third-person actions",
+        "Tone reflects Aletra's pragmatic, profit-driven, cynical characterization from the source",
+        "References to lost cargo or business consequences are consistent with her established smuggling operation",
+        "Does not reveal information Aletra would not know or reference future events"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Prutha survives the ridge engagement and walks through Phandalin after his conversion, what political consequence might arise according to GM notes? Propose a new possible reaction from an established faction.",
+      "answer": "Hypothetically, Adabra's faction could use Prutha's presence in Phandalin as propaganda material\u2014weaponizing a converted orc as evidence of 'interventionist abomination' behavior by the Lathander church. The GM notes explicitly identify this dynamic: a converted orc walking around Phandalin is described as exactly the kind of political fuel Adabra's faction would exploit, turning Prutha's personal faith into a broader liability for Valphine's growing congregation.",
+      "source": "Phandalin/notes/npcs/prutha.md",
+      "evidence": "**Adabra-bait.** A converted orc walking around Phandalin is exactly the kind of \"interventionist abomination\" Adabra's faction will weaponize. Free political fuel.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Identifies Adabra's faction as the reacting party",
+        "Connects Prutha's converted-orc status to a specific political consequence grounded in the source",
+        "Does not present the consequence as a confirmed played event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Aletra Sotorra's captivity continues and her captors press her about the Model 1486 manual rather than the Calliope, what might happen based on her established behavior during interrogation? Propose a plausible new reaction.",
+      "answer": "Hypothetically, Aletra would likely maintain her relaxed, almost bored demeanor and refuse to answer truthfully\u2014possibly goading her captors to kill her again rather than explain the manual. Her record establishes that during captivity she chose poison over truthful answers about the manual's truth, and remained repeatedly encouraging of her own execution. A different question about a related document would not change this pattern; the source confirms her decision was to die rather than cooperate, though it does not confirm why.",
+      "source": "Phandalin/docs/npcs/aletra-sotorra.md",
+      "evidence": "During captivity she remained relaxed and almost bored, repeatedly encouraged her captors to kill her, and chose poison rather than answer the question about the manual truthfully. This establishes her decision in this interrogation, not a confirmed explanation for the machinery or her patron [ch 060 / 060.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Predicts continued refusal to cooperate consistent with established captivity behavior",
+        "Acknowledges that the source establishes her decision but not a confirmed explanation for the machinery or patron",
+        "Does not fabricate new lore about what the manual contains"
+      ]
+    }
+  ]
+}

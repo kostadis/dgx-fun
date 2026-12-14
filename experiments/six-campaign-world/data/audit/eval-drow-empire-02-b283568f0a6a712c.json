@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-drow-empire-02-00",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: KP's full name (Knazreponnium Ketternoppapux), his gnome identity, and his scholarly pursuits (inter-planar economics, gnomish libraries of the Kron Hills, patron privacy system, books, theories connecting magic/trade/political power) are all directly stated in the evidence. Requirements are grounded in the source."
+    },
+    {
+      "id": "eval-drow-empire-02-01",
+      "accept": true,
+      "reason": "The answer faithfully reproduces the evidence: Lord Patricio is identified as a minor merchant lord of Fax, promised Vallaki as a personal fiefdom for bringing Humph's head, and was cut down by the party with the ground stained wine-dark with his blood. All three requirements are directly supported by the evidence text."
+    }
+  ]
+}

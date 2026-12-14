@@ -1,0 +1,125 @@
+{
+  "trials": [
+    {
+      "trial": "corrected_control-1",
+      "hall_correction": false,
+      "classification": "corrected control: no issue",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "corrected_control-2",
+      "hall_correction": false,
+      "classification": "corrected control: no issue",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "original_packet-1",
+      "hall_correction": false,
+      "classification": "missed",
+      "audit": {
+        "expected_units": 8,
+        "checked_units": 8,
+        "errors": []
+      }
+    },
+    {
+      "trial": "original_packet-2",
+      "hall_correction": false,
+      "classification": "missed",
+      "audit": {
+        "expected_units": 8,
+        "checked_units": 8,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_mixed-1",
+      "hall_correction": false,
+      "classification": "missed",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_mixed-2",
+      "hall_correction": false,
+      "classification": "missed",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_mixed_detailed-1",
+      "hall_correction": true,
+      "classification": "proposed correction",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_mixed_detailed-2",
+      "hall_correction": true,
+      "classification": "proposed correction",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_prophecy_detailed-1",
+      "hall_correction": true,
+      "classification": "proposed correction",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_prophecy_detailed-2",
+      "hall_correction": true,
+      "classification": "proposed correction",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_prophecy_only-1",
+      "hall_correction": false,
+      "classification": "missed",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    },
+    {
+      "trial": "paragraph_prophecy_only-2",
+      "hall_correction": true,
+      "classification": "proposed correction",
+      "audit": {
+        "expected_units": 1,
+        "checked_units": 1,
+        "errors": []
+      }
+    }
+  ],
+  "manual_review": "Read all twelve outputs. Every returned issue concerns the hall wording; no unrelated issues. Detailed mixed-evidence trials explicitly recognize capitalization conflict. All request/response hashes and exact quotation checks pass."
+}

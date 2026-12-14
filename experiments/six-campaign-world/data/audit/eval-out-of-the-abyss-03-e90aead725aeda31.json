@@ -1,0 +1,14 @@
+{
+  "judgments": [
+    {
+      "id": "eval-out-of-the-abyss-03-00",
+      "accept": false,
+      "reason": "The answer invents specific operational details not present in the evidence: 'aiming demons at the city,' 'welding it shut with his own life,' and 'letting Abyss's lords and Lolth's houses destroy each other until nothing remains to rule.' The evidence only states Vizeran seeks 'synchronized systemic collapse' and is a 'nihilistic architect' who believes the system is 'irredeemable.' The coupling of demonic contagion and clerical-political tyranny is a reasonable inference from the evidence's mention of both demonic madness and systemic structure, but the specific tactical plan described in the answer is fabricated detail beyond what the source supports."
+    },
+    {
+      "id": "eval-out-of-the-abyss-03-01",
+      "accept": true,
+      "reason": "The answer accurately reflects the evidence: it identifies the Duskryn shadow-protection contract placed blind through cutouts, states it expired when Nym and Kaelira escorted Daz to the exit in Chapter 73 (offstage), and notes Vizeran ended it deliberately to avoid becoming a beacon. All three requirements are grounded in the source text without invention or distortion."
+    }
+  ]
+}

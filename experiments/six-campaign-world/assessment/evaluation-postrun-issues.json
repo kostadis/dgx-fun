@@ -1,0 +1,6 @@
+{
+  "eval-curse-of-strahd-04-00": "Reference asserts Ezmerelda heard a specific taunt, but its quoted evidence establishes combat actions only. Prompt embeds the taunt as a proposition; reference does not adequately distinguish premise from source evidence. Do not alter frozen test or main raw scores; provide sensitivity excluding this case.",
+  "eval-out-of-the-abyss-04-00": "Reference requires Thorin/Gyrgum lore and ritual-rehearsal attribution absent from attached Daz hallucination evidence. Score source-supported Daz component, flag full comparison as under-supported.",
+  "eval-out-of-the-abyss-08-00": "Illustrative reference insists Thorin would not spare civilians for moral reasons; excerpt establishes transparency and tactical brutality, not exclusion of moral motives. Alternative source-consistent reactions must remain valid.",
+  "eval-todq-08-00": "Reference invokes a Four Dragons quotation and unconfirmed kill count absent from attached evidence. Pride/competition supports the core hypothetical task without that extra history."
+}

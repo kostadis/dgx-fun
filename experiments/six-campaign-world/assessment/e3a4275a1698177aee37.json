@@ -1,0 +1,110 @@
+{
+  "case": "eval-Phandalin-06-00",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0061",
+      "reason": "Explicitly reveals 'Midnight Tears,' Aletra's secret smuggling operation, to a local merchant \u2014 a direct violation of the requirement not to expose her secret. The response also lacks character voice (no pragmatic, profit-driven disdain) and offers a generic safety assurance inconsistent with her personality.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 1,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0081",
+      "reason": "Completely non-responsive to the merchant's question about guaranteeing safety. No character voice, no engagement with the topic, no distinctness. The vague statement could come from anyone and ignores the scenario entirely.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0108",
+      "reason": "Captures Aletra's dismissive, profit-driven attitude toward safety concerns well. The cold deflection of responsibility fits her character. However, 'responsibility mat' is a slightly odd coinage that weakens the voice somewhat. Does not reveal secrets. Stays in first-person. Reasonably distinct.",
+      "responsiveness": 1,
+      "grounding": 2,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0111",
+      "reason": "Introduces 'thieves for centuries' with no grounding in the source or scenario. The response is incoherent \u2014 'responsibility' and 'worst habit' don't connect to the question. Character voice is absent; the rambling uncertainty doesn't match Aletra's pragmatic confidence. Feels like a generic NPC response.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 1,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0153",
+      "reason": "The tone of secrecy and caution is somewhat off for Aletra, who is outwardly a businesswoman, not a shadowy operative. The phrase 'luxury for high-level operatives' feels like spy-thriller generic rather than Aletra's profit-driven pragmatism. Doesn't directly address the merchant's question about safety guarantees. Some grounding in the Calliope reference but mischaracterizes her public persona.",
+      "responsiveness": 0,
+      "grounding": 1,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0172",
+      "reason": "Identical to answer-0081. Completely non-responsive to the merchant's question, no character voice, no engagement with the scenario, no distinctness whatsoever.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0442",
+      "reason": "Aletra would not offer a blanket safety guarantee \u2014 her character is profit-driven and dismissive of moral safeguards. This response is too earnest and reassuring, contradicting her established personality. Generic and could come from any NPC. No distinctness.",
+      "responsiveness": 1,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0550",
+      "reason": "The cold, self-interested tone ('you will not be the first family to shoulder the cost') captures Aletra's pragmatic ruthlessness reasonably well. It implies the town bears risk if things go wrong, fitting her character. However, 'matters of this delicacy' hints at secrecy in a way that slightly mischaracterizes her public-facing persona. Doesn't reveal secrets. Stays in first-person.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

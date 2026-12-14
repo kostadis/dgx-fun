@@ -1,0 +1,178 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what is Milo Goodbarrel's tribal initiation name?",
+      "answer": "Milo Goodbarrel's tribal initiation name is Vedorn.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His tribal initiation name is Vedorn. [ch 070 / 070.05] He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor.",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 70",
+      "requirements": [
+        "Must state the name Vedorn",
+        "Must attribute it to Milo Goodbarrel specifically"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What rank does Milo Goodbarrel hold in the Order of the Gauntlet in todq, and how is that rank described?",
+      "answer": "Milo Goodbarrel holds the rank of Vindicator in the Order of the Gauntlet. The rank is described as a champion, exemplar, and mentor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He holds the Order of the Gauntlet's rank of Vindicator, described as a champion, exemplar, and mentor. [ch 073 / 073.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 73",
+      "requirements": [
+        "Must name the rank as Vindicator",
+        "Must include at least two of the three descriptors: champion, exemplar, mentor"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What practical abilities does Milo Goodbarrel possess in todq, and what recurring cover identity does he use?",
+      "answer": "Milo Goodbarrel's practical abilities include magical invention, restorative medicine, Draconic, and impersonation. His recurring cover identity is an auditor.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 35\u201372 (multiple)",
+      "requirements": [
+        "Must list at least three of the four abilities: magical invention, restorative medicine, Draconic, impersonation",
+        "Must identify auditor as the recurring cover identity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Milo Goodbarrel handle compensation and proceeds from his artistic work in todq?",
+      "answer": "Milo Goodbarrel combines public service with persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 55\u201364",
+      "requirements": [
+        "Must mention his concern for payment or expenses",
+        "Must state that proceeds go to relief efforts"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What ethical tension is noted in Milo Goodbarrel's character in todq regarding prisoners and captives?",
+      "answer": "Milo Goodbarrel's ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives. He expresses alarm at the possibility that the party's intervention caused a massacre. [ch 025 / 025.02; ch 016 / 016.01; ch 040 / 040.04; ch 047 / 047.06]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 16\u201347",
+      "requirements": [
+        "Must capture the tension between protecting prisoners and using coercion or proposing harsh treatment",
+        "Must not resolve the tension into one-sided characterization"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: Does the todq planning document (docs/planning.md) contain specific NPC dossiers, active plot details, or DM private notes about Milo Goodbarrel's current plans?",
+      "answer": "The planning document for todq contains only placeholder section headers\u2014Threat Tracker, NPC Dossiers, Faction States, Active Plots, and DM Notes\u2014with no filled-in content. No specific NPC plans, active plots, or private GM notes are present in that source.",
+      "source": "todq/docs/planning.md",
+      "evidence": "## Threat Tracker\n_Add current threats._\n## NPC Dossiers\n_Add NPC plans._\n## Faction States\n_Add faction plans._\n## Active Plots\n_Add active plots._\n## DM Notes\n_Add private planning notes._",
+      "epistemic_status": "gm_secret",
+      "actor": "",
+      "timeline": "current planning state (no chapter specified)",
+      "requirements": [
+        "Must acknowledge the sections exist as headers",
+        "Must state that no actual content is filled in",
+        "Must not fabricate any NPC plans or plot details from this source"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "Milo Goodbarrel appears across many chapters in todq. Based on his character record, can we confirm that every chapter listed represents a played event where Milo appeared on screen?",
+      "answer": "The record lists chapters 1 through 73 with 183 scenes and 64 moments, but the source is labeled 'derived_character_record_mixed_history_and_beliefs' and notes that plans and reports are not completed events. The chapter list indicates tracking range rather than confirming each chapter as a played on-screen event.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Record type: derived_character_record_mixed_history_and_beliefs\nStatus: Mixed documents must be interpreted section by section. Plans and reports are not completed events.\n\n---\nsubject: Milo Goodbarrel\ntype: npc\nglobal: true\nexclusion: null\naliases_used: [Milo, Milo Goodbarrel, Vedorn]\nfirst_seen: 1\nlast_seen: 73",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "chapters 1\u201373 (range)",
+      "requirements": [
+        "Must note the record type is mixed history and beliefs",
+        "Must not assert all listed chapters are confirmed played events",
+        "Must acknowledge uncertainty about whether every chapter entry represents a played scene"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "NEW SCENARIO: Milo Goodbarrel has just been asked by a local guild to paint a large mural commemorating the party's adventures, but they offer only exposure as payment. Respond in character as Milo Goodbarrel.",
+      "answer": "Exposure doesn't buy ale or canvas, friend. I've found that honest compensation and doing good work are not enemies\u2014they're partners. Tell me what the guild can actually spare, and we'll see if my brush and your wall can find common ground.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Milo's concern for payment without refusing good work",
+        "Must be first-person dialogue only with no stage directions or third-person narration",
+        "Must not reveal secrets or future events beyond what his established personality supports"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "NEW SCENARIO: During a tense negotiation in todq, political bargaining has stalled collective action and Milo Goodbarrel loses patience with the authorities. Respond in character as Milo Goodbarrel expressing frustration.",
+      "answer": "We've been circling this table long enough while the real work goes undone. I didn't join causes to watch them rot in committee. If you won't move, then perhaps it's time someone made the path obvious by removing every excuse not to walk it.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must convey frustration with stalled political bargaining",
+        "Must be first-person dialogue only with no stage directions",
+        "Must reflect his preference for action over obstruction without inventing specific future plot events"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "HYPOTHETICAL: If Milo Goodbarrel's defense of embellishment in his writing were challenged publicly by another author in todq, what might be a plausible consequence based on his established values?",
+      "answer": "Hypothetically, Milo would likely respond not with denial but with an extended public argument that embellishment preserves the essence of events better than dry recitation. Given his tendency to favor persuasion and exploit institutional rules, he might challenge the other author in a formal venue\u2014a published debate or guild assembly\u2014turning the dispute into an opportunity for artistic visibility and perhaps commission work.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05] He favors planning, persuasion, and exploiting institutional rules.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the proposed reaction in his established defense of embellishment and preference for persuasion",
+        "Must not assert this as something that actually occurred"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "HYPOTHETICAL: If Milo Goodbarrel learned that the party's intervention directly caused a massacre he had feared, what might be a plausible emotional and behavioral consequence in todq?",
+      "answer": "Hypothetically, Milo would likely experience genuine alarm and guilt consistent with his expressed concern about the party causing a massacre. Given his ethical tension\u2014valuing prisoner protection while also capable of coercion\u2014he might oscillate between seeking redemption for the outcome and pushing harder for harsher preventive measures in future situations, possibly becoming more willing to use institutional authority rather than persuasion alone.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He expresses alarm at the possibility that the party's intervention caused a massacre. [ch 047 / 047.06] His ethics show tension: he protects prisoners and considers redemption possible even for undead, yet also uses coercion and proposes harsh treatment of captives.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference his established alarm about the party causing a massacre",
+        "Must not state this as an event that definitively occurred\u2014only as a plausible reaction"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What is Milo Goodbarrel's faction affiliation in todq, and what forms does his artistic work take?",
+      "answer": "Milo Goodbarrel is a member of the First Faction. His artistic work includes paintings, a book on his painting school, and accounts of the party's adventures.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 5\u201356",
+      "requirements": [
+        "Must identify the First Faction as his affiliation",
+        "Must mention at least two forms of his work: paintings, book on painting school, or accounts of party adventures"
+      ]
+    }
+  ]
+}

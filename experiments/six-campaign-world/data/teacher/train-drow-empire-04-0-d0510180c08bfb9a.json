@@ -1,0 +1,187 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the drow-empire campaign, what deity does Rimardo serve as a cleric, and how would you describe his adventuring role within the party?",
+      "answer": "Rimardo is a cleric of Istus. His adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service. [ch 049 / 049.07; ch 004 / 004.01; ch 008 / 008.09; ch 051 / 051.02]",
+      "epistemic_status": "established_fact",
+      "actor": "Rimardo",
+      "timeline": "chapters 4\u201351",
+      "requirements": [
+        "Must identify Rimardo as a cleric of Istus",
+        "Must mention at least two aspects of his adventuring role (healing, protective magic, battlefield control)",
+        "Must reference his independent contracting arrangement or treasure condition"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During the assault on the fort in chapter 21 of drow-empire, what was the planned signal for Bayard, Gruneel, and Rimardo to charge into battle?",
+      "answer": "The signal was KP casting a lightning bolt that killed a pair of clerics, creating a visible hole in the castle wall via passwall. The lightning bolt flash and the hole were meant to alert Bayard, Gruneel, and Rimardo that it was time to attack.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "KP casts a lightning bolt that kills a pair of clerics, ducks into a room, and is barricaded in by the guards; he smiles and casts a passwall, confident that the party will have seen and heard the lightning bolt and will see the hole in the castle wall. The lightning bolt and the hole are the signal for Bayard, Gruneel, and Rimardo to attack.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 21",
+      "requirements": [
+        "Must identify both elements of the signal: the lightning bolt and the hole in the castle wall",
+        "Must connect the signal to KP's actions (lightning bolt and passwall)",
+        "Must state who was supposed to respond to the signal"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 21 of drow-empire, who is Tolub, Captain of Fax, and what circumstances forced him to serve the Drow?",
+      "answer": "Tolub is the Captain of Fax, formerly a feared pirate king, lord mayor, vanquisher of the temple of elemental evil, and scourge of the Nyr Dyv. He was forced into inaction because the Drow leader Xhalh holds his daughter captive, and his wife Lundbeams \u2014 an immensely powerful cleric aligned with the Drow \u2014 demands they take no action.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "The man is Tolub, Captain of Fax. He rants that he has spent too much time cowering in his castle \u2014 once \"a feared pirate king, a lord mayor, the vanquisher of the temple of elemental evil, and the scourge of the Nyr Dyv\" whose name the Wild Coast feared \u2014 and that he will not watch more men die because his wife forbids action. Asked by Bayard why he waited so long, Tolub explains that \"the Drow leader Xhalh has my daughter, and my wife Lundbeams has demanded we take no action and serve the Drow.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 21",
+      "requirements": [
+        "Must identify Tolub as Captain of Fax",
+        "Must mention at least two of his former titles or accomplishments",
+        "Must explain both leverage points: Xhalh holding his daughter and Lundbeams' demands"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Rimardo's attitude toward treasure and compensation evolve across the drow-empire campaign, according to his character record?",
+      "answer": "Rimardo starts as acquisitive and payment-conscious, objecting to unpaid commitments. His compassion develops unevenly: after witnessing slave deaths he grieves and loses interest in treasure; later he sacrifices potential treasure for the greater good and accepts that glory can outweigh money. Financial motives nevertheless persist throughout.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05] His compassion develops unevenly but materially. The deaths of slaves leave him grieving and uninterested in treasure; later, he sacrifices potential treasure for the greater good and accepts that glory can outweigh money. Financial motives nevertheless persist.",
+      "epistemic_status": "established_fact",
+      "actor": "Rimardo",
+      "timeline": "chapters 15\u201352",
+      "requirements": [
+        "Must describe Rimardo's initial acquisitive, payment-conscious nature",
+        "Must mention at least one turning point (slave deaths or sacrifice for greater good)",
+        "Must note that financial motives persist despite the evolution"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In chapter 21 of drow-empire, what happened when Bayard and Gruneel charged early instead of waiting for the planned signal?",
+      "answer": "Bayard and Gruneel grew bored waiting and charged across the plateau in massive, shiny armor despite Rimardo begging them not to. Their noise alerted the knights on the bridge, who alerted guards. By the time KP fired his signal lightning bolt, the entire fort already knew the castle was under assault. However, Bayard's premature charge split the defenders' forces between KP and Corrin trapped inside and the charging fighters.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "At 9:05, while Corrin and KP were still sneaking, Gruneel and Bayard had grown bored \u2014 \"Very bored. Very, very, very bored. And worried. Very worried.\" Rimardo begged them not to go, but Gruneel was anxious to fight and Bayard was miserable just hiding. Gruneel pointed out that if their friends needed help it would take a long time to get there. Gruneel started to run, Bayard decided the time for hiding was at an end and charged, and Rimardo shrugged and followed. The heroes charged across the plateau in their massive, shiny armor to help friends who did not need help. Their noise alerted the knights on the bridge that connected the isle to Fax; the knights alerted the guards, and the guards fired arrows at Bayard.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 21",
+      "requirements": [
+        "Must state that Bayard and Gruneel charged early due to boredom or anxiety",
+        "Must mention Rimardo's objection to the early charge",
+        "Must describe at least one consequence (alerting knights/guards or splitting defenders)"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Rimardo interact with divine power according to his character record in drow-empire?",
+      "answer": "Rimardo addresses divine power with striking familiarity. He approaches Istus with requests before social courtesies, and when a boon is withdrawn he responds with a shrug rather than renewed prayer.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He addresses divine power with striking familiarity, approaching Istus with requests before social courtesies and responding to a withdrawn boon with a shrug rather than prayer. [ch 050 / 050.03; ch 036 / 036.03]",
+      "epistemic_status": "established_fact",
+      "actor": "Rimardo",
+      "timeline": "chapters 36 and 50",
+      "requirements": [
+        "Must characterize Rimardo's approach to Istus as familiar or informal",
+        "Must mention at least one specific behavior (requests before courtesies or shrugging off a withdrawn boon)"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: 'Does Rimardo know that Tolub's wife Lundbeams is aligned with the Drow, or is that information only available to the players?' Answer from the perspective of what was established in chapter 21.",
+      "answer": "Based on chapter 21, Rimardo was present when Tolub explained his situation directly to the party. The summary states that Tolub explained Xhalh holding his daughter and Lundbeams' demands in response to Bayard's question, and Rimardo's reaction (a smirk) is recorded. Therefore, Rimardo heard this information during the parley \u2014 it was shared with the full party, not kept as a GM secret.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "The man is Tolub, Captain of Fax. He rants that he has spent too much time cowering in his castle \u2014 once \"a feared pirate king, a lord mayor, the vanquisher of the temple of elemental evil, and the scourge of the Nyr Dyv\" whose name the Wild Coast feared \u2014 and that he will not watch more men die because his wife forbids action. Asked by Bayard why he waited so long, Tolub explains that \"the Drow leader Xhalh has my daughter, and my wife Lundbeams has demanded we take no action and serve the Drow. She is an immensely powerful cleric, and her wrath is, well, not fun.\" Rimardo smirks, KP laughs, Bayard sighs, Gruneel is confused because he has no idea who Lundbeams is, and Corrin sharpens his knives.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 21",
+      "requirements": [
+        "Must distinguish between information shared in-play versus GM-secret knowledge",
+        "Must correctly identify that Rimardo was present and heard Tolub's explanation",
+        "Must not claim this is a secret unknown to the party"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Rimardo privately considered an accommodation with the Drow during the campaign. From the character record, can we confirm this as something that happened in play, or is it ambiguous?",
+      "answer": "The character record states that Rimardo 'privately considered an accommodation with the Drow,' citing chapter 26 scene 04 and chapter 29 scene 02. However, the record type is explicitly labeled 'derived_character_record_mixed_history_and_beliefs' with a status note that mixed documents must be interpreted section by section and plans are not completed events. The word 'privately' suggests internal consideration rather than a declared in-play action, so this is best treated as established character interiority rather than a played event other characters witnessed.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He favors leverage, negotiation, and practical assessment of danger. His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 26 and 29",
+      "requirements": [
+        "Must acknowledge the record's mixed nature (history vs. beliefs)",
+        "Must distinguish between private consideration and a publicly played event",
+        "Must not assert that other characters witnessed Rimardo's private consideration"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: The drow-empire party has just cleared a dungeon level. Gruneel loots a gem-encrusted scepter worth a fortune. Bayard insists the group split everything evenly. Rimardo, who contracted for treasure as payment, addresses the group.",
+      "answer": "Even distribution? I signed no such contract. My blade, my spells, and my time were pledged to this job under terms that specified a fair share of recovered goods \u2014 and I believe this scepter looks rather warm in Gruneel's hand.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05] Rimardo is a cleric of Istus whose adventuring role combines healing, protective magic, and battlefield control. He presents his work with the party as independent contracting, with treasure an explicit condition of service.",
+      "epistemic_status": "hypothetical",
+      "actor": "Rimardo",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in Rimardo's first-person voice with no stage directions or third-person narration",
+        "Must reflect his payment-conscious, acquisitive nature",
+        "Must reference his contracting arrangement or claim to a share of treasure",
+        "Must not reveal future events or secrets Rimardo would not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "New scene: During a long rest in the drow-empire campaign, Bayard asks Rimardo why he serves alongside such a ragtag group of mercenaries. Rimardo responds in character.",
+      "answer": "Because Istus has a sense of humor and the pay is reliable when you insist on it. Look \u2014 none of us asked for this war against the Drow, but here we are, and I find that useful hands beside me are worth more than good company alone.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it. [ch 015 / 015.04; ch 025 / 025.05; ch 040 / 040.05] He favors leverage, negotiation, and practical assessment of danger. His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02]",
+      "epistemic_status": "hypothetical",
+      "actor": "Rimardo",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in Rimardo's first-person voice with no stage directions or third-person narration",
+        "Must reflect his pragmatic, transactional view of the party relationship",
+        "Must not reference specific future events or secrets he would not share",
+        "Must feel consistent with his established personality without quoting source dialogue verbatim"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetical GM question: If Rimardo's private consideration of an accommodation with the Drow (chapters 26\u201329) were to become known to Bayard, how might Bayard react given his established character? Propose a plausible consequence.",
+      "answer": "Hypothetically, Bayard would likely confront Rimardo directly but frame it as a matter of honor rather than suspicion. Given that Bayard declared 'the honor of Juste-Havre demands Xhalh's death' and was annoyed when Rimardo angled for reward instead, Bayard would probably see a private accommodation talk as a betrayal of their cause \u2014 though his sense of justice might lead him to hear Rimardo's reasoning before acting. The party's cohesion could fracture along pragmatism-versus-honor lines.",
+      "source": "drow-empire/docs/npcs/rimardo.md",
+      "evidence": "He favors leverage, negotiation, and practical assessment of danger. His pragmatism can be ruthless: he endorsed using slaves as a diversion despite expecting their deaths, and privately considered an accommodation with the Drow. [ch 013 / 013.08; ch 015 / 015.04; ch 026 / 026.04; ch 029 / 029.02] Rimardo is acquisitive, payment-conscious, and protective of his share. He objects to unpaid commitments and remains willing to pursue additional compensation even when Bayard declines it.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the proposed reaction in established character traits rather than inventing new ones",
+        "Must not present the hypothetical outcome as a historical event that actually occurred",
+        "Must acknowledge uncertainty about what Bayard would actually do"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetical GM question: If Tolub's plan to announce Xhalh's defeat had failed during chapter 21 \u2014 his troops did not turn on the Drow \u2014 what might have happened to Rimardo and the party? Propose a plausible consequence grounded in established facts.",
+      "answer": "Hypothetically, if Tolub's gambit failed, the party would still face Xhalh's forces with metal constructs and spellcasting quaggoths as warned. Rimardo, favoring practical assessment of danger, might advocate withdrawal to reassess rather than a frontal assault on prepared defenses. However, given his pattern of following Bayard into charges despite objections, he might reluctantly press forward if Bayard committed \u2014 especially since the defenders were already split and weakened by the battle.",
+      "source": "drow-empire/summaries/021-assault-on-the-fort/session-summary.md",
+      "evidence": "Tolub's plan is to run out and announce that Xhalh is defeated, trusting his unhappy troops to turn on the Drow \u2014 and only then does he ask, \"you will kill Xhalh?\" Rimardo starts angling for a reward, but Bayard declares, \"the honor of Juste-Havre demands Xhalh's death.\" Annoyed, Rimardo asks where Xhalh is. Tolub sketches out the area and warns of metal constructs in the antechamber and quaggoths that can cast spells in Xhalh's chamber.",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference the known dangers (constructs, quaggoths) or tactical situation from chapter 21",
+        "Must ground Rimardo's proposed reaction in his established pragmatism or pattern of behavior",
+        "Must not present the hypothetical outcome as something that actually happened"
+      ]
+    }
+  ]
+}

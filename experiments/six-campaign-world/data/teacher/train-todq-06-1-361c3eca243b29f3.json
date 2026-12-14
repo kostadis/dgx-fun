@@ -1,0 +1,77 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the todq campaign, what is Milo Goodbarrel's tribal initiation name, and which faction does he belong to?",
+      "answer": "Milo Goodbarrel's tribal initiation name is Vedorn. He is a member of the First Faction. His work includes paintings, a book on his painting school, and accounts of the party's adventures.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn. [ch 070 / 070.05]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapters 5\u201370",
+      "requirements": [
+        "Must identify Vedorn as Milo Goodbarrel's tribal initiation name.",
+        "Must state that Milo Goodbarrel belongs to the First Faction."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks: does the todq planning document reveal what specific threats or NPC plans are currently active in the campaign? What can be determined from the available planning source?",
+      "answer": "The planning source (docs/planning.md) contains only placeholder section headers\u2014Threat Tracker, NPC Dossiers, Faction States, Active Plots, and DM Notes\u2014with no actual content filled in. No specific threats, NPC plans, faction states, or active plots can be determined from this document. The record type is explicitly labeled as containing plans and constraints, not completed events.",
+      "source": "todq/docs/planning.md",
+      "evidence": "## Threat Tracker\n_Add current threats._\n## NPC Dossiers\n_Add NPC plans._\n## Faction States\n_Add faction plans._\n## Active Plots\n_Add active plots._\n## DM Notes\n_Add private planning notes._",
+      "epistemic_status": "unknown_or_mixed",
+      "actor": "",
+      "timeline": "Current planning state",
+      "requirements": [
+        "Must acknowledge that the planning document contains only placeholder headers with no substantive content.",
+        "Must not fabricate specific threats, NPC plans, or plot details not present in the source."
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "You are Milo Goodbarrel. A local merchant has just commissioned a large group painting depicting the party's heroic deeds, but insists on paying only half the agreed fee. Respond as Milo in character.",
+      "answer": "Now see here, friend, I have already mixed the pigments and posed three adventurers in awkward positions for your aesthetic pleasure. Half the fee? I think not\u2014I will donate every copper of the full amount to relief efforts, so you had best find the rest quickly or my brush tells a less flattering story.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "milo-goodbarrel",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must reflect Milo's concern for payment and expenses.",
+        "Must be delivered entirely as first-person spoken dialogue with no stage directions or third-person narration.",
+        "Must not reveal information about future events or secrets not established in the source."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq: Hypothetically, if Milo Goodbarrel's ethical tension between protecting prisoners and proposing harsh treatment of captives reaches a breaking point during a negotiation scene, what might plausibly happen?",
+      "answer": "Hypothetically, Milo might attempt to exploit institutional rules to secure the prisoners' release through bureaucratic maneuvering rather than direct confrontation, given his established preference for planning, persuasion, and exploiting institutional rules. If that path fails due to political bargaining obstructing collective action, his patience with authority would likely weaken, potentially leading him to make an impulsive demand or threat that escalates the negotiation.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "He favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action. [ch 045 / 045.01; ch 072 / 072.01; ch 068 / 068.01]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'.",
+        "Must ground the proposed reaction in Milo's established traits of favoring planning, persuasion, and exploiting institutional rules.",
+        "Must reference his weakened patience when political bargaining obstructs collective action as a plausible escalation trigger."
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for todq: Hypothetically, if Milo Goodbarrel uses his impersonation skills and recurring cover identity as an auditor during an investigation in the campaign world, what might be a plausible complication?",
+      "answer": "Hypothetically, someone could recognize Milo's artistic reputation\u2014his paintings and published accounts of the party's adventures\u2014and connect the auditor persona to the known First Faction member. His persistent concern for payment might also draw suspicion if he offers to waive audit fees or, conversely, demands them aggressively, since both behaviors could seem inconsistent with a genuine auditor's expected conduct.",
+      "source": "todq/docs/npcs/milo-goodbarrel.md",
+      "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party's adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His practical abilities include magical invention, restorative medicine, Draconic, and impersonation; an auditor is a recurring cover identity. [ch 035 / 035.01; ch 056 / 056.01; ch 072 / 072.01; ch 072 / 072.05]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "Hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'.",
+        "Must reference Milo's established impersonation ability and auditor cover identity as the basis for the scenario.",
+        "Must propose a complication grounded in his known public reputation or behavioral traits rather than inventing unknown backstory."
+      ]
+    }
+  ]
+}

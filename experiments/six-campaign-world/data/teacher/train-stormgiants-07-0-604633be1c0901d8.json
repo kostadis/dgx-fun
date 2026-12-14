@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what nicknames do Orsik and Vardis use for Harshnag, and how does Harshnag feel about them?",
+      "answer": "Orsik and Vardis call Harshnag \"Frosty,\" a nickname he privately resents as disrespectful. His canonical names include Harshnag, Harshnag the Grim, and his self-introduction as \"Harshnag, the Grim of Force Grey.\"",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "Orsik and Vardis call him \"Frosty\" [ch 038 / 038.01; ch 046 / 046.03].\n- **Kind:** A frost giant [ch 038 / moment; ch 046 / entry].\n- **Reputation:** Orsik described him as:\n  - a legendary good-aligned frost giant;\n  - the largest member of Force Grey;\n  - believed to be hundreds of years old [ch 037 / 037.04].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 037\u2013046",
+      "requirements": [
+        "Must identify 'Frosty' as the nickname used by Orsik and Vardis",
+        "Must convey that Harshnag resents or dislikes the nickname",
+        "Must not attribute the nickname to any character other than Orsik and Vardis"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What role does Harshnag serve for the party in the Storm Giants campaign, and what specific knowledge does he provide about the spirit mounds?",
+      "answer": "Harshnag serves as the party's guide to the Oracle at the Eye of the All-Father. He knows the names and locations of all nine spirit mounds and drew a map of them that the party later used.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Role toward the party:** Guide to the Oracle at the Eye of the All-Father [ch 037 / 037.04; ch 038 / 038.01]. He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 037\u2013052",
+      "requirements": [
+        "Must state that Harshnag guides the party to the Oracle at the Eye of the All-Father",
+        "Must mention his knowledge of all nine spirit mounds (names and locations)",
+        "Must note that he drew a map the party later used"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "How does Harshnag explain the sundering of the Ordning in the Storm Giants campaign, and what is his attitude toward the Ordning's former role?",
+      "answer": "Harshnag blames Tiamat's bid for power for sundering the Ordning. He regards the Ordning as the system that \"has kept the peace for so many centuries\" and frames its restoration as central to preventing the giant war.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Main concern: the broken Ordning and the giant war.**\n  - He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01].\n  - He blames Tiamat's bid for power for its sundering [ch 039 / 039.03].\n  - He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 038\u2013042",
+      "requirements": [
+        "Must identify Tiamat's bid for power as the cause Harshnag assigns for the Ordning's sundering",
+        "Must convey that Harshnag views the Ordning as having maintained peace for centuries",
+        "Must not attribute blame to any figure other than Tiamat"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, how does Harshnag respond when the party faces two frost giants after ignoring his warnings?",
+      "answer": "Harshnag refuses to defend the party against the two frost giants. He treats the fight as a test of their worthiness and concludes \"They are the heroes\" only after they prove themselves.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- Tests would-be heroes rather than shielding them.\n  - When the party ignored his warnings, he refused to defend them against two frost giants. He treated the fight as a test and concluded \"They are the heroes\" [ch 041 / 041.03; ch 041 / 041.04].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 041",
+      "requirements": [
+        "Must state that Harshnag refused to defend the party against the frost giants",
+        "Must explain he treated it as a test rather than genuine abandonment",
+        "Must include or reference his conclusion that they are heroes"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What does Harshnag say about having a home in the Storm Giants campaign, and how does he react when the topic of his age comes up?",
+      "answer": "Harshnag declares \"My roof is the stars, my walls are the trees, and my bed is the ground,\" asserting he has no fixed home. He bristles at being called homeless or old, and although he denies being old by giant reckoning, the record confirms he was in fact old.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Home:** He told the party he has no fixed home: \"My roof is the stars, my walls are the trees, and my bed is the ground\" [ch 045 / 045.05].\n- **Age:** He denies being old by giant reckoning [ch 045 / 045.06], but chapter 045 states that he was old [ch 045 / entry; ch 045 / 045.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 045",
+      "requirements": [
+        "Must include or paraphrase his quote about the stars, trees, and ground as his home",
+        "Must note he denies being old by giant reckoning despite actually being old",
+        "Must convey that he is sensitive or bristly about these topics"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, what are Iymrith's goals according to her dossier entry, and how does she fund her experiments?",
+      "answer": "Iymrith wants to complete hybridization experiments combining fairy innocence with dragon power. She funds these experiments through other parties rather than using her own hoard.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Goals: She wants to complete hybridization experiments combining fairy innocence with dragon power. She funds them through other parties rather than her own hoard. [ch 067 / 067.04; ch 084 / 084.04]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapters 067\u2013084",
+      "requirements": [
+        "Must state her goal involves hybridization experiments combining fairy innocence with dragon power",
+        "Must explain she funds the experiments through other parties rather than her own hoard",
+        "Must not attribute these goals to any other character"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A giant in the temple control room claims Harshnag hides needed items there to test little people. What can we confirm about this claim from the campaign record, and was Harshnag aware of it?",
+      "answer": "The claim that Harshnag hides needed items in the temple to test little people comes solely from a control-room giant's account. The record explicitly notes that Harshnag was not present when this was said, so he could not have responded to or confirmed it at that time.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- The control-room giant claimed that Harshnag hides needed items in the temple to test little people. This is that giant's account; Harshnag was not present [ch 059 / entry; ch 059 / 059.07].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "chapter 059",
+      "requirements": [
+        "Must identify the claim as originating from the control-room giant, not from Harshnag himself",
+        "Must note that Harshnag was not present when the claim was made",
+        "Must not treat the claim as confirmed fact about Harshnag's actual behavior"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "From Methrammar Aerasum\u00e9's perspective in the Storm Giants campaign, what has he agreed to regarding the party and House Margaster, and what condition does he attach?",
+      "answer": "Methrammar agreed to attend the rescue ritual and to look into House Margaster. He would consider further aid only if Silverymoon's involvement stays secret. His relationship with the party has soured into political liability, yet he still relies on them to resolve the crisis.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Status and location: He is active in Silverymoon and haggard. He agreed to attend the rescue ritual and to look into House Margaster, and would consider further aid if Silverymoon's involvement stays secret. *(patched 2026-11-12: was \"He agreed to attend the rescue ritual if Silverymoon's involvement stays secret, and to investigate House Margaster.\"; see docs/grounding_patches.md P-029) He privately promised Thistle the fairies would become a \"goodly race\" if the party deals with Iymrith. [ch 086 / 086.04; ch 086 / 086.07]",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "chapter 086",
+      "requirements": [
+        "Must state Methrammar agreed to attend the rescue ritual and investigate House Margaster",
+        "Must include the condition that Silverymoon's involvement stays secret for further aid",
+        "Must not attribute knowledge of Iymrith's full plans to Methrammar unless explicitly stated"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new scenario: Harshnag accompanies the party through a mountain pass when Orsik loudly calls out \"Frosty, watch your step!\" How would Harshnag respond in character?",
+      "answer": "Do I have to answer to that wretched name every time one of you open your mouths? I am Harshnag the Grim \u2014 remember it or freeze trying. Now keep moving before the All-Father decides this pass is my tomb.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Proud and easily needled.**\n  - He privately resents \"Frosty\" as disrespectful [ch 038 / moment].\n  - He bristles at being called homeless or old [ch 045 / 045.05; ch 045 / 045.06].\n  - Twice he brought his axe close to Unla Key when provoked [ch 038 / 038.02; ch 039 / 039.03].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must convey irritation at the 'Frosty' nickname consistent with his established resentment",
+        "Must not reveal future events, GM secrets, or information Harshnag would not know"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new scenario: During a long rest in the Storm Giants campaign, Harshnag is asked by the party to share what worries him most about the current state of giantkind. How does he respond?",
+      "answer": "The Ordning kept the peace for centuries and now it lies sundered because of that accursed dragon's reach. If the giants do not find their way back to hierarchy, this war will swallow every peak from here to the sea \u2014 and none of your kind will be spared the fallout.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Main concern: the broken Ordning and the giant war.**\n  - He frames the Ordning as what \"has kept the peace for so many centuries\" [ch 038 / 038.01].\n  - He blames Tiamat's bid for power for its sundering [ch 039 / 039.03].\n  - He pushed the party to go straight to the Oracle [ch 040 / 040.01; ch 042 / 042.06].",
+      "epistemic_status": "hypothetical",
+      "actor": "harshnag",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must be entirely in first-person spoken dialogue with no stage directions or third-person actions",
+        "Must reference the broken Ordning and its importance to giant peace as his primary concern",
+        "Must not reveal future plot events or secrets Harshnag would not know at this point"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign, what might happen if Harshnag were to learn that Iymrith is conducting hybridization experiments combining fairy innocence with dragon power?",
+      "answer": "Hypothetically, Harshnag would likely view Iymrith's experiments as a profound desecration \u2014 perverting both dragon and innocent life for dark purposes. Given his devoutness to the All-Father and his fury at finding a dragon in a holy place, he might insist the party confront her immediately rather than seek Oracle guidance first, treating delay as spiritual negligence.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "- **Devout toward the All-Father.**\n  - He prays to the All-Father [ch 041 / 041.03; ch 041 / 041.04] and reads events as signs (\"The All-Father sent a sign\") [ch 042 / moment].\n  - He was furious to find a dragon in the holy place [ch 044 / 044.02].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must ground the predicted reaction in Harshnag's established traits: devoutness, fury at dragons in sacred places, or his Ordning-focused priorities",
+        "Must not present the hypothetical outcome as a confirmed campaign event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the Storm Giants campaign, what might be a plausible consequence if Bob Saget's summoning at Ascore were to fail or backfire during the party's plans?",
+      "answer": "Hypothetically, if the Planar Ally summoning of Bob Saget failed, the party would lose their chance to polymorph him into a dragon for Iymrith's reveal and to expose her fraud. The 200 guests freed at the Royal Theater might remain trapped, and Methrammar Aerasum\u00e9 \u2014 already haggard and politically fragile \u2014 could withdraw his conditional cooperation entirely.",
+      "source": "stormgiants/docs/planning.md",
+      "evidence": "Status and location: In ch 085\u2013086 he was summoned to Ascore by Planar Ally. He then opened a magical door at the Royal Theater in Silverymoon, freeing 200 guests, and summoned extra demons. The party plans to polymorph him into a dragon for Iymrith's reveal. [ch 085 / 085.07; ch 085 / 085.08]\nGoals: He wants to stay the sole focus of the main event. He also wants to humiliate Iymrith by exposing her fraud, which he sees as proof he is not a joke of a demon. [ch 085 / 085.07; ch 085 / 085.08]",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Must begin with 'Hypothetically,'",
+        "Must reference at least one established consequence tied to Bob Saget's role (polymorph plan, freed guests, or exposure of Iymrith)",
+        "Must not present the hypothetical failure as something that actually occurred in the campaign"
+      ]
+    }
+  ]
+}

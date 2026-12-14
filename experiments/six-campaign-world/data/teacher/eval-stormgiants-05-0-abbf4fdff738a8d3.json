@@ -1,0 +1,35 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "Hekaton is presiding over a council at the Maelstrom, and Thistle raises the topic of personal quests unrelated to giant politics. From Hekaton's perspective as King of the Storm Giants, how does he weigh Thistle's concerns against broader strategic matters? What does the record establish about Hekaton's stated position on this tension?",
+      "answer": "The record establishes that Hekaton explicitly prioritizes political and strategic goals over personal emotions. He states, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests. This reflects a documented pattern: Hekaton places the restoration of the Ordning and Storm Giant dominance above individual concerns, including those of his companions.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He prioritizes political and strategic goals over personal emotions, stating, \"The affairs of the heart are paramount, but the realms are in danger,\" when dismissing Thistle's personal quests [ch 082 / 082.04].",
+      "epistemic_status": "established_fact",
+      "actor": "hekaton",
+      "timeline": "chapter 82",
+      "requirements": [
+        "Answer must reflect Hekaton's documented prioritization of strategic goals over personal emotions",
+        "Must reference or paraphrase the tension between affairs of the heart and danger to the realms as stated in the source",
+        "Must not invent new motivations or dialogue for Hekaton beyond what the record establishes"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "During a council meeting at the Maelstrom, Serissa confronts her father Hekaton about his past choices. From Hekaton's perspective as King of the Storm Giants, what does the record establish about how he processes guilt over abandoning his post and family, and how does this affect his decision-making when pride traps him?",
+      "answer": "The record establishes that Hekaton is deeply affected by the shattering of the Ordning and Neri's death, which led him to a \"rage-filled quest\" for revenge rather than maintaining his post \u2014 an act Serissa condemned as abandonment. He struggles with guilt over these choices and often acts to avoid \"losing face.\" When trapped by his own pride, he relies on divination to make difficult strategic decisions.",
+      "source": "stormgiants/docs/npcs/hekaton.md",
+      "evidence": "He is deeply affected by the shattering of the Ordning and the death of his wife, Neri, which led him to go on a \"rage-filled quest\" for revenge rather than maintaining his post, an act his daughter Serissa later condemned as abandoning her [ch 069 / entry; ch 085 / 085.02]. He struggles with guilt regarding these choices and often acts to avoid \"losing face,\" relying on divination to make difficult strategic decisions when he feels trapped by his own pride [ch 085 / 085.04].",
+      "epistemic_status": "established_fact",
+      "actor": "hekaton",
+      "timeline": "chapters 69 and 85",
+      "requirements": [
+        "Answer must reference Hekaton's documented guilt regarding his rage-filled quest and abandonment of post",
+        "Must mention Serissa's condemnation of his actions as established in the record",
+        "Must note his reliance on divination when pride traps him, as stated in the source",
+        "Must not fabricate specific dialogue or scenes beyond what the record documents"
+      ]
+    }
+  ]
+}

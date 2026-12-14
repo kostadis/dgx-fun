@@ -1,0 +1,51 @@
+{
+  "request": {
+    "model": "qwen4-basalt-trial",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return only the number: 17 + 25."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256
+  },
+  "response": {
+    "id": "chatcmpl-ebcc47c15a254d4a86e6da42",
+    "object": "chat.completion",
+    "created": 1796629155,
+    "model": "qwen4-basalt-trial",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "42"
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 36,
+      "completion_tokens": 3,
+      "total_tokens": 39,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 36,
+      "prompt_ms": 303.2,
+      "prompt_per_token_ms": 8.422,
+      "prompt_per_second": 118.7,
+      "predicted_n": 3,
+      "predicted_ms": 44.5,
+      "predicted_per_token_ms": 14.833,
+      "predicted_per_second": 67.4,
+      "draft_n": 5,
+      "draft_n_accepted": 2
+    }
+  },
+  "seconds": 0.3802107090014033
+}

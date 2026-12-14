@@ -1,0 +1,188 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In Phandalin, what physical details describe Tamsin the courier's appearance and belongings as recorded in her character file?",
+      "answer": "Tamsin is a human courier in her forties. She wears a postal clerk's gray coat, has ink on the side of her right hand, and carries a brass parcel stamp at her neck. The reviewed account also describes her as slightly neurodivergent.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "A human courier in her forties, wearing a postal clerk's gray coat, ink on the side of her right hand, and a brass parcel stamp at her neck. The reviewed account describes her as slightly neurodivergent [ch 059 / entry; ch 059 / 059.03].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Mentions the gray coat and/or brass parcel stamp as identifying items",
+        "Identifies Tamsin as a human courier in her forties",
+        "Does not invent appearance details beyond those stated in the source"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What happened when Tamsin met the party at the Fallen Tower regarding the manual delivery and Soma?",
+      "answer": "Tamsin waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Waited at the Fallen Tower with an untouched drink, expecting Aletra's predicted courier. She rejected the Model 1489 manual because the order was for Model 1486, then allowed Soma in rat form to enter the one-way magical satchel Aletra had given her [ch 059 / 059.03].",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Mentions the model number discrepancy (1489 vs 1486)",
+        "Includes Soma entering the magical satchel in rat form",
+        "References Aletra as the source of the satchel"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What did Tamsin report about competition and Aletra's employer during her conversation with the party?",
+      "answer": "Tamsin reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Identifies the Collector's agents as competitors",
+        "Notes that Aletra's employer remains unnamed and unidentified to Tamsin",
+        "Includes Tamsin's denial of a Margaster connection"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "In Chapter 8, how did Adabra argue for paying Vukradin more than the original mission note suggested?",
+      "answer": "Adabra described Vukradin as an idealist respectful of life who wanted honest wages and conflict-free gold. She argued that Phandalin needs champions with fundamentally sound principles, calling the payment an investment in the moral fabric of Phandalin's defense rather than mere expense.",
+      "source": "Phandalin/summaries/2025-07-08-chapter_08-vukradin-rank-cheval/session-summary.md",
+      "evidence": "Vukradin was no common sellsword of the kind Harbin and Lord Neverember insist on recruiting; he was \"an idealist, respectful of life, and willing to sacrifice money for his principles,\" who wanted honest wages, fair trade for work done, and conflict-free gold. Vukradin, delighted, contributed \"Well, said.\" She kept going: the town needs more than mercenaries, it needs champions whose principles, though perhaps untested, are fundamentally sound \u2014 \"This isn't just an expense, it's an investment in the moral fabric of Phandalin's defense!\" \u2014 because \"those who protect us must do so with a deeper conviction than the possibility of tax-free plunder.\"",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 8",
+      "requirements": [
+        "Captures Adabra's framing of Vukradin as principled rather than a common sellsword",
+        "Includes the concept of investment in moral fabric or defense of Phandalin",
+        "Does not attribute these words to Harbin or another character"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was Vukradin's private assessment of Valphine playing alongside him musically in Chapter 8?",
+      "answer": "Vukradin privately thought the collaboration might not work for him, but admitted it added a colour and texture that elevated his composition into art. He concluded a collaboration might be possible, provided Valphine understood her role in the duo.",
+      "source": "Phandalin/summaries/2025-07-08-chapter_08-vukradin-rank-cheval/session-summary.md",
+      "evidence": "Valphine asked to play alongside him. Vukradin's private assessment was that this might not work for him, though he had to admit it added a colour and texture that elevated his composition into art \u2014 so perhaps a collaboration was possible, provided she understood her role in the duo.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 8",
+      "requirements": [
+        "Identifies this as Vukradin's private assessment rather than spoken aloud",
+        "Includes both his reservation and his acknowledgment of artistic value",
+        "Mentions the condition about Valphine understanding her role"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "What was Tamsin's last observed state at the end of her appearances, and what happened to the Model 1486 manual?",
+      "answer": "Tamsin was last observed at the Fallen Tower, distressed over the undelivered manual and uncertain whether Aletra will retain her. No termination or replacement employment is confirmed. The Model 1486 manual remains with the party pending a future dead drop.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "At the Fallen Tower, distressed over the undelivered manual and uncertain whether Aletra will retain her. No termination or replacement employment is confirmed. The Model 1486 manual remains with the party pending a future dead drop [ch 059 / 059.05; ch 059 / 059.07].",
+      "epistemic_status": "established_fact",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "States that Tamsin's employment status is unresolved (not confirmed terminated)",
+        "Notes the manual remains with the party",
+        "References a future dead drop as the intended delivery method"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "If someone in Phandalin asked Tamsin who Aletra's powerful employer is and whether it connects to the Margaster family, what could Tamsin tell them based on what she knows?",
+      "answer": "Tamsin can only relay that Aletra claimed a powerful unnamed employer. She does not know the employer's identity or nature. She denies a Margaster connection but cannot explain Aletra's promise to regain everything. Her knowledge of Aletra's employer is limited strictly to what Aletra told her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Reported competition from the Collector's agents and Aletra's claim of a powerful unnamed employer. She does not know the Collector's identity or nature, denies a Margaster connection, and cannot explain Aletra's promise to regain everything [ch 059 / 059.05].",
+      "epistemic_status": "reported_belief",
+      "actor": "",
+      "timeline": "Chapter 59",
+      "requirements": [
+        "Distinguishes between what Tamsin knows and what she merely reports from Aletra",
+        "Does not assert the employer's identity as established fact",
+        "Acknowledges Tamsin's denial of Margaster connection is her testimony, not confirmed truth"
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "A player asks whether Harbin in Chapter 8 actually intended to pay Vukradin fairly or was just being cheap. What does the source establish about Harbin's real constraint and how he resolved it?",
+      "answer": "The source establishes that Harbin admitted the real constraint: beyond monsters, the town has been under siege by bandits, and he is short of coin. He resolved it by offering free room and board at the Stonehill Inn after Adabra's glare prompted him to remember that option.",
+      "source": "Phandalin/summaries/2025-07-08-chapter_08-vukradin-rank-cheval/session-summary.md",
+      "evidence": "Harbin eventually admitted the real constraint \u2014 beyond monsters, the town has been under siege by bandits, and he is short of coin. Adabra's glare, ineffective on Valphine, worked perfectly on the Townmaster, who suddenly remembered a way to help and offered free room and board at the Stonehill Inn.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "Chapter 8",
+      "requirements": [
+        "Identifies Harbin's constraint as lack of coin due to bandit siege, not mere stinginess",
+        "Notes the resolution was free room and board at the Stonehill Inn",
+        "Does not attribute motivations to Harbin beyond what the source states"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "A new courier arrives at Tamsin's post in Phandalin offering to take over her delivery route for half the pay. Respond as Tamsin declining the offer.",
+      "answer": "I appreciate the offer, but every parcel on my route has a recipient counting on it arriving exactly as promised. I have never missed a delivery and I will not start now just because someone wants to undercut honest work. Take your half-pay somewhere else.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or narration",
+        "Reflects Tamsin's professional devotion to completing deliveries without missing one",
+        "Does not reference secrets Tamsin does not know (such as the Collector's true identity)",
+        "Is 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "roleplay",
+      "prompt": "Tamsin has just learned that a rival courier service is undercutting her rates in Phandalin. Respond as Tamsin expressing concern about whether this affects her standing with Aletra.",
+      "answer": "If the Collector's agents are pushing prices down, that means they are active in these roads and I am still carrying parcels through them every day. Aletra hired me because the work got done reliably, not because it was cheap \u2014 but I cannot stop worrying that one missed delivery will be all she needs to find someone else.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Highly professional, devoted to completing every delivery, and distressed by the suggestion of putting a person into a parcel-only device. She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "tamsin",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Response is entirely in first-person spoken dialogue with no stage directions or narration",
+        "References her fear of losing Aletra's retainer due to a failed delivery",
+        "Does not reveal the Collector's identity as something Tamsin knows beyond what agents reported",
+        "Is 1-3 sentences of dialogue only"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if the party fails to deliver the Model 1486 manual to Tamsin at the dead drop, what might happen to Tamsin's situation in Phandalin?",
+      "answer": "Hypothetically, Tamsin would likely lose Aletra's retainer, since her greatest fear is that the first failed delivery costs her that position. Without Aletra's work she may have no income source confirmed, as no replacement employment has been established. She might return to standard courier routes in Phandalin or seek other retainers, though the source does not confirm what alternatives exist for her.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "She fears that the first failed delivery will cost her Aletra's retainer, and continues demanding the manual even while discussing other work [ch 059 / entry; ch 059 / 059.03; ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds the consequence in Tamsin's stated fear about losing Aletra's retainer",
+        "Does not assert replacement employment as established fact since none is confirmed",
+        "Labels the scenario clearly as speculation rather than a predicted event"
+      ]
+    },
+    {
+      "kind": "hypothesis",
+      "prompt": "Hypothetically, if Adabra had been present when Tamsin proposed the cheese-and-gold trade route for the party's mine in Phandalin, how might Adabra have reacted based on her character?",
+      "answer": "Hypothetically, Adabra might have supported a fair-trade arrangement since she values honest wages and champions with sound principles. However, she might object to involving a courier intermediary if she viewed it as indirect exploitation rather than direct fair exchange. The source does not establish whether Adabra would have engaged with Tamsin's specific proposal.",
+      "source": "Phandalin/docs/npcs/tamsin.md",
+      "evidence": "Considered arranging a cheese-and-gold route for the party's mine at a suitable price, but Vukradin lost interest when she proposed sending another courier [ch 059 / 059.05].",
+      "epistemic_status": "hypothetical",
+      "actor": "",
+      "timeline": "hypothetical scene using stated knowledge boundary",
+      "requirements": [
+        "Answer begins with 'Hypothetically,'",
+        "Grounds reasoning in Adabra's established values about fair trade from Chapter 8 or Tamsin's proposal details",
+        "Explicitly acknowledges the source does not confirm how Adabra would react",
+        "Does not fabricate a historical encounter between Adabra and Tamsin"
+      ]
+    }
+  ]
+}

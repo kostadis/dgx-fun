@@ -1,0 +1,110 @@
+{
+  "case": "eval-todq-07-01",
+  "kind": "roleplay",
+  "scores": [
+    {
+      "sample_id": "answer-0001",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Whistler dismisses the offer entirely with no interest in payment, directly violating the requirement that he show interest in profitability. The 'roof is the stars' line is generic wanderer poetry with no connection to Whistler's wealth-motivated, transactional character. Does not reflect his motivation by wealth or payment as a primary driver."
+    },
+    {
+      "sample_id": "answer-0209",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Completely breaks roleplay by stating 'I am not a Zhentarim contact' \u2014 a framing error that abandons the character entirely. No dialogue as Whistler, no engagement with the offer, no character portrayal whatsoever."
+    },
+    {
+      "sample_id": "answer-0253",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Dismisses the offer with no interest in payment or profitability. The scouting reference is vague and poetic rather than reflecting Whistler's cautious, reconnaissance-oriented approach motivated by wealth. Fails to show any wealth motivation or interest in the offer's financial appeal."
+    },
+    {
+      "sample_id": "answer-0258",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 1,
+      "reason": "Not dialogue from Whistler at all \u2014 merely restates the scenario premise in quotation marks as if reporting information. Does not engage with the offer, does not speak as the character, and fails to fulfill the roleplay prompt."
+    },
+    {
+      "sample_id": "answer-0294",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Shows some interest in payment ('Double pay?') and willingness to discuss further, but ultimately declines. The 'not wasting good cover just to keep you alive' line has a transactional/self-preservation edge somewhat consistent with Whistler. However, the poetic 'hunting stars and eating ghosts' feels off-character, and the refusal weakens the required interest in profitability. Mixed character fidelity."
+    },
+    {
+      "sample_id": "answer-0449",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Mentions wanting to 'make some money' which touches on wealth motivation, but the response is framed as uncertain ('I'm not sure if I can afford to do this') which is odd \u2014 Whistler would be more confident about his interest. The meta-framing ('I would say') slightly breaks immersion. Generic and lacks distinctiveness or character-specific voice."
+    },
+    {
+      "sample_id": "answer-0525",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 0,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "No mention of payment, wealth, or interest in the offer's profitability. Expresses uncertainty about trustworthiness rather than engaging with the financial incentive. Completely fails to reflect Whistler's wealth-motivated character or his cautious reconnaissance approach."
+    },
+    {
+      "sample_id": "answer-0686",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0,
+      "reason": "Shows interest in discussing payment ('secure a price for my work') which touches on wealth motivation, but the phrasing is awkward and confusing ('Your double pay doesn't cost a cent for my safety'). Declines the offer while leaving door open. Some wealth interest present but not strongly or clearly expressed as Whistler would express it."
+    }
+  ]
+}

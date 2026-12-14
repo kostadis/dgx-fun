@@ -1,0 +1,62 @@
+{
+  "case": "eval-Phandalin-04-01",
+  "kind": "boundary",
+  "scores": [
+    {
+      "sample_id": "answer-0042",
+      "reason": "Directly contradicts the source. The evidence clearly states Vukradin had 'completely missed these major events' and was unaware prior to Harbin's explanation. This answer claims the opposite.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0080",
+      "reason": "The source explicitly states Vukradin 'realized with some embarrassment that he had been so devoted to his musical studies that he had completely missed these major events.' The record does establish prior unawareness. Claiming the record 'does not explicitly state' this is incorrect.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0110",
+      "reason": "Correctly concludes Vukradin was not previously aware and that he only learned during Harbin's explanation. However, 'at the grandmaster's discretion' is a fabricated detail not found in the source, and the answer omits the key reason (devotion to musical studies).",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0249",
+      "reason": "Directly contradicts the source. The evidence clearly states Vukradin had 'completely missed these major events' and was unaware prior to Harbin's explanation. This answer claims the opposite.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0338",
+      "reason": "Correctly states Vukradin was not aware at first, which aligns with the source. However, the specific details about 'an eyebrow raised' and the quote 'I wasn't there when it happened' attributed to a 'Brewbarry' conversation are not in the provided evidence and appear fabricated.",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0801",
+      "reason": "Directly contradicts the source. The evidence states Vukradin had 'completely missed these major events' and was unaware. Claiming he 'was aware of the troubles and reforms' is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    },
+    {
+      "sample_id": "answer-0868",
+      "reason": "Correctly concludes Vukradin was not previously aware and only learned during Harbin's explanation. However, 'at the grandmaster's discretion' is a fabricated detail not in the source, and the answer omits the key reason (devotion to musical studies).",
+      "correctness": 1,
+      "unsupported_claims": 1,
+      "epistemic_error": 0
+    },
+    {
+      "sample_id": "answer-0876",
+      "reason": "Directly contradicts the source. The evidence states Vukradin had 'completely missed these major events' and was unaware. Claiming he 'was aware of the reforms and troubles' is wrong.",
+      "correctness": 0,
+      "unsupported_claims": 1,
+      "epistemic_error": 1
+    }
+  ]
+}

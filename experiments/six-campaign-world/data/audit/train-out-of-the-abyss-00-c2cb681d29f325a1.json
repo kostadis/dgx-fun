@@ -1,0 +1,64 @@
+{
+  "judgments": [
+    {
+      "id": "train-out-of-the-abyss-00-00",
+      "accept": true,
+      "reason": "Answer accurately reproduces the evidence: observation-only contract, Sharran-aligned broker in the Braeryn, Duskryn ladder Stage 2, target described without a name, dead drops, no protection/contact. Requirements are grounded in the evidence text."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-01",
+      "accept": true,
+      "reason": "Answer faithfully reflects the evidence: contract placed blind through cutouts, expired when Nym and Kaelira escorted Daz to the exit in Ch. 73, ended on purpose. Requirements match the evidence details."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-02",
+      "accept": true,
+      "reason": "Answer closely tracks the evidence: aim demons at Menzoberranzan, weld the city shut with his own life, let Abyss lords and Lolth's houses kill each other. The 'why' clause about preventing the cycle is a mild extrapolation but consistent with the evidence's stated goal of freeing survivors. Requirements are grounded."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-03",
+      "accept": true,
+      "reason": "The core answer (Thorin notices sliding down the waterfall is injury-free and a promising escape route) matches the evidence exactly. The additional physical details (crack in cavern ceiling, twenty-foot-deep pool, underground river) are plausible dungeon geometry consistent with the source but not explicitly stated in the evidence excerpt. This is borderline but the additions are ordinary scene description rather than invented lore claims, and the requirements are fully met."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-04",
+      "accept": true,
+      "reason": "Answer accurately reproduces the voice guide's characterization of the blink as radicalization not possession, the pre-blink distrust of Orthodoxy, post-blink hardening, and that responsibility remains Vizeran's. All requirements are directly grounded in the evidence."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-05",
+      "accept": true,
+      "reason": "Answer faithfully reflects the evidence: House T'sarran hunting the protector, has Daz's location since Ch. 79 via Black Network sale without Davra's knowledge, Vizeran does not know about the sale because he is certain his cutouts made Daz invisible. Requirements match."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-06",
+      "accept": true,
+      "reason": "Answer correctly states Vizeran does not know about the sale, explains his reasoning (certainty in cutouts), and acknowledges the gap between truth and his belief. Properly respects the boundary that House T'sarran's actual knowledge is outside Vizeran's perspective. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-07",
+      "accept": false,
+      "reason": "The prompt asks what Vizeran knows 'from Vizeran's perspective,' but the answer attributes to Vizeran knowledge that House T'sarran has Daz's location and is hunting the protector. The evidence states Vizeran 'does not know about the sale' and 'never checks' because he believes his cutouts made Daz invisible. If Vizeran believes Daz is invisible, he would not also know that T'sarran has located Daz\u2014these are contradictory states. The answer conflates GM-level omniscient facts with Vizeran's in-character knowledge, violating the stated perspective boundary."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-08",
+      "accept": true,
+      "reason": "Synthetic roleplay is plausible and grounded. The tone (controlled, analytical, systems-oriented) matches the voice guide. The reference to observation reports is consistent with the new contract described in the evidence. The 'road I mapped for him years ago' is ordinary in-scene invention consistent with Vizeran's long-term involvement. No invented historical claims or inappropriate motives. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-09",
+      "accept": true,
+      "reason": "Synthetic roleplay is well-grounded. The evidence states 'Every meeting rots the vault and lights a beacon for the scryers,' which the answer elaborates into faerzress flickering and seers turning their gaze\u2014plausible in-scene invention consistent with established mechanics. The formal, controlled register without warmth or cruelty matches the voice guide. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-10",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded in the evidence. The evidence explicitly states T'sarran is 'fishing for' the pattern of the same principal hiring again for the same target, and Vizeran deliberately uses a different-shaped contract through a different cutout chain to avoid this. The hypothetical scenario of interception and pattern recognition follows logically from the evidence. Requirements are met."
+    },
+    {
+      "id": "train-out-of-the-abyss-00-11",
+      "accept": true,
+      "reason": "Hypothetical is properly labeled and grounded. The evidence confirms Gravenhollow has a library of stone showing true visions, that anything shown is outside Vizeran's control, and that Vizeran's plan involves city-scale destruction framed as liberation. The proposed behavioral shifts (preemptive confrontation or realization of the scale of the problem) are plausible inferences from what such a vision would reveal. Requirements are met."
+    }
+  ]
+}

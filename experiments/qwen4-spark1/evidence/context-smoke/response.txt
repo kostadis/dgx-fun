@@ -1,0 +1,9 @@
+```json
+{
+  "birch": "AZURE-6814",
+  "cedar": "COPPER-2973",
+  "maple": "IVORY-5408",
+  "oak": "VIOLET-1639",
+  "willow": "AMBER-8250"
+}
+```

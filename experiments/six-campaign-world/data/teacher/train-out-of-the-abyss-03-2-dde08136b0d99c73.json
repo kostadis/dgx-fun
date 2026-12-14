@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "kind": "hypothesis",
+      "prompt": "As GM for the out-of-the-abyss campaign, imagine that House T'sarran traces the expired Duskryn shadow-protection contract back through Vizeran DeVir's cutout chain and identifies his involvement. What is a plausible new consequence or reaction from Vizeran, grounded in what he knows and fears at this point in the campaign?",
+      "answer": "Hypothetically, Vizeran DeVir would not treat the exposure as an immediate crisis. His confidence that the cutouts rendered Daz invisible means he has no reason to suspect the chain is compromised; if T'sarran closes in, Vizeran would likely double down on his existing doctrine\u2014reroute observation through yet another intermediary and accelerate nothing visible. The real danger is not detection but misdiagnosis: he might conclude that his own tradecraft failed rather than that someone sold information inside the Black Network, prompting him to tighten secrecy around the boy's trail further and potentially cut off a proxy he still needs for timing the window. If T'sarran presses toward Menzoberranzan looking for Vizeran, his priority remains the anchor and the collapse plan; he would let House politics burn against his cover rather than reveal himself to redirect them.",
+      "source": "out-of-the-abyss/notes/vizeran-devir_strategy.md",
+      "evidence": "House T'sarran. It is hunting whoever paid to protect Daz, and since Ch. 79 it has Daz's location, sold by someone in the Black Network without Davra's knowledge. [GM 2026-12-06 ADVANCE] **Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work.",
+      "epistemic_status": "hypothetical",
+      "actor": "Vizeran DeVir",
+      "timeline": "Ch. 79 (party in Mantol-Derith, bound for Gravenhollow)",
+      "requirements": [
+        "Answer begins with 'Hypothetically,' and is framed as a GM proposal, not a historical event",
+        "Acknowledges that Vizeran does not know about the Black Network sale and believes his cutouts made Daz invisible",
+        "Does not have Vizeran take actions inconsistent with his stated priorities (the anchor window, systemic collapse) or his paranoia about direct contact",
+        "Avoids asserting that House T'sarran successfully identifies Vizeran as a confirmed fact; treats it as a possible scenario"
+      ]
+    }
+  ]
+}

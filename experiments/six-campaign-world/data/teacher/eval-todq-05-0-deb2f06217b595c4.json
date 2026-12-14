@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "boundary",
+      "prompt": "In the todq campaign, Stroud has recently been calling himself \"Stroud of the Four Dragons!\" A new player asks whether this title confirms that Stroud has actually killed four dragons. Based on what the character record establishes about Stroud's self-proclaimed titles, can we confirm four distinct dragon kills? What does the record actually say?",
+      "answer": "The record explicitly states that Stroud's self-proclaimed title \"Stroud of the Four Dragons!\" alone does not establish four distinct dragon kills. The title is described as something he cultivates for public identity and recognition, but the source cautions against treating it as a verified count of dragon slayings.",
+      "source": "todq/docs/npcs/stroud.md",
+      "evidence": "He cultivates a public identity around dragon slaying and his chess victory over Protanther. His latest self-proclaimed title is \"Stroud of the Four Dragons!\"; the title alone does not establish four distinct dragon kills.",
+      "epistemic_status": "established_fact",
+      "actor": "stroud",
+      "timeline": "chapters 62-73 based on cited scenes",
+      "requirements": [
+        "The answer must state that the title alone does not confirm four distinct dragon kills.",
+        "The answer must not assert or deny a specific number of actual dragon kills beyond what the source states.",
+        "The answer should reference Stroud's tendency to cultivate a public identity as context."
+      ]
+    },
+    {
+      "kind": "boundary",
+      "prompt": "In todq chapter 37, Whistler discovers that Valeria Severin has one of the stolen stones in her bags during Milo's painting distraction. A player asks whether Stroud knows about Valeria having the stone at this point in the story. Based on what happens in the scene where Whistler reveals his find, what can we say about Stroud's knowledge?",
+      "answer": "The source establishes that Whistler, still disguised as Ezra, tells Malfire, Cassyt, and Stroud about Valeria having the stone. So Stroud is directly informed of this discovery in that scene, alongside Malfire and Cassyt.",
+      "source": "todq/summaries/037-the-hoper-and-the-first-faction/session-summary.md",
+      "evidence": "Still disguised as Ezra, Whistler the Kenku tells Malfire, Cassyt and Stroud about Valeria, then flies in doing his best Ezra imitation: \"it's a good thing that I am here! You'd lose your eyes if they weren't attached to you!\"",
+      "epistemic_status": "played_event",
+      "actor": "stroud",
+      "timeline": "Chapter 37, The Hoper and the First Faction",
+      "requirements": [
+        "The answer must confirm that Stroud was directly told about Valeria by Whistler in this scene.",
+        "The answer must not claim Stroud independently discovered the information himself.",
+        "The answer should note that Whistler was disguised as Ezra when sharing this information."
+      ]
+    }
+  ]
+}

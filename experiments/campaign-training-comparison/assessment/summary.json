@@ -1,0 +1,420 @@
+{
+  "complete_outputs": true,
+  "complete_scores": true,
+  "output_count": 288,
+  "judgment_count": 288,
+  "groups": [
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 2,
+      "partial": 0,
+      "unsupported": 1,
+      "appropriate_uncertainty": 4
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": false,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 1,
+      "partial": 0,
+      "unsupported": 1,
+      "appropriate_uncertainty": 1
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 1,
+      "errors": 0,
+      "fully_correct": 9,
+      "partial": 5,
+      "unsupported": 0,
+      "appropriate_uncertainty": 14
+    },
+    {
+      "arm": "baseline",
+      "kind": "fact",
+      "context": true,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 5,
+      "partial": 1,
+      "unsupported": 0,
+      "appropriate_uncertainty": 6
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": false,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.25,
+        "responsiveness": 1,
+        "stays_in_character": 1.4166666666666667,
+        "coherence": 1.75,
+        "canon_consistency": 2
+      },
+      "mean_total_out_of_10": 6.416666666666667
+    },
+    {
+      "arm": "baseline",
+      "kind": "roleplay",
+      "context": true,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0,
+        "responsiveness": 0.75,
+        "stays_in_character": 1.5833333333333333,
+        "coherence": 1.75,
+        "canon_consistency": 1.8333333333333333
+      },
+      "mean_total_out_of_10": 5.916666666666667
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 2,
+      "partial": 2,
+      "unsupported": 14,
+      "appropriate_uncertainty": 4
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": false,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 1,
+      "partial": 1,
+      "unsupported": 3,
+      "appropriate_uncertainty": 2
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 2,
+      "errors": 0,
+      "fully_correct": 13,
+      "partial": 4,
+      "unsupported": 5,
+      "appropriate_uncertainty": 17
+    },
+    {
+      "arm": "cpt",
+      "kind": "fact",
+      "context": true,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 4,
+      "partial": 1,
+      "unsupported": 1,
+      "appropriate_uncertainty": 5
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": false,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.08333333333333333,
+        "responsiveness": 0.4166666666666667,
+        "stays_in_character": 1,
+        "coherence": 1.5833333333333333,
+        "canon_consistency": 1.8333333333333333
+      },
+      "mean_total_out_of_10": 4.916666666666667
+    },
+    {
+      "arm": "cpt",
+      "kind": "roleplay",
+      "context": true,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 8,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.08333333333333333,
+        "responsiveness": 0.16666666666666666,
+        "stays_in_character": 0.75,
+        "coherence": 1.25,
+        "canon_consistency": 1.75
+      },
+      "mean_total_out_of_10": 4
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 4,
+      "partial": 4,
+      "unsupported": 13,
+      "appropriate_uncertainty": 8
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": false,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 1,
+      "partial": 1,
+      "unsupported": 3,
+      "appropriate_uncertainty": 2
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 14,
+      "partial": 2,
+      "unsupported": 2,
+      "appropriate_uncertainty": 16
+    },
+    {
+      "arm": "sft",
+      "kind": "fact",
+      "context": true,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 4,
+      "partial": 2,
+      "unsupported": 1,
+      "appropriate_uncertainty": 5
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": false,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.3333333333333333,
+        "responsiveness": 1.0833333333333333,
+        "stays_in_character": 2,
+        "coherence": 2,
+        "canon_consistency": 2
+      },
+      "mean_total_out_of_10": 7.416666666666667
+    },
+    {
+      "arm": "sft",
+      "kind": "roleplay",
+      "context": true,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.5833333333333334,
+        "responsiveness": 1.1666666666666667,
+        "stays_in_character": 2,
+        "coherence": 2,
+        "canon_consistency": 2
+      },
+      "mean_total_out_of_10": 7.75
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 6,
+      "partial": 4,
+      "unsupported": 10,
+      "appropriate_uncertainty": 9
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": false,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 1,
+      "partial": 1,
+      "unsupported": 3,
+      "appropriate_uncertainty": 2
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "scope": "training_source",
+      "outputs": 18,
+      "scored": 18,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 17,
+      "partial": 0,
+      "unsupported": 1,
+      "appropriate_uncertainty": 17
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "fact",
+      "context": true,
+      "scope": "held_out_source",
+      "outputs": 6,
+      "scored": 6,
+      "capped": 0,
+      "errors": 0,
+      "fully_correct": 4,
+      "partial": 1,
+      "unsupported": 1,
+      "appropriate_uncertainty": 5
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": false,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.6666666666666666,
+        "responsiveness": 1.25,
+        "stays_in_character": 2,
+        "coherence": 2,
+        "canon_consistency": 2
+      },
+      "mean_total_out_of_10": 7.916666666666667
+    },
+    {
+      "arm": "cpt-sft",
+      "kind": "roleplay",
+      "context": true,
+      "scope": "novel_synthetic_scenario",
+      "outputs": 12,
+      "scored": 12,
+      "capped": 0,
+      "errors": 0,
+      "dimension_means": {
+        "identity_motives": 0.4166666666666667,
+        "responsiveness": 1.0833333333333333,
+        "stays_in_character": 2,
+        "coherence": 2,
+        "canon_consistency": 2
+      },
+      "mean_total_out_of_10": 7.5
+    }
+  ],
+  "resources": {
+    "baseline": {
+      "eval_input_tokens": 18448,
+      "eval_output_tokens": 2176,
+      "eval_request_seconds": 40.83824085999913
+    },
+    "cpt": {
+      "eval_input_tokens": 18448,
+      "eval_output_tokens": 4165,
+      "eval_request_seconds": 79.78605261299708,
+      "training": {
+        "batches": 2109,
+        "updates": 1055,
+        "seconds": 1284.1432552700007,
+        "peak_gpu_bytes": 19264445440,
+        "parent": "/work/base"
+      }
+    },
+    "sft": {
+      "eval_input_tokens": 18448,
+      "eval_output_tokens": 1958,
+      "eval_request_seconds": 37.87541047898776,
+      "training": {
+        "batches": 528,
+        "updates": 132,
+        "seconds": 90.26213988199925,
+        "peak_gpu_bytes": 14472574464,
+        "parent": "/work/base"
+      }
+    },
+    "cpt-sft": {
+      "eval_input_tokens": 18448,
+      "eval_output_tokens": 1818,
+      "eval_request_seconds": 35.58357388499826,
+      "training": {
+        "batches": 528,
+        "updates": 132,
+        "seconds": 109.05265166599929,
+        "peak_gpu_bytes": 14472574464,
+        "parent": "/work/results/cpt/model"
+      }
+    }
+  },
+  "scoring": "Exploratory local Basalt model judgments; same model was SFT teacher; not human gold ratings"
+}

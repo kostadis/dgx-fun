@@ -1,0 +1,35 @@
+{
+  "direct": {
+    "seconds": 40.49409835199913,
+    "usage": {
+      "input_tokens": 198867,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 538,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 3,
+    "reads": 2,
+    "steps": 6
+  },
+  "assisted": {
+    "seconds": 23.190684301000147,
+    "usage": {
+      "input_tokens": 120599,
+      "cached_input_tokens": 21888,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 402,
+      "reasoning_output_tokens": 0
+    },
+    "searches": 2,
+    "reads": 1,
+    "steps": 4
+  },
+  "input_plus_output_reduction_percent": 39.318973947493795,
+  "local_model_input_tokens": 86,
+  "local_model_output_tokens": 51,
+  "local_model_saved_generation_seconds": 1.4226577329973225,
+  "local_model_saved_wall_seconds": 18.67563914100174,
+  "assisted_estimated_with_cold_child_seconds": 41.866323442001885,
+  "small_model_response_replayed": true
+}

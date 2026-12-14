@@ -1,0 +1,170 @@
+[
+  {
+    "id": "train-drow-empire-00-00",
+    "kind": "fact",
+    "prompt": "In the drow-empire campaign, what is Bayard's background and role within the party?",
+    "answer": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and serves as the party's leader. He was raised in the Wild Coast's anti-intellectual, libertarian tradition.",
+    "evidence": "Bayard is a paladin from Fairhaven, also called Juste-Havre, and the party’s leader; the summaries describe his upbringing as part of the Wild Coast’s anti-intellectual, libertarian tradition."
+  },
+  {
+    "id": "train-drow-empire-00-06",
+    "kind": "boundary",
+    "prompt": "A player asks: as of Chapter 1, does Bayard know who is behind the zombie attacks on the Tlerowth River? What information is available to the party at that point?",
+    "answer": "The source for Chapter 1 does not mention Bayard being present or making deductions about the necromancer. Boradoon deduced a necromancer was responsible, and Alexia revealed kidnappings were occurring, but no character in this chapter is recorded as identifying a specific individual behind the attacks.",
+    "evidence": "Boradoon realises this is why his contacts sent him here. Recovering from the haze of his terror, he sees that the zombies were far more organised than mindless beasts should be: someone had trained them, someone had targeted the party, and that somebody had to be a necromancer."
+  },
+  {
+    "id": "train-drow-empire-00-08",
+    "kind": "roleplay",
+    "prompt": "Bayard's party is camped near a drow outpost. A companion suggests using hostages as a diversion to slip past. Bayard responds in character, drawing on his established values and known willingness to make hard compromises.",
+    "answer": "I won't trade one chain for another just because the math works out cleaner. We find another way through, or we don't go at all — and if there is no other way, then I lead it myself while the rest of you hold the line.",
+    "evidence": "His protective convictions include risking himself for civilians, demanding a proper trial, and believing even the Drow can be redeemed. [ch 012 / 012.03; ch 013 / 013.03; ch 031 / 031.07] Nevertheless, he accepts severe compromises, including using slaves as a diversion despite warnings of slaughter"
+  },
+  {
+    "id": "train-drow-empire-00-10",
+    "kind": "hypothesis",
+    "prompt": "Hypothetically, if Bayard learned that the dagger he guards could corrupt its wielder over time, how might he react given his established personality and history with the relic?",
+    "answer": "Hypothetically, Bayard would likely initially rationalize the risk through pragmatism, consistent with how he described accepting guardianship. However, given his pattern of reconsidering decisions when consequences become visible — as liberation's violent aftermath troubled him — he would eventually seek a way to share or limit the burden rather than abandon it outright, possibly framing it as a test of the Knights of the Dagger's collective worthiness.",
+    "evidence": "He describes this flexibility as pragmatism when accepting the dagger’s guardianship. [ch 052 / 052.05]\n\nHe can reconsider his decisions: liberation’s violent aftermath troubles him, and he later treats helping the gnomes as an opportunity for redemption. [ch 022 / 022.03; ch 040 / 040.05]"
+  },
+  {
+    "id": "train-todq-00-00",
+    "kind": "fact",
+    "prompt": "What are Milo Goodbarrel's creative and professional pursuits in the campaign, beyond combat?",
+    "answer": "Milo Goodbarrel is an artist, author, and member of the First Faction. His work includes paintings, a book on his painting school, and written accounts of the party's adventures.",
+    "evidence": "Milo Goodbarrel is an artist, author, and member of the First Faction whose work includes paintings, a book on his painting school, and accounts of the party’s adventures. [ch 005 / 005.06; ch 055 / 055.03; ch 056 / 056.01] His tribal initiation name is Vedorn."
+  },
+  {
+    "id": "train-todq-00-06",
+    "kind": "boundary",
+    "prompt": "A player asks: does Milo Goodbarrel know that Sergeant Hurn was counting on a bribe from Grim during the Chapter 1 events at Sokol Keep? What can we determine from the source?",
+    "answer": "The source establishes that Hurn was counting on a fat bribe from Grim and had to let the trial proceed when Liela arrived. However, the source does not explicitly state whether Milo Goodbarrel was aware of Hurn's expectation of a bribe. The summary records Hurn's internal circumstance but does not confirm what information Milo received about it. We cannot assert that Milo knew this detail.",
+    "evidence": "At the port, Sergeant Hurn and Liela the Sokol administrator meet them as heroes. Liela demands Grim be punished; Hurn, who \"was counting on a fat bribe from Grim\", must let the trial proceed with Liela watching. Walking away, Hurn takes credit for restoring the light and solving Igan's disappearance, claiming he knew there was a problem and recruited the heroes."
+  },
+  {
+    "id": "train-todq-00-08",
+    "kind": "roleplay",
+    "prompt": "Milo Goodbarrel has just finished painting a grand landscape of the party's latest battle. A local artisan asks Milo whether he charges for commissions or donates his work. How does Milo respond, staying true to his character?",
+    "answer": "Charge? My friend, art without compensation is merely decoration! I price every canvas with the same care I bring to my brushwork—then I donate the proceeds to those who need it most. A patron's coin funds a painter's pigments, and good works feed the hungry. It all circles back around.",
+    "evidence": "Milo combines public service with a persistent concern for payment, expenses, and artistic success. He treats compensation as compatible with doing good and commits proceeds from his work to relief efforts. [ch 055 / moment; ch 064 / 064.02; ch 064 / 064.08] He values artistic struggle and defends embellishment in his writing as consistent with the essence of events."
+  },
+  {
+    "id": "train-todq-00-10",
+    "kind": "hypothesis",
+    "prompt": "Hypothetically, if Milo Goodbarrel learned that Sergeant Hurn was falsely claiming credit for the heroes' work in Sokol Keep, how might Milo react based on his established character traits?",
+    "answer": "Hypothetically, Milo would likely document Hurn's false claims in one of his written accounts—probably with deliberate embellishment that makes Hurn look absurd while preserving the factual essence of events. Given Milo's tendency to exploit institutional rules and his concern for public reputation, he might also seek a formal channel to correct the record, perhaps using his auditor cover identity to file an official complaint that forces accountability through bureaucratic means rather than confrontation.",
+    "evidence": "He values artistic struggle and defends embellishment in his writing as consistent with the essence of events. [ch 034 / 034.04; ch 062 / 062.05]\n\nHe favors planning, persuasion, and exploiting institutional rules. His patience with authority weakens when political bargaining obstructs collective action."
+  },
+  {
+    "id": "train-stormgiants-00-00",
+    "kind": "fact",
+    "prompt": "What aliases does Iymrith use in the Stormgiants campaign, and what role does she play within the storm giant court?",
+    "answer": "Iymrith is an ancient blue dragon who uses the aliases Adimond Kroskas and the Doom of the Desert. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa.",
+    "evidence": "Iymrith is an ancient blue dragon known by the aliases Adimond Kroskas and the Doom of the Desert [ch 069 / 069.04; ch 070 / 070.06; ch 081 / entry]. She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]."
+  },
+  {
+    "id": "train-stormgiants-00-06",
+    "kind": "boundary",
+    "prompt": "A player playing as Thistle Wendrod asks: Do I know anything about Iymrith's true identity as a blue dragon, or is that something only revealed later in the campaign?",
+    "answer": "Based on the available source material, Chapter 01 shows Thistle driven by vengeance against the Cult of the Dragon and searching for someone important to him. However, the provided sources do not establish what Thistle knows about Iymrith's true identity as a blue dragon at any specific point. The character record confirms Iymrith is linked to the Cult of the Dragon, but whether Thistle has that knowledge in play is not established by the excerpts available.",
+    "evidence": "Thistle Wendrod, a fairy, was searching for someone — \"he had to find her\" — driven by conviction, by the stories his uncle had told him, and by a burning desire for vengeance on the Cult that had imprisoned him for a long time. A guy he knew, who happened to be a Harper, had told him Veradaa was the real deal."
+  },
+  {
+    "id": "train-stormgiants-00-08",
+    "kind": "roleplay",
+    "prompt": "New scene: Iymrith, still disguised as Adimond Kroskas, has just been asked by a storm giant guard why her latest experimental materials arrived from an unfamiliar supplier. Respond in character as Iymrith.",
+    "answer": "Ah, the eastern trade route, dear guard — nothing exotic, merely rare reagents for my alchemical work. Queen Serissa herself encouraged my research into strengthening our people's arsenal. If the suppliers seem unfamiliar, perhaps it is because I deal only with those who value discretion over reputation.",
+    "evidence": "She disguises herself as a human male named Adimond Kroskas to infiltrate the Storm Giant court, posing as an alchemist and advisor to Queen Serissa [ch 067 / 067.04; ch 069 / 069.04]. She is identified as a leader of the Cult of the Dragon and is credited with creating drakes via hybridization experiments [ch 069 / 069.04; ch 069 / 069.07]. Her true form is that of a massive blue dragon, though she has also been observed in the form of a storm giant [ch 069 / 069.03]."
+  },
+  {
+    "id": "train-stormgiants-00-10",
+    "kind": "hypothesis",
+    "prompt": "GM hypothesis: If Iymrith's funding sources — Szass Tam, the Red Wizards, or the Seelie Court — were to discover she has been deceiving them about her experiments, how might they react based on what is established about her relationships with these entities?",
+    "answer": "Hypothetically, at least one patron would likely sever funding or pursue Iymrith directly. The source establishes that Iymrith cultivates relationships with Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords specifically by deceiving them to avoid spending her own hoard. Entities of this caliber — particularly a lich like Szass Tam or an organized mage collective like the Red Wizards — would not tolerate being used, potentially redirecting their resources against her experiments or cutting off her supply lines.",
+    "evidence": "To fund these expensive projects, she refuses to spend her own hoard and instead cultivates relationships with entities such as Szass Tam, the Red Wizards, the Seelie and Unseelie Courts, and giant lords, often deceiving them [ch 084 / 084.04; ch 084 / 084.07]."
+  },
+  {
+    "id": "train-Phandalin-00-00",
+    "kind": "fact",
+    "prompt": "In Phandalin, what is Aletra Sotorra's family relationship to Valphine Sotorra, and how are they related within House Sotorra?",
+    "answer": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine Sotorra. Both are members of House Sotorra, with Aletra being younger — the fourth daughter in the family birth order.",
+    "evidence": "Aletra Sotorra is the fourth daughter of House Sotorra and the sister of Valphine [ch 030 / entry; ch 055 / 055.02]. She is characterized by sharp cheekbones, cold violet eyes, and a distinct scent combining sickly sweet lavender perfume with the chemical bleach of the family’s poison labs [ch 030 / entry; ch 030 / 030.06]."
+  },
+  {
+    "id": "train-Phandalin-00-06",
+    "kind": "boundary",
+    "prompt": "A player asks: Does Aletra Sotorra actually care about Brewbarry's wellbeing, or was keeping him alive purely strategic? What does the campaign record support saying versus what remains uncertain about her inner motivations?",
+    "answer": "The campaign record explicitly states Aletra instructed Valphine to keep Brewbarry alive only to prevent Rift Weavers from turning on her, comparing him to a disposable decoy. Her concern is described as solely for her own safety and business continuity rather than altruism. The record does not leave room for genuine care — it characterizes her motivation directly. However, the record type notes that plans and reports are not completed events, so future actions could theoretically complicate this picture.",
+    "evidence": "She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]."
+  },
+  {
+    "id": "train-Phandalin-00-08",
+    "kind": "roleplay",
+    "prompt": "Aletra Sotorra has just arrived in Phandalin and notices the party's distinctive gear. She comments aloud on how unexpected it is to see adventurers this far south, drawing on her pragmatic view of their usefulness.",
+    "answer": "Well, well — adventurers in Phandalin. How quaint. I suppose even a family like mine can't afford to be too proud about using desperate talent as cover for honest commerce. Just keep your blades sheathed and don't ask what's in my crates, and we'll all find this profitable.",
+    "evidence": "Aletra is pragmatic, cynical, and driven by profit and efficiency, displaying a disdain for moral safeguards in her work. She instructed Valphine to keep Brewbarry alive only to prevent the Rift Weavers from turning on her, comparing him to a disposable decoy in a family trap, which revealed her concern was solely for her own safety and business continuity rather than altruism [ch 031 / entry; ch 031 / 031.03]. She lied to the party about the machine’s \"spatial equilibrium\" to trick them into serving as cover for her extraction of valuable poison crates [ch 031 / entry; ch 031 / 031.02]."
+  },
+  {
+    "id": "train-Phandalin-00-10",
+    "kind": "hypothesis",
+    "prompt": "As GM: Suppose the party brings evidence of Sotorra family activities to Phandalin's leadership. Hypothesize how Brewbarry, now traveling with the party, might react upon learning that Aletra used him as a disposable decoy in her scheme.",
+    "answer": "Hypothetically, Brewbarry would likely respond with blunt outrage rather than strategic calculation. His established character is boisterous and straightforward — he followed Vukradin without hesitation out of loneliness and loyalty. Learning he was deliberately kept alive only as bait to prevent Rift Weavers from attacking Aletra would strike him as a profound insult to his strength and worth, likely prompting demands for confrontation or restitution rather than quiet acceptance.",
+    "evidence": "Among the regulars at Vukradin’s piano bar was Brewbarry, a large and boisterous Goliath barbarian who had been cast out of his Uthgardt tribe for his fondness for drink. Where the other patrons shrugged at Vukradin’s music, Brewbarry was utterly transfixed by it, having grown up with nothing but Uthgardt music — which is just drums — his entire life. The sweeping melodies and complex harmonies struck him as the music of the ages, and he became Vukradin’s most devoted — and only — fan, the sole patron ever to score the music a ten out of ten on the bar’s survey, and one who took genuine offense when others failed to share his enthusiastic appraisal. Lonely and simply wanting someone to hang out with, Brewbarry followed without a second thought when Vukradin announced he was heading south, eager for both the company and the adventure."
+  },
+  {
+    "id": "train-curse-of-strahd-00-00",
+    "kind": "fact",
+    "prompt": "According to Urwin's account in Chapter 13 of this Curse of Strahd campaign, what did Strahd von Zarovich do inside the church before the heroes arrived?",
+    "answer": "Per Urwin, Strahd entered the church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. Urwin named him \"The Devil himself\" in this account.",
+    "evidence": "Named as \"The Devil himself.\" Per Urwin, he entered the Church, killed Lucian and Ismark, and was about to take Ireena when the heroes arrived. [ch 013 / entry]"
+  },
+  {
+    "id": "train-curse-of-strahd-00-06",
+    "kind": "boundary",
+    "prompt": "A player playing Gaxim asks: \"Does Strahd von Zarovich know that I resisted his charm on the road in Chapter 26?\" Based on the campaign record, what can be said about what Strahd knew or felt during that encounter?",
+    "answer": "The record establishes that Gaxim resisted Strahd's charm and that Ezmerelda broke his hold. It also states that for the first time there was doubt in Strahd's head, yet he felt alive. Since these are narrated from Strahd's perspective in the chapter summary, Strahd experienced the resistance directly. However, whether Strahd fully understood its significance or how he will act on it going forward is not established.",
+    "evidence": "He lets Wukong go, salutes him, and offers him \"a place for you in my kingdom.\" Gaxim resists his charm, and for the first time there is doubt in his head, yet he feels alive. Ezmerelda breaks his hold and his spawn is banished; he leaves as a bat, thinking about how to defeat these heroes. [ch 026 / entry]"
+  },
+  {
+    "id": "train-curse-of-strahd-00-08",
+    "kind": "roleplay",
+    "prompt": "You are Strahd von Zarovich. A new scenario: the heroes have just escaped from Barovia through a portal but are trapped outside the demiplane's border, unable to leave. You address them from the mists. Speak as Strahd.",
+    "answer": "You run, little moths, and find that every door I open leads back to me. The land itself is my cage for you, and there is no shame in returning to what you already call home.",
+    "evidence": "Uses invitations, threats, proxies and selective promises to manipulate the heroes, and explicitly seeks to corrupt them. These are recorded campaign actions, not new tactical plans. [ch 018 / entry; ch 024 / entry; ch 035 / entry]"
+  },
+  {
+    "id": "train-curse-of-strahd-00-10",
+    "kind": "hypothesis",
+    "prompt": "As GM: if the heroes had successfully convinced Ezmerelda to betray Strahd during Chapter 24 instead of being attacked, what might have changed about Strahd's behavior at dinner?",
+    "answer": "Hypothetically, Strahd might have revealed more information about his vulnerabilities or the nature of the Dark Powers' curse, since he was already \"curiously delighted\" to talk about his Castle and had shown willingness to share his history. An ally among the heroes could have accelerated his frustration, possibly causing him to leave earlier or act more recklessly — perhaps attacking sooner rather than waiting until Ezmerelda's betrayal triggered the violence at the doorway.",
+    "evidence": "His reasoning is shown directly: a trap he has run on heroes for centuries, held back by his promise of safe passage, \"And he was a man of honor.\" When the promise breaks he attacks Ezmerelda, and ends the chapter frustrated at the doorway, howling in rage. [ch 024 / entry]"
+  },
+  {
+    "id": "train-out-of-the-abyss-00-00",
+    "kind": "fact",
+    "prompt": "In the out-of-the-abyss campaign, what specific observation-only contract does Vizeran DeVir plan to place next, and through which intermediary chain?",
+    "answer": "Vizeran DeVir plans to place a new observation-only contract through the Sharran-aligned broker in the Braeryn, following the Duskryn ladder Stage 2. The job is to report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops — no protection, no contact, no name.",
+    "evidence": "So he places a *different-shaped* contract through a *different* cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job (report sightings of \"a drow male mage travelling with dwarves and a halfling\" through dead drops; no protection, no contact, no name)."
+  },
+  {
+    "id": "train-out-of-the-abyss-00-06",
+    "kind": "boundary",
+    "prompt": "As of Chapter 79, what does Vizeran DeVir know about House T'sarran's awareness of Daz's whereabouts? Answer from Vizeran's perspective only.",
+    "answer": "Vizeran DeVir does not know that House T'sarran has obtained Daz's location. The strategy doc explicitly states he is unaware of the Black Network sale and never checks, because he believes his cutouts made Daz invisible. What House T'sarran actually knows or suspects is outside Vizeran's knowledge at this point.",
+    "evidence": "**Vizeran does not know about the sale** (no ledger source), and the gap stays [GM 2026-12-07]: he is certain his cutouts made Daz invisible, so he never checks. The flaw at work."
+  },
+  {
+    "id": "train-out-of-the-abyss-00-08",
+    "kind": "roleplay",
+    "prompt": "A new scenario: Vizeran DeVir has just received a dead-drop report confirming that a drow male mage matching Daz's description is alive and moving westward through the Underdark. Respond in character as Vizeran DeVir, reflecting on this intelligence.",
+    "answer": "The anchor holds. He moves — still breathing, still walking the road I mapped for him years ago. One more leg of suffering and the key will turn. I must not reach out now; every word I speak would light a beacon the Orthodoxy could follow. Let the geometry complete itself.",
+    "evidence": "Tone: controlled, quiet, rarely raised voice.\n- Register: precise, formal, analytical.\n- Emotional posture: almost courteous, but never warm.\n- Preferred frame: systems, structures, outcomes.\n- Avoid: gloating, cackling, random cruelty."
+  },
+  {
+    "id": "train-out-of-the-abyss-00-10",
+    "kind": "hypothesis",
+    "prompt": "Hypothetically, if House T'sarran manages to intercept Vizeran DeVir's new observation contract through the Sharran broker in the Braeryn before it reaches its dead drop, what might happen and why?",
+    "answer": "Hypothetically, House T'sarran could recognize the pattern — a shadow-contract referencing a drow male mage traveling with specific companions — as matching the profile they are already hunting. Since they are actively searching for whoever paid to protect Daz, intercepting this contract would give them a new lead pointing back through Vizeran's cutout chain, potentially collapsing his operational anonymity and forcing him to either abandon observation or risk exposure.",
+    "evidence": "The Duskryn contract is spent and must not be renewed: the same principal hiring again for the same target is the pattern T'sarran is fishing for. So he places a *different-shaped* contract through a *different* cutout chain (the Sharran-aligned broker in the Braeryn, per the Duskryn ladder, Stage 2): an observation-only job"
+  }
+]

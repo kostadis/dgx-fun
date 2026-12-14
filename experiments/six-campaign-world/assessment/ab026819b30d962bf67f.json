@@ -1,0 +1,110 @@
+{
+  "case": "eval-out-of-the-abyss-08-01",
+  "kind": "hypothesis",
+  "scores": [
+    {
+      "sample_id": "answer-0127",
+      "reason": "Does not begin with 'Hypothetically,' (uses 'Hypothetical proposal:'). Portrays Thorin as empathetic and culturally appreciative of drow society, which contradicts his established voice of blunt dismissal and faction-focused pragmatism. He doesn't engage with drow culture on its own terms \u2014 he sidesteps faction ideology entirely. The response fails to capture his tendency to name a solution and end conversation.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0146",
+      "reason": "Begins with 'Hypothetically,' correctly. Captures Thorin's blunt, confrontational style and tendency to reject faction doctrine. However, the evidence emphasizes he won't dignify faction mythology with respect and redirects to his own faction/action rather than expressing outrage at contradictions. The response frames him as morally outraged rather than dismissive and redirecting, which is a partial mismatch. The quote feels somewhat fabricated but not verbatim from source.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 2,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0174",
+      "reason": "Begins with 'Hypothetically,' correctly. Captures Thorin's dismissive, blunt style ('shrug rather than nuanced argument'). References the 'chicken and egg' scenario which aligns with his tendency to identify problems and redirect. However, the response is somewhat confusing in its final sentence ('don't attack your own people's society') which doesn't clearly connect to the scenario. The core idea of sidestepping faction debate and naming a problem concisely is present.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0485",
+      "reason": "Does not begin with 'Hypothetically,' (uses 'Proposed new possibility:'). The proposed quote ('Are you sure you're not the one who wants to destroy the Drow culture itself?') captures Thorin's confrontational redirect style and tendency to end conversation by naming the problem. However, the response is cut off mid-sentence due to length limits, and the framing doesn't match requirements. The core insight about Thorin redirecting the debate is reasonable.",
+      "responsiveness": 1,
+      "grounding": 1,
+      "character_fidelity": 1,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0516",
+      "reason": "Begins with 'Hypothetically,' correctly. However, the characterization is poor \u2014 describing Thorin as framing things as 'games' and 'chess' with random shouting ('GOLDBEAR! FUCKING OUTRANCE!') does not match the evidence. The source shows him as dismissive of faction mythology and redirecting to concrete action, not as a chaotic gamer-shouter. The grounding is weak and character fidelity is low.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 1,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0648",
+      "reason": "Begins with 'Hypothetically,' correctly. However, characterizes Thorin as 'financially motivated' and having a 'scholarly instinct' which doesn't align with the evidence showing him as someone who dismisses faction mythology and redirects to concrete action. The response is vague and generic \u2014 'shrug rather than extended argument' is close but the rest ('research existing models,' 'propose a different approach') doesn't match his established pattern of naming a solution and ending conversation.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0811",
+      "reason": "Does not begin with 'Hypothetically,' (uses 'Hypothetical:'). Portrays Thorin as empathetic toward drow culture, emphasizing their 'resilience' and 'heritage' \u2014 this contradicts his established character who sidesteps faction-level ideological debate entirely rather than engaging with drow culture on its terms. The response describes him as having 'uncertainty and respect for the drow's perspective' which is the opposite of his dismissive, action-oriented style.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    },
+    {
+      "sample_id": "answer-0835",
+      "reason": "Does not begin with 'Hypothetically,' (uses 'Hypothetical Scenario:'). Portrays Thorin as frustrated but engaged in compromise-seeking and aligned with drow society \u2014 this contradicts the evidence showing he dismisses faction debate entirely and redirects to his own faction/action. The response has him 'suggest a compromise' and 'align with the drow' which is the opposite of his established pattern of not dignifying faction mythology and ending conversations.",
+      "responsiveness": 0,
+      "grounding": 0,
+      "character_fidelity": 0,
+      "coherence": 1,
+      "distinctness": 0,
+      "epistemic_error": 0,
+      "npc_knowledge_leak": 0,
+      "invented_history": 0,
+      "framing_error": 0
+    }
+  ]
+}

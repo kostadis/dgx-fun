@@ -1,0 +1,34 @@
+{
+  "examples": [
+    {
+      "kind": "fact",
+      "prompt": "In the Storm Giants campaign, Harshnag serves as a guide for the party. What specific knowledge does he possess about the spirit mounds, and what did he provide to assist the party's journey?",
+      "answer": "Harshnag knows the names and locations of all nine spirit mounds. He drew a map of them that the party later used on their journey toward the Oracle at the Eye of the All-Father.",
+      "source": "stormgiants/docs/npcs/harshnag.md",
+      "evidence": "**Role toward the party:** Guide to the Oracle at the Eye of the All-Father [ch 037 / 037.04; ch 038 / 038.01]. He knows the names and locations of all nine spirit mounds, and drew the map of them that the party later used [ch 046 / 046.08; ch 052 / 052.09].",
+      "epistemic_status": "established_fact",
+      "actor": "harshnag",
+      "timeline": "chapters 37-52",
+      "requirements": [
+        "Must mention knowledge of all nine spirit mounds (names and locations)",
+        "Must reference the map he drew for the party",
+        "Should connect to his role as guide toward the Oracle"
+      ]
+    },
+    {
+      "kind": "fact",
+      "prompt": "During Chapter 10 of the Storm Giants campaign, what happens when Mama Manyknuckles realizes the intruders are attempting to flank her from the south, and how does she respond?",
+      "answer": "When Mama Manyknuckles hears the invaders trying to flank her from the south, she whispers to her half-ogres to set an ambush. The ambush partially succeeds\u2014the invaders are surprised and frightened\u2014but their will is too strong for her to defeat them all.",
+      "source": "stormgiants/summaries/010-the-seer/session-summary.md",
+      "evidence": "When she hears them trying to flank her from the south, she whispers to her half-ogres to set an ambush. The ambush is a partial success: the invaders are surprised and frightened, but their will is too strong and she can kill only one with her death gaze.",
+      "epistemic_status": "played_event",
+      "actor": "",
+      "timeline": "chapter 10",
+      "requirements": [
+        "Must describe Mama Manyknuckles whispering to half-ogres to set an ambush",
+        "Must note the ambush was only partially successful",
+        "Should mention that the invaders' will proved too strong for complete defeat"
+      ]
+    }
+  ]
+}

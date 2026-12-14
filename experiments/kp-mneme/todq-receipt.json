@@ -1,0 +1,18 @@
+{
+  "campaign": "todq",
+  "path": "/home/kostadis/todq/todq",
+  "query": "KP motivation goals wants",
+  "command": [
+    "/home/kostadis/.venvs/main/bin/mneme",
+    "mp",
+    "search",
+    "todq",
+    "KP motivation goals wants",
+    "--dir",
+    "/home/kostadis/todq/todq",
+    "--results",
+    "5"
+  ],
+  "exit_code": 1,
+  "seconds": 0.20806011999957263
+}
