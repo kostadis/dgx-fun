@@ -8,9 +8,12 @@ import argparse
 import ast
 from collections import Counter
 import hashlib
+import importlib.util
 from functools import lru_cache
 import json
 import math
+import os
+import re
 from pathlib import Path
 import sqlite3
 import subprocess
@@ -25,7 +28,9 @@ import tiktoken
 
 PIN = "ea87ce8e1a97888f3f179e7f1359ff7f43fb179d"
 CANDIDATES = ("recursive_600", "recursive_1100", "module_headings_600")
-METHODS = ("fixed_600", *CANDIDATES)
+EXTRA_METHODS = ("mempalace_800", "mempalace_800_crumb", "recursive_600_nocrumb")
+NO_CRUMB = {"mempalace_800", "recursive_600_nocrumb"}
+METHODS = ("fixed_600", *CANDIDATES, *EXTRA_METHODS)
 
 
 def write(path, data):
@@ -52,6 +57,115 @@ def token_windows(text, size=600, overlap=50):
     offsets.append(len(text))
     return [text[offsets[i]:offsets[min(len(tokens), i + size)]]
             for i in range(0, len(tokens), size - overlap)]
+
+
+MEMPALACE_ROOT = Path(os.environ.get("MEMPALACE_SRC", Path.home() / "src" / "Mempalace"))
+SCRATCH_PALACE = Path(__file__).with_name("raw") / "scratch-palace"
+
+
+MEMPALACE_CONSTANTS = ("CHUNK_SIZE", "CHUNK_OVERLAP", "MIN_CHUNK_SIZE")
+
+
+@lru_cache(maxsize=None)
+def _mempalace_chunk_text():
+    """Lift chunk_text + its constants from miner.py WITHOUT importing mempalace.
+
+    Importing mempalace.miner resolves a storage backend and reads
+    ~/.mempalace/config.json; the experiment must never touch a palace in use.
+    """
+    os.environ["MEMPALACE_PALACE_PATH"] = str(SCRATCH_PALACE.resolve())
+    source = (MEMPALACE_ROOT / "mempalace" / "miner.py").read_text()
+    tree = ast.parse(source)
+    body = [n for n in tree.body
+            if (isinstance(n, ast.Assign) and any(getattr(t, "id", None) in MEMPALACE_CONSTANTS for t in n.targets))
+            or (isinstance(n, ast.FunctionDef) and n.name == "chunk_text")]
+    assert len(body) == len(MEMPALACE_CONSTANTS) + 1, "miner.py layout changed"
+    namespace = {}
+    exec(compile(ast.Module(body=body, type_ignores=[]), "mempalace_chunk_text", "exec"), namespace)
+    return namespace["chunk_text"]
+
+
+def mempalace_source_sha256():
+    return digest((MEMPALACE_ROOT / "mempalace" / "miner.py").read_text())
+
+
+def mempalace_pieces(text):
+    """Source offsets of mempalace's own drawer chunks (defaults 800/100/50)."""
+    chunks = _mempalace_chunk_text()(text, "module-section")
+    if not chunks:
+        return [(0, len(text))]
+    pieces, cursor = [], 0
+    for chunk in chunks:
+        content = chunk["content"]
+        start = text.find(content, cursor)
+        if start < 0:
+            raise AssertionError(f"mempalace chunk {chunk['chunk_index']} not found in source")
+        pieces.append((start, start + len(content)))
+        cursor = start
+    return pieces
+
+
+CG_ROOT = Path(os.environ.get("CAMPAIGNGENERATOR_SRC", Path.home() / "src" / "CampaignGenerator"))
+FIVETOOLS_SPLIT = 800  # mempalace add_drawer: content[i:i+chunk_size], no overlap, default 800
+
+
+@lru_cache(maxsize=None)
+def fivetools_ingest_module():
+    """CampaignGenerator's real ingest module. Pure drawer builders only:
+    no MempalaceClient is ever created, and mempalace itself is never imported."""
+    if str(CG_ROOT) not in sys.path:
+        sys.path.insert(0, str(CG_ROOT))
+    from pipelines.content_ingest import fivetools_ingest
+    assert not any(k.startswith("mempalace") for k in sys.modules), "mempalace imported"
+    return fivetools_ingest
+
+
+@lru_cache(maxsize=None)
+def _inline():
+    spec = importlib.util.spec_from_file_location("adaptive_prepare", Path(__file__).with_name("prepare.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.inline
+
+
+def normalize_text(text):
+    return re.sub(r"\s+", " ", _inline()(text)).strip().lower()
+
+
+def fivetools_pieces(module_json, references=None):
+    """Drawers exactly as fivetools_ingest builds them (adventure + referenced catalog
+    entities), each split as mempalace add_drawer splits oversized content."""
+    ingest = fivetools_ingest_module()
+    common = {"book": None, "book_room_slug": "experiment", "source_filepath": str(module_json)}
+    drawers = ingest.build_drawers_from_json(json.loads(Path(module_json).read_text()), **common)
+    if references is not None:
+        catalog = {}
+        for entity in json.loads(Path(references).read_text())["references"].values():
+            entity = dict(entity)
+            catalog.setdefault(entity.pop("__prop"), []).append(entity)
+        drawers += ingest.build_drawers_from_json(catalog, **common)
+    pieces = []
+    for number, drawer in enumerate(drawers):
+        content = drawer["content"]
+        for i in range(0, len(content), FIVETOOLS_SPLIT):
+            piece = content[i:i + FIVETOOLS_SPLIT]
+            pieces.append({"id": f"fivetools_drawers:{number}:{i // FIVETOOLS_SPLIT}", "doc_id": "fivetools",
+                           "start": -1, "end": -1, "order": [1, len(pieces)], "drawer": number,
+                           "text": piece, "retrieval_text": piece, "crumb": False, "tokens": count_tokens(piece)})
+    return pieces
+
+
+def text_complete(selected, evidence):
+    """Every evidence quote appears (markup rendered, whitespace folded) in the selected text.
+    Consecutive split pieces of one drawer rejoin with no separator."""
+    ordered = sorted(selected, key=lambda c: c["order"])
+    parts = []
+    for previous, chunk in zip([None, *ordered], ordered):
+        joined = (previous is not None and chunk["drawer"] is not None and previous["drawer"] == chunk["drawer"]
+                  and chunk["order"][1] == previous["order"][1] + 1)
+        parts.append(("" if joined or previous is None else "\n") + chunk["text"])
+    blob = normalize_text("".join(parts))
+    return all(normalize_text(gold["quote"]) in blob for gold in evidence)
 
 
 def span_coverage(spans, gold):
@@ -157,26 +271,36 @@ def prepare_chunks(corpus, upstream):
     for doc in corpus["documents"]:
         text = doc["text"]
         for method in METHODS:
-            if method == "fixed_600":
-                pieces = token_windows(text)
+            if method.startswith("mempalace_800"):
+                bounds = mempalace_pieces(text)
+                pieces = [text[a:b] for a, b in bounds]
+                covered = bytearray(len(text))
+                for a, b in bounds:
+                    covered[a:b] = b"\x01" * (b - a)
+                assert all(covered[i] or ch.isspace() for i, ch in enumerate(text)), (doc["id"], method)
             else:
-                settings = {"chunk_size": 1100 if method == "recursive_1100" else 600,
-                            "chunk_overlap": 50, "merging": "small_only", "min_chunk_tokens": 100,
-                            "max_tokens_strategy": "chunk_size"}
-                if method == "module_headings_600":
-                    settings.update(is_separator_regex=True,
-                                    separators=[r"\n(?=#{1,6} )", r"\n\n", r"\n", " ", ""])
-                pieces = splitter_cls(**settings).split_text(text)
-            pieces = post.repair_gaps_between_chunks(pieces, text)
-            assert post.check_chunk_gaps(pieces, text), (doc["id"], method)
-            bounds = post.find_chunks_start_and_end(pieces, text)
+                if method == "fixed_600":
+                    pieces = token_windows(text)
+                else:
+                    settings = {"chunk_size": 1100 if method == "recursive_1100" else 600,
+                                "chunk_overlap": 50, "merging": "small_only", "min_chunk_tokens": 100,
+                                "max_tokens_strategy": "chunk_size"}
+                    if method == "module_headings_600":
+                        settings.update(is_separator_regex=True,
+                                        separators=[r"\n(?=#{1,6} )", r"\n\n", r"\n", " ", ""])
+                    pieces = splitter_cls(**settings).split_text(text)
+                pieces = post.repair_gaps_between_chunks(pieces, text)
+                assert post.check_chunk_gaps(pieces, text), (doc["id"], method)
+                bounds = post.find_chunks_start_and_end(pieces, text)
+            crumb = method not in NO_CRUMB
             for index, (piece, (start, end)) in enumerate(zip(pieces, bounds)):
                 assert text[start:end] == piece
                 block = next((b for b in doc["blocks"] if b["start"] <= start < b["end"]), doc["blocks"][0])
                 prefix = corpus.get("module_title", "Temple of Elemental Evil") + " > " + " > ".join(block["path"])
                 chunks[method].append({"id": f'{method}:{doc["id"]}:{index}', "doc_id": doc["id"],
-                    "start": start, "end": end, "text": piece, "retrieval_text": prefix + "\n" + piece,
-                    "tokens": count_tokens(piece)})
+                    "start": start, "end": end, "text": piece,
+                    "retrieval_text": prefix + "\n" + piece if crumb else piece,
+                    "crumb": crumb, "tokens": count_tokens(piece)})
     return chunks
 
 
@@ -289,7 +413,8 @@ def main():
               "reference_export_sha256": corpus.get("reference_export_sha256"),
               "embedding_endpoint": args.endpoint, "embedding_model": args.model,
               "retrieval_candidate_pool": 20,
-              "candidate_methods": CANDIDATES, "selection_metrics": ["size_compliance", "block_integrity",
+              "candidate_methods": CANDIDATES, "extra_methods": EXTRA_METHODS,
+              "mempalace_miner_sha256": mempalace_source_sha256(), "selection_metrics": ["size_compliance", "block_integrity",
                   "intrachunk_cohesion", "contextual_coherence"],
               "coherence_max_windows_per_document": 16, "selection_weights": "equal; missing metrics ignored"}
     upstream = upstream_modules(args.upstream.resolve())

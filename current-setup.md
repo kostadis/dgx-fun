@@ -1,5 +1,212 @@
 # Current DGX Spark Setup
 
+<!-- six-campaign-world -->
+**December 10, 2026: six-campaign world-learning experiment completed.** Spark 2 training containers `six-campaign-corpus` and `six-campaign-all` exited 0 without OOM, restart disabled, no network or ports. All 888 outputs/grades and a 96-answer independent review are saved; no experiment training or grading job remains. Checkpoints remain under `/home/kostadis/six-campaign-world-v1/results`. Clef is healthy; Basalt serving configuration unchanged. See [results](experiments/six-campaign-world/RESULTS.md) and [answer review](experiments/six-campaign-world/review.html).
+
+
+<!-- vizeran-probe -->
+**December 9, 2026: Vizeran inference diagnostic completed on Spark 2.** `campaign-vizeran-probe` exited 0 with 72 outputs; network disabled, no ports, restart disabled, using the four saved Qwen3-0.6B checkpoints. Clef remains ready. See [Vizeran findings](experiments/campaign-training-comparison/vizeran/RESULTS.md). No training or serving-model change.
+
+<!-- campaign-qwen-comparison -->
+**December 9, 2026: four-arm Qwen3-0.6B training comparison completed on Spark 2.** `campaign-qwen-comparison` exited 0 with 288 frozen evaluation outputs across baseline, CPT, SFT and CPT+SFT. No training process remains; container retained with restart disabled, no ports/network. Checkpoints and results under `/home/kostadis/campaign-training-comparison-v1/results`. Analysis and the 15-output inference-only seen-question diagnostic are complete. All 288 main outputs have saved rubric judgments; see [comparison results](experiments/campaign-training-comparison/RESULTS.md). Clef and Basalt preserved; no serving-model change.
+
+<!-- minimind-extended -->
+**December 9, 2026: MiniMind continuation retry completed on Spark 2.** `minimind-campaign-extended-retry` exited 0 after four additional epochs / 4,244 steps (575.59 seconds), six total epochs including v1. Restart disabled; no training process or ports remain. Five continuation checkpoints retained under `/home/kostadis/minimind-campaign-v1/run-extended-retry`. Held-out loss worsened from 4.195 to 4.512. Original interrupted job (host reboot, exit 255, OOMKilled=false) and artifacts retained. Clef running; Spark 1 unchanged. See [results](experiments/minimind-campaign/EXTENDED-RESULTS.md).
+
+<!-- minimind-campaign-v1 -->
+**December 9, 2026: MiniMind experiment completed on Spark 2.** `minimind-campaign-v1` exited 0 after two epochs / 2,122 steps (301.69 seconds), restart disabled, no network or ports. No training process remains. Ten checkpoints and metrics retained in `/home/kostadis/minimind-campaign-v1/run`; peak PyTorch GPU allocation 2.83 GiB. Clef remained running; Spark 1 Basalt was not changed. See [results](experiments/minimind-campaign/RESULTS.md).
+
+<!-- mtp-update-trial -->
+**December 9, 2026: updated-MTP tests completed; DFlash2 default is restored and healthy.** The updated pack was tested at spec=8 and spec=2; neither beat DFlash2 on the fixed short prompts. `basalt-mtp-update` is stopped, restart disabled. `basalt-default` is running with `unless-stopped`; six return-baseline requests and model discovery passed. Spark 2 unchanged. See [trial](experiments/basalt-mtp-update/PROTOCOL.md).
+
+<!-- basalt-default -->
+**Current snapshot — December 14, 2026.** Basalt Qwen4 serves Spark 1. Clef and Atomic chat are stopped on Spark 2.
+
+### Current ports and services
+
+| Host | Service | Endpoint | State |
+|---|---|---|---|
+| Spark 1 | `basalt-default`, model `qwen4-35b-a3b-basalt` | `http://192.168.1.147:8001/v1` (published `0.0.0.0:8001`) | Healthy; recreated 2026-12-14 after reboot; `unless-stopped` |
+| Spark 1 | `qwen4-default` vLLM FP8 | Retained rollback for :8001 | Stopped; restart `no` |
+| Spark 1 | NInfer / older vLLM / Basalt trial | Retained alternatives | Stopped; NInfer supervisor disabled |
+| Spark 2 | `atomic-qwen4`, model `qwen4-35b-uncensored` | :8001 when started | Manually stopped on December 12. Docker policy remains `unless-stopped`. |
+| Spark 2 | `clef-card-train` | :8002 when started | Manually stopped on December 13 |
+
+### Current model and memory settings
+
+Basalt v0.7.1 ARM64, pinned Qwen4 NVFP4 pack, int8 KV, DFlash2, RAM n-gram
+lookup, dynamic vision, **1,048,576 total context tokens**, one running request.
+Thinking defaults off; requests can enable it. Default sampler: temperature .7,
+top_p .8, top_k 20, min_p 0, presence penalty 1.5, repetition penalty 1.
+GPU reserve 16 GiB plus RAM reserve 8 GiB. The container limit is 100 GiB with no
+cgroup swap. Approximately 62 GiB host memory remained available after startup;
+the previous million-token trial retained at least 49 GiB in samples.
+
+The API address and private-LAN/loopback access behavior are preserved, with
+no required API key. The served model ID has changed to `qwen4-35b-a3b-basalt`;
+callers hardcoding the old ID must update it. Discovery clients can use the
+new ID. `dgxlib/models.yaml` records 32,000 output tokens, thinking off,
+1,800-second idle timeout and one concurrent request. No application-specific
+configuration was changed.
+
+### Spark 2 Atomic Qwen4
+
+The Spark 2 chat slot uses Atomic Chat's Qwen4-35B-A3B Uncensored AD-IQ4_XS
+GGUF. Both shards passed the publisher's SHA-256 checks at Hugging Face revision
+`dbc6fe05b1d4f517c2a7f166f092b7ff91c844fd`. The server uses llama.cpp b12973
+(`59b716523f1ba73be12a9f0f51eb4c072b7fa523`), built with CUDA 13.0 for the
+GB10 and hosted in the local NVIDIA 26.05 image. It uses an 8,192-token
+context, one sequence, `--n-gpu-layers 99`, the embedded Jinja template, and
+the guide's sampling defaults. The deployment serves text. [Atomic guide](https://atomic.chat/blog/guides/how-to-run-qwen-4-35b-uncensored-locally)
+
+The LAN web UI and `/v1/models` responded. The same benign arithmetic
+request returned the expected answer with thinking disabled and enabled.
+The server reported the GB10 as its CUDA device. After the smoke tests,
+the container used 17.44 GiB by cgroup accounting (18.61 GiB peak) against
+a 44 GiB limit with no additional cgroup swap allowance. The host had about
+23 GiB available. Clef's health endpoint remained reachable.
+
+On Spark 2, rebuild from `~/atomic-qwen4` with `bash download.sh`,
+`bash build.sh` and `bash start.sh`. The launcher starts with restart
+disabled. After `python3 smoke.py` passes, run
+`docker update --restart unless-stopped atomic-qwen4` to enable persistent
+startup. Stop or resume this slot with `docker stop atomic-qwen4` or
+`docker start atomic-qwen4`.
+
+### Verification, rebuild and rollback
+
+Default no-thinking, explicit thinking, JSON schema and named tool calls passed.
+After a controlled container restart, a streamed 28,335-token request recovered
+5/5 facts in 4.48 seconds. **Reboot finding (2026-12-14):** the old
+container published `-p 192.168.1.147:8001:8001`; at boot dockerd started
+before the DHCP address existed, the bind failed ("cannot assign requested
+address") and the container was left with no network attachment, so even a
+later `docker start` served nothing externally. Recreated with `-p 8001:8001`
+(all interfaces, incl. Tailscale) so boot no longer depends on the LAN IP.
+`unless-stopped` provides persistent startup; vLLM's restart policy is
+`no` to prevent competing models.
+
+On Spark 1, artifacts remain in `~/basalt-trial`; live config is
+`default-config.json`, launcher is `launch-default.sh`. Rebuild by restoring
+the pinned artifacts, stopping other engines, running the launcher, verifying
+the API, then enabling `unless-stopped`. For rollback, disable Basalt restart,
+stop `basalt-default`, restore vLLM's `unless-stopped` policy and start
+`qwen4-default`. See [deployment runbook](experiments/basalt-default/README.md),
+[launcher](experiments/basalt-default/launch.sh), and
+[measured comparison](experiments/basalt-qwen4/RESULTS.md).
+
+**All snapshots below are historical and superseded by this section.**
+
+<!-- basalt-qwen4-trial -->
+**December 7, 2026: Basalt experiment completed; original Spark 1 vLLM service is restored and healthy.**
+
+Basalt container `basalt-qwen4` on :8005 is stopped, restart disabled. The original `qwen4-default` container is running on :8001 with its unchanged `unless-stopped` policy; discovery and no-thinking inference passed. No client configuration changed. Basalt measured roughly 2–3x faster short generation, 4/3/3 historical review-topic detections versus vLLM's 3/4/4, and 5/5 retrieval from 1,033,596 input tokens in 344.55 seconds. This was NVFP4/int8/DFlash2 versus FP8/FP8-KV/MTP1, not an engine-only comparison. Spark 2 Clef was not modified. See [results](experiments/basalt-qwen4/RESULTS.md).
+
+<!-- qwen4-spark1-default -->
+**Current snapshot — December 4, 2026: Qwen4 FP8 is the Spark 1 default.**
+
+### Current ports and services
+
+| Host | Service | Endpoint | State |
+|---|---|---|---|
+| Spark 1 (`192.168.1.147`) | `qwen4-default`, served ID `qwen4-35b-a3b-fp8` | `http://192.168.1.147:8001/v1` (also loopback :8001) | Healthy after controlled restart; Docker `unless-stopped` |
+| Spark 1 | `ninfer-default.service` / `ninfer-qwen38` | Retained rollback for :8001 | Systemd inactive and disabled; container stopped, restart `no` |
+| Spark 1 | Older `qwen38-flash` vLLM | Retained rollback | Stopped; restart `no` |
+| Spark 2 (`192.168.1.121`) | `clef-card-train` | `http://192.168.1.121:8002/v1/systemone` | `/health` confirms stock and tuned heads ready |
+
+### Current model and memory configuration
+
+Qwen4 uses the official `Qwen/Qwen4-35B-A3B-FP8` checkpoint at revision
+`4d35041fcd017a5608bd83bb65388757919d029c`. All 55 copied files passed SHA256
+verification against the tested Spark 2 copy. Runtime image ID:
+`sha256:b20a53a612d55298b1c4fe27af64c9e41216928120adce6166129fbd0cfb56a2`.
+
+| Setting | Current value |
+|---|---|
+| Total context, input plus output | 1,048,576 tokens |
+| Active sequences | 1; additional requests queue |
+| KV cache / speculation | FP8 / MTP1 |
+| Engram embedding table | Disk-offloaded to SSD |
+| GPU memory utilization / cgroup | 0.62 / 100 GiB, no cgroup swap |
+| Sampled host memory after startup | Approximately 80 GiB used, 41 GiB available |
+| Prefix caching | Enabled |
+| Default thinking | Off at server and dgxlib; explicit requests can enable it |
+| Default sampler | Temperature .7, top_p .8, top_k 20, min_p 0, presence penalty 1.5, repetition penalty 1 |
+
+This retains the tested single-sequence configuration rather than NInfer's
+previous eight lanes. The 1,033,596-token capacity test was on Spark 2 with the
+same model/runtime; Spark 1's post-restart smoke test processed 28,335 input
+tokens, recovered 5/5 facts, and completed in 10.62 seconds. Default no-thinking,
+explicit thinking, JSON schema, named tool call, streaming, and model discovery
+passed. A host reboot was not performed; Docker's persistent restart policy
+is configured and a controlled container restart was verified.
+
+### Client configuration and recovery
+
+The API address is unchanged. Use served model ID `qwen4-35b-a3b-fp8`;
+clients using discovery adapt, while callers hardcoding the old model ID must
+change it. `dgxlib/models.yaml` records thinking off, 32,000 output tokens,
+1,800-second idle timeout and one concurrent request. No application-specific
+configuration was rewritten.
+
+The verified launcher lives at `~/qwen4-trial/launch-spark1.sh` on Spark 1;
+weights are under `~/qwen4-trial/Qwen4-35B-A3B-FP8`. To rebuild: restore the pinned
+image and verified checkpoint, stop and disable `ninfer-default.service`, run
+the launcher, verify the API, then set `docker update --restart=unless-stopped
+qwen4-default`. The launcher refuses to compete with enabled/active NInfer.
+For rollback: set Qwen4 restart to `no`, stop it, then run `sudo systemctl enable
+--now ninfer-default.service` and wait for the old model ID. Retain the stopped
+older vLLM container. See the [deployment runbook](experiments/qwen4-spark1/README.md)
+and [exact launcher](experiments/qwen4-spark1/launch.sh).
+
+**All snapshots below are historical and superseded by this section.**
+
+<!-- qwen4-capacity-trial -->
+**December 4, 2026: Qwen4 trial completed; Clef is restored and healthy on Spark 2.**
+
+The temporary `qwen4-consistency` container on :8005 is stopped (restart disabled). Its official FP8 weights and pinned runtime are retained for reuse. Clef's original `clef-card-train` container is running; `/health` confirms both `clef` and `clef-card-tuned` are ready. Spark 1's default is unchanged. The trial served 1,048,576 tokens and successfully processed a 1,033,596-token synthetic input (5/5 facts, 416.66 seconds), with at least 40.69 GiB sampled host memory available. See [full results](experiments/qwen4-consistency/RESULTS.md) and [launcher](experiments/qwen4-consistency/launch.sh). The original failed processor-startup container is also retained, stopped. No client defaults changed.
+
+<!-- ninfer-qwen38-trial-20261201 -->
+**Current default — December 2, 2026: NInfer on Spark 1, supervised by systemd.**
+
+| Host | Service | Base URL | Verified state |
+|---|---|---|---|
+| Spark 1 (`192.168.1.147`) | NInfer `qwen3.8-flash-next-ninfer` | `http://192.168.1.147:8001/v1` | Healthy; 262144 context, eight lanes, FP8 KV, MTP3 optimized head, Vision, prefix reuse |
+| Spark 1 | Original `qwen38-flash` vLLM | :8001 recovery target | Stopped and retained; Docker restart disabled so it cannot compete at boot |
+| Spark 2 (`192.168.1.121`) | Clef `clef-card-train` | `http://192.168.1.121:8002/v1/systemone` | Ready; container ID, image and start time match the before-check |
+
+NInfer runs in `ninfer-qwen38` under `ninfer-default.service`, an enabled
+system service that runs `~/ninfer-trial/run-server.py` as `kostadis`, with
+an 8 GiB shared Context pool (~570548 estimated tokens, shared by all lanes),
+108 GiB CPU cgroup/no cgroup swap, and a global 8 GiB available-memory guard.
+Minimum sampled headroom in the measured run: **29.59 GiB**; final prefix-enabled
+run: **29.27 GiB**. No memory-floor termination occurred. CUDA 13.4 is installed
+only inside the trial container; the CUDA 13.0 build failed during calibration.
+The host driver/toolkit, Clef and Ollama were not changed.
+
+All four artifact parts passed SHA256 verification. API checks, sampled
+decoding, Vision, eight concurrent calls and five-fact retrieval from **251416
+uncached tokens** passed. The large retrieval took **84.96 s**, native prefill
+**3033 tok/s**. Eight 384-token code requests completed at **201.45 tok/s aggregate
+wall rate**. Final prefix test: **10.84 s cold → 1.93 s reused**, all facts correct.
+See [results](ninfer-qwen38-observations.md) and
+[launch/recovery runbook](experiments/ninfer-qwen38/README.md).
+
+Thinking defaults off; explicit requests can enable it. The default output
+allowance is 32000 tokens, sharing the 262144-token limit with the prompt.
+`dgxlib/models.yaml` has the new served ID. Application configurations were
+not repointed; clients hardcoding `qwen3.8-flash-next` must use discovery or the
+new ID. `ninfer-default.service` starts after Docker/network at boot and
+restarts the guard/model after any exit, waiting 30 seconds between attempts.
+A startup preflight requires at least 100 GiB host available memory before
+loading. Docker restart policies are `no` for both chat containers; systemd
+owns automatic NInfer startup. Stop/disable the service before rollback;
+never co-start both. A real idle-model SIGKILL test recovered automatically
+in **60.19 seconds**, with a new model instance and correct arithmetic.
+Boot enablement is verified; a physical reboot was not performed.
+Earlier banners follow.
+<!-- /ninfer-qwen38-trial-20261201 -->
+
 <!-- inkling-seqs8-20261125 -->
 **Current services — verified November 25, 2026, 01:39 Pacific.**
 
@@ -1158,7 +1365,19 @@ both pass on a stale IP config.)
 
 ## Ports in use
 
-### Current: 2026-11-14, Hibana shadow trial
+### Current: 2026-12-02, NInfer on Spark 1
+
+| box | port | service | state |
+|---|---:|---|---|
+| spark1 | 8001 | `ninfer-qwen38` / `ninfer-default.service` | Default; systemd boot startup and restart supervision enabled |
+| spark1 | 8001 recovery target | `qwen38-flash` | Stopped and retained |
+| spark1 | 11434 | Ollama | Existing embedding service unchanged |
+| spark2 | 8002 | `clef-card-train` | **UP**, `clef` / `clef-card-tuned`, unchanged identity and start time |
+
+No Spark 2 service was started or stopped by this trial. Its live Docker
+inventory contained only Clef; the Inkling/Hibana rows below are historical.
+
+### Previous: 2026-11-14, Hibana shadow trial
 
 | box | port | service | state |
 |---|---:|---|---|
@@ -1312,7 +1531,20 @@ The dated table below is the 2026-10-12 Qwen state, not the current port map.
 
 ## VRAM budget (steady state)
 
-### Current trial: Hibana, 2026-11-14
+### Current trial: NInfer, 2026-12-02
+
+Spark 1 NInfer loads **73.9 GiB weights**, has an explicit **8 GiB shared
+Context pool**, and reports **9.66 GiB runtime resources**. These are native
+categories, not quantities to add to host RSS. Global available memory stayed
+at least **29.59 GiB** during cache-disabled measurements and **29.27 GiB**
+in the sampled final prefix-enabled run, versus ~8.5 GiB before stopping vLLM.
+KV formats and runtime accounting differ; this is a deployment comparison.
+The global guard samples once per second and stops only `ninfer-qwen38`
+below 8 GiB; CPU cgroup charges do not fully represent CUDA unified allocations.
+Systemd retries after 30 seconds but waits for at least 100 GiB available
+before another model load, avoiding rapid reloads during host memory pressure.
+
+### Previous trial: Hibana, 2026-11-14
 
 The `exact` replay allocated **84.93 GiB** on spark2 according to Hibana's
 native ledger, including 68.89 GiB weights, 5.15 GiB KV pool and 6.03 GiB
@@ -1612,7 +1844,37 @@ the same model on the same hardware).
 
 ## 3. vllm-chat (Docker container, port 8001)
 
-### Current chat runtime: pinned Qwen3.8 vLLM, 2026-11-14
+### Current chat runtime: NInfer Qwen3.8, 2026-12-02
+
+Spark 1 :8001 now runs native NInfer from container `ninfer-qwen38`, source
+`22c225b6017d228ed21c9bf1464d3d9ff24b46de`, CUDA **13.4.92**, sm_121a.
+Model `neroued/Qwen3.8-Flash-Next-NInfer` is pinned to
+`d3bafd5a92ead0080f3406702a3cfd4d94d5c1bf`; all four parts passed SHA256 checks.
+The successful dependency/toolkit image is retained as
+`ninfer-qwen38-trial:cuda134-20261202`, image
+`sha256:9c36d186732138f6f429db47f96a7af265366c3245ae470b884e24ee356810a1`.
+The existing container carries those installed dependencies in its writable
+layer; binaries, weights and config are in the mounted `~/ninfer-trial/` tree.
+
+Default supervisor: `/etc/systemd/system/ninfer-default.service`, enabled
+for `multi-user.target`, ordered after and requiring `docker.service`.
+`Restart=always`, `RestartSec=30`, no startup rate limit; a 100 GiB available
+memory preflight precedes container startup. The service runs as `kostadis`.
+Its `~/ninfer-trial/run-server.py` starts
+`docker exec ninfer-qwen38 /trial/ninfer/build/dgx-spark-cuda134/apps/ninfer-serve --config /trial/trial.toml`.
+The container uses host networking, GPU access, no restart policy,
+`seccomp=unconfined` for io_uring, unlimited memlock, and 108 GiB CPU memory
+with no cgroup swap. Get the guard PID with
+`systemctl show ninfer-default.service -p MainPID`; the old manual PID file
+is retired. `ExecStopPost` stops the container if the guard exits.
+Configuration: 262144 logical context, eight lanes, 8 GiB shared Context,
+12 GiB planning headroom, FP8 KV, 4096 prefill chunk, CUDA Graphs, adaptive
+MTP3/optimized head, Vision, prefix reuse, thinking off and 32000 default output.
+The system service provides boot startup and model-process recovery;
+the container itself intentionally has no Docker restart policy.
+[Restart and rollback](experiments/ninfer-qwen38/README.md).
+
+### Previous chat runtime: pinned Qwen3.8 vLLM, 2026-11-14
 
 Spark1's retained `qwen38-flash` container remains running on :8001, started
 2026-11-11, image `sha256:f4612b72c529a2e899c008b4ecc970445352cc004f38bbe2afe92507ca43167d`.
@@ -2316,7 +2578,20 @@ served model only through spark1 `192.168.1.147:8001` on the LAN.
 
 ## 7. Client-side configuration
 
-### Current: 2026-11-14, isolated Hibana shadow
+### Current: 2026-12-02, NInfer on Spark 1
+
+Base URL remains `http://192.168.1.147:8001/v1`; the model ID is now
+`qwen3.8-flash-next-ninfer`. Use discovery or this exact ID; the prior vLLM
+alias is not registered by NInfer. No application files were changed.
+The request registry records thinking off by default, `enable_thinking`
+override support, 3600 s read / 1800 s streaming idle timeout, max output
+32000 and max concurrency eight. Input and requested output share 262144
+tokens; the large retrieval explicitly requested only 1024 output tokens.
+Clef clients on Spark 2 retain their existing endpoint and model IDs.
+NInfer is the default behind `dgxlib.DEFAULT_ENDPOINT`; model discovery
+returns `qwen3.8-flash-next-ninfer`. Its default service is now persistent.
+
+### Previous: 2026-11-14, isolated Hibana shadow
 
 Existing applications continue to use spark1:8001. No client configuration
 or dgxlib behavior registry was changed. Explicit shadow testing uses an SSH
@@ -2655,7 +2930,24 @@ the top-level `"model"` field to `dgx2/nemotron3-nano-30b`.
 
 ## 8. Rebuild-from-scratch order
 
-### Current runtime note: 2026-11-14, Hibana shadow
+### Current runtime note: 2026-12-02, NInfer on Spark 1
+
+Keep Spark 2 Clef running. On Spark 1, stop any competing model service.
+Restore the pinned NInfer checkout, verified four-part artifact and CUDA 13.4
+container/toolkit as recorded in [the runbook](experiments/ninfer-qwen38/README.md).
+Build `dgx-spark-release` into `build/dgx-spark-cuda134`. The retained container
+already has its dependencies. Install the versioned `ninfer-default.service`
+unit from the runbook, reload systemd, and enable/start the service. It starts
+the container and host memory guard after Docker. Wait for health and verify
+the served ID. Do not also launch the historical nohup guard.
+
+Rollback: disable/stop `ninfer-default.service`, stop `ninfer-qwen38`, start
+retained `qwen38-flash`, and wait for :8001 health and the old model ID.
+Its Docker restart policy is now disabled; re-enable `unless-stopped` only
+when deliberately restoring vLLM as the persistent default.
+Do not change Spark 2 to recover Spark 1.
+
+### Previous runtime note: 2026-11-14, Hibana shadow
 
 Keep spark1's pinned vLLM container running. On spark2 stop the conflicting
 Clef/Qwen service, use the pinned Hibana checkout and `uv sync --locked`,

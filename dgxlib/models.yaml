@@ -30,6 +30,62 @@ default:
   max_tokens: 16384        # generous floor; reasoning models can burn a lot
 
 models:
+  "qwen4-mtp-update":
+    # Temporary updated-MTP comparison; default remains DFlash2.
+    can_think: true
+    thinking_default: false
+    read_timeout: 3600
+    idle_timeout: 1800
+    max_tokens: 32000
+    max_concurrency: 1
+
+  "qwen4-35b-a3b-basalt":
+    # Spark 1 default: Basalt NVFP4/int8/DFlash2, 1M context, one sequence.
+    can_think: true
+    thinking_default: false
+    read_timeout: 3600
+    idle_timeout: 1800
+    max_tokens: 32000
+    max_concurrency: 1
+
+  "qwen4-35b-uncensored":
+    # Spark 2 llama.cpp chat slot, 8K context and one sequence.
+    can_think: true
+    thinking_default: true
+    read_timeout: 300
+    idle_timeout: 120
+    max_tokens: 4096
+    max_concurrency: 1
+
+  "qwen4-basalt-trial":
+    # Temporary Basalt v0.7.1 Spark 1 trial; NVFP4, int8 KV, DFlash2.
+    can_think: true
+    thinking_default: false
+    read_timeout: 3600
+    idle_timeout: 1800
+    max_tokens: 32000
+    max_concurrency: 1
+
+  "qwen4-35b-a3b-fp8":
+    # Retained Spark 1 Qwen4 FP8 rollback; 1M context, one sequence, thinking off.
+    can_think: true
+    thinking_default: false
+    read_timeout: 3600
+    idle_timeout: 1800
+    max_tokens: 32000
+    max_concurrency: 1
+
+  "qwen3.8-flash-next-ninfer":
+    # Retained Spark 1 NInfer rollback / CUDA 13.4, MTP3, FP8 KV, eight lanes.
+    # 262K logical context; 8 GiB physical KV/State pool is shared by lanes.
+    # Server defaults thinking off; enable_thinking is supported per request.
+    can_think: true
+    thinking_default: false
+    read_timeout: 3600
+    idle_timeout: 1800
+    max_tokens: 32000
+    max_concurrency: 8
+
   "qwen3.8-flash-next-gguf":
     # Single-spark llama.cpp IQ4_NL + DFlash 2, one sequence, 256K context.
     # 32000 output-token allowance; long prefills need a generous idle timeout.
