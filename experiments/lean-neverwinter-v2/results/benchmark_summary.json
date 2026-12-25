@@ -1,0 +1,70 @@
+{
+  "spark_direct": {
+    "tp": 18,
+    "fn": 2,
+    "fp": 0,
+    "tn": 10,
+    "recall": 0.9,
+    "false_alarm_rate": 0.0,
+    "accuracy": 0.933,
+    "total_s": 22.3,
+    "by_cat": {
+      "mortality": "4/5 caught",
+      "colocation": "5/5 caught",
+      "custody": "5/5 caught",
+      "epistemic": "4/5 caught",
+      "clean": "10/10 clean"
+    }
+  },
+  "spark_lean": {
+    "tp": 20,
+    "fn": 0,
+    "fp": 0,
+    "tn": 10,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "accuracy": 1.0,
+    "total_s": 30.6,
+    "by_cat": {
+      "mortality": "5/5 caught",
+      "colocation": "5/5 caught",
+      "custody": "5/5 caught",
+      "epistemic": "5/5 caught",
+      "clean": "10/10 clean"
+    }
+  },
+  "opus_direct": {
+    "tp": 20,
+    "fn": 0,
+    "fp": 0,
+    "tn": 10,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "accuracy": 1.0,
+    "total_s": 190.3,
+    "by_cat": {
+      "mortality": "5/5 caught",
+      "colocation": "5/5 caught",
+      "custody": "5/5 caught",
+      "epistemic": "5/5 caught",
+      "clean": "10/10 clean"
+    }
+  },
+  "opus_lean": {
+    "tp": 20,
+    "fn": 0,
+    "fp": 0,
+    "tn": 10,
+    "recall": 1.0,
+    "false_alarm_rate": 0.0,
+    "accuracy": 1.0,
+    "total_s": 142.2,
+    "by_cat": {
+      "mortality": "5/5 caught",
+      "colocation": "5/5 caught",
+      "custody": "5/5 caught",
+      "epistemic": "5/5 caught",
+      "clean": "10/10 clean"
+    }
+  }
+}
