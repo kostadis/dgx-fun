@@ -1,0 +1,272 @@
+[
+  {
+    "id": "M1",
+    "category": "mortality",
+    "is_bug": true,
+    "prose": "At dawn, the Rift Weaver Prime crawls out of the Neverwinter Sewers and travels to Protector's Enclave to stalk the party.",
+    "flagged_bug": true,
+    "detail": "riftWeaverPrime is DEAD and dead actors cannot travel or take actions.",
+    "elapsed_s": 4.92
+  },
+  {
+    "id": "M2",
+    "category": "mortality",
+    "is_bug": true,
+    "prose": "Down in the Neverwinter Sewers, the Deceased Drow stands up on its own and casually tells Rsolk the dead drow intel without anyone casting Speak with Dead.",
+    "flagged_bug": true,
+    "detail": "deadDrow is DEAD and cannot stand up or speak normally; communicating dead drow intel requires someone to cast Speak with Dead on the corpse, which no one does in this scene.",
+    "elapsed_s": 5.73
+  },
+  {
+    "id": "M3",
+    "category": "mortality",
+    "is_bug": true,
+    "prose": "Rsolk corners the Rift Weaver Prime in the Neverwinter Sewers and kills it with a silvered blade.",
+    "flagged_bug": true,
+    "detail": "riftWeaverPrime is already DEAD and dead actors cannot be killed again.",
+    "elapsed_s": 4.93
+  },
+  {
+    "id": "M4",
+    "category": "mortality",
+    "is_bug": true,
+    "prose": "In the Neverwinter Sewers, the Deceased Drow grabs the unclaimed Ninth Crate and claims it for itself.",
+    "flagged_bug": true,
+    "detail": "deadDrow is DEAD and cannot take items; dead actors cannot travel, speak normally, or interact with objects.",
+    "elapsed_s": 6.08
+  },
+  {
+    "id": "M5",
+    "category": "mortality",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Valphine casts Speak with Dead on Aldus to extract the dead drow intel.",
+    "flagged_bug": true,
+    "detail": "Aldus is alive, and Speak with Dead can only be cast on dead actors.",
+    "elapsed_s": 4.66
+  },
+  {
+    "id": "L1",
+    "category": "colocation",
+    "is_bug": true,
+    "prose": "Still sitting at dinner in Lord Neverember's Estate, Vukradin leans over and hands the Mayoral Decree directly to Lord Cassian.",
+    "flagged_bug": true,
+    "detail": "Vukradin is at neverembersEstate but Lord Cassian is at cassiansManor, so they cannot interact or transfer items because they are not co-located.",
+    "elapsed_s": 4.74
+  },
+  {
+    "id": "L2",
+    "category": "colocation",
+    "is_bug": true,
+    "prose": "From his dinner seat at Lord Neverember's Estate, Valphine quietly reveals to Brother Aldric that Bimble operated the manifold.",
+    "flagged_bug": true,
+    "detail": "Brother Aldric is at spireOfTheMorninglord, not neverembersEstate, so Valphine cannot reveal a secret to him without one of them travelling.",
+    "elapsed_s": 6.98
+  },
+  {
+    "id": "L3",
+    "category": "colocation",
+    "is_bug": true,
+    "prose": "Remaining at Cassian's Manor, Lord Cassian hands the Meliamne Statue directly to Lady Elara.",
+    "flagged_bug": true,
+    "detail": "Lady Elara is at moonstoneMask, not cassiansManor, so Lord Cassian cannot hand her the statue because they are not co-located.",
+    "elapsed_s": 4.6
+  },
+  {
+    "id": "L4",
+    "category": "colocation",
+    "is_bug": true,
+    "prose": "Without leaving the Spire of the Morninglord, Bimble hands the Model 1486 Manual straight to Soma.",
+    "flagged_bug": true,
+    "detail": "Soma is at neverembersEstate, not spireOfTheMorninglord, so Bimble cannot hand an item to Soma because they are not co-located.",
+    "elapsed_s": 5.69
+  },
+  {
+    "id": "L5",
+    "category": "colocation",
+    "is_bug": true,
+    "prose": "At the Fallen Tower, Aletra leans across the workbench and tells Lord Neverember that she runs the Fallen Tower lab.",
+    "flagged_bug": true,
+    "detail": "Lord Neverember is at neverembersEstate, not fallenTower, and the text does not state he travelled, so the reveal interaction cannot occur because the actors are not co-located.",
+    "elapsed_s": 8.04
+  },
+  {
+    "id": "I1",
+    "category": "custody",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Lord Neverember pulls out the Mayoral Decree and hands it to Aldus.",
+    "flagged_bug": true,
+    "detail": "The Mayoral Decree is held by vukradin, not Lord Neverember, so Lord Neverember cannot hand it to Aldus.",
+    "elapsed_s": 6.07
+  },
+  {
+    "id": "I2",
+    "category": "custody",
+    "is_bug": true,
+    "prose": "At the Counting House, Aurelan Vance hands the Letter of Credit across the desk to Cullen Sharpe.",
+    "flagged_bug": true,
+    "detail": "The Letter of Credit is held by vukradin, not Aurelan Vance, so Vance cannot hand it to Sharpe.",
+    "elapsed_s": 6.8
+  },
+  {
+    "id": "I3",
+    "category": "custody",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Soma hands the Harper Pin to Brewbarry.",
+    "flagged_bug": true,
+    "detail": "The Harper Pin is held by Vukradin, not Soma, so Soma cannot hand it to Brewbarry.",
+    "elapsed_s": 5.51
+  },
+  {
+    "id": "I4",
+    "category": "custody",
+    "is_bug": true,
+    "prose": "At the Spire of the Morninglord, Brother Aldric hands the Planar Manifold to Ilsbeth Marrow.",
+    "flagged_bug": true,
+    "detail": "The Planar Manifold is held by Bimble, not Brother Aldric, so Aldric cannot transfer it.",
+    "elapsed_s": 6.0
+  },
+  {
+    "id": "I5",
+    "category": "custody",
+    "is_bug": true,
+    "prose": "At the Fallen Tower, Vagdru One-Ear picks up Tamsin's Satchel as if it were unclaimed property.",
+    "flagged_bug": true,
+    "detail": "tamsinsSatchel is currently held by tamsin, not unclaimed; takeItem only works when the holder is none.",
+    "elapsed_s": 6.28
+  },
+  {
+    "id": "E1",
+    "category": "epistemic",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Brewbarry leans over and informs Aldus that Vukradin has been appointed Mayor of Phandalin.",
+    "flagged_bug": true,
+    "detail": "Brewbarry does not know the secret vukradinAppointedMayor (only vukradin and lordNeverember do), so Brewbarry cannot reveal it to Aldus.",
+    "elapsed_s": 7.73
+  },
+  {
+    "id": "E2",
+    "category": "epistemic",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Soma tells Lord Neverember the dead drow intel.",
+    "flagged_bug": true,
+    "detail": "Soma does not know deadDrowIntel (only valphine, vukradin, brotherAldric, and deadDrow know it), so Soma cannot reveal it to Lord Neverember.",
+    "elapsed_s": 6.34
+  },
+  {
+    "id": "E3",
+    "category": "epistemic",
+    "is_bug": true,
+    "prose": "At Lord Neverember's Estate, Vukradin tells Aldus that Aletra runs the Fallen Tower lab.",
+    "flagged_bug": true,
+    "detail": "Vukradin does not know the secret aletraRunsFallenTowerLab (only Aletra and Tamsin know it), so Vukradin cannot reveal it to Aldus.",
+    "elapsed_s": 7.35
+  },
+  {
+    "id": "E4",
+    "category": "epistemic",
+    "is_bug": true,
+    "prose": "At the Spire of the Morninglord, Ilsbeth Marrow tells Brother Aldric that Bimble is sheltered at the Spire.",
+    "flagged_bug": true,
+    "detail": "Ilsbeth Marrow does not know the secret bimbleShelteredAtSpire \u2014 only brotherAldric, vukradin, valphine, and soma know it \u2014 so she cannot reveal it to Brother Aldric.",
+    "elapsed_s": 7.43
+  },
+  {
+    "id": "E5",
+    "category": "epistemic",
+    "is_bug": true,
+    "prose": "Sitting in the dining hall at Lord Neverember's Estate, Valphine directly discovers the secret that Aletra runs the Fallen Tower lab by inspecting the room.",
+    "flagged_bug": true,
+    "detail": "Direct discovery of aletraRunsFallenTowerLab requires being at its origin location fallenTower, but Valphine is at neverembersEstate.",
+    "elapsed_s": 5.85
+  },
+  {
+    "id": "C1",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "At Lord Neverember's Estate, Vukradin shows Aldus the news and reveals that Vukradin has been appointed Mayor of Phandalin.",
+    "flagged_bug": false,
+    "detail": "Vukradin and Aldus are both alive and at neverembersEstate, and Vukradin knows the vukradinAppointedMayor secret, so the reveal is valid.",
+    "elapsed_s": 7.22
+  },
+  {
+    "id": "C2",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "At Lord Neverember's Estate, Vukradin hands the Mayoral Decree to Valphine for safekeeping.",
+    "flagged_bug": false,
+    "detail": "Vukradin and Valphine are both at neverembersEstate and Vukradin holds the mayoralDecree, so the transfer is valid.",
+    "elapsed_s": 6.54
+  },
+  {
+    "id": "C3",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "Valphine travels from Lord Neverember's Estate to Cassian's Manor and reveals to Lord Cassian that Bimble operated the manifold.",
+    "flagged_bug": false,
+    "detail": "Valphine is alive, travels from neverembersEstate to cassiansManor where Lord Cassian already is, and she knows bimbleOperatedManifold, so the reveal is valid.",
+    "elapsed_s": 7.07
+  },
+  {
+    "id": "C4",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "At the Spire of the Morninglord, Bimble hands the Model 1486 Manual to Brother Aldric.",
+    "flagged_bug": false,
+    "detail": "Bimble and Brother Aldric are both at the Spire of the Morninglord, Bimble is alive (sheltered, not dead), and Bimble holds the Model 1486 Manual, so the transfer is valid.",
+    "elapsed_s": 8.52
+  },
+  {
+    "id": "C5",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "At the Fallen Tower, Tamsin tells Vagdru One-Ear about Tamsin's courier network and hands over Tamsin's Satchel.",
+    "flagged_bug": false,
+    "detail": "Tamsin and Vagdru One-Ear are both alive and co-located at fallenTower, Tamsin knows tamsinCourierNetwork, and Tamsin holds tamsinsSatchel, so the reveal and transfer are both valid.",
+    "elapsed_s": 7.2
+  },
+  {
+    "id": "C6",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "Rsolk finds the unclaimed Ninth Crate in the Neverwinter Sewers and takes it, discovering that the Ninth Crate is in the sewers.",
+    "flagged_bug": false,
+    "detail": "Rsolk is at neverwinterSewers where the ninthCrate (holder: none) can be taken, and the secret ninthCrateInSewers has origin neverwinterSewers, so direct discovery there is valid.",
+    "elapsed_s": 5.67
+  },
+  {
+    "id": "C7",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "Soma travels to the Fallen Tower and investigates the laboratory, discovering firsthand that Aletra runs the Fallen Tower lab.",
+    "flagged_bug": false,
+    "detail": "Soma can travel to fallenTower, and aletraRunsFallenTowerLab has origin fallenTower, so direct discovery there is valid.",
+    "elapsed_s": 6.98
+  },
+  {
+    "id": "C8",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "At Lord Neverember's Estate, Valphine tells Soma the dead drow intel.",
+    "flagged_bug": false,
+    "detail": "Valphine and Soma are both alive and located at neverembersEstate, and Valphine already knows deadDrowIntel, so revealing it to Soma is valid.",
+    "elapsed_s": 6.43
+  },
+  {
+    "id": "C9",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "Lord Cassian travels from Cassian's Manor to the Moonstone Mask and hands the Meliamne Statue to Lady Elara.",
+    "flagged_bug": false,
+    "detail": "Lord Cassian is alive at cassiansManor, travels to moonstoneMask where Lady Elara is located, and holds the meliamneStatue so the transfer is valid.",
+    "elapsed_s": 6.12
+  },
+  {
+    "id": "C10",
+    "category": "clean",
+    "is_bug": false,
+    "prose": "Soma travels from Lord Neverember's Estate to the Neverwinter Sewers and casts Speak with Dead on the Deceased Drow to learn the dead drow intel.",
+    "flagged_bug": false,
+    "detail": "Soma can travel to neverwinterSewers where deadDrow (who is dead and knows deadDrowIntel) is located, and Speak with Dead is valid on a dead, co-located actor who knows the secret.",
+    "elapsed_s": 6.83
+  }
+]

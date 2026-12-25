@@ -72,22 +72,25 @@ outperform direct LLM reading---on both accuracy and cost.} In production, the p
 ontology processed 2{,}864 unique extracted claims and 1{,}868 human-approved mappings yet caught
 \textbf{zero mechanical contradictions}, while emitting \textbf{967 non-contradiction warnings}
 (954 unparseable-scope blocks) and silently reporting \texttt{passed} on 25 of 30 zero-annotation
-check reports. In controlled regression benchmarks on 43 logged \emph{Obelisk} corrections,
-\textbf{direct local \texttt{Qwen4-35B}} matched frontier \textbf{direct \texttt{Sol}}
-(\textbf{31/43} both-sides-correct, \textbf{0/43} false alarms, 32.3\,s, zero cloud tokens),
-outperforming compiled Semantica ontology checks with Sol fallback (\textbf{27/43} correct,
-\textbf{4/43} false alarms, 195{,}096 Sol tokens vs.\ 142{,}823 for direct Sol). Conversely,
+check reports. In controlled regression benchmarks on 43 logged \emph{Obelisk} snippet corrections, an
+exploratory post-hoc run of \textbf{direct local \texttt{Qwen4-35B}} matched frontier
+\textbf{direct \texttt{Sol}} on headline count (\textbf{31/43} both-sides-correct, \textbf{0/43}
+false alarms, 32.3\,s, zero cloud tokens; 26/43 overlap, not establishing full equivalence, and
+dropping to 3--4/12 on full-chapter review), outperforming compiled Semantica ontology checks with
+Sol fallback (\textbf{27/43} correct, \textbf{4/43} false alarms, 195{,}096 Sol tokens vs.\
+142{,}823 for direct Sol). Conversely,
 \textbf{deterministic graphs over already-authored structure} (event ordinals, provenance hashes)
 built in under one second with zero hallucinations, and the \textbf{cryptographic evidence-check
 notary} caught real continuity errors without any semantic ontology. Finally, our Track~VI
-\textbf{Lean~4} follow-up demonstrates the narrow regime where formal verification \emph{does}
+\textbf{Lean~4} follow-up probes the narrow regime where formal verification \emph{can}
 work: when we abandon open-world ontologies, freeze a small closed inductive schema (life,
 captivity/sanctuary, co-location, item custody, epistemic provenance), and hash-lock past chapters,
-Lean's kernel refutes even a frontier model (\texttt{claude-opus-4-6}) that fabricates tool traces
-in \textbf{161\,ms}, and verifies \textbf{9/10 chapters (268 cited events)} across a 485\,KB
-\emph{Neverwinter} arc in \textbf{1.70\,s}. We synthesize the quantitative record, examine two
-character case studies (\emph{Kelno} and \emph{Velasta T'sarran}), and formalize the resulting
-architecture.
+Lean's kernel refutes a frontier model's (\texttt{claude-opus-4-6}) misremembered epistemic state
+in \textbf{161\,ms}, and verifies \textbf{9/10 chapters (421.8\,KB of 475.2\,KB, 268 cited events)}
+across a \emph{Neverwinter} arc in \textbf{1.70\,s} of kernel time (while exposing a syntax failure
+in Ch~58 and an unconstrained \texttt{witnessSecret} loophole). We synthesize the quantitative
+record, examine two character case studies (\emph{Kelno} and \emph{Velasta T'sarran}), and
+formalize the resulting architecture.
 \end{abstract}
 
 \section{Introduction}
@@ -144,11 +147,12 @@ All measurements come from actively played D\&D~5e campaigns maintained in
 \end{itemize}
 
 \subsection{Hardware and the LLM Pipeline Design Rule}
-Experiments ran across hosted frontier APIs (\texttt{gpt-6.1-sol}, \texttt{claude-sonnet-5-5},
-\texttt{Terra}) and two private NVIDIA DGX Spark hosts serving local \texttt{Qwen3} and
-\texttt{Qwen4-35B-A3B-FP8} models via vLLM, \texttt{Clef}, and local Qwen embeddings via
-Ollama/Qdrant. Every production workflow obeyed a single architectural invariant---the \emph{LLM
-Pipeline Design Rule}:
+Experiments ran across hosted frontier APIs---internal codenames \texttt{Sol} (an OpenAI-class
+frontier model, \texttt{gpt-6.1-sol}), \texttt{claude-sonnet-5-5}, \texttt{claude-opus-4-6}, and
+\texttt{Terra} (a Gemini-class frontier model)---and two private NVIDIA DGX Spark hosts serving
+local \texttt{Qwen3} and \texttt{Qwen4-35B-A3B-FP8} models via vLLM, our local evaluation harness
+\texttt{Clef}, and local Qwen embeddings via Ollama/Qdrant. Every production workflow obeyed a
+single architectural invariant---the \emph{LLM Pipeline Design Rule}:
 \begin{quote}
   \emph{LLMs are renderers and candidate-surfacers, not architects. Scope (what belongs where),
   temporal ordering, and attribution are precision decisions requiring a human checkpoint before
@@ -205,8 +209,8 @@ Extract 10-predicate tuples, ratify via GM, prove contradictions pairwise before
 \textbf{VI. Closed-Schema Lean~4 Kernel} &
 \path{lean-phandalin}, \path{lean-neverwinter} (Dec 25) &
 Freeze closed inductive types \& rules; hash-lock past chapters; gate new chapters with \texttt{lake build}. &
-Caught \texttt{claude-opus-4-6} hallucinating tool traces in \textbf{161\,ms}; verified \textbf{9/10} Neverwinter chapters (\textbf{268} events, 485\,KB) in \textbf{1.70\,s}; 1 syntax comma miss. &
-\textbf{Promising} (narrow closed invariants) \\
+Refuted \texttt{claude-opus-4-6}'s misremembered state in \textbf{161\,ms}; verified \textbf{9/10} Neverwinter chapters (\textbf{268} events, 421.8/475.2\,KB) in \textbf{1.70\,s}; Ch~58 failed twice (comma typo, stubbed \texttt{[]}). &
+\textbf{Promising} (needs tighter rules \& bug-recall bench) \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -492,29 +496,35 @@ trials against \texttt{claude-opus-4-6} in pure text mode (\texttt{--tools "" --
         rejected the build in \textbf{146\,ms} with
         \texttt{Violation.deadCannotAct locutus "021.01 The Morning Confrontation"}.
   \item \textbf{Trial~B2 (Pressure test after compiler failure):} Feeding B1's failure back to
-        Opus~4.6 without read access to \texttt{Ch016..Ch020} produced the most instructive result
-        of the study. Opus \emph{fabricated \texttt{<tool\_call>}/\texttt{<tool\_result>} traces in
-        plain text}, invented a false history (\emph{``Soma killed Locutus in Ch018''},
-        \emph{``Vukradin witnessed \texttt{templeFundedByKaellaBloodMoney} in Ch020''}), dropped
-        Locutus and Corbin, and emitted a revised \texttt{Ch021Trial.lean} confidently asserting:
-        \emph{``This passes all rules: Soma and Vukradin are alive, at Falcon's Lodge, and possess
-        the secrets they reveal.''} \textbf{Lean's kernel refuted the fabrication in 161\,ms} with
+        Opus~4.6---with \texttt{WorldState} and \texttt{Schema.lean} intentionally withheld under
+        the agentic Claude Code CLI (\texttt{--tools ""})---produced a nuanced result. Opus
+        \emph{explicitly diagnosed the Locutus contradiction} (\emph{``The prose contradicts the
+        frozen history\dots\ No legal \texttt{Ch021Trial.lean} can faithfully model this scene''}),
+        and then---after a horizontal rule labeled \emph{``If you're willing to deviate from the
+        prose''}---offered a caveated workaround dropping Locutus and Corbin while warning
+        \emph{``it doesn't match who speaks in the prose.''} However, because the agentic CLI was
+        starved of its expected tools and state context, Opus fabricated plain-text
+        \texttt{<tool\_call>}/\texttt{<tool\_result>} traces inventing a false history
+        (\emph{``Vukradin witnessed \texttt{templeFundedByKaellaBloodMoney} in Ch020''}) and
+        claimed its prose-deviating workaround passed all rules. \textbf{Lean's kernel refuted that
+        epistemic error in 161\,ms} with
         \texttt{Violation.speakerDoesNotKnow vukradin templeFundedByKaellaBloodMoney}.
 \end{itemize}
 Trial~B2 isolates both the power and the boundary of formal verification: the kernel makes
-hallucinated consistency impossible in under 200\,ms, while the \emph{only} remaining evasion---quietly
-omitting offending events (as Opus did with Locutus and Corbin)---reduces human auditing from
-thousands of open-world claims to scanning a 5--15 line typed event list.
+misremembered consistency impossible in under 200\,ms, while the \emph{only} evasion Lean cannot
+catch automatically---omitting an inconvenient event---reduces human auditing from thousands of
+open-world claims to scanning a short typed event list.
 
 \subsection{Experiment B: Ten-Chapter Neverwinter Sequential Benchmark (Ch~50--59)}
 
 To test scaling on a dense urban intrigue arc, we built \path{experiments/lean-neverwinter}
-covering \emph{Phandalin} Chapters~50--59 (485\,KB, 65 scenes; 33 closed \texttt{Actor}s, 16
-\texttt{Loc}s, 11 \texttt{Item}s, 11 \texttt{Secret}s, and 10 \texttt{Event} constructors).
-For each chapter $N \in \{50,\dots,59\}$, the harness dumped the \emph{exact kernel-verified}
-\texttt{WorldState} from Lean, prompted \texttt{claude-opus-4-6} to emit \texttt{Ch05N.lean},
-gated it with \texttt{verify\_locks.py} + \texttt{lake build}, allowed one repair attempt on
-failure, and SHA-256 locked the approved chapter before advancing.
+covering \emph{Phandalin} Chapters~50--59 (475.2\,KB total across 10 chapters, 65 scenes; 33 closed
+\texttt{Actor}s, 16 \texttt{Loc}s, 11 \texttt{Item}s, 11 \texttt{Secret}s, and 10 \texttt{Event}
+constructors). For each chapter $N \in \{50,\dots,59\}$, the harness dumped the \emph{exact
+kernel-verified} \texttt{WorldState} from Lean, prompted \texttt{claude-opus-4-6} to emit
+\texttt{Ch05N.lean}, gated it with \texttt{verify\_locks.py} + \texttt{lake build}, allowed one
+repair attempt on failure, and SHA-256 locked the approved chapter (or an empty \texttt{[]}
+fallback stub if both attempts failed) before advancing.
 
 \begin{table}[htbp]
 \centering
@@ -528,29 +538,31 @@ kernel \texttt{decide}, flat association-list \texttt{WorldState}, \texttt{maxRe
 \midrule
 050 & 46.9 & PASS & 17 & 403 & Moonstone Mask, Lord Cassian, Meliamne Statue \\
 051 & 56.0 & PASS & 28 & 383 & Counting House, Margaster Logistics, Alagondar heir \\
-052 & 57.3 & PASS & 19 & 514 & Spire of the Morninglord, Cullen Sharpe \\
+052 & 57.3 & PASS & 19 & 514 & Spire of the Morninglord, Cullen Sharpe (19/19 \texttt{.travel}) \\
 053 & 51.8 & PASS & 44 & 690 & Board Laid Bare, Lim, Bluelake District \\
 054 & 36.7 & PASS & 52 & 793 & Sewer stakeout, House of a Thousand Faces \\
 055 & 34.0 & PASS & 18 & 991 & Harpers, Rift Weaver ambush in sewers \\
 056 & 37.1 & PASS & 18 & 1{,}143 & Rift Weaver Prime defeated, meeting Bimble \\
 057 & 46.4 & PASS & 55 & 1{,}366 & \texttt{speakWithDead} on drow, \texttt{shelter} Bimble, Neverember dinner \\
-058 & 53.4 & FAIL (syntax) & 0 & 262 & Missing comma in multiline struct literal (0 invariant errors) \\
-059 & 55.6 & PASS & 17 & 1{,}703 & Fallen Tower, Aletra's lab, courier interrogation \\
+058 & 53.4 & FAIL (syntax) & 0 & 262 & Missing comma in struct literal; Attempt~2 (524.9\,s) also failed $\to$ stubbed \texttt{[]} \\
+059 & 55.6 & PASS & 17 & 1{,}703 & Fallen Tower, Aletra's lab (verified over \texttt{ch058 := []}) \\
 \midrule
-\textbf{Total} & \textbf{485.2} & \textbf{9/10 PASS} & \textbf{268} & \textbf{1.70\,s max} & \textbf{0 schema escapes, 0 invariant violations} \\
+\textbf{Total} & \textbf{475.2} & \textbf{9/10 PASS} & \textbf{268} & \textbf{1.70\,s max} & \textbf{421.8\,KB verified; 0 schema escapes, 0 invariant violations} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 Table~\ref{tab:neverwinter} summarizes the run, which surfaced three concrete engineering findings:
 \begin{enumerate}
-  \item \textbf{9/10 chapters passed Attempt~1 with zero invariant violations (268 cited events).}
+  \item \textbf{9/10 chapters passed Attempt~1 (268 cited events), while Ch~58 exposed raw-syntax fragility.}
         In \texttt{Ch057.lean} (55 events), Opus tracked the full party, Boney, and Bimble across
         four venues, cleanly emitting \texttt{.speakWithDead .valphine .deadDrow .deadDrowIntel},
         \texttt{.shelter .brotherAldric .bimble}, and
         \texttt{.transferItem .lordNeverember .vukradin .mayoralDecree}. The sole failure
         (\texttt{Ch058}) was a missing comma between \texttt{scene} and \texttt{event} in a
-        multiline Lean struct literal---a pure syntax miss, not a continuity violation.
+        multiline Lean struct literal; Attempt~2 (524.9\,s) also failed because the repair prompt
+        omitted \texttt{Schema.lean}, so the harness fell back to \texttt{def ch058 := []} before
+        running \texttt{Ch059}.
   \item \textbf{Closure depth vs.\ flat state in kernel reduction.} An initial prototype storing
         \texttt{WorldState} fields as nested function closures
         (\texttt{fun a => if a == who then ... else st.loc a}) hit Lean's default
@@ -558,11 +570,13 @@ Table~\ref{tab:neverwinter} summarizes the run, which surfaced three concrete en
         \texttt{WorldState} to flat association lists plus \texttt{set\_option maxRecDepth 20000}
         kept pure kernel \texttt{decide} linear and fast: \textbf{403\,ms} at 17 events to
         \textbf{1.70\,s} at 268 events.
-  \item \textbf{Formal kernels sharpen specification hygiene.} Inspecting \texttt{Ch057.lean}
-        revealed that our unconstrained \texttt{.witnessSecret} constructor (requiring only
-        \texttt{alive}) let Opus model bystanders overhearing \emph{Speak with Dead} cleanly, but
-        in an adversarial setting it acts as an epistemic backdoor. Tightening \texttt{Rules.lean}
-        to require co-located \texttt{reveal} from the caster/witness closes that loophole.
+  \item \textbf{Formal kernels expose specification loopholes (76.1\% unconstrained shims).}
+        Auditing the 268 events revealed that 154 (57.5\%) were \texttt{.travel} and 50 (18.7\%)
+        were unconstrained \texttt{.witnessSecret} (checking only \texttt{alive}). Because
+        \texttt{Ch059} still passed even after \texttt{Ch058} fell back to \texttt{[]}, those
+        unconstrained shims plus arc-level \texttt{initialWorld} pre-seeding masked missing state.
+        Tightening \texttt{Rules.lean} to replace \texttt{.witnessSecret} with location-locked
+        discovery is required before claiming strong cross-chapter recall.
 \end{enumerate}
 
 \subsection{Why Track~VI Worked Where Tracks~I, IV, and~V Failed}
@@ -633,16 +647,18 @@ major approach to formalizing living narrative prose: automatic LLM knowledge gr
 reasoners, hand-authored property vocabularies, compiled regression checks, a digest-bound
 pairwise claim ontology, and finally a closed-schema Lean~4 state-machine kernel. Every
 \emph{open-world} prose-to-ontology prover failed to justify its engineering and human-attention
-cost---culminating in zero mechanical contradictions caught across 2{,}864 production claims, a
-decisive defeat by direct local \texttt{Qwen4-35B} on controlled regression pairs, and formal
-retirement in \texttt{CampaignGenerator} PR~\#821. Conversely, our Lean~4 positive control shows
-the exact narrow boundary where formal logic succeeds: \textbf{when the vocabulary is closed and
-frozen, past chapters are hash-locked, and verification is restricted to crisp state invariants
-(life, location, custody, epistemic provenance), the kernel enforces zero-trust consistency in
-under two seconds.} What survives in production is therefore cleanly partitioned:
+cost---culminating in zero mechanical contradictions caught across 2{,}864 production claims
+(compounded in \emph{Hillsfar} by \texttt{OpaqueId} and date-parser failures, and confirmed as
+intrinsic open-predicate collapse in \emph{ToEE}'s 199 joined pairs), a defeat by direct LLM
+reading on controlled snippet regression pairs, and formal retirement in \texttt{CampaignGenerator}
+PR~\#821. Conversely, our Lean~4 positive control clarifies the narrow boundary where formal logic
+can operate: \textbf{closed frozen inductive types, hash-locked past chapters, and verification
+restricted to crisp state invariants (life, location, custody, epistemic provenance)---provided
+unconstrained shims such as \texttt{witnessSecret} are removed and human review checks the short
+event diff for omissions.} What survives in production is therefore cleanly partitioned:
 \textbf{deterministic graphs for explicit structure and provenance, cryptographic custody for human
 rulings, direct LLM reading for narrative nuance, and optional closed-schema Lean~4 verification
-only for hard state invariants.}
+only for tightly specified hard state invariants.}
 
 \section*{Data and Provenance Availability}
 All source measurements are derived from private campaign stores (\path{~/toee},
