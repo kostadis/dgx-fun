@@ -1,0 +1,6 @@
+name = "neverwinter"
+version = "0.1.0"
+defaultTargets = ["Neverwinter"]
+
+[[lean_lib]]
+name = "Neverwinter"

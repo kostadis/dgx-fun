@@ -1,0 +1,150 @@
+ACTORS:
+  Neverwinter.Actor.soma: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.vukradin: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.valphine: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.brewbarry: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.boney: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.sridar: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverwinterSewers
+  Neverwinter.Actor.lyra: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverwinterSewers
+  Neverwinter.Actor.lordNeverember: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverembersEstate
+  Neverwinter.Actor.aldus: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverembersEstate
+  Neverwinter.Actor.ilsbethMarrow: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.lordCassian: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.moonstoneMask
+  Neverwinter.Actor.ladyElara: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.moonstoneMask
+  Neverwinter.Actor.theFactor: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverwinterCommission
+  Neverwinter.Actor.cullenSharpe: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.aurelanVance: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.perrinAlagondar: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.margasterNotary: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.brotherAldric: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.ostrenVayle: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.lim: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.boardLaidBare
+  Neverwinter.Actor.bellows: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.boardLaidBare
+  Neverwinter.Actor.zeleen: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.commonChord
+  Neverwinter.Actor.petra: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.commonChord
+  Neverwinter.Actor.denvar: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.bluelakeDistrict
+  Neverwinter.Actor.rsolk: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.neverwinterSewers
+  Neverwinter.Actor.harperSeat: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.houseOfAThousandFaces
+  Neverwinter.Actor.lorniel: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.commonChord
+  Neverwinter.Actor.bimble: life=Neverwinter.LifeState.sheltered (Neverwinter.Actor.brotherAldric), loc=Neverwinter.Loc.spireOfTheMorninglord
+  Neverwinter.Actor.riftWeaverPrime: life=Neverwinter.LifeState.dead, loc=Neverwinter.Loc.neverwinterSewers
+  Neverwinter.Actor.deadDrow: life=Neverwinter.LifeState.dead, loc=Neverwinter.Loc.neverwinterSewers
+  Neverwinter.Actor.tamsin: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.vagdruOneEar: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+  Neverwinter.Actor.aletra: life=Neverwinter.LifeState.alive, loc=Neverwinter.Loc.fallenTower
+ITEMS:
+  Neverwinter.Item.meliamneStatue: holder=some (Neverwinter.Actor.lordCassian)
+  Neverwinter.Item.letterOfCredit: holder=some (Neverwinter.Actor.vukradin)
+  Neverwinter.Item.alagondarGenealogy: holder=some (Neverwinter.Actor.perrinAlagondar)
+  Neverwinter.Item.harperPin: holder=some (Neverwinter.Actor.harperSeat)
+  Neverwinter.Item.ninthCrate: holder=none
+  Neverwinter.Item.model1486Manual: holder=some (Neverwinter.Actor.bimble)
+  Neverwinter.Item.model1489Manual: holder=some (Neverwinter.Actor.aletra)
+  Neverwinter.Item.planarManifold: holder=some (Neverwinter.Actor.bimble)
+  Neverwinter.Item.mayoralDecree: holder=some (Neverwinter.Actor.vukradin)
+  Neverwinter.Item.brassParcelStamp: holder=some (Neverwinter.Actor.aletra)
+  Neverwinter.Item.tamsinsSatchel: holder=some (Neverwinter.Actor.tamsin)
+SECRETS:
+  Neverwinter.Secret.margasterShippingMonopoly: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.lordNeverember,
+ Neverwinter.Actor.aldus,
+ Neverwinter.Actor.ilsbethMarrow,
+ Neverwinter.Actor.lordCassian,
+ Neverwinter.Actor.cullenSharpe,
+ Neverwinter.Actor.aurelanVance,
+ Neverwinter.Actor.perrinAlagondar,
+ Neverwinter.Actor.margasterNotary,
+ Neverwinter.Actor.zeleen,
+ Neverwinter.Actor.petra,
+ Neverwinter.Actor.harperSeat,
+ Neverwinter.Actor.lorniel,
+ Neverwinter.Actor.bimble]
+  Neverwinter.Secret.alagondarHeirClaim: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.aurelanVance,
+ Neverwinter.Actor.perrinAlagondar,
+ Neverwinter.Actor.margasterNotary]
+  Neverwinter.Secret.limSmugglingNetwork: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.lim,
+ Neverwinter.Actor.bellows,
+ Neverwinter.Actor.harperSeat]
+  Neverwinter.Secret.ninthCrateInSewers: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.lim,
+ Neverwinter.Actor.rsolk,
+ Neverwinter.Actor.harperSeat]
+  Neverwinter.Secret.riftWeaversInSewers: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.rsolk,
+ Neverwinter.Actor.harperSeat]
+  Neverwinter.Secret.bimbleOperatedManifold: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.sridar,
+ Neverwinter.Actor.lyra,
+ Neverwinter.Actor.harperSeat,
+ Neverwinter.Actor.bimble]
+  Neverwinter.Secret.bimbleShelteredAtSpire: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.brotherAldric,
+ Neverwinter.Actor.bimble]
+  Neverwinter.Secret.deadDrowIntel: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.brotherAldric,
+ Neverwinter.Actor.bimble,
+ Neverwinter.Actor.deadDrow]
+  Neverwinter.Secret.vukradinAppointedMayor: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.lordNeverember,
+ Neverwinter.Actor.aldus]
+  Neverwinter.Secret.aletraRunsFallenTowerLab: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.tamsin,
+ Neverwinter.Actor.aletra]
+  Neverwinter.Secret.tamsinCourierNetwork: knownBy=[Neverwinter.Actor.soma,
+ Neverwinter.Actor.vukradin,
+ Neverwinter.Actor.valphine,
+ Neverwinter.Actor.brewbarry,
+ Neverwinter.Actor.boney,
+ Neverwinter.Actor.tamsin]
