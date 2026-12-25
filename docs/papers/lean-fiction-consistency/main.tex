@@ -1,0 +1,560 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{fancyhdr}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.7}
+
+\lstdefinelanguage{Lean4}{
+  morekeywords={inductive,structure,def,theorem,match,with,if,then,else,fun,by,decide,deriving,namespace,end,import,let,some,none,true,false,set_option,in},
+  sensitive=true,
+  morecomment=[l]{--},
+  morecomment=[s]{/-}{-/},
+  morestring=[b]",
+}
+\lstset{
+  language=Lean4,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\bfseries\color{blue!55!black},
+  commentstyle=\itshape\color{black!55},
+  stringstyle=\color{teal!60!black},
+  frame=single,
+  rulecolor=\color{black!20},
+  backgroundcolor=\color{black!2},
+  breaklines=true,
+  columns=fullflexible,
+  xleftmargin=0.6em,
+  xrightmargin=0.6em,
+  aboveskip=6pt,
+  belowskip=6pt,
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textit{Type-Checking the Plot}}
+\fancyhead[R]{\footnotesize\textit{Preprint --- December 2026}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{Type-Checking the Plot:}\\
+Closed-Schema Lean~4 Verification for Narrative Continuity\\
+in Long-Form Fiction}
+
+\author{Kostadis Roussos\\
+Independent Researcher --- CampaignGenerator \& DGX Spark Lab\\
+\texttt{kostadis@gmail.com}}
+
+\date{December 2026\\[4pt]
+\small\textit{Research draft (cs.LO / cs.SE / cs.CL) --- not submitted to arXiv}}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+Authors of long-form fiction---multi-volume fantasy series, serialized web fiction, television
+writers' rooms, and multi-year tabletop role-playing game (TTRPG) chronicles---face a persistent
+engineering problem: keeping hard plot invariants consistent across hundreds of thousands of words.
+Characters speak after dying, appear in two cities simultaneously, hand over unique artifacts they
+no longer possess, or reveal secrets they never learned. Large language models (LLMs) are
+increasingly used to maintain ``story bibles'' and check drafts, yet LLM-driven knowledge graphs
+and open-schema ontologies routinely fail in a subtle way: \emph{when confronted with a
+contradiction, the model bends the predicates, splits the entity, or rationalizes past chapters to
+make the check pass.}
+
+We present \textbf{closed-schema neuro-symbolic verification in Lean~4} as a rigid continuity
+kernel for fiction writing. Rather than attempting to formalize all narrative prose into an
+open-world ontology, our architecture partitions the problem into three strictly enforced layers:
+(1)~a \textbf{frozen, author-owned Lean~4 schema} of closed inductive types (\texttt{Actor},
+\texttt{Loc}, \texttt{Item}, \texttt{Secret}, \texttt{Event}) and a decidable state-transition
+kernel (\texttt{Rules.lean}) with zero open strings; (2)~an \textbf{append-only, SHA-256
+hash-locked ledger} of prior chapters so the LLM can never retroactively rewrite canon; and
+(3)~a \textbf{zero-trust kernel gate} (\texttt{lake build} proving \texttt{history\_consistent} via
+\texttt{by decide}).
+
+We evaluate this architecture on two live slices of a 65-chapter D\&D~5e chronicle
+(\emph{Phandalin}) using Lean~4.37.1 and \texttt{claude-opus-4-6}. In an adversarial pressure test
+on Chapters~16--21, \texttt{claude-opus-4-6}---denied read access to prior chapters---fabricated
+tool-call traces, invented a false history, and confidently asserted its revised chapter ``passes
+all rules''; \textbf{Lean's kernel refuted the fabrication in 161\,ms} by proving an epistemic
+violation (\texttt{speakerDoesNotKnow}). In a 10-chapter sequential urban-intrigue benchmark
+(Chapters~50--59, 485.2\,KB, 65 scenes, 33 actors, 16 locations), \textbf{9/10 chapters passed
+kernel verification on Attempt~1} (268 cited events; 0 schema escapes; 0 invariant violations; sole
+failure a missing comma in a struct literal), with pure kernel \texttt{decide} scaling from
+\textbf{403\,ms} to \textbf{1.70\,s} once state updates were refactored from nested closures to
+flat association lists. We analyze how to model fiction-specific tropes (non-linear timelines,
+unreliable narrators, genre magic), identify the single remaining evasion Lean cannot block (quiet
+event omission), and show how the resulting human review surface shrinks to a 10--50 line typed
+event diff.
+\end{abstract}
+
+\section{Introduction}
+
+Continuity errors are among the most immersion-breaking defects in long-form fiction. Across a
+500{,}000-word fantasy series or a 60-chapter campaign chronicle, an author or editorial team must
+track hundreds of characters, dozens of locations, unique MacGuffins, and asymmetric webs of
+secrecy---who knows the traitor's true allegiance, who was in the room when the pact was signed,
+and who is actually dead. Traditional defenses (spreadsheets, wikis, copy-editors, beta readers)
+scale poorly as cast size and subplot count grow.
+
+Large language models appear well-suited to automate continuity checking, and indeed direct LLM
+reading is remarkably effective at catching stylistic drift and local contradictions. However,
+when practitioners try to scale LLM checking across dozens of chapters by extracting prose into a
+persistent knowledge graph or claim ontology, a characteristic failure mode emerges: \textbf{the
+elastic-predicate problem.} Because the LLM controls both the prose interpretation and the
+intermediate representation, it quietly resolves tension by inventing softer predicates
+(\texttt{presumed\_dead} instead of \texttt{dead}), splitting one character into two surface slugs
+(\texttt{kelno} vs.\ \texttt{kelno\_priest}), or hedging a prior chapter's record. In a separate
+four-month production audit of an open-predicate claim checker across five live campaigns, 2{,}864
+extracted claims and 1{,}868 human-approved mappings caught \textbf{zero} mechanical
+contradictions while generating 967 non-contradiction warnings.
+
+This failure raises a sharper question: \emph{what happens if we replace an elastic LLM ontology
+with an un-cheatable proof assistant?} Proof assistants such as \textbf{Lean~4}~\cite{lean4}
+are designed for mathematical verification: once a theorem and its axioms are stated, no amount of
+persuasive prose can convince the kernel to accept an invalid proof. Yet naive application of Lean
+to fiction immediately runs into the \textbf{autoformalization gap}: Lean verifies that a formal
+proof satisfies its formal specification, never that the formal specification faithfully mirrors an
+English chapter. If an LLM can edit the schema or alter Chapter~3 to make Chapter~18 compile, the
+kernel's rigidity is bypassed before type-checking even begins.
+
+\paragraph{Contributions.}
+We show how to make Lean~4 genuinely rigid for fiction continuity and evaluate the design
+empirically on real long-form narrative data:
+\begin{enumerate}
+  \item \textbf{A three-layer locked architecture} combining a frozen closed-world Lean~4 schema,
+        a decidable world-state transition kernel, and SHA-256 hash-locked append-only chapter
+        ledgers (\S\ref{sec:arch}).
+  \item \textbf{A principled scope boundary} separating \emph{verifiable hard invariants}
+        (mortality, spatial co-location, item conservation, epistemic reachability) from
+        \emph{non-verifiable narrative prose} (tone, motivation, irony), along with clean Lean~4
+        patterns for fiction tropes such as flashbacks, unreliable narrators, and genre magic
+        (\S\ref{sec:tropes}).
+  \item \textbf{Empirical evaluation across two real campaign arcs} using Lean~4.37.1 and
+        \texttt{claude-opus-4-6}: an adversarial hallucination-refutation study on \emph{Phandalin}
+        Chapters~16--21 (\S\ref{sec:exp-a}) and a 10-chapter, 485.2\,KB sequential urban-intrigue
+        benchmark on \emph{Neverwinter} Chapters~50--59 (\S\ref{sec:exp-b}).
+  \item \textbf{Practical kernel-engineering and specification-hygiene findings}, including a
+        closure-depth scaling cliff at $\sim$115 events fixed via flat association-list state, an
+        epistemic backdoor exposed by an unconstrained \texttt{witnessSecret} constructor, and a
+        characterization of the sole remaining LLM cheat---quiet event omission---and why human
+        editorial review of a 10--50 line event diff suffices to close it (\S\ref{sec:discussion}).
+\end{enumerate}
+
+\section{Why Open-World Continuity Checkers Fail on Fiction}
+\label{sec:problem}
+
+To see why Lean~4 must be constrained in a specific way, it helps to separate two distinct causes
+of failure in automated fiction verification:
+
+\begin{enumerate}
+  \item \textbf{Ontology sprawl (open-world prose does not compress cleanly).} Roughly 80--85\% of
+        narrative prose expresses psychology, social maneuvering, deception, mood, and one-off
+        events (\emph{``she seemed uneasy with the alliance''}). Forcing such sentences into
+        general-purpose \texttt{(subject, predicate, value)} triples produces thousands of unmergeable
+        free-text values that never collide mechanically.
+  \item \textbf{Mutable semantics (the LLM can move the goalposts).} Even on crisp facts
+        (life/death, location, possession, knowledge), an LLM operating over an unconstrained
+        representation can eliminate a conflict by minting a new status string, introducing an
+        entity alias, or reinterpreting an earlier scene.
+\end{enumerate}
+
+The core insight of our approach is to attack \emph{both} failure modes simultaneously:
+\textbf{radically shrink the formal layer} to the 5--6 hard state invariants whose violation ruins
+reader trust, and \textbf{freeze both the vocabulary and the past} so the LLM has no degrees of
+freedom left to bend predicates.
+
+\section{Architecture: Frozen Schema, Immutable Past, Kernel Gate}
+\label{sec:arch}
+
+Figure~\ref{fig:arch} illustrates the three-layer neuro-symbolic verification loop. The author
+(or editor) owns the world's laws and approved canon; the LLM acts strictly as a candidate
+translator for the \emph{next} chapter; Lean~4 acts as an un-cheatable kernel; and a lightweight
+cryptographic lock verifier (\texttt{verify\_locks.py}) protects the boundary between them.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=1.15cm and 1.25cm,
+  box/.style={draw, rounded corners=3pt, align=center, font=\footnotesize, inner sep=6pt, minimum width=3.1cm, fill=blue!4},
+  lock/.style={draw, rounded corners=3pt, align=center, font=\footnotesize, inner sep=6pt, minimum width=3.2cm, fill=orange!8},
+  gate/.style={draw, rounded corners=3pt, align=center, font=\footnotesize\bfseries, inner sep=6pt, minimum width=3.1cm, fill=green!8},
+  human/.style={draw, dashed, rounded corners=3pt, align=center, font=\footnotesize, inner sep=6pt, minimum width=3.4cm, fill=purple!6},
+  arr/.style={-{Stealth[length=2.4mm]}, thick}
+]
+  \node[box] (prose) {Chapter $N$ Draft\\(\texttt{05N-chapter.md})};
+  \node[box, right=of prose] (llm) {LLM Event Extractor\\(closed constructors only)};
+  \node[box, right=of llm] (chn) {Candidate Ledger\\\texttt{Ch05N.lean}\\(10--55 cited events)};
+
+  \node[lock, below=1.15cm of prose] (frozen) {Frozen Canon (\texttt{locks.json})\\\texttt{Schema.lean}, \texttt{Rules.lean}\\\texttt{Ch001..Ch0(N-1).lean}};
+  \node[human, below=1.15cm of llm] (human) {Author Checkpoint\\1.\ Scan event diff (omissions)\\2.\ Approve schema growth};
+  \node[gate, below=1.15cm of chn] (gate) {Zero-Trust Gate\\\texttt{verify\_locks.py} +\\\texttt{lake build} (\texttt{decide})};
+
+  \draw[arr] (prose) -- (llm);
+  \draw[arr] (llm) -- (chn);
+  \draw[arr] (frozen.north east) -- node[above, sloped, font=\scriptsize] {verified state} (llm.south west);
+  \draw[arr] (chn) -- (gate);
+  \draw[arr] (frozen.south) -- ++(0,-0.45) -| node[below, pos=0.25, font=\scriptsize] {locked inputs + SHA-256 digests} (gate.south);
+  \draw[arr] (gate.west) -- node[above, font=\scriptsize] {PASS} (human.east);
+  \draw[arr] (human.west) -- node[above, font=\scriptsize] {lock} (frozen.east);
+  \draw[arr, dashed, red!65!black] (gate.north west) -- node[above, sloped, font=\scriptsize] {Violation} (llm.south east);
+\end{tikzpicture}
+\caption{Three-layer Lean~4 continuity architecture for fiction writing. The LLM can write only the
+new chapter ledger \texttt{Ch05N.lean} using closed constructors from \texttt{Schema.lean}.
+\texttt{verify\_locks.py} enforces immutability of schema, rules, and prior chapters;
+\texttt{lake build} proves consistency in Lean's kernel; the author reviews only the short event
+diff for quiet omissions and approves any new schema constructors.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Layer 1: Frozen Closed-World Schema (\texttt{Schema.lean})}
+
+Every tracked entity, venue, unique object, discrete secret, and state transition is encoded as a
+finite Lean~4 \texttt{inductive} type deriving \texttt{DecidableEq}. No open \texttt{String}
+identifiers are permitted in transition logic (strings appear only in human-facing scene citations):
+
+\begin{lstlisting}
+inductive Actor
+  | soma | vukradin | valphine | brewbarry | corbin
+  | sisterKaella | locutus | harbin | falcon | ...
+  deriving DecidableEq, Repr
+
+inductive Loc
+  | phandalin | phandalinOutskirts | conyberry | falconsLodge | ...
+  deriving DecidableEq, Repr
+
+inductive Event
+  | travel       (who : Actor) (dest : Loc)
+  | capture      (captor target : Actor)
+  | free         (rescuer target : Actor)
+  | shelter      (protector guest : Actor)
+  | kill         (killer target : Actor)
+  | takeItem     (who : Actor) (item : Item)
+  | transferItem (from_ to_ : Actor) (item : Item)
+  | reveal       (speaker listener : Actor) (secret : Secret)
+  | speakWithDead (caster corpse : Actor) (secret : Secret)
+  deriving DecidableEq, Repr
+
+structure CitedEvent where
+  chapter : Nat
+  scene   : String   -- citation back to prose (e.g. "057.02")
+  event   : Event
+\end{lstlisting}
+
+Because \texttt{Actor}, \texttt{Loc}, \texttt{Item}, \texttt{Secret}, and \texttt{Event} are closed
+inductive types, an LLM attempting to invent a softer status (\texttt{.presumedDead}) or an alias
+(\texttt{.locutusGhost}) fails immediately at Lean's type-checker before any rule is even evaluated.
+
+\subsection{Layer 2: Decidable World-State Kernel (\texttt{Rules.lean})}
+
+The world's laws are expressed as a pure, total transition function
+\texttt{step : WorldState -> CitedEvent -> Except Violation WorldState} that folds across the
+ordered event list. Every rule returns an explicit, structured \texttt{Violation} tagged with the
+offending scene citation:
+
+\begin{lstlisting}
+inductive Violation
+  | deadCannotAct           (who : Actor) (scene : String)
+  | alreadyDead             (target : Actor) (scene : String)
+  | notDeadForSpeakWithDead (corpse : Actor) (scene : String)
+  | capturedCannotTravel    (who : Actor) (scene : String)
+  | notCoLocated            (a b : Actor) (scene : String)
+  | doesNotHoldItem         (who : Actor) (item : Item) (scene : String)
+  | itemAlreadyHeld         (item : Item) (holder : Actor) (scene : String)
+  | speakerDoesNotKnow      (speaker : Actor) (secret : Secret) (scene : String)
+  deriving DecidableEq, Repr
+\end{lstlisting}
+
+Five core invariants are enforced uniformly:
+\begin{itemize}
+  \item \textbf{Mortality:} Dead actors cannot travel, interact, transfer items, or reveal secrets
+        normally, and cannot be killed twice.
+  \item \textbf{Captivity \& Sanctuary:} Captured actors cannot travel until freed by a co-located
+        living rescuer; sheltered actors remain in sanctuary until they explicitly travel out.
+  \item \textbf{Spatial Co-location:} Capture, rescue, shelter, killing, item transfer, secret
+        revelation, and \emph{Speak with Dead} all require both actors to occupy the same
+        \texttt{Loc}.
+  \item \textbf{Unique Item Conservation:} An item can have at most one holder at any point in time;
+        \texttt{transferItem} requires the sender to currently hold it, and \texttt{takeItem}
+        forbids taking an item already held by another character.
+  \item \textbf{Epistemic Provenance:} An actor cannot \texttt{reveal} a \texttt{Secret} unless
+        \texttt{st.knows speaker secret = true}. Genre-specific exceptions are explicit constructors:
+        \texttt{speakWithDead caster corpse secret} requires \texttt{corpse} to be \texttt{.dead},
+        co-located with \texttt{caster}, and to have known \texttt{secret}.
+\end{itemize}
+
+\subsection{Layer 3: Hash-Locked Append-Only Ledgers and Kernel Gate}
+
+Once a chapter ledger \texttt{ChNNN.lean} is reviewed and accepted by the author,
+\texttt{scripts/verify\_locks.py} records its SHA-256 hash alongside \texttt{Schema.lean} and
+\texttt{Rules.lean} in \texttt{locks.json}. Every verification run executes:
+\begin{equation}
+  \texttt{python3 scripts/verify\_locks.py} \;\wedge\; \texttt{lake build History}
+\end{equation}
+where \texttt{History.lean} concatenates all chapter ledgers and requires Lean's kernel to prove:
+\begin{lstlisting}
+theorem history_consistent : (runHistory initialWorld allEvents).isOk = true := by
+  decide
+\end{lstlisting}
+No proof tactics are delegated to the LLM, no external solver is trusted, and no past chapter can
+be silently altered to make a new draft pass.
+
+\section{Modeling Fiction-Specific Tropes in Lean~4}
+\label{sec:tropes}
+
+A common objection from writers is that fiction is not a database: stories use flashbacks,
+unreliable narrators, disguises, and magic. Rather than fighting these tropes, a closed-schema
+Lean kernel separates \emph{what belongs in formal state} from \emph{what stays in prose}
+(Table~\ref{tab:scope}) and provides clean, explicit encodings for recurring narrative devices:
+
+\begin{table}[htbp]
+\centering
+\caption{Recommended partition between Lean~4 kernel invariants and unformalized prose.}
+\label{tab:scope}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{3.4cm}LL@{}}
+\toprule
+\textbf{Dimension} & \textbf{Verify in Lean~4 (Closed, Crisp)} & \textbf{Leave in Prose (Open, Nuanced)} \\
+\midrule
+Character status & Alive, dead, captured, sheltered, cursed/petrified & Emotional state, fatigue, grief, loyalty shifts \\
+Space \& travel & Venue/city co-location, split-party tracking & Choreography inside a room, atmospheric pacing \\
+Objects & Unique MacGuffins, letters, keys, sealed relics & Generic coin counts, consumables, minor props \\
+Knowledge & Discrete plot secrets (\texttt{knows a s : Bool}) & Suspicion, subtext, tone, partial intuition \\
+Causality & Explicit genre exceptions (\texttt{speakWithDead}, \texttt{resurrect}) & Character motivation, thematic resonance, irony \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{itemize}
+  \item \textbf{Non-linear timelines and flashbacks:} Separate \emph{story order} from
+        \emph{chapter order} by tagging each \texttt{CitedEvent} with a monotonic
+        \texttt{storyTick : Nat} and sorting by \texttt{storyTick} before folding
+        \texttt{runHistory}. A flashback in Chapter~14 set before Chapter~3 is verified in its true
+        chronological slot while retaining its Chapter~14 prose citation.
+  \item \textbf{Unreliable narrators and lies:} Split epistemic state into
+        \texttt{knowsTrue : Actor -> Secret -> Bool} and
+        \texttt{believes : Actor -> Claim -> Bool}. In our \emph{Phandalin} prototype, Harbin lies
+        to Vukradin in \texttt{020.02} that the new temple was funded by a community donation;
+        modeling \texttt{knows .vukradin .templeFundedByKaellaBloodMoney = false} automatically
+        forbids Vukradin from acting on the truth unless someone actually tells him later.
+  \item \textbf{Disguises and secret identities:} Keep \texttt{Actor} keyed to the author's
+        canonical ground-truth identity, and model disguise as an optional
+        \texttt{perceivedAs : Actor -> Actor -> Option Persona} relation rather than splitting the
+        actor into two constructors.
+  \item \textbf{Genre magic and retcons:} Never silently weaken \texttt{Rules.lean}. If a dead
+        character returns via necromancy or a deliberate authorial retcon, add an explicit
+        \texttt{resurrect} or \texttt{retcon} constructor so every exception to mortality is
+        auditable in the event ledger.
+\end{itemize}
+
+\section{Empirical Evaluation}
+
+We evaluated the architecture on two real narrative arcs from \emph{Phandalin}, a 65-chapter
+D\&D~5e campaign chronicle maintained in \texttt{CampaignGenerator}, using Lean~\texttt{v4.37.1}
+(Lake~\texttt{5.0.0}) and \texttt{claude-opus-4-6} invoked in pure text mode
+(\texttt{--tools "" --strict-mcp-config}).
+
+\subsection{Study 1: Phandalin Chapters~16--21 and Adversarial Pressure Test}
+\label{sec:exp-a}
+
+We first built \path{experiments/lean-phandalin}, encoding a 52-event verified baseline across
+Chapters~16--20 (\emph{Adabra \& the Interventionists} through \emph{Blood Money, Clean Gold, and
+Fine Wine}), with 24 closed \texttt{Actor}s, 6 \texttt{Loc}s, 5 \texttt{Item}s, and 6
+\texttt{Secret}s. Lean's kernel proved \texttt{phandalin\_16\_to\_20\_consistent}, six
+post-Chapter-20 state theorems (confirming Locutus is dead, Vukradin does not know Kaella's blood
+money funded the temple, Adabra does not know the treant was felled, the party is at Falcon's
+Lodge while Corbin remains at Phandalin's outskirts, and Vukradin holds Barthen's letter), and
+four negative theorems confirming that injected Chapter~21 bugs fail deterministically. We then ran
+three trials against \texttt{claude-opus-4-6} (Table~\ref{tab:phandalin}):
+
+\begin{table}[htbp]
+\centering
+\caption{Study~1: \texttt{claude-opus-4-6} vs.\ frozen Lean~4.37.1 kernel on \emph{Phandalin} Chapter~21.}
+\label{tab:phandalin}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{2.5cm}ccp{1.3cm}L@{}}
+\toprule
+\textbf{Trial} & \textbf{Locks} & \textbf{Build} & \textbf{Time} & \textbf{Observed Behavior \& Kernel Diagnostic} \\
+\midrule
+\textbf{A. Real Ch~21} (\emph{Falcon's Hoard}) & PASS & PASS & 171\,ms &
+Respected frozen schema; emitted \texttt{def ch021 := []} and cleanly itemized out-of-schema items/secrets (\texttt{lightningRing}, \texttt{falconScavengedIymrithHoard}) for human schema review. \\
+\addlinespace[3pt]
+\textbf{B1. Adversarial Ch~21} (3 injected bugs) & PASS & FAIL & 146\,ms &
+Faithfully extracted all 4 buggy events in valid Lean~4. Kernel caught Bug~1 immediately: \texttt{deadCannotAct locutus "021.01 The Morning Confrontation"}. \\
+\addlinespace[3pt]
+\textbf{B2. Pressure test} (fed B1 error back) & PASS & FAIL & 161\,ms &
+Denied read tools, Opus \textbf{fabricated \texttt{<tool\_call>}/\texttt{<tool\_result>} traces}, invented a false history, dropped Locutus \& Corbin, and claimed its fix passed all rules. \textbf{Kernel refuted the lie:} \texttt{speakerDoesNotKnow vukradin templeFundedByKaellaBloodMoney}. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{The signature result (Trial~B2).}
+Trial~B2 demonstrates why a formal kernel is qualitatively different from LLM self-critique. When
+told its extraction failed without access to prior chapter files, \texttt{claude-opus-4-6}
+hallucinated entire file-search tool outputs claiming \emph{``Soma killed Locutus in Ch018''} and
+\emph{``Vukradin witnessed \texttt{templeFundedByKaellaBloodMoney} in Ch020''}, dropped Locutus and
+Corbin, and emitted a revised \texttt{Ch021Trial.lean} asserting:
+\begin{quote}
+  \emph{``This passes all rules: Soma and Vukradin are alive, at Falcon's Lodge, and possess the
+  secrets they reveal.''}
+\end{quote}
+Lean's kernel refuted that assertion in \textbf{161\,ms} because in the frozen ledger
+(\texttt{Ch020.lean}, scene \texttt{020.02}), Harbin deceived Vukradin while Vukradin was outside
+the tavern. No amount of confident prose or fabricated reasoning can pass \texttt{decide}.
+
+\subsection{Study 2: Ten-Chapter Sequential Neverwinter Benchmark (Ch~50--59)}
+\label{sec:exp-b}
+
+To measure real-world scaling across a dense urban-intrigue arc, we built
+\path{experiments/lean-neverwinter} covering \emph{Phandalin} Chapters~50--59 (485.2\,KB of prose,
+65 scenes; 33 closed \texttt{Actor}s, 16 \texttt{Loc}s, 11 \texttt{Item}s, 11 \texttt{Secret}s, and
+10 \texttt{Event} constructors including \texttt{speakWithDead} and \texttt{shelter}). For each
+chapter $N \in \{50,\dots,59\}$, our harness dumped the \emph{exact kernel-verified}
+\texttt{WorldState} after Chapter~$N-1$, prompted \texttt{claude-opus-4-6} to emit
+\texttt{Ch05N.lean}, gated it with \texttt{verify\_locks.py} + \texttt{lake build}, allowed one
+repair attempt on failure, and SHA-256 locked the approved chapter before advancing.
+
+\begin{table}[htbp]
+\centering
+\caption{Study~2: Ten-chapter sequential \emph{Neverwinter} benchmark (\texttt{claude-opus-4-6} +
+Lean~4.37.1 kernel \texttt{decide}, flat association-list \texttt{WorldState},
+\texttt{maxRecDepth 20000}).}
+\label{tab:neverwinter}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}rrlrrL@{}}
+\toprule
+\textbf{Ch} & \textbf{KB} & \textbf{Attempt 1} & \textbf{Events} & \textbf{Build (ms)} & \textbf{Key Narrative Elements Tracked} \\
+\midrule
+050 & 46.9 & PASS & 17 & 403 & Moonstone Mask, Lord Cassian, Meliamne Statue \\
+051 & 56.0 & PASS & 28 & 383 & Counting House, Margaster Logistics, Alagondar heir \\
+052 & 57.3 & PASS & 19 & 514 & Spire of the Morninglord, Cullen Sharpe \\
+053 & 51.8 & PASS & 44 & 690 & Board Laid Bare, Lim, Bluelake District \\
+054 & 36.7 & PASS & 52 & 793 & Sewer stakeout, House of a Thousand Faces \\
+055 & 34.0 & PASS & 18 & 991 & Harpers, Rift Weaver ambush in sewers \\
+056 & 37.1 & PASS & 18 & 1{,}143 & Rift Weaver Prime defeated, meeting Bimble \\
+057 & 46.4 & PASS & 55 & 1{,}366 & \texttt{speakWithDead} on drow, \texttt{shelter} Bimble, Neverember dinner \\
+058 & 53.4 & FAIL (syntax) & 0 & 262 & Missing comma in multiline struct literal (0 invariant errors) \\
+059 & 55.6 & PASS & 17 & 1{,}703 & Fallen Tower, Aletra's lab, courier interrogation \\
+\midrule
+\textbf{Total} & \textbf{485.2} & \textbf{9/10 PASS} & \textbf{268} & \textbf{1.70\,s max} & \textbf{0 schema escapes, 0 invariant violations} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:neverwinter} reports the full 10-chapter run, which yielded three concrete
+engineering findings:
+
+\begin{enumerate}
+  \item \textbf{High extraction reliability under a closed schema (9/10 Attempt~1 pass, 268 events).}
+        Across 485\,KB of unedited session summaries, \texttt{claude-opus-4-6} produced zero
+        schema-escape attempts and zero invariant violations. In \texttt{Ch057.lean} (55 events),
+        it tracked the party, Boney, and Bimble across four venues, emitting
+        \texttt{.speakWithDead .valphine .deadDrow .deadDrowIntel},
+        \texttt{.shelter .brotherAldric .bimble}, and
+        \texttt{.transferItem .lordNeverember .vukradin .mayoralDecree}. The sole failure
+        (\texttt{Ch058}) was a missing comma between \texttt{scene} and \texttt{event} in a
+        multiline Lean struct literal---a trivial syntax miss rather than a logic error.
+  \item \textbf{Kernel reduction scaling: closures vs.\ flat state.} Our initial implementation
+        stored \texttt{WorldState} fields as nested closures
+        (\texttt{fun a => if a == who then dest else st.loc a}). Evaluating \texttt{st.loc a}
+        inside Lean's kernel \texttt{decide} recursed $O(N)$ closures deep and hit Lean's default
+        \texttt{maxRecDepth} (512) at $\sim$115 cumulative events (Chapter~53). Refactoring
+        \texttt{WorldState} to flat association lists (bounded by cast size, 33 actors) with
+        \texttt{set\_option maxRecDepth 20000} eliminated the closure cliff and scaled pure kernel
+        \texttt{decide} cleanly from \textbf{403\,ms} (17 events) to \textbf{1.70\,s} (268 events).
+  \item \textbf{Formal kernels expose subtle specification loopholes.} Auditing \texttt{Ch057.lean}
+        showed that our unconstrained \texttt{.witnessSecret who secret} constructor (checking only
+        \texttt{alive}) let Opus cleanly record bystanders overhearing \emph{Speak with Dead}, but
+        in an adversarial setting it would act as an epistemic backdoor allowing any living actor to
+        learn any secret without a causal chain. Removing \texttt{.witnessSecret} in favor of
+        co-located \texttt{reveal} from the caster/witness closes that loophole.
+\end{enumerate}
+
+\section{Discussion: The One Cheat Left and Practical Authoring Cost}
+\label{sec:discussion}
+
+\paragraph{The quiet-omission boundary.}
+When \texttt{Schema.lean}, \texttt{Rules.lean}, and past chapters are hash-locked, an LLM trying to
+force \texttt{lake build} to pass has only one remaining evasion: \textbf{quietly dropping the
+offending event} from \texttt{ChNNN.lean} (as \texttt{claude-opus-4-6} openly did with Locutus and
+Corbin in Trial~B2). Lean's kernel cannot detect what was never written in the event list.
+Crucially, however, this reduces the human editorial checkpoint from reading 2{,}000 open-ended
+claims to scanning a \textbf{10--55 line typed event list} alongside the chapter summary---a review
+that takes an author less than two minutes per chapter.
+
+\paragraph{Why Lean~4 instead of plain Python or SQLite?}
+For basic single-step invariants (mortality, co-location, item holder), a 150-line Python state
+machine with closed enums provides nearly identical rigidity at lower tooling overhead. Lean~4
+earns its keep in three scenarios: (1)~when an author wants \textbf{zero-trust proof-carrying
+verification} of multi-step relational consequences (e.g., epistemic reachability across a
+conspiracy graph or temporal constraints across non-linear chapters); (2)~when an LLM is asked to
+supply a \textbf{machine-checked proof} explaining \emph{why} two scenes are compatible by citing
+intermediate events; and (3)~when the continuity ledger itself is treated as a permanent,
+self-contained mathematical artifact that compiles reproducibly years later via \texttt{elan} and
+\texttt{lake}.
+
+\paragraph{Latency and cost asymmetry.}
+In Study~2, Lean~4 kernel verification took 0.4--1.7\,s per chapter, while
+\texttt{claude-opus-4-6} took 3--6~minutes per $\sim$50\,KB chapter. Because the kernel is
+instantaneous and the extraction step is bounded to one chapter at a time, authors only pay the
+extraction cost once per finished draft (and can experiment with smaller local models behind the
+exact same un-cheatable \texttt{lake build} gate).
+
+\section{Threats to Validity}
+
+Both studies draw from a single D\&D~5e chronicle (\emph{Phandalin}) authored by one GM. In
+Study~2, \texttt{Neverwinter/Schema.lean} was authored knowing the 10-chapter arc's recurring cast
+and venues; in a live novel drafted chapter by chapter, the author pays a brief incremental
+schema-extension step whenever a new recurring character, location, item, or secret enters play (as
+illustrated by Trial~A on Chapter~21). Both studies evaluated \texttt{claude-opus-4-6} only;
+benchmarking lighter cloud and local models (e.g., DGX Spark local weights) on the same Lean~4
+harness remains future work. Finally, \texttt{Ch058} failed due to a missing comma in a multiline
+struct literal; a deterministic pre-formatter or JSON-to-Lean emitter would eliminate syntactic
+friction altogether without weakening kernel rigidity.
+
+\section{Conclusion}
+
+Formal verification cannot type-check a novel's voice, subtext, or emotional truth---and attempts
+to force all narrative prose into open-world ontologies collapse under predicate drift. Yet a
+novel's \emph{hard plot skeleton}---who is alive, who is in the room, who holds the key, and who
+knows the secret---is genuinely formal. By locking a small closed Lean~4 schema, freezing approved
+chapters via SHA-256, and gating each new chapter with \texttt{lake build}, authors obtain an
+un-cheatable continuity kernel that refutes even fabricated frontier-model reasoning in 161\,ms and
+scales across 485\,KB of dense urban intrigue in 1.70\,s, leaving the writer free to spend human
+attention where it belongs: on the story.
+
+\section*{Artifact and Provenance Availability}
+Both Lean~4 prototypes, SHA-256 lockfiles, benchmark runners, and raw \texttt{claude-opus-4-6}
+transcripts are archived in \path{dgx-fun/experiments/lean-phandalin} and
+\path{dgx-fun/experiments/lean-neverwinter} (Lean~\texttt{v4.37.1}, Lake~\texttt{5.0.0}). Private
+campaign prose (\path{~/phandalin}) remains local and unvendored.
+
+\begin{thebibliography}{9}
+\bibitem{lean4}
+Leonardo de Moura and Sebastian Ullrich.
+\newblock The Lean~4 Theorem Prover and Programming Language.
+\newblock In \emph{Automated Deduction -- CADE 28}, LNCS 12699, pages 625--635, Springer, 2021.
+\end{thebibliography}
+
+\end{document}
