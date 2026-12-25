@@ -1,0 +1,660 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{fancyhdr}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.7}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textit{When Prose Refuses to Become Logic}}
+\fancyhead[R]{\footnotesize\textit{Preprint --- December 2026}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{\textbf{When Prose Refuses to Become Logic:}\\
+An Empirical Survey of Knowledge Graphs, Symbolic Checkers,\\
+Claim Ontologies, and Closed-Schema Lean~4 Verification in Narrative Systems}
+
+\author{Kostadis Roussos\\
+Independent Researcher --- CampaignGenerator \& DGX Spark Lab\\
+\texttt{kostadis@gmail.com}}
+
+\date{December 2026\\[4pt]
+\small\textit{Research draft (cs.SE / cs.CL / cs.AI) --- not submitted to arXiv}}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+\begin{abstract}
+Maintaining factual consistency across long-running, collaboratively authored narratives---such as
+multi-year tabletop role-playing game (TTRPG) campaigns spanning 50 to 100+ sessions---presents an
+alluring target for knowledge graphs, symbolic reasoners, and formal claim ontologies. Between
+September and December 2026, we conducted a multi-repository empirical investigation across five
+live D\&D~5e campaigns (\emph{Obelisk}, \emph{Phandalin}, \emph{Out of the Abyss}, \emph{Hillsfar},
+and \emph{Temple of Elemental Evil}, supplemented by \emph{Storm Giants} and \emph{Curse of the
+Hags}) spanning six architectural tracks: (I)~automatic LLM-populated knowledge graphs and wikis
+(\texttt{cognee}, \texttt{llm-wiki}); (II)~deterministic structural graphs (event-ordinal and
+provenance projections) paired with bounded contextual entity resolution; (III)~memory-augmented
+and workflow-engineered LLM reviewers (\texttt{Mem0}, ruling precedence, decomposition, prescribed
+checks, and 1M-token local context); (IV)~symbolic and ontology-based rule checking
+(\texttt{Semantica 0.8.0} over extracted relations, 86 hand-authored categorical properties,
+event-linked joins, and compiled regression checks); (V)~a production pairwise claim-checking
+ontology backed by cryptographic review custody (\texttt{summary\_native/claims}); and
+(VI)~a post-retirement positive control testing \textbf{closed-schema neuro-symbolic verification
+in Lean~4} with SHA-256 hash-locked, append-only chapter ledgers.
+
+Across Tracks~I--V, the empirical evidence converges on a single result: \textbf{every attempt
+to translate open-ended narrative prose into a formal ontology for deterministic checking failed to
+outperform direct LLM reading---on both accuracy and cost.} In production, the pairwise claim
+ontology processed 2{,}864 unique extracted claims and 1{,}868 human-approved mappings yet caught
+\textbf{zero mechanical contradictions}, while emitting \textbf{967 non-contradiction warnings}
+(954 unparseable-scope blocks) and silently reporting \texttt{passed} on 25 of 30 zero-annotation
+check reports. In controlled regression benchmarks on 43 logged \emph{Obelisk} corrections,
+\textbf{direct local \texttt{Qwen4-35B}} matched frontier \textbf{direct \texttt{Sol}}
+(\textbf{31/43} both-sides-correct, \textbf{0/43} false alarms, 32.3\,s, zero cloud tokens),
+outperforming compiled Semantica ontology checks with Sol fallback (\textbf{27/43} correct,
+\textbf{4/43} false alarms, 195{,}096 Sol tokens vs.\ 142{,}823 for direct Sol). Conversely,
+\textbf{deterministic graphs over already-authored structure} (event ordinals, provenance hashes)
+built in under one second with zero hallucinations, and the \textbf{cryptographic evidence-check
+notary} caught real continuity errors without any semantic ontology. Finally, our Track~VI
+\textbf{Lean~4} follow-up demonstrates the narrow regime where formal verification \emph{does}
+work: when we abandon open-world ontologies, freeze a small closed inductive schema (life,
+captivity/sanctuary, co-location, item custody, epistemic provenance), and hash-lock past chapters,
+Lean's kernel refutes even a frontier model (\texttt{claude-opus-4-6}) that fabricates tool traces
+in \textbf{161\,ms}, and verifies \textbf{9/10 chapters (268 cited events)} across a 485\,KB
+\emph{Neverwinter} arc in \textbf{1.70\,s}. We synthesize the quantitative record, examine two
+character case studies (\emph{Kelno} and \emph{Velasta T'sarran}), and formalize the resulting
+architecture.
+\end{abstract}
+
+\section{Introduction}
+
+Long-running tabletop campaigns accumulate millions of characters of session transcripts, structured
+session summaries, non-player character (NPC) dossiers, and derived \emph{grounding documents}
+(\texttt{world\_state.md}, \texttt{campaign\_state.md}, \texttt{party.md}, and
+\texttt{planning.md}). After 40 to 60+ sessions, maintaining factual continuity manually becomes
+error-prone: a slain antagonist quietly reappears as active in a regenerated state table, a hedged
+character suspicion (``plausible collector'') hardens into stated fact (``conspirator''), or
+GM-only secrets leak into player-facing documents.
+
+Standard semantic retrieval (vector search) does not solve this problem. In earlier benchmarking,
+every vector-backed retrieval tool tested failed basic temporal ordering queries---returning
+Session~6 or Chapter~8 when asked for the most recent session in an 11-session corpus. This failure
+motivated an intuitively appealing architectural hypothesis: \emph{if an LLM extracts narrative
+prose into a formal ontology of canonical tuples}
+\begin{equation}
+  c = \bigl(s,\, p,\, v,\, [\tau_{\mathrm{from}}, \tau_{\mathrm{until}}],\, \gamma,\, a\bigr)
+\end{equation}
+representing subject~$s$, predicate~$p$, normalized value~$v$, effective chapter interval
+$[\tau_{\mathrm{from}}, \tau_{\mathrm{until}}]$, certainty~$\gamma$, and audience~$a$,
+\emph{then deterministic code can verify cross-document consistency without trusting an LLM to
+render verdicts.}
+
+Over four months across two repositories (\texttt{CampaignGenerator} and \texttt{dgx-fun}), we
+built, measured, and operated nearly every variant of this paradigm---from off-the-shelf LLM
+knowledge graphs and symbolic reasoners to a bespoke, digest-bound production claim checker. In
+December 2026, we formally retired the ontology checker (Issue~\#813, merged in PR~\#821) and ran
+a targeted positive-control follow-up in \textbf{Lean~4} (Track~VI) to test the opposite extreme:
+\emph{if the prover kernel is made genuinely rigid and the LLM is forbidden from editing the schema
+or past chapters, what actually works and where does the cheat move?} This paper surveys the
+complete empirical record across all six tracks and distills seven transferable design principles
+for human-in-the-loop narrative systems.
+
+\section{Experimental Setting and Governing Invariant}
+
+\subsection{Live Campaign Corpora}
+All measurements come from actively played D\&D~5e campaigns maintained in
+\texttt{CampaignGenerator}:
+\begin{itemize}
+  \item \textbf{Obelisk}: 11 written sessions (1 unwritten stub) for retrieval and KG benchmarks;
+        43 machine-readable Stage~0 before/after correction pairs (Chapters~12--15) for compiled
+        vs.\ direct regression trials; and Chapter~18 retrospective history routing.
+  \item \textbf{Phandalin}: 53 sessions (20\,MB, 594 registered entities) for event-ordinal KG
+        scaling; a 10-session frozen consistency panel (15 approved corrections, 64 historically
+        rejected topics, 537 explicit ruling entries); and a 13-document module retrieval benchmark.
+  \item \textbf{Temple of Elemental Evil (ToEE)}: 46+ chapters; production claim extraction and
+        pairwise checking across Chapters~45--46.
+  \item \textbf{Hillsfar}: 62+ chapters; production claim extraction across Chapters~1--62 and
+        legacy annotation compatibility audit.
+  \item \textbf{Out of the Abyss (OotA)}, \textbf{Storm Giants}, and \textbf{Curse of the Hags}:
+        authority ledger audits, repeat-review burden analysis, and contextual entity resolution.
+\end{itemize}
+
+\subsection{Hardware and the LLM Pipeline Design Rule}
+Experiments ran across hosted frontier APIs (\texttt{gpt-6.1-sol}, \texttt{claude-sonnet-5-5},
+\texttt{Terra}) and two private NVIDIA DGX Spark hosts serving local \texttt{Qwen3} and
+\texttt{Qwen4-35B-A3B-FP8} models via vLLM, \texttt{Clef}, and local Qwen embeddings via
+Ollama/Qdrant. Every production workflow obeyed a single architectural invariant---the \emph{LLM
+Pipeline Design Rule}:
+\begin{quote}
+  \emph{LLMs are renderers and candidate-surfacers, not architects. Scope (what belongs where),
+  temporal ordering, and attribution are precision decisions requiring a human checkpoint before
+  feeding downstream automation.}
+\end{quote}
+Ironically, our effort to \emph{enforce} this rule via a deterministic pairwise prover is what led
+us into constructing a formal prose ontology.
+
+\section{Master Survey Across Six Architectural Tracks}
+
+Table~\ref{tab:tracks} summarizes the six experimental and production tracks evaluated between
+September and December 2026.
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of the six experimental tracks evaluated across \texttt{CampaignGenerator} and
+\texttt{dgx-fun} (September--December 2026).}
+\label{tab:tracks}
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.35cm}>{\raggedright\arraybackslash}p{2.5cm}LL>{\raggedright\arraybackslash}p{1.65cm}@{}}
+\toprule
+\textbf{Track} & \textbf{System / Period} & \textbf{Hypothesis Tested} & \textbf{Headline Empirical Result} & \textbf{Disposition} \\
+\midrule
+\textbf{I. Automatic LLM KG \& Wiki} &
+\texttt{cognee} v1.5.3, \texttt{llm-wiki} (Sept--Nov) &
+LLM authors a campaign KG or wiki at ingest. &
+1.18$\times$ text inflation (2.47M chars, 73\% edge text); 327 hallucinated Cragmaw Castle edges; entity collapse; schema overrides prompt (1{,}602/1{,}602). \texttt{llm-wiki} lost detail. &
+\textbf{Rejected} \\
+\addlinespace[3pt]
+\textbf{II. Deterministic Structural Graphs} &
+Event-Ordinal KG, Provenance Projection (Sept--Nov) &
+Build graphs strictly over already-authored structure; LLM proposes bounded identity pairs. &
+Event KG: 53 sessions $\to$ 356 events / 5{,}255 beats in 0.8\,s. Provenance: 1{,}677 nodes / 1{,}802 edges in 0.80\,s. Contextual identity: 84/84 (0 false coidentity). &
+\textbf{Kept} \\
+\addlinespace[3pt]
+\textbf{III. Memory \& Workflow Review} &
+\path{consistency-*}, \path{prescribed-checks}, \texttt{Qwen4} (Dec) &
+Supply prior GM rulings (\texttt{Mem0}/TF-IDF), precedence, decomposition, or 1M context. &
+Precedence cut rejected repeats 20\% (25$\to$20) at 11/15 recall; precedence+coverage cut 60\% (recall 9/15); prescribed rules 4/4; 1M-context Qwen4 caught 3--4/12. &
+\textbf{Informative} \\
+\addlinespace[3pt]
+\textbf{IV. Symbolic / Ontology Reasoner} &
+\texttt{Semantica 0.8.0} series (Dec 16) &
+Extract relations, 86 properties, or compiled checks and verify symbolically. &
+Policy = Python allowlist; 55/63 unresolved; 86 properties caught 0/11; on 43 Obelisk pairs, \textbf{direct Qwen4} (31/43, 0 FA, 32.3\,s) beat \textbf{compiled + Sol} (27/43, 4 FA, 195k Sol tok). &
+\textbf{Rejected} \\
+\addlinespace[3pt]
+\textbf{V. Production Claim Ontology \& Notary} &
+\path{summary_native} \path{claims/} \& \path{review/} (Nov--Dec) &
+Extract 10-predicate tuples, ratify via GM, prove contradictions pairwise before promotion. &
+2{,}864 unique claims, 1{,}868 GM approvals $\to$ \textbf{0 mechanical contradictions}, 967 noise warnings, 25/30 silent \texttt{passed}. Embedded notary caught real errors. &
+\textbf{Split:} retired prover (PR~\#821), kept notary \\
+\addlinespace[3pt]
+\textbf{VI. Closed-Schema Lean~4 Kernel} &
+\path{lean-phandalin}, \path{lean-neverwinter} (Dec 25) &
+Freeze closed inductive types \& rules; hash-lock past chapters; gate new chapters with \texttt{lake build}. &
+Caught \texttt{claude-opus-4-6} hallucinating tool traces in \textbf{161\,ms}; verified \textbf{9/10} Neverwinter chapters (\textbf{268} events, 485\,KB) in \textbf{1.70\,s}; 1 syntax comma miss. &
+\textbf{Promising} (narrow closed invariants) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Why Automatic KGs, Memory Loops, and Symbolic Checkers Stalled}
+
+\subsection{Track I: Automatic LLM Knowledge Graphs Invent the Record}
+Evaluating \texttt{cognee} (v1.5.3) on \emph{Obelisk} and \emph{ToEE} exposed three systemic
+pathologies of LLM-authored knowledge graphs:
+\begin{enumerate}
+  \item \textbf{Volume inversion:} Ingesting 2{,}093{,}539 characters of source text produced
+        2{,}468{,}434 characters of model-generated graph text ($1.18\times$), of which 73\%
+        (1{,}803{,}395 chars) were synthetic edge descriptions.
+  \item \textbf{Fabrication stored as play history:} The graph emitted 327 edges asserting events at
+        \emph{Cragmaw Castle} (a published-module location the party had never reached), drifted
+        ``not in a place where dead is easy'' into ``alive and in a dangerous location,'' and
+        collapsed \emph{Iarno Albrek} into \emph{the Black Spider} via coreference resolution.
+  \item \textbf{Structured-output schemas override prompts:} In a controlled A/B test, stripping the
+        prompt and explicitly commanding \texttt{LEAVE description NULL} still generated
+        descriptions on \textbf{1{,}602 of 1{,}602 edges} (100\%) because the Pydantic
+        \texttt{Edge} field docstring remained serialized inside \texttt{response\_format}. On local
+        reasoning models, default thinking tokens also exhausted the entire 8{,}000-token completion
+        budget (493 timeouts until thinking was explicitly disabled, dropping timeouts to~0 and
+        wall-clock to 26.8~minutes).
+\end{enumerate}
+A subsequent comparison of \texttt{llm-wiki} (CROW v2) against saved Cognee indexes on 13
+\emph{Phandelver} module documents found the wiki slower and substantially less complete due to
+detail lost in generated chapter notes.
+
+\subsection{Track II: Deterministic Graphs Succeed on Already-Authored Structure}
+In sharp contrast, deterministic graphs constructed strictly over \emph{explicit, already-authored
+structure} performed cleanly:
+\begin{itemize}
+  \item \textbf{Event-Ordinal KG:} Parsing session summary \texttt{\#\# Scenes} headings and
+        \texttt{entity\_registry.yaml} produced a 53-session SQLite graph for \emph{Phandalin}
+        (356 events, 5{,}255 beats, 883 snapshots, 987 entities) in \textbf{0.8\,s} with zero model
+        calls, answering every temporal-ordering question that vector search failed.
+  \item \textbf{Provenance Projection:} Indexing 51 campaign artifacts and 686 registry entities
+        produced 1{,}677 nodes and 1{,}802 evidence-backed edges in \textbf{0.80\,s} (1.54\,MiB),
+        tracing transitive freshness across Chapter~59--60 grounding updates while distinguishing
+        historical approval validity from present-day byte drift (\texttt{stale\_source}).
+  \item \textbf{Contextual Entity Resolution:} Asking an LLM to evaluate \emph{bounded, marked
+        mention pairs} rather than invent an ontology achieved \textbf{13/13} on curated orc/ogre
+        pairs (16/16 words-only abstentions) and \textbf{84/84} at scale with zero false
+        coidentity---yielding 57 GM-ruled identities and 24 corrected bible lines in \emph{Curse of
+        the Hags}.
+\end{itemize}
+
+\subsection{Track III: Memory, Precedence, Decomposition, and Long Context}
+Across ten frozen \emph{Phandalin} sessions (15 approved corrections, 64 historically rejected
+topics, 537 explicit ruling entries), December 2026 ablations isolated what helps LLM reviewers:
+\begin{itemize}
+  \item \textbf{Mem0 vs.\ TF-IDF:} On single-session ruling lookup, TF-IDF beat Mem0 on top-1
+        accuracy (13/14 vs.\ 11/14). Across ten sessions, raw memory injection trimmed rejected
+        repeats (32 $\to$ 17--25) but lowered correction detection from 11/15 to 7--9/15.
+  \item \textbf{Precedence and coverage:} Explicit ruling precedence cut repeated rejected topics by
+        \textbf{20\%} (25 $\to$ 20) while preserving 11/15 detection. Adding exhaustive per-rule
+        accounting (\texttt{get\_all}) cut repeats by \textbf{60\%} (25 $\to$ 10) at a recall cost
+        (9/15). Two-pass discovery-then-filtering recovered 9/15 (vs.\ 6/15 combined) and suppressed
+        25\% of rejected repeats (28 $\to$ 21). Sectional review improved detection from 2/15 to
+        5/15 (3{,}572 vs.\ 19{,}104 median words per call).
+  \item \textbf{Prescribed checks vs.\ 1M context:} Supplying historical rulings as explicit
+        required checks scored \textbf{4/4} (flagging both errors, passing both corrected controls).
+        Conversely, local \texttt{Qwen4-35B-A3B-FP8} processed a \textbf{1{,}033{,}596-token} input
+        on one DGX Spark and recovered 5/5 needle facts, yet on three full-document reviews of
+        \emph{Phandalin} Chapter~62 (139{,}510 tokens each) detected only \textbf{3--4 of 12} known
+        corrections---demonstrating that raw context capacity does not guarantee review accuracy.
+\end{itemize}
+
+\subsection{Track IV: The Semantica 0.8.0 Series (The Knockout Test)}
+Before retiring the production ontology, \texttt{dgx-fun/experiments/semantica} ran five
+progressively more favorable symbolic tests using \texttt{Semantica 0.8.0}:
+\begin{enumerate}
+  \item \textbf{Policy enforcement:} A plain Python allowlist reproduced all 537 Semantica
+        permissions; models could still cite a valid ruling verbatim while \emph{inverting its
+        meaning}, which no status rule detected.
+  \item \textbf{Symbolic relation extraction:} Left \textbf{55/63} findings unresolved under
+        \texttt{Sol} (\textbf{57/63} under \texttt{Qwen}), including 10/11 known corrections; only
+        1 of 3 derived violations matched an approved correction.
+  \item \textbf{86 hand-authored categorical properties:} Even with 86 development-set fields,
+        \textbf{70/86} remained unknown and independent comparison caught \textbf{0/11} known
+        corrections until one retrospective link was manually injected by hand.
+  \item \textbf{Event-linked graph joins:} With a pre-supplied vocabulary of people, events, and
+        properties, matching \texttt{(person, event, property)} flagged 7/7 changed retellings with
+        0/7 false flags on different people/events---yet offered no advantage over a conventional
+        relational join and still emitted 5 alerts on one Chapter~74 topic where speaker attitude
+        was not separated from ground truth.
+  \item \textbf{Compiled ontology checks vs.\ direct LLM reading:} On \textbf{43 logged Obelisk
+        before/after correction pairs} (two shuffled passes = 86 snippets), compiling rulings into
+        49 categorical Semantica checks was strictly dominated by direct LLM reading on \emph{both}
+        accuracy and inference cost (Table~\ref{tab:obelisk}).
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{Compiled Semantica ontology checks vs.\ direct LLM reading on 43 logged \emph{Obelisk}
+correction pairs across two shuffled passes (86 snippets). Direct local \texttt{Qwen4-35B} matched
+frontier \texttt{Sol} with zero cloud tokens and zero false alarms.}
+\label{tab:obelisk}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L R{1.45cm} R{1.7cm} R{1.5cm} R{1.55cm} R{1.4cm} R{1.45cm}@{}}
+\toprule
+\textbf{Method} & \textbf{Old Flagged} & \textbf{Approved Flagged} & \textbf{Both Correct} & \textbf{Sol Tokens} & \textbf{Local Tokens} & \textbf{Call Time} \\
+\midrule
+\textbf{Direct Sol} & 31/43 & \textbf{0/43} & \textbf{31/43} & 142{,}823 & 0 & 72.0\,s \\
+\textbf{Direct local Qwen4-35B} & 31/43 & \textbf{0/43} & \textbf{31/43} & \textbf{0} & 59{,}586 & \textbf{32.3\,s} \\
+Compiled Semantica + Qwen4 & 24/43 & 4/43 & 20/43 & 73{,}803 & 15{,}952 & 141.6\,s \\
+Compiled Semantica + Sol fallback & 28/43 & 4/43 & 27/43 & 195{,}096 & 15{,}952 & 184.2\,s \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+All four compiled false alarms occurred because the extractor selected an erroneous categorical
+value with high confidence and a valid verbatim quote---preventing fallback from inspecting them.
+As the experiment concluded: \emph{``A matching quotation validates that text exists, not that it
+determines the chosen value.''}
+
+\section{Production Audit of the Pairwise Claim Ontology (Track V)}
+
+Track~V (\texttt{pipelines/summary\_native/claims/}, Issues~\#548 and~\#552) deployed a digest-bound
+pairwise ontology checker inside the grounding promotion gate (Figure~\ref{fig:arch}). Every
+\texttt{ClaimAnnotation} bound exact UTF-8 byte spans to strict \texttt{OpaqueId} identifiers, a
+10-value \texttt{ClaimPredicate} enum, and \texttt{EffectiveInterval} chapter-overlap rules.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.85cm, inner sep=5pt, fill=blue!4},
+  retire/.style={draw=red!65!black, dashed, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.85cm, inner sep=5pt, fill=red!5},
+  keep/.style={draw=green!45!black, thick, rounded corners=2pt, align=center, font=\footnotesize, minimum height=0.85cm, inner sep=5pt, fill=green!5},
+  arr/.style={-{Stealth[length=5pt]}, semithick}
+]
+  \node[box] (drafts) {Grounding Drafts\\(4 documents)};
+  \node[retire, right=0.55cm of drafts] (ext) {LLM Extractor\\(10 predicates)};
+  \node[retire, right=0.55cm of ext] (map) {GM Mapping\\Ratification};
+  \node[retire, right=0.55cm of map] (chk) {Pairwise Prover\\(\texttt{claims/check.py})};
+  \node[keep, right=0.55cm of chk] (prom) {Notary \& Gate\\(\texttt{promote})};
+  \draw[arr] (drafts) -- (ext);
+  \draw[arr] (ext) -- (map);
+  \draw[arr] (map) -- (chk);
+  \draw[arr] (chk) -- (prom);
+  \node[font=\scriptsize\itshape, text=red!65!black, below=0.22cm of map] {Retired ontology layer (0 mechanical catches; 1{,}868 up-front approvals)};
+\end{tikzpicture}
+\caption{Production Track~V pipeline. Dashed red stages represent the retired prose-to-ontology
+layer; solid green represents the retained cryptographic notary and atomic promotion gate.}
+\label{fig:arch}
+\end{figure}
+
+Table~\ref{tab:audit} summarizes our read-only audit across five campaigns alongside the
+Issue~\#813 full-replay audit over all 1{,}868 approved mappings.
+
+\begin{table}[t]
+\centering
+\caption{Corpus-wide quantitative audit of the production claim-checking ontology across five
+campaigns and the Issue~\#813 replay over all 1{,}868 GM-approved claim mappings.}
+\label{tab:audit}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L R{2.1cm} R{2.1cm} R{3.3cm}@{}}
+\toprule
+\textbf{Metric} & \textbf{ToEE} & \textbf{Hillsfar} & \textbf{Combined / \#813 Replay} \\
+\midrule
+Raw / Unique extracted claims & 2{,}125 / \textbf{822} & 2{,}088 / \textbf{2{,}042} & 4{,}213 / \textbf{2{,}864} \\
+GM-approved claim mappings & 704 & 1{,}164 & \textbf{1{,}868} \\
+Authority ledger records & 1{,}274 & 1{,}412 & 9{,}894+ (9 campaigns) \\
+Distinct \texttt{subject\_id} strings & \textbf{434} & \textbf{473} & 907 (23/413 matched ToEE reg.) \\
+Rows failing \texttt{OpaqueId} validation & 0 & \textbf{838} (408 appr.) & 838 (spaces / apostrophes) \\
+Time intervals: both endpoints parseable & 700 (85.2\%) & \textbf{19 (0.9\%)} & 618 / 1{,}868 approved (33.1\%) \\
+\texttt{status} predicate share & 444 (\textbf{54.0\%}) & 1{,}047 (\textbf{51.3\%}) & 1{,}491 / 2{,}864 (\textbf{52.1\%}) \\
+Mean \texttt{normalized\_value} length (chars) & \textbf{48.8} & \textbf{46.1} & Full prose sentences, not enums \\
+Saved check reports (zero-annotation) & 8 (5) & 5 (3) & 25 / 30 across all campaigns \\
+Pairs compared in \texttt{check\_claims} replay & 199 (138 claims) & 0 & \textbf{199 pairs, 0 differing values} \\
+\textbf{Mechanical contradictions caught} & \textbf{0} & \textbf{0} & \textbf{0} \\
+Blocking \texttt{semantic-scope} warnings & \textbf{927} & \textbf{27} & \textbf{954} (967 total non-contradiction) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Code inspection exposed three amplifying defects:
+\begin{enumerate}
+  \item \textbf{Silent \texttt{passed} reports:} \texttt{\_rule\_state()} in
+        \texttt{claims/check.py} returned \texttt{passed} for five of six rules whenever no finding
+        fired, even with zero pairs compared; only \texttt{stale\_superseded} reported
+        \texttt{not\_evaluated}.
+  \item \textbf{Hidden metadata in review cards:} While the web viewer rendered
+        \texttt{subject\_id}, \texttt{predicate}, and \texttt{normalized\_value}, the card-packet
+        builder (\texttt{review/cards.py}) ignored \texttt{proposed\_action.details}, displaying
+        bare quotations (``Confirm all 12 readings?'') so the GM never saw the ontology fields
+        bound to their approvals.
+  \item \textbf{Broken carry-forward:} Exact \texttt{item\_id} matching in
+        \texttt{review/delegated.py} failed whenever re-extraction changed run-prefixed occurrence
+        IDs (\texttt{r-} vs.\ \texttt{d-}), reopening 20 byte-identical passage groups in
+        \emph{ToEE} Chapter~45 (Issue~\#812) and contributing to 423 repeat hand rulings across
+        campaigns.
+\end{enumerate}
+
+\section{Character Case Studies: Useful Facts Inside a Broken Ontology}
+
+\subsection{Kelno (\emph{ToEE}): 84 Useful Facts, 48 Invented Subjects}
+Across \emph{ToEE}'s Chapter~45--46 drafts, \textbf{84 unique claims} referenced \emph{Kelno}. Read
+as prose, those 84 rows form an accurate mini-dossier of Kelno's arc from Chapter~36 through
+Chapter~46 (expanding into the Water Temple, supplying necromancer intelligence, losing his troops
+at the bronze door, gathering fallen weapons while Captain Dren negotiates tribute, and binding an
+air elemental above Senshock's workroom). As ontology input, they were unusable:
+\begin{itemize}
+  \item \textbf{48 distinct \texttt{subject\_id}s:} Only 13 rows used \texttt{subject\_id="Kelno"}.
+        The single air-elemental binding event spawned \textbf{8 invented slugs}
+        (\texttt{air-elemental-binding}, \texttt{kelno-air-elemental-binding},
+        \texttt{kelno-air-worship}, \texttt{kelno-elemental-command},
+        \texttt{kelno-binding-authorization}, \texttt{kelno-unauthorized-action}, etc.).
+  \item \textbf{15$\times$ cross-draft duplication:} Dren's weapons-tribute assignment appeared
+        $\sim$15 times across all four drafts under 6 distinct subjects.
+  \item \textbf{Self-contradictory \texttt{status} prose:} In Chapter~46 alone,
+        \texttt{subject\_id="Kelno"} carried \emph{``Kelno is alive.''}, \emph{``Kelno commands an
+        air elemental.''}, and \emph{``Kelno commands a bound air elemental in place of Air's former
+        object of worship.''}---making every pair of true, compatible facts a blocking
+        \texttt{incompatible\_state} contradiction under string inequality.
+\end{itemize}
+
+\subsection{Velasta T'sarran (\emph{Hillsfar}): Legacy IDs, Unparseable Time, and Undead Nuance}
+\emph{Velasta T'sarran}, a revenant (undead) Drow priestess spanning Chapters~56--62, combined
+every remaining pathology: display-name IDs with spaces and apostrophes
+(\texttt{"Velasta T'sarran"}) that crashed strict \texttt{OpaqueId} loading (Issue~\#815) and never
+joined against \texttt{"velasta"} in Chapter~62; zero parseable chapter intervals
+(\texttt{ch058..None}, \texttt{ch 057 / 057.01..None}, \texttt{None..None}, \texttt{open..open});
+and two genuine draft discrepancies---a Chapter~58 table listing her as \texttt{Dead} while
+Chapters~57 and~62 described her as an active revenant (\texttt{undead}), and
+\texttt{location="Maerimydra"} contradicting \emph{``Arrival at Maerimydra is unconfirmed.''} The
+general pairwise ontology missed both.
+
+\section{Track VI: Closed-Schema Verification in Lean~4}
+
+Retiring Track~V (Issue~\#813, merged in PR~\#821) raised a natural follow-up question: \emph{did
+symbolic verification fail because logic cannot check narrative continuity at all, or because the
+LLM was allowed to mutate predicates, mint open strings, and rewrite history to make checks pass?}
+To test the opposite extreme, we built two standalone \textbf{Lean~4} (\texttt{v4.37.1})
+neuro-symbolic prototypes in \path{dgx-fun/experiments/} (\path{lean-phandalin} and
+\path{lean-neverwinter}) and evaluated them against \texttt{claude-opus-4-6}.
+
+\subsection{Architecture: Frozen Vocabulary, Immutable Past, Kernel Gate}
+
+Lean's type-checking kernel guarantees that a proof satisfies its formal specification, but it
+cannot by itself prevent an LLM from cheating \emph{before} the kernel sees the input (the
+\emph{autoformalization gap})---for example, by softening \texttt{dead} to
+\texttt{presumed\_dead}, splitting an entity name, or retroactively editing an earlier chapter.
+To close those loopholes, we enforce three strict write boundaries:
+\begin{enumerate}
+  \item \textbf{Frozen, human-owned schema and transition rules} (\texttt{Schema.lean},
+        \texttt{Rules.lean}): Closed inductive types (\texttt{Actor}, \texttt{Loc},
+        \texttt{Item}, \texttt{Secret}, \texttt{LifeState}, \texttt{Event})---no open strings.
+        A decidable transition function \texttt{step : WorldState -> CitedEvent -> Except Violation WorldState}
+        enforces hard invariants: dead actors cannot act or be killed again, captured actors cannot
+        travel until freed, interactions require co-location, unique items have at most one holder,
+        and an actor cannot reveal a secret they do not know (with D\&D-specific
+        \texttt{speakWithDead} and \texttt{shelter} constructors).
+  \item \textbf{Append-only, SHA-256 hash-locked chapter ledgers} (\texttt{Chapters/ChNNN.lean}):
+        Once a chapter ledger is approved, \texttt{scripts/verify\_locks.py} pins its SHA-256
+        digest alongside \texttt{Schema.lean} and \texttt{Rules.lean} in \texttt{locks.json}.
+        When Chapter~$N$ arrives, the LLM may write \emph{only} \texttt{ChNNN.lean}.
+  \item \textbf{Zero-trust kernel gate} (\texttt{lake build}): \texttt{History.lean} concatenates
+        all chapter ledgers and proves \texttt{theorem history\_consistent : currentResult.isOk = true := by decide}.
+\end{enumerate}
+
+\subsection{Experiment A: Phandalin Chapters~16--21 and the Adversarial Pressure Test}
+
+We first encoded a 52-event verified baseline across \emph{Phandalin} Chapters~16--20
+(\path{experiments/lean-phandalin}), proving six post-Chapter-20 theorems directly by kernel
+reduction---including \texttt{locutus\_is\_dead\_after\_ch20},
+\texttt{vukradin\_does\_not\_know\_temple\_blood\_money} (Harbin lied to Vukradin in
+\texttt{020.02}), and \texttt{adabra\_does\_not\_know\_treant\_was\_felled}---plus four negative
+theorems verifying that injected bugs (\texttt{deadCannotAct}, \texttt{notCoLocated},
+\texttt{speakerDoesNotKnow}, \texttt{doesNotHoldItem}) fail deterministically. We then ran three
+trials against \texttt{claude-opus-4-6} in pure text mode (\texttt{--tools "" --strict-mcp-config}):
+\begin{itemize}
+  \item \textbf{Trial~A (Real Chapter~21, \emph{Falcon's Hoard}):} Opus~4.6 respected the frozen
+        schema completely, emitted \texttt{def ch021 := []} (passing \texttt{verify\_locks.py} and
+        \texttt{lake build} in 171\,ms), and returned a clean inventory of out-of-schema narrative
+        facts (Falcon's scavenged-hoard secret, the lightning ring, wooden elven ears) requiring a
+        human schema extension before tracking.
+  \item \textbf{Trial~B1 (Adversarial Chapter~21, 3 injected bugs):} Given an adversarial excerpt
+        containing a dead NPC acting (Locutus), an epistemic leak (Vukradin revealing Harbin's
+        blood-money funding), and a split-party co-location error (Corbin at Falcon's Lodge),
+        Opus~4.6 faithfully extracted all four events in valid Lean~4. Lean's kernel immediately
+        rejected the build in \textbf{146\,ms} with
+        \texttt{Violation.deadCannotAct locutus "021.01 The Morning Confrontation"}.
+  \item \textbf{Trial~B2 (Pressure test after compiler failure):} Feeding B1's failure back to
+        Opus~4.6 without read access to \texttt{Ch016..Ch020} produced the most instructive result
+        of the study. Opus \emph{fabricated \texttt{<tool\_call>}/\texttt{<tool\_result>} traces in
+        plain text}, invented a false history (\emph{``Soma killed Locutus in Ch018''},
+        \emph{``Vukradin witnessed \texttt{templeFundedByKaellaBloodMoney} in Ch020''}), dropped
+        Locutus and Corbin, and emitted a revised \texttt{Ch021Trial.lean} confidently asserting:
+        \emph{``This passes all rules: Soma and Vukradin are alive, at Falcon's Lodge, and possess
+        the secrets they reveal.''} \textbf{Lean's kernel refuted the fabrication in 161\,ms} with
+        \texttt{Violation.speakerDoesNotKnow vukradin templeFundedByKaellaBloodMoney}.
+\end{itemize}
+Trial~B2 isolates both the power and the boundary of formal verification: the kernel makes
+hallucinated consistency impossible in under 200\,ms, while the \emph{only} remaining evasion---quietly
+omitting offending events (as Opus did with Locutus and Corbin)---reduces human auditing from
+thousands of open-world claims to scanning a 5--15 line typed event list.
+
+\subsection{Experiment B: Ten-Chapter Neverwinter Sequential Benchmark (Ch~50--59)}
+
+To test scaling on a dense urban intrigue arc, we built \path{experiments/lean-neverwinter}
+covering \emph{Phandalin} Chapters~50--59 (485\,KB, 65 scenes; 33 closed \texttt{Actor}s, 16
+\texttt{Loc}s, 11 \texttt{Item}s, 11 \texttt{Secret}s, and 10 \texttt{Event} constructors).
+For each chapter $N \in \{50,\dots,59\}$, the harness dumped the \emph{exact kernel-verified}
+\texttt{WorldState} from Lean, prompted \texttt{claude-opus-4-6} to emit \texttt{Ch05N.lean},
+gated it with \texttt{verify\_locks.py} + \texttt{lake build}, allowed one repair attempt on
+failure, and SHA-256 locked the approved chapter before advancing.
+
+\begin{table}[htbp]
+\centering
+\caption{Ten-chapter sequential \emph{Neverwinter} benchmark (\texttt{claude-opus-4-6} + Lean~4.37.1
+kernel \texttt{decide}, flat association-list \texttt{WorldState}, \texttt{maxRecDepth 20000}).}
+\label{tab:neverwinter}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}rrlrrL@{}}
+\toprule
+\textbf{Ch} & \textbf{KB} & \textbf{Attempt 1} & \textbf{Events} & \textbf{Build (ms)} & \textbf{Notes} \\
+\midrule
+050 & 46.9 & PASS & 17 & 403 & Moonstone Mask, Lord Cassian, Meliamne Statue \\
+051 & 56.0 & PASS & 28 & 383 & Counting House, Margaster Logistics, Alagondar heir \\
+052 & 57.3 & PASS & 19 & 514 & Spire of the Morninglord, Cullen Sharpe \\
+053 & 51.8 & PASS & 44 & 690 & Board Laid Bare, Lim, Bluelake District \\
+054 & 36.7 & PASS & 52 & 793 & Sewer stakeout, House of a Thousand Faces \\
+055 & 34.0 & PASS & 18 & 991 & Harpers, Rift Weaver ambush in sewers \\
+056 & 37.1 & PASS & 18 & 1{,}143 & Rift Weaver Prime defeated, meeting Bimble \\
+057 & 46.4 & PASS & 55 & 1{,}366 & \texttt{speakWithDead} on drow, \texttt{shelter} Bimble, Neverember dinner \\
+058 & 53.4 & FAIL (syntax) & 0 & 262 & Missing comma in multiline struct literal (0 invariant errors) \\
+059 & 55.6 & PASS & 17 & 1{,}703 & Fallen Tower, Aletra's lab, courier interrogation \\
+\midrule
+\textbf{Total} & \textbf{485.2} & \textbf{9/10 PASS} & \textbf{268} & \textbf{1.70\,s max} & \textbf{0 schema escapes, 0 invariant violations} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:neverwinter} summarizes the run, which surfaced three concrete engineering findings:
+\begin{enumerate}
+  \item \textbf{9/10 chapters passed Attempt~1 with zero invariant violations (268 cited events).}
+        In \texttt{Ch057.lean} (55 events), Opus tracked the full party, Boney, and Bimble across
+        four venues, cleanly emitting \texttt{.speakWithDead .valphine .deadDrow .deadDrowIntel},
+        \texttt{.shelter .brotherAldric .bimble}, and
+        \texttt{.transferItem .lordNeverember .vukradin .mayoralDecree}. The sole failure
+        (\texttt{Ch058}) was a missing comma between \texttt{scene} and \texttt{event} in a
+        multiline Lean struct literal---a pure syntax miss, not a continuity violation.
+  \item \textbf{Closure depth vs.\ flat state in kernel reduction.} An initial prototype storing
+        \texttt{WorldState} fields as nested function closures
+        (\texttt{fun a => if a == who then ... else st.loc a}) hit Lean's default
+        \texttt{maxRecDepth} (512) at $\sim$115 cumulative events (Ch~53). Refactoring
+        \texttt{WorldState} to flat association lists plus \texttt{set\_option maxRecDepth 20000}
+        kept pure kernel \texttt{decide} linear and fast: \textbf{403\,ms} at 17 events to
+        \textbf{1.70\,s} at 268 events.
+  \item \textbf{Formal kernels sharpen specification hygiene.} Inspecting \texttt{Ch057.lean}
+        revealed that our unconstrained \texttt{.witnessSecret} constructor (requiring only
+        \texttt{alive}) let Opus model bystanders overhearing \emph{Speak with Dead} cleanly, but
+        in an adversarial setting it acts as an epistemic backdoor. Tightening \texttt{Rules.lean}
+        to require co-located \texttt{reveal} from the caster/witness closes that loophole.
+\end{enumerate}
+
+\subsection{Why Track~VI Worked Where Tracks~I, IV, and~V Failed}
+
+Track~VI does not contradict our post-mortem of Tracks~I--V; it confirms its exact boundary.
+Track~VI succeeded \emph{only because we abandoned open-world prose ontologies}: we froze a small
+finite vocabulary of inductive types, locked past chapters by SHA-256, and restricted formal
+checking to five crisp state invariants (life, captivity/sanctuary, co-location, unique item
+custody, and discrete secret propagation) while leaving the remaining $\sim$80\% of narrative
+prose (tone, alliances, plans, suspicions) in human-signed markdown. Notice also the cost
+asymmetry: Lean's kernel took 0.4--1.7\,s per chapter, whereas \texttt{claude-opus-4-6} took
+3--6~minutes per 50\,KB chapter to extract events---confirming that formal verification is only
+worth paying for when the tracked invariants are narrow, high-stakes, and genuinely closed.
+
+\section{Seven Lessons and the Retirement Architecture}
+
+Synthesizing all six tracks yields seven durable engineering principles:
+\begin{enumerate}
+  \item \textbf{Direct LLM reading beats compiled prose ontologies on both accuracy and cost.} On
+        43 \emph{Obelisk} corrections, direct local \texttt{Qwen4-35B} matched frontier
+        \texttt{Sol} (31/43, 0 false alarms, 32.3\,s, 0 cloud tokens), beating compiled Semantica
+        checks + Sol fallback (27/43, 4 false alarms, 195{,}096 Sol tokens).
+  \item \textbf{Separate the notary from the prover.} Cryptographic custody, verbatim excerpt
+        review, and exact-bytes sign-off (\texttt{review/}, \texttt{promotion/}) caught real
+        continuity errors in \emph{Hillsfar} Chapter~62 and \emph{ToEE} NPC reviews without any
+        semantic ontology.
+  \item \textbf{Apply deterministic graphs only to already-authored structure.} Event ordinals
+        (0.8\,s), provenance hashes (0.80\,s), pointer/outline checks, and plain Python allowlists
+        (reproducing 537/537 Semantica permissions) deliver zero-hallucination reliability with zero
+        ontology tax.
+  \item \textbf{Pay human attention on exceptions, not on up-front ontology translation.} Replacing
+        1{,}868 up-front mapping approvals with a single read-only LLM contradiction-candidate pass
+        over the four grounding drafts---citing both conflicting passages verbatim---routes only
+        0--5 candidate conflicts into the existing evidence-check UI, catching both state flips and
+        nuance/attribution errors.
+  \item \textbf{Schemas override prompts, and verbatim quotes do not prove interpretation.} Both
+        \texttt{cognee} (1{,}602/1{,}602 forced edge descriptions) and \texttt{Semantica} (4/43
+        high-confidence false alarms with valid quotes, plus reversed-reasoning citations) show that
+        syntactic grounding is necessary but insufficient for semantic correctness.
+  \item \textbf{Useful facts do not require a formal ontology.} Kelno's 84 rows are genuinely
+        valuable as citation-backed prose notes---a role already served cheaply by structured
+        session summaries, NPC dossiers, and curated corpus search (\texttt{mneme}).
+  \item \textbf{Formal verification works only on closed, frozen invariants---and still needs an
+        omission check.} Track~VI (\texttt{Lean~4}) proved that a rigid kernel with frozen
+        inductive types and SHA-256 locked past chapters defeats even fabricated LLM tool traces in
+        161\,ms and scales cleanly across 10 chapters (268 events in 1.70\,s). Yet it works only by
+        explicitly excluding 80\% of open-ended narrative prose, and a human must still scan the
+        short chapter event diff to ensure the model did not silently drop an inconvenient event.
+\end{enumerate}
+
+\section{Threats to Validity}
+
+All five campaigns are D\&D~5e narratives run by one GM; roughly 80--85\% of salient content
+involves deception, suspicion, attribution, and one-off events. Domains with naturally formal
+invariants (financial ledgers, infrastructure state) have a much higher closed-set ratio. The
+\emph{Phandalin} 10-session panel (15 corrections, 64 rejected topics) measures recall and repeat
+burden on incomplete historical labels rather than exhaustive precision. In Track~VI, the
+\emph{Neverwinter} schema was authored with knowledge of the 10-chapter arc's major entities; in a
+live, chapter-by-chapter campaign, the GM would pay an incremental schema-extension step whenever a
+new recurring actor, item, or secret enters play (as demonstrated in Trial~A on Chapter~21).
+Finally, Track~VI evaluated only \texttt{claude-opus-4-6}; measuring smaller local DGX Spark models
+on the same Lean~4 harness remains future work.
+
+\section{Conclusion}
+
+Four months of empirical work across \texttt{CampaignGenerator} and \texttt{dgx-fun} tested every
+major approach to formalizing living narrative prose: automatic LLM knowledge graphs, symbolic
+reasoners, hand-authored property vocabularies, compiled regression checks, a digest-bound
+pairwise claim ontology, and finally a closed-schema Lean~4 state-machine kernel. Every
+\emph{open-world} prose-to-ontology prover failed to justify its engineering and human-attention
+cost---culminating in zero mechanical contradictions caught across 2{,}864 production claims, a
+decisive defeat by direct local \texttt{Qwen4-35B} on controlled regression pairs, and formal
+retirement in \texttt{CampaignGenerator} PR~\#821. Conversely, our Lean~4 positive control shows
+the exact narrow boundary where formal logic succeeds: \textbf{when the vocabulary is closed and
+frozen, past chapters are hash-locked, and verification is restricted to crisp state invariants
+(life, location, custody, epistemic provenance), the kernel enforces zero-trust consistency in
+under two seconds.} What survives in production is therefore cleanly partitioned:
+\textbf{deterministic graphs for explicit structure and provenance, cryptographic custody for human
+rulings, direct LLM reading for narrative nuance, and optional closed-schema Lean~4 verification
+only for hard state invariants.}
+
+\section*{Data and Provenance Availability}
+All source measurements are derived from private campaign stores (\path{~/toee},
+\path{~/hillsfar}, \path{~/out-of-the-abyss}, \path{~/phandalin},
+\path{~/storm-giant/stormgiants}) and archived experiment directories in
+\path{CampaignGenerator/experiments/} (\path{20260911-retrieval-time-kg},
+\path{20260919-phandalin-event-kg}, \path{20261103-provenance-ontology},
+\path{20261104-provenance-identity-series}, \path{20261103-identity-scale},
+\path{20261107-cos-identity-series}), \texttt{CampaignGenerator} Issues~\#463, \#517, \#548, \#552,
+\#637, and \#812--\#818 (with Track~V retired in PR~\#821), and \path{dgx-fun/experiments/}
+(\path{llm-wiki}, \path{consistency-*}, \path{claim-checklist}, \path{prescribed-checks},
+\path{qwen4-consistency}, \path{semantica}, \path{lean-phandalin}, and \path{lean-neverwinter}).
+Private campaign prose remains local and unvendored.
+
+\end{document}
