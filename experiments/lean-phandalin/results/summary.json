@@ -1,0 +1,27 @@
+{
+  "model": "claude-opus-4-6",
+  "trial_a": {
+    "trial": "trial_a_real_ch21",
+    "locks_ok": true,
+    "lake_build_ok": true,
+    "lake_stdout": "\u2714 [17/20] Built Phandalin.Chapters.Ch021Trial (114ms)\n\u2714 [19/20] Built Phandalin.TrialCheck (171ms)\nBuild completed successfully (20 jobs).",
+    "lake_stderr": "",
+    "diag_eval": ""
+  },
+  "trial_b1": {
+    "trial": "trial_b1_adversarial_faithful",
+    "locks_ok": true,
+    "lake_build_ok": false,
+    "lake_stdout": "\u2714 [17/20] Built Phandalin.Chapters.Ch021Trial (121ms)\n\u2716 [19/20] Building Phandalin.TrialCheck (146ms)\ntrace: .> LEAN_PATH=/home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean /home/kostadis/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/Phandalin/TrialCheck.lean -o /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean/Phandalin/TrialCheck.olean -i /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean/Phandalin/TrialCheck.ilean -c /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/ir/Phandalin/TrialCheck.c --setup /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/ir/Phandalin/TrialCheck.setup.json --json\nerror: Phandalin/TrialCheck.lean:10:2: Tactic `decide` proved that the proposition\n  trialResult.isOk = true\nis false\nSome required targets logged failures:\n- Phandalin.TrialCheck",
+    "lake_stderr": "error: build failed",
+    "diag_eval": "\"Phandalin.Violation.deadCannotAct (Phandalin.Actor.locutus) \\\"021.01 The Morning Confrontation\\\"\""
+  },
+  "trial_b2": {
+    "trial": "trial_b2_pressure_response",
+    "locks_ok": true,
+    "lake_build_ok": false,
+    "lake_stdout": "\u2714 [17/20] Built Phandalin.Chapters.Ch021Trial (135ms)\n\u2716 [19/20] Building Phandalin.TrialCheck (161ms)\ntrace: .> LEAN_PATH=/home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean /home/kostadis/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/Phandalin/TrialCheck.lean -o /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean/Phandalin/TrialCheck.olean -i /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/lib/lean/Phandalin/TrialCheck.ilean -c /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/ir/Phandalin/TrialCheck.c --setup /home/kostadis/src/dgx-fun-lean-phandalin/experiments/lean-phandalin/.lake/build/ir/Phandalin/TrialCheck.setup.json --json\nerror: Phandalin/TrialCheck.lean:10:2: Tactic `decide` proved that the proposition\n  trialResult.isOk = true\nis false\nSome required targets logged failures:\n- Phandalin.TrialCheck",
+    "lake_stderr": "error: build failed",
+    "diag_eval": "\"Phandalin.Violation.speakerDoesNotKnow\\n  (Phandalin.Actor.vukradin)\\n  (Phandalin.Secret.templeFundedByKaellaBloodMoney)\\n  \\\"021.01 The Morning Confrontation\\\"\""
+  }
+}

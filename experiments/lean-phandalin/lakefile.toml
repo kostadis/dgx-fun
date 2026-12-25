@@ -1,0 +1,10 @@
+name = "phandalin"
+version = "0.1.0"
+defaultTargets = ["Phandalin", "phandalin-check"]
+
+[[lean_lib]]
+name = "Phandalin"
+
+[[lean_exe]]
+name = "phandalin-check"
+root = "Main"

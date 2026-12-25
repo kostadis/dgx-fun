@@ -1,0 +1,181 @@
+[
+  {
+    "chapter": 50,
+    "file": "050-session-neverwinter-never-a-dull-moment.md",
+    "summary_bytes": 46894,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 17,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 403,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 17
+  },
+  {
+    "chapter": 51,
+    "file": "051-session-the-only-viable-shipper.md",
+    "summary_bytes": 55981,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 28,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 383,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 28
+  },
+  {
+    "chapter": 52,
+    "file": "052-session-untitled.md",
+    "summary_bytes": 57315,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 19,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 514,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 19
+  },
+  {
+    "chapter": 53,
+    "file": "053-session-the-broads-of-the-common-chord-and-the-board-laid-bare.md",
+    "summary_bytes": 51819,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 44,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 690,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 44
+  },
+  {
+    "chapter": 54,
+    "file": "054-session-were-famous-why-are-we-famous.md",
+    "summary_bytes": 36731,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 52,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 793,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 52
+  },
+  {
+    "chapter": 55,
+    "file": "055-session-combat-at-last.md",
+    "summary_bytes": 33965,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 18,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 991,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 18
+  },
+  {
+    "chapter": 56,
+    "file": "056-session-the-fall-of-the-rift-weaver-prime.md",
+    "summary_bytes": 37146,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 18,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 1143,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 18
+  },
+  {
+    "chapter": 57,
+    "file": "057-session-thats-not-a-dinner-knife.md",
+    "summary_bytes": 46371,
+    "attempt1": {
+      "llm_s": 0.0,
+      "events": 55,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 1366,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 55
+  },
+  {
+    "chapter": 58,
+    "file": "058-session-untitled.md",
+    "summary_bytes": 53358,
+    "attempt1": {
+      "llm_s": 255.0,
+      "events": 21,
+      "locks_ok": true,
+      "build_ok": false,
+      "build_ms": 262,
+      "failure_kind": "lean_type_or_syntax_error",
+      "diag": "error: Neverwinter/Chapters/Ch058.lean:10:60: unexpected identifier; expected '}'\nerror: build failed"
+    },
+    "attempt2": {
+      "llm_s": 524.9,
+      "events": 20,
+      "locks_ok": true,
+      "build_ok": false,
+      "build_ms": 249,
+      "failure_kind": "lean_type_or_syntax_error",
+      "diag": "error: Neverwinter/Chapters/Ch058.lean:9:60: unexpected identifier; expected '}'\nerror: build failed",
+      "event_delta": -1
+    },
+    "final_status": "failed_after_2_attempts",
+    "final_events": 0
+  },
+  {
+    "chapter": 59,
+    "file": "059-session-untitled.md",
+    "summary_bytes": 55608,
+    "attempt1": {
+      "llm_s": 280.6,
+      "events": 17,
+      "locks_ok": true,
+      "build_ok": true,
+      "build_ms": 1703,
+      "failure_kind": null,
+      "diag": ""
+    },
+    "attempt2": null,
+    "final_status": "pass_attempt1",
+    "final_events": 17
+  }
+]
